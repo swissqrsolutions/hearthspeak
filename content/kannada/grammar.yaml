@@ -1,0 +1,1124 @@
+topics:
+  - id: sentence-order
+    title: "Sentence order: the verb comes last"
+    intro: "Kannada puts the **verb at the end**. English says *I drink coffee*. Kannada says *I coffee drink*. You can also drop 'I' and 'you', because the verb ending already tells who."
+    points:
+      - h: "The verb goes last"
+        explain: "Say who, then what, then the verb. The verb is the last word. Nothing comes after it (except a tag like ಅಲ್ವಾ)."
+        table:
+          - [English, "Kannada word-for-word", Kannada]
+          - [I drink coffee, "I coffee drink", "ನಾನು ಕಾಫಿ ಕುಡೀತೀನಿ."]
+          - [Mother cooks, "Mother cooking does", "ಅಮ್ಮ ಅಡುಗೆ ಮಾಡ್ತಾರೆ."]
+        examples:
+          - kn: "ನಾನು ಕಾಫಿ ಕುಡೀತೀನಿ."
+            en: "I drink coffee."
+          - kn: "ಅಮ್ಮ ಅಡುಗೆ ಮಾಡ್ತಾರೆ."
+            en: "Mother cooks."
+          - kn: "ಅವನು ಬಸ್ಸಲ್ಲಿ ಆಫೀಸಿಗೆ ಹೋದ."
+            en: "He went to the office by bus."
+      - h: "Usual order: who, when, where, what, verb"
+        explain: "Time words (ನಾಳೆ, ಇವತ್ತು) and place words usually come before the thing and the verb. The order is flexible, but this one always sounds natural."
+        examples:
+          - kn: "ನಾನು ನಾಳೆ ಮೈಸೂರಿಗೆ ಹೋಗ್ತೀನಿ."
+            en: "I will go to Mysore tomorrow."
+          - kn: "ಕಿರಣ್ ಇವತ್ತು ಕಾಲೇಜಿಗೆ ಹೋಗಲ್ಲ."
+            en: "Kiran is not going to college today."
+          - kn: "ಅಮ್ಮ ಬೆಳಿಗ್ಗೆ ಕಾಫಿ ಮಾಡಿದ್ರು."
+            en: "Mother made coffee in the morning."
+      - h: "Small words come AFTER the noun"
+        explain: "English has little words before the noun (*on* the table). Kannada puts them **after** the noun (*table on*). So 'on', 'near', 'with' and 'about' all follow the noun."
+        table:
+          - [English, Kannada, Order]
+          - [on the table, "ಮೇಜಿನ ಮೇಲೆ", "table on"]
+          - [near the house, "ಮನೆ ಹತ್ರ", "house near"]
+          - [with mother, "ಅಮ್ಮನ ಜೊತೆ", "mother with"]
+          - [about the room, "ರೂಮ್ ಬಗ್ಗೆ", "room about"]
+        examples:
+          - kn: "ಪುಸ್ತಕ ಮೇಜಿನ ಮೇಲೆ ಇದೆ."
+            en: "The book is on the table."
+          - kn: "ಬಸ್ ಸ್ಟಾಪ್ ಮನೆ ಹತ್ರ ಇದೆ."
+            en: "The bus stop is near the house."
+          - kn: "ಪಿಜಿ ರೂಮ್ ಬಗ್ಗೆ ಫೋನ್ ಮಾಡಿದ್ದೆ."
+            en: "I called about the PG room."
+            from: "L1"
+      - h: "Describing words come BEFORE the noun"
+        explain: "Adjectives (big, new, good) go in front of the noun, like in English. They do not change for he, she or plural."
+        examples:
+          - kn: "ಇದು ದೊಡ್ಡ ಮನೆ."
+            en: "This is a big house."
+          - kn: "ಅವರು ಒಳ್ಳೆ ಡಾಕ್ಟರ್."
+            en: "He/she is a good doctor."
+      - h: "Drop the subject: the verb ending tells who"
+        explain: "The verb already says 'I', 'you' or 'he'. So people usually skip ನಾನು and ನೀನು. Say the pronoun only to stress it (*I* will go, not you)."
+        examples:
+          - kn: "ನಾಳೆ ಬರ್ತೀನಿ."
+            en: "(I) will come tomorrow."
+          - kn: "ಎಲ್ಲಿಗೆ ಹೋಗ್ತಾ ಇದ್ದೀರಿ?"
+            en: "Where are (you) going?"
+          - kn: "ಊಟ ಆಯ್ತಾ?"
+            en: "Have (you) eaten? / Is the meal done?"
+      - h: "Short answers repeat the verb"
+        explain: "There is no plain 'yes I do'. Answer with the verb itself, or with ಹೌದು (yes) and ಇಲ್ಲ (no)."
+        examples:
+          - kn: "ನೀನು ಬರ್ತೀಯಾ?"
+            en: "Will you come?"
+          - kn: "ಬರ್ತೀನಿ."
+            en: "I will (come)."
+          - kn: "ಇಲ್ಲ, ಬರಲ್ಲ."
+            en: "No, I won't come."
+    tips:
+      - "English: Subject-Verb-Object. Kannada: Subject-Object-**Verb**. Put the verb last and you are right."
+      - "If you are not sure of the pronoun, **drop it**. The verb will do the job."
+
+  - id: pronouns
+    title: "I, you, he, she, it, we, they (and respect)"
+    intro: "Kannada has two kinds of 'you' and three kinds of 'he/she'. The big idea is **respect**: use the polite form with elders and strangers."
+    points:
+      - h: "The pronouns"
+        explain: "Learn these. ಅವನು (he) and ಅವಳು (she) are for people you know well or who are younger. ಅವರು is the polite 'he/she' and also 'they'."
+        table:
+          - [English, Kannada, Note]
+          - [I, "ನಾನು", ""]
+          - [you (friend, child), "ನೀನು", informal]
+          - [you (polite, many), "ನೀವು", "polite, also plural"]
+          - [he, "ಅವನು", ""]
+          - [she, "ಅವಳು", ""]
+          - [he or she (respect) / they, "ಅವರು", "elders, strangers, many people"]
+          - [we, "ನಾವು", ""]
+          - [it / that, "ಅದು", "things and animals"]
+          - [this, "ಇದು", "near you"]
+          - [they (things), "ಅವು", ""]
+        examples:
+          - kn: "ನಾನು ಸ್ಯಾಮ್."
+            en: "I am Sam."
+            from: "L1"
+          - kn: "ಅವನು ನನ್ನ ಗೆಳೆಯ."
+            en: "He is my friend."
+          - kn: "ಅವಳು ನನ್ನ ತಂಗಿ."
+            en: "She is my younger sister."
+      - h: "ನೀನು or ನೀವು?"
+        explain: "Use **ನೀವು** with anyone older, anyone you just met, and when you speak to two or more people. Use ನೀನು only with close friends, younger people and children. If you are not sure, say ನೀವು. It is never rude."
+        examples:
+          - kn: "ನೀನು ಎಲ್ಲಿ ಇದ್ದೀಯ?"
+            en: "Where are you? (to a friend)"
+          - kn: "ನೀವು ಎಲ್ಲಿ ಇದ್ದೀರಿ?"
+            en: "Where are you? (polite)"
+          - kn: "ಕಾಫಿ ಕುಡೀತೀರಾ?"
+            en: "Will you have some coffee? (polite)"
+            from: "L1"
+      - h: "ಅವರು for respect"
+        explain: "For a teacher, boss, doctor, parent or any older stranger, say **ಅವರು** (with the -ಆರೆ verb ending). It matches ನೀವು. ಅವನು for an elder sounds disrespectful."
+        examples:
+          - kn: "ಅವರು ನಮ್ಮ ಅಪ್ಪ."
+            en: "He is my father."
+          - kn: "ಅವರು ಡಾಕ್ಟರ್."
+            en: "She/he is a doctor (respectful)."
+          - kn: "ಅವರು ಇಲ್ಲಿ ಇಲ್ಲ."
+            en: "He/she is not here (respectful)."
+      - h: "ಇದು, ಅದು, ಅವು"
+        explain: "ಇದು = this. ಅದು = that (or 'it'). Use them for things and animals. For people, use ಇವನು/ಇವಳು (this person) and ಅವನು/ಅವಳು (that person). Many things: ಇವು (these), ಅವು (those)."
+        examples:
+          - kn: "ಇದು ನನ್ನ ಫೋನ್."
+            en: "This is my phone."
+          - kn: "ಅದು ಯಾರ ಬ್ಯಾಗ್?"
+            en: "Whose bag is that?"
+          - kn: "ಇದು ನಿಮ್ಮ ಮನೆಯಾ?"
+            en: "Is this your house?"
+      - h: "My, your, his, her, our"
+        explain: "Add -ಅ to the pronoun. These come before the noun."
+        table:
+          - [English, Kannada]
+          - [my, "ನನ್ನ"]
+          - [your (friend), "ನಿನ್ನ"]
+          - [your (polite), "ನಿಮ್ಮ"]
+          - [his, "ಅವನ"]
+          - [her, "ಅವಳ"]
+          - [their / his or her (respect), "ಅವರ"]
+          - [our, "ನಮ್ಮ"]
+        examples:
+          - kn: "ನಿಮ್ಮ ಹೆಸರು ಏನು?"
+            en: "What is your name?"
+          - kn: "ಇದು ಅವರ ಮನೆ."
+            en: "This is his/her/their house."
+    tips:
+      - "ನಮ್ಮ (our) is also used for **my** family: ನಮ್ಮ ಅಮ್ಮ = my mother, ನಮ್ಮ ಮನೆ = my home. It sounds warm and normal."
+      - "Same pattern, three levels: ನೀನು ಬಾ / ನೀವು ಬನ್ನಿ / ಅವರು ಬಂದ್ರು. Choose the level first, then the verb follows."
+
+  - id: to-be
+    title: "To be: ಇದೆ, ಇದ್ದೀನಿ, ಆಗಿದೆ and no verb at all"
+    intro: "Kannada has no word for 'am/is/are' when you say what something **is** (a doctor, a student). For being **somewhere** or **having** something, use ಇದೆ and its family."
+    points:
+      - h: "Identity: no verb needed"
+        explain: "To say who or what someone is, put the two words next to each other. There is no 'is'."
+        table:
+          - [English, Kannada]
+          - [I am Sam, "ನಾನು ಸ್ಯಾಮ್."]
+          - [He is a doctor, "ಅವನು ಡಾಕ್ಟರ್."]
+          - [This is my room, "ಇದು ನನ್ನ ರೂಮ್."]
+        examples:
+          - kn: "ನಾನು ಸ್ಯಾಮ್."
+            en: "I am Sam."
+            from: "L1"
+          - kn: "ಅವನು ಡಾಕ್ಟರ್."
+            en: "He is a doctor."
+          - kn: "ಇದು ನನ್ನ ರೂಮ್."
+            en: "This is my room."
+      - h: "ಇದೆ: there is / (it) has (things)"
+        explain: "Use **ಇದೆ** for things and animals: *there is*, *it exists*, *I have*. It does not change for person. Many things: ಇವೆ."
+        examples:
+          - kn: "ಮನೇಲಿ ಹಾಲು ಇದೆ."
+            en: "There is milk at home."
+          - kn: "ನನ್ನ ಹತ್ರ ಕಾರ್ ಇದೆ."
+            en: "I have a car."
+          - kn: "ಟೈಮ್ ಇದೆ."
+            en: "There is time."
+      - h: "ಇದ್ದೀನಿ, ಇದ್ದೀಯ, ಇದ್ದಾರೆ: for people"
+        explain: "For a person being somewhere, the verb ಇರು (to be/stay) changes with the person. Spoken Bengaluru often shortens it: ಇದೀನಿ, ಇದೀಯ, ಇದಾರೆ. Both are fine."
+        table:
+          - [Who, Kannada, English]
+          - [I, "ನಾನು ಇದ್ದೀನಿ (ಇದೀನಿ)", "I am (here)"]
+          - [you (friend), "ನೀನು ಇದ್ದೀಯ", "you are"]
+          - [he, "ಅವನು ಇದ್ದಾನೆ (ಇದಾನೆ)", "he is"]
+          - [she, "ಅವಳು ಇದ್ದಾಳೆ (ಇದಾಳೆ)", "she is"]
+          - [they / he or she (respect), "ಅವರು ಇದ್ದಾರೆ (ಇದಾರೆ)", "they are"]
+          - [you (polite), "ನೀವು ಇದ್ದೀರಿ", "you are"]
+          - [we, "ನಾವು ಇದ್ದೀವಿ", "we are"]
+          - [it, "ಅದು ಇದೆ", "it is"]
+        examples:
+          - kn: "ನಾನು ಮನೇಲಿ ಇದ್ದೀನಿ."
+            en: "I am at home."
+          - kn: "ಅಪ್ಪ ಆಫೀಸಲ್ಲಿ ಇದ್ದಾರೆ."
+            en: "Father is at the office."
+          - kn: "ನೀವು ಹೇಗಿದ್ದೀರಿ?"
+            en: "How are you?"
+      - h: "ಆಗಿದೆ: has become / is done"
+        explain: "ಆಗು means 'to become / to happen'. ಆಗಿದೆ means 'it has happened / it is (now) done'. Use it for states and finished things: it is late, work is done, I am hungry."
+        examples:
+          - kn: "ತಡ ಆಗಿದೆ."
+            en: "It is late (it has become late)."
+          - kn: "ಕೆಲಸ ಆಗಿದೆ."
+            en: "The work is done."
+          - kn: "ನಂಗೆ ಹಸಿವಾಗಿದೆ."
+            en: "I am hungry."
+      - h: "Was: ಇದ್ದೆ, ಇತ್ತು, ಇದ್ರು"
+        explain: "Past of ಇರು. Things: ಇತ್ತು (was there). People: ಇದ್ದೆ (I was), ಇದ್ದ (he was), ಇದ್ರು (they / he or she (respect) were)."
+        examples:
+          - kn: "ನಿನ್ನೆ ನಾನು ಮನೇಲಿ ಇದ್ದೆ."
+            en: "Yesterday I was at home."
+          - kn: "ಅಲ್ಲಿ ತುಂಬಾ ಜನ ಇದ್ರು."
+            en: "There were many people there."
+          - kn: "ಟೈಮ್ ಇತ್ತು."
+            en: "There was time."
+    tips:
+      - "Things and animals take **ಇದೆ**. People take **ಇದ್ದಾರೆ / ಇದ್ದೀನಿ …**."
+      - "'I have' = ನನ್ನ ಹತ್ರ … ಇದೆ (near me … is). Kannada does not use a verb of owning."
+
+  - id: present
+    title: "Present and habit-future: ಮಾಡ್ತೀನಿ"
+    intro: "One tense does three jobs: *I do* (usually), *I will do*, and simple facts. Spoken: written -ತ್ತೇನೆ becomes **-ತೀನಿ**. Written Kannada says ಮಾಡುತ್ತೇನೆ, but nobody says that in the street."
+    points:
+      - h: "Build it: stem + ending"
+        explain: "Take the verb and drop the last -ಉ. Add -ತೀನಿ, -ತೀಯ and so on. For verbs ending in -ಇ, the vowel stretches: ಕುಡಿ becomes ಕುಡೀತೀನಿ."
+        table:
+          - [Verb, "I", Meaning]
+          - ["ಮಾಡು", "ಮಾಡ್ತೀನಿ", "do / make"]
+          - ["ಬರು", "ಬರ್ತೀನಿ", "come"]
+          - ["ಹೋಗು", "ಹೋಗ್ತೀನಿ", "go"]
+          - ["ನೋಡು", "ನೋಡ್ತೀನಿ", "see / look"]
+          - ["ಹೇಳು", "ಹೇಳ್ತೀನಿ", "tell / say"]
+          - ["ಕುಡಿ", "ಕುಡೀತೀನಿ", "drink"]
+          - ["ತಿನ್ನು", "ತಿಂತೀನಿ", "eat"]
+        examples:
+          - kn: "ನಾನು ದಿನಾ ಕಾಫಿ ಕುಡೀತೀನಿ."
+            en: "I drink coffee every day."
+          - kn: "ನಾನು ನಾಳೆ ಫೋನ್ ಮಾಡ್ತೀನಿ."
+            en: "I will call tomorrow."
+          - kn: "ನಾನು ಆರು ಗಂಟೆಗೆ ಏಳ್ತೀನಿ."
+            en: "I get up at six."
+      - h: "The person-ending table"
+        explain: "Memorise the endings. ಮಾಡು is the model. Written forms are in the third column."
+        table:
+          - [Who, Spoken, Written, English]
+          - [ನಾನು, "ಮಾಡ್ತೀನಿ", "ಮಾಡುತ್ತೇನೆ", "I do"]
+          - [ನೀನು, "ಮಾಡ್ತೀಯ", "ಮಾಡುತ್ತೀಯ", "you do"]
+          - [ನೀವು, "ಮಾಡ್ತೀರಿ", "ಮಾಡುತ್ತೀರಿ", "you do (polite)"]
+          - [ಅವನು, "ಮಾಡ್ತಾನೆ", "ಮಾಡುತ್ತಾನೆ", "he does"]
+          - [ಅವಳು, "ಮಾಡ್ತಾಳೆ", "ಮಾಡುತ್ತಾಳೆ", "she does"]
+          - [ಅವರು, "ಮಾಡ್ತಾರೆ", "ಮಾಡುತ್ತಾರೆ", "they do / he or she (respect)"]
+          - [ನಾವು, "ಮಾಡ್ತೀವಿ", "ಮಾಡುತ್ತೇವೆ", "we do"]
+          - [ಅದು, "ಮಾಡುತ್ತೆ", "ಮಾಡುತ್ತದೆ", "it does"]
+        examples:
+          - kn: "ಅವನು ಬೆಳಿಗ್ಗೆ ವಾಕ್ ಮಾಡ್ತಾನೆ."
+            en: "He walks in the morning."
+          - kn: "ಅವಳು ಕನ್ನಡ ಮಾತಾಡ್ತಾಳೆ."
+            en: "She speaks Kannada."
+          - kn: "ನಾವು ಭಾನುವಾರ ಮೈಸೂರಿಗೆ ಹೋಗ್ತೀವಿ."
+            en: "We will go to Mysore on Sunday."
+      - h: "Questions: add -ಆ"
+        explain: "To ask 'do you …?', add a long -ಆ to the end. ಮಾಡ್ತೀಯ becomes ಮಾಡ್ತೀಯಾ?, ಮಾಡ್ತೀರಿ becomes ಮಾಡ್ತೀರಾ?."
+        examples:
+          - kn: "ಕಾಫಿ ಕುಡೀತೀರಾ?"
+            en: "Will you have coffee?"
+            from: "L1"
+          - kn: "ನೀನು ನಾಳೆ ಬರ್ತೀಯಾ?"
+            en: "Will you come tomorrow?"
+          - kn: "ಅವರು ಬರ್ತಾರಾ?"
+            en: "Will he/she/they come?"
+      - h: "Which meaning: habit or future?"
+        explain: "Time words decide. ದಿನಾ, ಯಾವಾಗ್ಲೂ (always) = habit. ನಾಳೆ, ಆಮೇಲೆ (later) = future."
+        examples:
+          - kn: "ನಾನು ಯಾವಾಗ್ಲೂ ಬೇಗ ಮಲಗ್ತೀನಿ."
+            en: "I always sleep early."
+          - kn: "ಆಮೇಲೆ ಫೋನ್ ಮಾಡ್ತೀನಿ."
+            en: "I will call you later."
+    tips:
+      - "Spoken trick: written -ತ್ತೇನೆ becomes **-ತೀನಿ**. -ತ್ತಾನೆ becomes **-ತಾನೆ**. -ತ್ತಾರೆ becomes **-ತಾರೆ**. Just squash it."
+      - "ನೀನು ends in **-ತೀಯ**. ನೀವು ends in **-ತೀರಿ**. Both have -ತೀ-. The -ತಾ- is for he, she and they."
+
+  - id: present-continuous
+    title: "Right now: ಮಾಡ್ತಾ ಇದ್ದೀನಿ"
+    intro: "To say 'I am doing it now' use the **-ತಾ** form of the verb + ಇರು. It is just like English: *am doing*."
+    points:
+      - h: "Build it: stem + -ತಾ + ಇದ್ದೀನಿ"
+        explain: "Take the stem, add -ತಾ. Then add ಇದ್ದೀನಿ, ಇದ್ದೀಯ, ಇದ್ದಾರೆ … from the 'to be' topic. Spoken Bengaluru often fuses them: ಮಾಡ್ತಿದ್ದೀನಿ."
+        table:
+          - [Who, Kannada, English]
+          - [ನಾನು, "ಮಾಡ್ತಾ ಇದ್ದೀನಿ (ಮಾಡ್ತಿದ್ದೀನಿ)", "I am doing"]
+          - [ನೀನು, "ಮಾಡ್ತಾ ಇದ್ದೀಯ", "you are doing"]
+          - [ನೀವು, "ಮಾಡ್ತಾ ಇದ್ದೀರಿ", "you are doing (polite)"]
+          - [ಅವನು, "ಮಾಡ್ತಾ ಇದ್ದಾನೆ", "he is doing"]
+          - [ಅವರು, "ಮಾಡ್ತಾ ಇದ್ದಾರೆ", "they are doing"]
+          - [ಅದು, "ಮಾಡ್ತಾ ಇದೆ", "it is doing"]
+        examples:
+          - kn: "ನಾನು ಊಟ ಮಾಡ್ತಾ ಇದ್ದೀನಿ."
+            en: "I am eating."
+          - kn: "ಅವಳು ಫೋನಲ್ಲಿ ಮಾತಾಡ್ತಾ ಇದ್ದಾಳೆ."
+            en: "She is talking on the phone."
+          - kn: "ಮಳೆ ಬರ್ತಾ ಇದೆ."
+            en: "It is raining."
+      - h: "Questions"
+        explain: "Same as before: use a question word, or add -ಆ."
+        examples:
+          - kn: "ನೀನು ಏನು ಮಾಡ್ತಾ ಇದ್ದೀಯ?"
+            en: "What are you doing?"
+          - kn: "ಎಲ್ಲಿಗೆ ಹೋಗ್ತಾ ಇದ್ದೀರಿ?"
+            en: "Where are you going?"
+      - h: "Was doing: use ಇದ್ದೆ"
+        explain: "For past continuous, change ಇದ್ದೀನಿ to the past: ಇದ್ದೆ, ಇದ್ದ, ಇದ್ರು."
+        examples:
+          - kn: "ನಾನು ಊಟ ಮಾಡ್ತಾ ಇದ್ದೆ."
+            en: "I was eating."
+          - kn: "ಅವರು ಟಿವಿ ನೋಡ್ತಾ ಇದ್ರು."
+            en: "They were watching TV."
+      - h: "Have done: -ಇ form + ಇದ್ದೀನಿ"
+        explain: "For 'I have done it' use the -ಇ form plus ಇದ್ದೀನಿ: ಮಾಡಿದ್ದೀನಿ. It says the result is true now."
+        examples:
+          - kn: "ನಾನು ಊಟ ಮಾಡಿದ್ದೀನಿ."
+            en: "I have eaten."
+          - kn: "ಅವರು ಬಂದಿದ್ದಾರೆ."
+            en: "He/she/they have come."
+    tips:
+      - "'Not now': ಮಾಡ್ತಾ ಇಲ್ಲ (ಮಾಡ್ತಿಲ್ಲ). ಮಳೆ ಬರ್ತಾ ಇಲ್ಲ = It is not raining."
+      - "-ತಾ also means 'while': ಮಾತಾಡ್ತಾ ನಡೆದ = he walked while talking."
+
+  - id: past
+    title: "Past: ಮಾಡಿದೆ, ಬಂದೆ, ಹೋದೆ"
+    intro: "The past is easy for most verbs: **stem + -ಇದೆ** for 'I'. A few common verbs are irregular, so learn those by heart."
+    points:
+      - h: "Regular past: stem + -ಇದ-"
+        explain: "Drop -ಉ, add -ಇದ- and the person ending. Note that 'I' and 'you (friend)' are the same: ಮಾಡಿದೆ."
+        table:
+          - [Who, Spoken, Written, English]
+          - [ನಾನು, "ಮಾಡಿದೆ", "ಮಾಡಿದೆ", "I did"]
+          - [ನೀನು, "ಮಾಡಿದೆ", "ಮಾಡಿದೆ", "you did"]
+          - [ನೀವು, "ಮಾಡಿದ್ರಿ", "ಮಾಡಿದಿರಿ", "you did (polite)"]
+          - [ಅವನು, "ಮಾಡಿದ", "ಮಾಡಿದನು", "he did"]
+          - [ಅವಳು, "ಮಾಡಿದ್ಳು", "ಮಾಡಿದಳು", "she did"]
+          - [ಅವರು, "ಮಾಡಿದ್ರು", "ಮಾಡಿದರು", "they did"]
+          - [ನಾವು, "ಮಾಡಿದ್ವಿ", "ಮಾಡಿದೆವು", "we did"]
+          - [ಅದು, "ಮಾಡ್ತು", "ಮಾಡಿತು", "it did"]
+        examples:
+          - kn: "ನಾನು ನಿನ್ನೆ ಅಡುಗೆ ಮಾಡಿದೆ."
+            en: "I cooked yesterday."
+          - kn: "ಅವಳು ಫೋನ್ ಮಾಡಿದ್ಳು."
+            en: "She made a phone call."
+          - kn: "ಅವರು ನಂಗೆ ಹೇಳಿದ್ರು."
+            en: "He/she told me."
+      - h: "Common irregular pasts"
+        explain: "These very common verbs change their stem in the past. The 'I' form ends in -ಎ. The other persons follow the pattern of ಮಾಡು."
+        table:
+          - [Verb, "I (past)", Meaning]
+          - ["ಬರು", "ಬಂದೆ", "came"]
+          - ["ಹೋಗು", "ಹೋದೆ", "went"]
+          - ["ಕೊಡು", "ಕೊಟ್ಟೆ", "gave"]
+          - ["ತಗೊಳ್ಳು (ತೆಗೆದುಕೊಳ್ಳು)", "ತಗೊಂಡೆ", "took / bought"]
+          - ["ಹೇಳು", "ಹೇಳಿದೆ", "said / told"]
+          - ["ನೋಡು", "ನೋಡಿದೆ", "saw"]
+          - ["ತಿನ್ನು", "ತಿಂದೆ", "ate"]
+          - ["ಕುಡಿ", "ಕುಡಿದೆ", "drank"]
+          - ["ಇರು", "ಇದ್ದೆ", "was"]
+          - ["ತರು", "ತಂದೆ", "brought"]
+          - ["ಬಿಡು", "ಬಿಟ್ಟೆ", "left / let go"]
+          - ["ಕೂತ್ಕೊಳ್ಳು", "ಕೂತ್ಕೊಂಡೆ", "sat down"]
+        examples:
+          - kn: "ನಾನು ನಿನ್ನೆ ಅಂಗಡಿಗೆ ಹೋದೆ."
+            en: "I went to the shop yesterday."
+          - kn: "ಅವನು ದುಡ್ಡು ಕೊಟ್ಟ."
+            en: "He gave the money."
+          - kn: "ಅವರು ಬಂದ್ರು."
+            en: "He/she/they came."
+      - h: "Other persons of irregular verbs"
+        explain: "Change the ending exactly as for ಮಾಡು. ಬರು: ಬಂದೆ, ಬಂದ, ಬಂದ್ಳು, ಬಂದ್ರು, ಬಂದ್ವಿ. ಹೋಗು: ಹೋದೆ, ಹೋದ, ಹೋದ್ಳು, ಹೋದ್ರು, ಹೋದ್ವಿ. Things: ಬಂತು (came)."
+        examples:
+          - kn: "ಹುಡುಗ ಬಂದ."
+            en: "The boy came."
+            from: "L1"
+          - kn: "ನಾವು ಮೈಸೂರಿಗೆ ಹೋದ್ವಿ."
+            en: "We went to Mysore."
+          - kn: "ಬಸ್ ಬಂತು."
+            en: "The bus came."
+      - h: "Had done / have been: ಹೋಗಿದ್ದೆ"
+        explain: "Add -ಇದ್ದೆ to the -ಇ form to say 'I had done' or 'I have been (there)': ಹೋಗಿದ್ದೆ, ಮಾಡಿದ್ದೆ. Use it for a past before another past, or for 'have you ever'."
+        examples:
+          - kn: "ನಾನು ಮೈಸೂರಿಗೆ ಹೋಗಿದ್ದೆ."
+            en: "I had gone / I have been to Mysore."
+          - kn: "ಪಿಜಿ ರೂಮ್ ಬಗ್ಗೆ ಫೋನ್ ಮಾಡಿದ್ದೆ."
+            en: "I had called about the PG room."
+            from: "L1"
+    tips:
+      - "ಆಯ್ತು (ಆಯಿತು) = 'it happened / it's done / OK'. ಊಟ ಆಯ್ತು = the meal is done."
+      - "Past for ಅದು (things) is written -ಇತು, spoken **-ತು**: ಬಂತು, ಆಯ್ತು, ಹೋಯ್ತು."
+
+  - id: negation
+    title: "Saying no: ಇಲ್ಲ, ಅಲ್ಲ, ಬೇಡ, ಮಾಡಲ್ಲ"
+    intro: "Kannada has **three** small 'no' words, and each does a different job. Then there are two simple verb endings: **-ಲ್ಲ** for present and **-ಲಿಲ್ಲ** for past. The same ending works for every person."
+    points:
+      - h: "ಇಲ್ಲ: 'not there' and plain 'no'"
+        explain: "ಇಲ್ಲ is the opposite of ಇದೆ. It means 'there is none / I do not have / not here'. Alone it also means 'No'."
+        examples:
+          - kn: "ಮನೇಲಿ ಹಾಲು ಇಲ್ಲ."
+            en: "There is no milk at home."
+          - kn: "ನನ್ನ ಹತ್ರ ದುಡ್ಡು ಇಲ್ಲ."
+            en: "I do not have money."
+          - kn: "ಅವರು ಇಲ್ಲಿ ಇಲ್ಲ."
+            en: "He/she is not here."
+      - h: "ಅಲ್ಲ: 'is not X'"
+        explain: "Use **ಅಲ್ಲ** when something is not a certain thing (a doctor, my pen). Compare: ಅವನು ಡಾಕ್ಟರ್ (he is a doctor) / ಅವನು ಡಾಕ್ಟರ್ ಅಲ್ಲ (he is not a doctor)."
+        examples:
+          - kn: "ಇದು ನನ್ನ ಪೆನ್ ಅಲ್ಲ."
+            en: "This is not my pen."
+          - kn: "ಅವನು ಡಾಕ್ಟರ್ ಅಲ್ಲ, ಇಂಜಿನಿಯರ್."
+            en: "He is not a doctor, he is an engineer."
+      - h: "ಬೇಡ: 'don't want' and 'don't!'"
+        explain: "ಬೇಡ is the opposite of ಬೇಕು. It means 'not wanted / no thanks'. After a verb stem it means 'don't': ಹೋಗಬೇಡ (friend), ಹೋಗಬೇಡಿ (polite)."
+        examples:
+          - kn: "ನಂಗೆ ಕಾಫಿ ಬೇಡ."
+            en: "I don't want coffee."
+          - kn: "ಹೋಗಬೇಡ!"
+            en: "Don't go! (to a friend)"
+          - kn: "ಚಿಂತೆ ಮಾಡಬೇಡಿ."
+            en: "Don't worry. (polite)"
+      - h: "Present negative: stem + -ಲ್ಲ"
+        explain: "For 'I do not / he does not / we will not', take the verb stem and add **-ಅಲ್ಲ**: ಮಾಡಲ್ಲ, ಬರಲ್ಲ, ಹೋಗಲ್ಲ. It is the same for every person. (Written: ಮಾಡುವುದಿಲ್ಲ.)"
+        table:
+          - [Verb, Negative, English]
+          - ["ಮಾಡು", "ಮಾಡಲ್ಲ", "do not do"]
+          - ["ಬರು", "ಬರಲ್ಲ", "will not come"]
+          - ["ಹೋಗು", "ಹೋಗಲ್ಲ", "do not go"]
+          - ["ತಿನ್ನು", "ತಿನ್ನಲ್ಲ", "do not eat"]
+          - ["ಆಗು", "ಆಗಲ್ಲ", "will not work / cannot happen"]
+        examples:
+          - kn: "ನಾನು ಕಾಫಿ ಕುಡಿಯಲ್ಲ."
+            en: "I do not drink coffee."
+          - kn: "ಅವಳು ಮಾಂಸ ತಿನ್ನಲ್ಲ."
+            en: "She does not eat meat."
+          - kn: "ಇವತ್ತು ಆಗಲ್ಲ."
+            en: "It won't work today. / I can't today."
+      - h: "Past negative: stem + -ಲಿಲ್ಲ"
+        explain: "For 'did not', add **-ಲಿಲ್ಲ**. Spoken, it is often shortened: ಬರ್ಲಿಲ್ಲ. Same for every person."
+        table:
+          - [Verb, "Past negative", English]
+          - ["ಬರು", "ಬರಲಿಲ್ಲ (ಬರ್ಲಿಲ್ಲ)", "did not come"]
+          - ["ಹೋಗು", "ಹೋಗಲಿಲ್ಲ (ಹೋಗ್ಲಿಲ್ಲ)", "did not go"]
+          - ["ಹೇಳು", "ಹೇಳಲಿಲ್ಲ (ಹೇಳ್ಲಿಲ್ಲ)", "did not say"]
+          - ["ಮಾಡು", "ಮಾಡಲಿಲ್ಲ (ಮಾಡ್ಲಿಲ್ಲ)", "did not do"]
+        examples:
+          - kn: "ನಿನ್ನೆ ಮಳೆ ಬರ್ಲಿಲ್ಲ."
+            en: "It did not rain yesterday."
+          - kn: "ನಾನು ಅವನಿಗೆ ಹೇಳ್ಲಿಲ್ಲ."
+            en: "I did not tell him."
+          - kn: "ಅವರು ಫೋನ್ ಮಾಡ್ಲಿಲ್ಲ."
+            en: "He/she did not call."
+      - h: "Not yet: ಇನ್ನೂ … -ಇಲ್ಲ"
+        explain: "'Not yet' = ಇನ್ನೂ + the -ಇ form of the verb + ಇಲ್ಲ. ಬಂದಿಲ್ಲ = has not come. ಮಾಡಿಲ್ಲ = has not done."
+        examples:
+          - kn: "ಅವನು ಇನ್ನೂ ಬಂದಿಲ್ಲ."
+            en: "He has not come yet."
+          - kn: "ನಾನು ಇನ್ನೂ ಊಟ ಮಾಡಿಲ್ಲ."
+            en: "I have not eaten yet."
+    tips:
+      - "ಇಲ್ಲ for 'not there', **ಅಲ್ಲ** for 'is not (a thing)', **ಬೇಡ** for 'not wanted'. Three words, three jobs."
+      - "Past negative: verb + **ಲಿಲ್ಲ**. Present negative: verb + **ಅಲ್ಲ**. No person change. That is easy."
+      - "ಇಲ್ಲ is also the answer to a question like ಬಂದ್ರಾ? (did he come?)."
+
+  - id: questions
+    title: "Asking questions"
+    intro: "Two kinds: **yes/no** questions (add -ಆ to the end) and **word** questions (put the question word before the verb)."
+    points:
+      - h: "Yes/no: add -ಆ to the last word"
+        explain: "Add a long -ಆ to the end of the verb or last word. After a vowel it blends in: ಬೇಕು → ಬೇಕಾ, ಇದೆಯಾ → spoken ಇದ್ಯಾ."
+        examples:
+          - kn: "ಕಾಫಿ ಬೇಕಾ?"
+            en: "Do you want coffee?"
+          - kn: "ಊಟ ಆಯ್ತಾ?"
+            en: "Have you eaten?"
+          - kn: "ನೀವು ಬೆಂಗಳೂರಿನವರಾ?"
+            en: "Are you from Bengaluru?"
+          - kn: "ಇವತ್ತು ಮಳೆ ಬರುತ್ತಾ?"
+            en: "Will it rain today?"
+      - h: "The question words"
+        explain: "Learn these eight. They sit **before the verb**, usually where the answer will go."
+        table:
+          - [English, Kannada, Example]
+          - [what, "ಏನು", "ಇದು ಏನು?"]
+          - [who, "ಯಾರು", "ಅವರು ಯಾರು?"]
+          - [where, "ಎಲ್ಲಿ", "ಎಲ್ಲಿ ಇದ್ದೀರಿ?"]
+          - [when, "ಯಾವಾಗ", "ಯಾವಾಗ ಬರ್ತೀರಿ?"]
+          - [why, "ಯಾಕೆ", "ಯಾಕೆ ಬರಲಿಲ್ಲ?"]
+          - [how, "ಹೇಗೆ", "ಹೇಗೆ ಹೋಗೋದು?"]
+          - [how much / many, "ಎಷ್ಟು", "ಇದು ಎಷ್ಟು?"]
+          - [which, "ಯಾವ", "ಯಾವ ಬಸ್?"]
+        examples:
+          - kn: "ನಿಮ್ಮ ಹೆಸರು ಏನು?"
+            en: "What is your name?"
+          - kn: "ಬಸ್ ಸ್ಟಾಪ್ ಎಲ್ಲಿದೆ?"
+            en: "Where is the bus stop?"
+          - kn: "ನೀವು ಯಾವಾಗ ಬರ್ತೀರಿ?"
+            en: "When will you come?"
+          - kn: "ನೀನು ಯಾಕೆ ಬರಲಿಲ್ಲ?"
+            en: "Why didn't you come?"
+      - h: "ಹೇಗೆ, ಎಷ್ಟು, ಯಾವ in use"
+        explain: "ಹೇಗೆ asks 'how / in what way'. ಹೇಗಿದ್ದೀರಿ? = how are you? ಎಷ್ಟು asks amount, price, age, time. ಯಾವ comes before a noun: ಯಾವ ಏರಿಯಾ? (which area?)."
+        examples:
+          - kn: "ಹೇಗಿದ್ದೀರಿ?"
+            en: "How are you?"
+          - kn: "ಸಕ್ಕರೆ ಎಷ್ಟು?"
+            en: "How much sugar?"
+            from: "L1"
+          - kn: "ನಿಮ್ಮ ಮನೆ ಯಾವ ಏರಿಯಾದಲ್ಲಿ ಇದೆ?"
+            en: "Which area is your house in?"
+      - h: "Tag question: ಅಲ್ವಾ?"
+        explain: "Add **ಅಲ್ವಾ?** (written ಅಲ್ಲವಾ) at the end of a sentence to mean 'isn't it? / right?'. It asks the listener to agree."
+        examples:
+          - kn: "ಇವತ್ತು ತುಂಬಾ ಬಿಸಿ ಇದೆ, ಅಲ್ವಾ?"
+            en: "It is very hot today, isn't it?"
+          - kn: "ಇದು ಚೆನ್ನಾಗಿದೆ ಅಲ್ವಾ?"
+            en: "This is good, isn't it?"
+    tips:
+      - "Question words usually go **right before the verb**: ನೀನು **ಎಲ್ಲಿಗೆ** ಹೋಗ್ತೀಯ?"
+      - "To say 'what is X?' you can skip the verb: ನಿಮ್ಮ ಹೆಸರು ಏನು? (your name what)."
+
+  - id: cases
+    title: "Little endings: to, in, from, of, with, for"
+    intro: "Kannada adds short **endings** to the noun, where English uses small words (to, in, from). Some nouns change a little before the ending. Spoken Bengaluru shortens many of them."
+    points:
+      - h: "The endings at a glance"
+        explain: "Three nouns show how it works. Spoken forms come first, written forms are in brackets. Nouns ending in -ಉ (ಊರು) change to -ಇ- or -ಇನ- first."
+        table:
+          - [Case, "ಮನೆ (house)", "ಊರು (town)", "ಅಮ್ಮ (mother)"]
+          - [object (-ಅನ್ನು), "ಮನೆನ (ಮನೆಯನ್ನು)", "ಊರನ್ನ (ಊರನ್ನು)", "ಅಮ್ಮನ್ನ (ಅಮ್ಮನನ್ನು)"]
+          - [to (-ಗೆ/-ಕ್ಕೆ), "ಮನೆಗೆ", "ಊರಿಗೆ", "ಅಮ್ಮನಿಗೆ"]
+          - [in / at (-ಅಲ್ಲಿ), "ಮನೇಲಿ (ಮನೆಯಲ್ಲಿ)", "ಊರಲ್ಲಿ (ಊರಿನಲ್ಲಿ)", "ಅಮ್ಮನ ಹತ್ರ"]
+          - [from (-ಇಂದ), "ಮನೆಯಿಂದ", "ಊರಿಂದ (ಊರಿನಿಂದ)", "ಅಮ್ಮನಿಂದ"]
+          - [of (-ಅ), "ಮನೆಯ", "ಊರಿನ", "ಅಮ್ಮನ"]
+          - [with (ಜೊತೆ), "ಮನೆಯ ಜೊತೆ", "ಊರಿನ ಜೊತೆ", "ಅಮ್ಮನ ಜೊತೆ"]
+          - [for (ಗೋಸ್ಕರ), "ಮನೆಗೋಸ್ಕರ", "ಊರಿಗೋಸ್ಕರ", "ಅಮ್ಮನಿಗೋಸ್ಕರ"]
+        examples:
+          - kn: "ನಾನು ಅಮ್ಮನ ಜೊತೆ ಬಂದೆ."
+            en: "I came with mother."
+          - kn: "ಇದು ಅಮ್ಮನ ಫೋನ್."
+            en: "This is mother's phone."
+          - kn: "ಇದು ನಿನಗೋಸ್ಕರ ತಂದೆ."
+            en: "I brought this for you."
+      - h: "To: -ಗೆ or -ಕ್ಕೆ"
+        explain: "To go **to** a place, add -ಗೆ or -ಕ್ಕೆ. Rule of thumb: words ending in -ಎ or -ಇ take -ಗೆ (ಮನೆಗೆ, ಶಾಲೆಗೆ). Words ending in -ಉ change to -ಇಗೆ (ಊರು → ಊರಿಗೆ, ಬೆಂಗಳೂರು → ಬೆಂಗಳೂರಿಗೆ). Words ending in -ಅ take -ಕ್ಕೆ (ಕೆಲಸ → ಕೆಲಸಕ್ಕೆ, ಊಟ → ಊಟಕ್ಕೆ). The same ending means 'to a person': ಅಮ್ಮನಿಗೆ."
+        examples:
+          - kn: "ನಾನು ಕೆಲಸಕ್ಕೆ ಹೋಗ್ತೀನಿ."
+            en: "I go to work."
+          - kn: "ಅವರು ಊರಿಗೆ ಹೋದ್ರು."
+            en: "They went to their home town."
+          - kn: "ಊಟಕ್ಕೆ ಬನ್ನಿ."
+            en: "Come for the meal."
+      - h: "In / at: -ಅಲ್ಲಿ"
+        explain: "Add -ಅಲ್ಲಿ for 'in/at/on'. Spoken, nouns ending in -ಎ often become -ಏಲಿ: ಮನೆಯಲ್ಲಿ → ಮನೇಲಿ. For a place name: ಬೆಂಗಳೂರಲ್ಲಿ. For a person, say ಹತ್ರ (near / with): ಅಮ್ಮನ ಹತ್ರ."
+        examples:
+          - kn: "ಅವನು ಮನೇಲಿ ಇದ್ದಾನೆ."
+            en: "He is at home."
+          - kn: "ನಾನು ಬೆಂಗಳೂರಲ್ಲಿ ಕೆಲಸ ಮಾಡ್ತೀನಿ."
+            en: "I work in Bengaluru."
+          - kn: "ನನ್ನ ಹತ್ರ ಟಿಕೆಟ್ ಇದೆ."
+            en: "I have a ticket (a ticket is near me)."
+      - h: "From: -ಇಂದ"
+        explain: "-ಇಂದ means 'from' and also 'by means of / since'."
+        examples:
+          - kn: "ಬೆಂಗಳೂರಿಂದ ಮೈಸೂರಿಗೆ ಮೂರು ಗಂಟೆ ಬೇಕು."
+            en: "From Bengaluru to Mysore it takes three hours."
+          - kn: "ನಾನು ಮೈಸೂರಿಂದ ಬಂದೆ."
+            en: "I came from Mysore."
+      - h: "Object ending -ಅನ್ನು (spoken -ನ)"
+        explain: "The direct object takes -ಅನ್ನು in books, spoken -ನ. For **things**, people often drop it completely: ಕಾಫಿ ಕುಡೀತೀನಿ. For **people**, keep it: ಅಮ್ಮನ್ನ ನೋಡಿದೆ. For things you can safely leave it out."
+        examples:
+          - kn: "ನಾನು ಅಮ್ಮನ್ನ ನೋಡಿದೆ."
+            en: "I saw mother."
+          - kn: "ನಾನು ಮನೆನ ನೋಡಿದೆ."
+            en: "I saw the house."
+          - kn: "ಕಾಫಿ ಕುಡೀತೀನಿ."
+            en: "I drink coffee."
+    tips:
+      - "Look at the last letter of the noun. -ಉ becomes -ಇ before the ending: ಊರು → ಊರಿಗೆ, ಊರಲ್ಲಿ, ಊರಿಂದ."
+      - "Spoken -ಅನ್ನು becomes -ನ. Spoken -ಅಲ್ಲಿ becomes -ಲಿ after ಎ (ಮನೇಲಿ)."
+      - "ನನಗೆ → ನಂಗೆ, ನಿನಗೆ → ನಿಂಗೆ. These are the 'to me / to you' forms and they matter for ಬೇಕು and ಗೊತ್ತು."
+
+  - id: plurals
+    title: "More than one: -ಗಳು and -ಅರು"
+    intro: "Add **-ಗಳು** for things. Add **-ಅರು** for people (and for respect). Spoken Bengaluru shortens -ಗಳು to **-ಗ್ಳು**. After a number you usually do **not** need a plural."
+    points:
+      - h: "Things: -ಗಳು (spoken -ಗ್ಳು)"
+        explain: "Add -ಗಳು to the noun. Plural things take ಇವೆ, not ಇದೆ."
+        table:
+          - [One, Many, English]
+          - ["ಮನೆ", "ಮನೆಗಳು (ಮನೆಗ್ಳು)", "houses"]
+          - ["ಪುಸ್ತಕ", "ಪುಸ್ತಕಗಳು (ಪುಸ್ತಕಗ್ಳು)", "books"]
+          - ["ಅಂಗಡಿ", "ಅಂಗಡಿಗಳು", "shops"]
+        examples:
+          - kn: "ಮೇಜಿನ ಮೇಲೆ ಪುಸ್ತಕಗಳು ಇವೆ."
+            en: "There are books on the table."
+          - kn: "ಈ ಏರಿಯಾದಲ್ಲಿ ತುಂಬಾ ಅಂಗಡಿಗಳು ಇವೆ."
+            en: "There are many shops in this area."
+      - h: "People: -ಅರು"
+        explain: "For people, use -ಅರು: ಹುಡುಗ → ಹುಡುಗರು (boys), ಗೆಳೆಯ → ಗೆಳೆಯರು (friends). Girls: ಹುಡುಗಿ → ಹುಡುಗಿಯರು. The same -ಅರು also makes one person respectful (ಅವರು)."
+        examples:
+          - kn: "ಹುಡುಗರು ಆಟ ಆಡ್ತಾ ಇದ್ದಾರೆ."
+            en: "The boys are playing."
+          - kn: "ನನ್ನ ಗೆಳೆಯರು ಬಂದಿದ್ದಾರೆ."
+            en: "My friends have come."
+      - h: "Irregular: ಮಗು → ಮಕ್ಕಳು"
+        explain: "A few plurals are irregular. The most useful: ಮಗು (child) → ಮಕ್ಕಳು (children). ಜನ means 'people' and is already plural."
+        examples:
+          - kn: "ನನಗೆ ಇಬ್ಬರು ಮಕ್ಕಳು ಇದ್ದಾರೆ."
+            en: "I have two children."
+          - kn: "ಅಲ್ಲಿ ತುಂಬಾ ಜನ ಇದ್ರು."
+            en: "There were many people there."
+      - h: "After a number: no plural"
+        explain: "When there is a number or ತುಂಬಾ (many), the noun stays singular. Say ಎರಡು ಮನೆ, not ಎರಡು ಮನೆಗಳು."
+        examples:
+          - kn: "ನನ್ನ ಹತ್ರ ಎರಡು ಫೋನ್ ಇದೆ."
+            en: "I have two phones."
+          - kn: "ಅವರಿಗೆ ಮೂರು ಮನೆ ಇದೆ."
+            en: "He/she has three houses."
+    tips:
+      - "ಗಳು = things. ಅರು = people. ಮಕ್ಕಳು = children (learn this one)."
+      - "'All' is ಎಲ್ಲಾ (no plural needed): ಎಲ್ಲಾ ಮನೆ = all houses."
+
+  - id: want-need-can
+    title: "Want, need, must, can, may, know"
+    intro: "Kannada says 'to me … is wanted' instead of 'I want'. Use **ನಂಗೆ** (to me) and **ಬೇಕು**. For 'must', add **-ಬೇಕು** to the verb stem. For 'can', use ಆಗುತ್ತೆ, ಬರುತ್ತೆ, or **-ಬಹುದು** (may)."
+    points:
+      - h: "ಬೇಕು: want / need"
+        explain: "Say **ನಂಗೆ (ನನಗೆ) + thing + ಬೇಕು**. It does not change for person. The negative is ಬೇಡ."
+        examples:
+          - kn: "ನಂಗೆ ಒಂದು ಕಾಫಿ ಬೇಕು."
+            en: "I want a coffee."
+          - kn: "ನಿಮಗೆ ಏನು ಬೇಕು?"
+            en: "What do you want?"
+          - kn: "ನಂಗೆ ಬೇಡ."
+            en: "I don't want it."
+      - h: "-ಬೇಕು: must / should"
+        explain: "Add -ಬೇಕು to the stem: ಹೋಗಬೇಕು (must go), ಮಾಡಬೇಕು (must do). 'Have to' and 'need to' are the same."
+        examples:
+          - kn: "ನಾನು ಈಗ ಹೋಗಬೇಕು."
+            en: "I must go now."
+          - kn: "ನಾಳೆ ಆಫೀಸಿಗೆ ಬರಬೇಕು."
+            en: "(You) must come to the office tomorrow."
+          - kn: "ಅವನು ಡಾಕ್ಟರ್ ಹತ್ರ ಹೋಗಬೇಕು."
+            en: "He must go to a doctor."
+      - h: "-ಬಹುದು: may / is it OK?"
+        explain: "-ಬಹುದು asks for or gives permission: ಬರಬಹುದು (may come). Add -ಆ for a question."
+        examples:
+          - kn: "ನಾನು ಒಳಗೆ ಬರಬಹುದಾ?"
+            en: "May I come in?"
+          - kn: "ಇಲ್ಲಿ ಕೂತ್ಕೊಳ್ಳಬಹುದಾ?"
+            en: "May I sit here?"
+          - kn: "ನೀವು ಹೋಗಬಹುದು."
+            en: "You may go."
+      - h: "ಆಗುತ್ತೆ / ಆಗಲ್ಲ: OK or not possible"
+        explain: "ಆಗುತ್ತೆ means 'it will do / it is possible / it is OK'. ಆಗಲ್ಲ means 'it won't work / not possible / can't'. With a verb: ಹೋಗೋಕೆ ಆಗಲ್ಲ (can't go)."
+        examples:
+          - kn: "ಈಗ ಆಗುತ್ತಾ?"
+            en: "Is it possible now?"
+          - kn: "ಇವತ್ತು ಬರೋಕೆ ಆಗಲ್ಲ."
+            en: "I can't come today."
+          - kn: "ಇದು ಆಗುತ್ತೆ."
+            en: "This will do."
+      - h: "ಗೊತ್ತು / ಗೊತ್ತಿಲ್ಲ: know"
+        explain: "ಗೊತ್ತು = I know / it is known to me. Say **ನಂಗೆ ಗೊತ್ತು** or just ಗೊತ್ತು. Negative: ಗೊತ್ತಿಲ್ಲ."
+        examples:
+          - kn: "ನಂಗೆ ಗೊತ್ತು."
+            en: "I know."
+          - kn: "ನಂಗೆ ಗೊತ್ತಿಲ್ಲ."
+            en: "I don't know."
+          - kn: "ಅವನ ಫೋನ್ ನಂಬರ್ ನಿನಗೆ ಗೊತ್ತಾ?"
+            en: "Do you know his phone number?"
+      - h: "ಬರುತ್ತೆ: can (a learned skill)"
+        explain: "For a skill you have learned (a language, swimming) say **ನಂಗೆ … ಬರುತ್ತೆ**. Negative: ಬರಲ್ಲ."
+        examples:
+          - kn: "ನಂಗೆ ಕನ್ನಡ ಸ್ವಲ್ಪ ಬರುತ್ತೆ."
+            en: "I know a little Kannada."
+          - kn: "ನಿಮಗೆ ಈಜು ಬರುತ್ತಾ?"
+            en: "Can you swim?"
+          - kn: "ನಂಗೆ ಅಡುಗೆ ಮಾಡೋಕೆ ಬರಲ್ಲ."
+            en: "I can't cook."
+    tips:
+      - "ನಂಗೆ + **ಬೇಕು / ಬೇಡ / ಗೊತ್ತು / ಬರುತ್ತೆ / ಇಷ್ಟ**. All of these start with 'to me'."
+      - "ಸಾಕು = enough. Say ನಂಗೆ ಸಾಕು (I have had enough) politely when you are offered more food."
+
+  - id: commands
+    title: "Commands, polite requests and 'let's'"
+    intro: "A command has **three levels**: friend (ಬಾ), polite (ಬನ್ನಿ), and the soft question (ಬರ್ತೀರಾ?). 'Don't' is -ಬೇಡ / -ಬೇಡಿ. 'Let's' is **-ಓಣ**."
+    points:
+      - h: "Friend and polite"
+        explain: "The bare stem is the friend form (ಮಾಡು, ನೋಡು, ಹೇಳು). Change -ಉ to **-ಇ** for polite (ಮಾಡಿ, ನೋಡಿ, ಹೇಳಿ). With elders and strangers always use the -ಇ form. Special: ಬಾ (come, friend) → ಬನ್ನಿ (polite)."
+        table:
+          - [Verb, Friend, Polite]
+          - [come, "ಬಾ", "ಬನ್ನಿ"]
+          - [go, "ಹೋಗು", "ಹೋಗಿ"]
+          - [see, "ನೋಡು", "ನೋಡಿ"]
+          - [tell, "ಹೇಳು", "ಹೇಳಿ"]
+          - [give, "ಕೊಡು", "ಕೊಡಿ"]
+          - [sit down, "ಕೂತ್ಕೋ", "ಕೂತ್ಕೊಳ್ಳಿ"]
+          - [leave / let go, "ಬಿಡು", "ಬಿಡಿ"]
+        examples:
+          - kn: "ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ."
+            en: "Come, sit down."
+            from: "L1"
+          - kn: "ಶೂ ಇಲ್ಲೇ ಬಿಡಿ."
+            en: "Leave your shoes right here."
+            from: "L1"
+          - kn: "ಬೇಗ ಬಾ."
+            en: "Come quickly. (to a friend)"
+      - h: "Polite request: ಮಾಡ್ತೀರಾ?"
+        explain: "The softest way to ask is the present-tense question: ಕೊಡ್ತೀರಾ? (will you give?). Use it with a shopkeeper or a stranger. Add ದಯವಿಟ್ಟು (please) or ಸ್ವಲ್ಪ (a little) to make it even softer."
+        examples:
+          - kn: "ದಯವಿಟ್ಟು ಬಾಗಿಲು ಹಾಕ್ತೀರಾ?"
+            en: "Could you please close the door?"
+          - kn: "ನೀರು ಕೊಡ್ತೀರಾ?"
+            en: "Will you give me water?"
+          - kn: "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ."
+            en: "Please speak a little slowly."
+      - h: "'Don't!': -ಬೇಡ and -ಬೇಡಿ"
+        explain: "Stem + ಬೇಡ for a friend, stem + ಬೇಡಿ for polite."
+        examples:
+          - kn: "ಹೋಗಬೇಡ."
+            en: "Don't go. (friend)"
+          - kn: "ಚಿಂತೆ ಮಾಡಬೇಡಿ."
+            en: "Don't worry. (polite)"
+          - kn: "ಇಲ್ಲಿ ಫೋಟೋ ತೆಗೀಬೇಡಿ."
+            en: "Don't take photos here."
+      - h: "'Let's': -ಓಣ"
+        explain: "Add -ಓಣ to the stem: ಹೋಗೋಣ (let's go), ಮಾಡೋಣ (let's do), ಕೂತ್ಕೊಳ್ಳೋಣ (let's sit)."
+        examples:
+          - kn: "ಹೋಗೋಣ."
+            en: "Let's go."
+          - kn: "ಊಟ ಮಾಡೋಣ."
+            en: "Let's eat."
+          - kn: "ನಾಳೆ ಭೇಟಿ ಮಾಡೋಣ."
+            en: "Let's meet tomorrow."
+      - h: "'Wait a moment'"
+        explain: "ಇರಿ (stay / wait, polite) and ಇರು (friend) are useful. ಒಂದು ನಿಮಿಷ means 'one minute'."
+        examples:
+          - kn: "ಒಂದು ನಿಮಿಷ ಇರಿ."
+            en: "Wait a minute. (polite)"
+          - kn: "ಒಂದು ನಿಮಿಷ."
+            en: "One minute."
+    tips:
+      - "Always use **-ಇ** (polite) with people you don't know. The bare stem with a stranger sounds rude."
+      - "Add **ಸ್ವಲ್ಪ** (a little) to any command to soften it."
+
+  - id: if-when-because
+    title: "If, when, because, so, but, also"
+    intro: "These small words let you join two ideas. Most are short and easy. -ರೆ ('if') and -ಆಗ ('when') are added to the verb."
+    points:
+      - h: "If: -ರೆ"
+        explain: "Add -ರೆ to the past stem: ಬಂದ್ರೆ (if comes), ಇದ್ರೆ (if there is), ಆದ್ರೆ (if it happens). It works for 'if' about the future and about the present."
+        examples:
+          - kn: "ಮಳೆ ಬಂದ್ರೆ ನಾನು ಬರಲ್ಲ."
+            en: "If it rains, I won't come."
+          - kn: "ನಿಮಗೆ ಟೈಮ್ ಇದ್ರೆ ಬನ್ನಿ."
+            en: "If you have time, come."
+          - kn: "ನೀವು ಹೇಳಿದ್ರೆ ನಾನು ಮಾಡ್ತೀನಿ."
+            en: "If you tell me, I will do it."
+      - h: "When: -ಆಗ"
+        explain: "Add -ಆಗ to the past stem: ಬಂದಾಗ (when came), ಇದ್ದಾಗ (when was). ಆಗ alone means 'then / at that time'."
+        examples:
+          - kn: "ನಾನು ಬಂದಾಗ ಅವನು ಮನೇಲಿ ಇರಲಿಲ್ಲ."
+            en: "When I came, he was not at home."
+          - kn: "ಚಿಕ್ಕವನಾಗಿದ್ದಾಗ ನಾನು ಮೈಸೂರಲ್ಲಿ ಇದ್ದೆ."
+            en: "When I was small, I lived in Mysore."
+      - h: "Because / so: ಯಾಕಂದ್ರೆ, ಅದಕ್ಕೆ"
+        explain: "ಯಾಕಂದ್ರೆ = because (it starts the reason). ಅದಕ್ಕೆ = so / that's why (it starts the result)."
+        examples:
+          - kn: "ನಾನು ಬರಲ್ಲ, ಯಾಕಂದ್ರೆ ನಂಗೆ ಕೆಲಸ ಇದೆ."
+            en: "I won't come, because I have work."
+          - kn: "ತುಂಬಾ ಟ್ರಾಫಿಕ್ ಇತ್ತು, ಅದಕ್ಕೆ ತಡ ಆಯ್ತು."
+            en: "There was a lot of traffic, so I was late."
+      - h: "But: ಆದ್ರೆ, ಆದ್ರೂ"
+        explain: "ಆದ್ರೆ = but. ಆದ್ರೂ = still / even so. -ಊ after a verb means 'even if': ಬಂದ್ರೂ = even if (he) comes."
+        examples:
+          - kn: "ನಂಗೆ ಹೋಗಬೇಕು, ಆದ್ರೆ ಟೈಮ್ ಇಲ್ಲ."
+            en: "I want to go, but there is no time."
+          - kn: "ಮಳೆ ಬಂದ್ರೂ ಹೋಗ್ತೀನಿ."
+            en: "I will go even if it rains."
+      - h: "Also and and: -ಊ, ಕೂಡ, ಮತ್ತು"
+        explain: "Add **-ಊ** (a long vowel) to a word for 'also / too': ನಾನೂ (me too), ಅವನೂ (he too). ಕೂಡ is the longer way to say 'also'. ಮತ್ತು = and. ಇಲ್ಲಾಂದ್ರೆ = otherwise / or else."
+        examples:
+          - kn: "ನಾನೂ ಬರ್ತೀನಿ."
+            en: "I will come too."
+          - kn: "ಅವನು ಕೂಡ ಬಂದ."
+            en: "He also came."
+          - kn: "ಬೇಗ ಹೋಗು, ಇಲ್ಲಾಂದ್ರೆ ಬಸ್ ಹೋಗುತ್ತೆ."
+            en: "Go quickly, or the bus will leave."
+    tips:
+      - "ಬಂದ್ರೆ = if. ಬಂದಾಗ = when. ಬಂದ್ರೂ = even if. One sound changes the meaning, so listen to the end of the word."
+      - "ಯಾಕಂದ್ರೆ comes **before** the reason. ಅದಕ್ಕೆ comes **before** the result."
+
+  - id: joining-actions
+    title: "Joining actions: ಮಾಡಿ ಬಂದೆ, ತಗೊಂಡು ಹೋಗು"
+    intro: "Where English says 'and' or 'then', Kannada often uses a short verb form that means 'having done'. It is the **-ಇ / -ಉ form**. Use it to chain actions in one sentence."
+    points:
+      - h: "The -ಇ / -ಉ form: 'having done'"
+        explain: "Take the past stem without the person ending: ಮಾಡಿದೆ → **ಮಾಡಿ**, ಹೋದೆ → **ಹೋಗಿ**, ಬಂದೆ → **ಬಂದು**, ತಗೊಂಡೆ → **ತಗೊಂಡು**. Then add the next verb. Only the last verb carries the tense and person."
+        table:
+          - [Verb, "Joined form", English]
+          - ["ಮಾಡು", "ಮಾಡಿ", "having done"]
+          - ["ಹೋಗು", "ಹೋಗಿ", "having gone"]
+          - ["ಬರು", "ಬಂದು", "having come"]
+          - ["ತಗೊಳ್ಳು", "ತಗೊಂಡು", "having taken"]
+          - ["ಕೊಡು", "ಕೊಟ್ಟು", "having given"]
+          - ["ತಿನ್ನು", "ತಿಂದು", "having eaten"]
+          - ["ಕುಡಿ", "ಕುಡಿದು", "having drunk"]
+        examples:
+          - kn: "ಊಟ ಮಾಡಿ ಮಲಗಿದೆ."
+            en: "I ate and went to bed."
+          - kn: "ಅಂಗಡಿಗೆ ಹೋಗಿ ಹಾಲು ತಗೊಂಡು ಬಂದೆ."
+            en: "I went to the shop and bought some milk."
+          - kn: "ಇದನ್ನ ತಗೊಂಡು ಹೋಗು."
+            en: "Take this with you."
+      - h: "After: -ಆದಮೇಲೆ / -ಮೇಲೆ"
+        explain: "ಆದಮೇಲೆ means 'after it was done'. Put it after a noun: ಊಟ ಆದಮೇಲೆ (after the meal). After a verb use the past stem + ಮೇಲೆ: ಬಂದ ಮೇಲೆ (after coming)."
+        examples:
+          - kn: "ಊಟ ಆದಮೇಲೆ ಕಾಫಿ ಕುಡೀತೀನಿ."
+            en: "After the meal I will have coffee."
+          - kn: "ನೀವು ಬಂದ ಮೇಲೆ ಹೇಳ್ತೀನಿ."
+            en: "I will tell you after you come."
+      - h: "Before: ಮುಂಚೆ"
+        explain: "ಮುಂಚೆ means 'before'. After a noun: ಊಟಕ್ಕೆ ಮುಂಚೆ (before the meal). After a verb use the -ಓ form: ಹೋಗೋ ಮುಂಚೆ (before going)."
+        examples:
+          - kn: "ಊಟಕ್ಕೆ ಮುಂಚೆ ಕೈ ತೊಳ್ಕೊಳ್ಳಿ."
+            en: "Wash your hands before the meal."
+          - kn: "ಹೋಗೋ ಮುಂಚೆ ಫೋನ್ ಮಾಡು."
+            en: "Call before you go."
+      - h: "In order to: -ಓಕೆ"
+        explain: "Add **-ಓಕೆ** to the stem for 'in order to / to': ಮಾಡೋಕೆ (to do), ಕಲಿಯೋಕೆ (to learn). It is the same form we use for 'can't' (ಹೋಗೋಕೆ ಆಗಲ್ಲ)."
+        examples:
+          - kn: "ಕನ್ನಡ ಕಲಿಯೋಕೆ ಬೆಂಗಳೂರಿಗೆ ಬಂದೆ."
+            en: "I came to Bengaluru to learn Kannada."
+          - kn: "ಅಡುಗೆ ಮಾಡೋಕೆ ಟೈಮ್ ಇಲ್ಲ."
+            en: "There is no time to cook."
+      - h: "While: -ತಾ"
+        explain: "The -ತಾ form means two things happen at once: ಮಾತಾಡ್ತಾ ನಡೆದ (he walked while talking)."
+        examples:
+          - kn: "ಅವನು ಫೋನಲ್ಲಿ ಮಾತಾಡ್ತಾ ನಡೆದ."
+            en: "He walked while talking on the phone."
+          - kn: "ಪುಸ್ತಕ ಓದ್ತಾ ಕಾಫಿ ಕುಡೀತೀನಿ."
+            en: "I drink coffee while reading a book."
+    tips:
+      - "ಮಾಡಿ can be a **command** (ಮಾಡಿ = please do) or **'having done'** (ಮಾಡಿ ಬಂದೆ). The rest of the sentence shows which."
+      - "Put as many actions as you like in a row. Only the last verb gets the tense: ಹೋಗಿ ತಗೊಂಡು ಬಂದೆ."
+
+  - id: describing
+    title: "Describing words and 'the one who…'"
+    intro: "A verb can describe a noun, like 'the boy **who came**'. In Kannada the verb goes **before** the noun and there is no 'who'. Adjectives and adverbs are also simple."
+    points:
+      - h: "Past: -ಅ (the boy who came)"
+        explain: "Take the past stem and add -ಅ: ಬಂದ (who came), ಮಾಡಿದ (that was made / did), ಹೇಳಿದ (that said). Put it in front of the noun."
+        examples:
+          - kn: "ಬಂದ ಹುಡುಗ ನನ್ನ ಗೆಳೆಯ."
+            en: "The boy who came is my friend."
+          - kn: "ನಾನು ಮಾಡಿದ ಅಡುಗೆ ಚೆನ್ನಾಗಿತ್ತು."
+            en: "The food I made was good."
+          - kn: "ನೀನು ಹೇಳಿದ ಮನೆ ನೋಡಿದೆ."
+            en: "I saw the house you told me about."
+      - h: "Present/future: -ಓ (spoken) / -ಉವ (written)"
+        explain: "For 'that comes / that will come' add **-ಓ** to the stem (written -ಉವ): ಬರೋ ಬಸ್ (the bus that comes), ಮಾಡೋ ಕೆಲಸ (the work to do)."
+        examples:
+          - kn: "ಬರೋ ಭಾನುವಾರ ಬನ್ನಿ."
+            en: "Come this coming Sunday."
+          - kn: "ಅಲ್ಲಿ ಕೂತಿರೋ ಹುಡುಗ ಯಾರು?"
+            en: "Who is the boy sitting there?"
+          - kn: "ಇದು ಮೈಸೂರಿಗೆ ಹೋಗೋ ಬಸ್."
+            en: "This is the bus that goes to Mysore."
+      - h: "Adjectives: no change"
+        explain: "Common describing words come before the noun and never change: ದೊಡ್ಡ (big), ಚಿಕ್ಕ (small), ಒಳ್ಳೆ (good), ಹೊಸ (new), ಹಳೆ (old)."
+        examples:
+          - kn: "ಇದು ಹೊಸ ಮನೆ."
+            en: "This is a new house."
+          - kn: "ಒಳ್ಳೆ ಕಾಫಿ ಬೇಕು."
+            en: "I want a good coffee."
+      - h: "Adverbs: -ಆಗಿ"
+        explain: "Add **-ಆಗಿ** to a describing word to say HOW something is done: ಚೆನ್ನಾಗಿ (well), ನಿಧಾನವಾಗಿ (slowly). ಬೇಗ (quickly) does not change. With ಇರು it says how you feel: ಖುಷಿಯಾಗಿದ್ದೀನಿ (I'm happy)."
+        examples:
+          - kn: "ಅವರು ಚೆನ್ನಾಗಿ ಕನ್ನಡ ಮಾತಾಡ್ತಾರೆ."
+            en: "He/she speaks Kannada well."
+          - kn: "ನಿಧಾನವಾಗಿ ಹೇಳಿ."
+            en: "Please say it slowly."
+          - kn: "ನಾನು ಖುಷಿಯಾಗಿದ್ದೀನಿ."
+            en: "I am happy."
+      - h: "-ಆದ: a longer describing form"
+        explain: "-ಆದ turns a state into a describing word: ಕಷ್ಟ (difficulty) → ಕಷ್ಟವಾದ (difficult). It is common in writing and news. In speech people often just say ಕಷ್ಟ."
+        examples:
+          - kn: "ಕಷ್ಟವಾದ ಪ್ರಶ್ನೆ."
+            en: "A difficult question."
+          - kn: "ಇವತ್ತು ಕೆಲಸ ಕಷ್ಟವಾಗಿತ್ತು."
+            en: "The work was difficult today."
+    tips:
+      - "To say 'the X who did Y', put 'did Y' in front of X: **ಬಂದ ಹುಡುಗ**. No 'who', no 'which'."
+      - "Written -ಉವ (ಬರುವ) is **-ಓ** in speech (ಬರೋ)."
+
+  - id: reported-speech
+    title: "Saying what someone said: ಅಂತ"
+    intro: "Kannada has one small word, **ಅಂತ** (written ಎಂದು), that works like 'that' or quote marks. Put the exact words first, then ಅಂತ, then say / ask / think. The words keep their original form."
+    points:
+      - h: "Said: ಅಂತ ಹೇಳಿದ"
+        explain: "Repeat the person's words as they said them (so 'I will' stays 'I will'), then ಅಂತ, then ಹೇಳಿದ (said)."
+        examples:
+          - kn: "ಅವನು ನಾಳೆ ಬರ್ತೀನಿ ಅಂತ ಹೇಳಿದ."
+            en: "He said he will come tomorrow."
+          - kn: "ಅಮ್ಮ ಊಟಕ್ಕೆ ಬನ್ನಿ ಅಂತ ಕರೆದ್ರು."
+            en: "Mother called us: 'come for the meal'."
+      - h: "Asked: ಅಂತ ಕೇಳಿದ"
+        explain: "Same idea for a question. Keep the question word."
+        examples:
+          - kn: "ಅವರು ನಿಮ್ಮ ಹೆಸರೇನು ಅಂತ ಕೇಳಿದ್ರು."
+            en: "He/she asked what your name is."
+          - kn: "ಅವಳು ಯಾಕೆ ಬರಲಿಲ್ಲ ಅಂತ ಕೇಳಿದ."
+            en: "He asked why she did not come."
+      - h: "Think / know: ಅಂತ ಅನ್ಸುತ್ತೆ, ಅಂತ ಗೊತ್ತು"
+        explain: "Use ಅಂತ for 'I think that' (ಅಂತ ಅನ್ಸುತ್ತೆ = it seems) and 'I know that' (ಅಂತ ಗೊತ್ತು). ಅಂದ್ಕೊಂಡೆ = I thought."
+        examples:
+          - kn: "ಮಳೆ ಬರುತ್ತೆ ಅಂತ ಅನ್ಸುತ್ತೆ."
+            en: "I think it will rain."
+          - kn: "ಅವನು ಬರಲ್ಲ ಅಂತ ನಂಗೆ ಗೊತ್ತು."
+            en: "I know he won't come."
+          - kn: "ಅವನು ಬರ್ತಾನೆ ಅಂತ ಅಂದ್ಕೊಂಡೆ."
+            en: "I thought he would come."
+      - h: "ಅಂದ್ರೆ: 'means' and 'that is'"
+        explain: "ಅಂದ್ರೆ means 'it means / that is'. Use it to ask what a word means, and as a filler: ಅಂದ್ರೆ, …"
+        examples:
+          - kn: "ಮನೆ ಅಂದ್ರೆ ಏನು?"
+            en: "What does ಮನೆ mean?"
+          - kn: "ಅಂದ್ರೆ, ನೀವು ಬರಲ್ವಾ?"
+            en: "So, you are not coming?"
+    tips:
+      - "ಅಂತ is a bridge. Say the **exact words**, then **ಅಂತ**, then the verb of saying."
+      - "No change of 'I' to 'he' is needed. ಬರ್ತೀನಿ ಅಂತ ಹೇಳಿದ = 'said: I will come'."
+
+  - id: spoken-vs-written
+    title: "Spoken vs written Kannada: 15 common changes"
+    intro: "Books, news and forms use **written** Kannada. Real Bengaluru talk uses shorter **spoken** forms. Learn the spoken one first. Understand the written one when you read."
+    points:
+      - h: "The 15 most common changes"
+        explain: "Spoken on the left, written on the right. Use the spoken form in daily talk. The written form is for letters, news, signs and formal speeches."
+        table:
+          - [Spoken, Written, English]
+          - ["ಮಾಡ್ತೀನಿ", "ಮಾಡುತ್ತೇನೆ", "I do"]
+          - ["ಹೋಗ್ತಾರೆ", "ಹೋಗುತ್ತಾರೆ", "they go"]
+          - ["ಮಾಡಲ್ಲ", "ಮಾಡುವುದಿಲ್ಲ", "does not do"]
+          - ["ಮಾಡ್ಲಿಲ್ಲ", "ಮಾಡಲಿಲ್ಲ", "did not do"]
+          - ["ಆಗುತ್ತೆ", "ಆಗುತ್ತದೆ", "it will be / OK"]
+          - ["ಆಯ್ತು", "ಆಯಿತು", "it happened / OK"]
+          - ["ಇದ್ಯಾ?", "ಇದೆಯಾ?", "is there?"]
+          - ["ನಂಗೆ", "ನನಗೆ", "to me"]
+          - ["ನಿಂಗೆ", "ನಿನಗೆ", "to you"]
+          - ["ಮನೇಲಿ", "ಮನೆಯಲ್ಲಿ", "in the house"]
+          - ["ಮನೆನ", "ಮನೆಯನ್ನು", "(the) house (object)"]
+          - ["ಹತ್ರ", "ಹತ್ತಿರ", "near"]
+          - ["ತಗೊಂಡು", "ತೆಗೆದುಕೊಂಡು", "having taken"]
+          - ["ಕೂತ್ಕೊಳ್ಳಿ", "ಕುಳಿತುಕೊಳ್ಳಿ", "sit down"]
+          - ["ಹೇಳಿದ್ರು", "ಹೇಳಿದರು", "they said"]
+        examples:
+          - kn: "ನಾನು ನಾಳೆ ಬರ್ತೀನಿ."
+            en: "I will come tomorrow. (written: ಬರುತ್ತೇನೆ)"
+          - kn: "ಅವರು ಹೇಳಿದ್ರು."
+            en: "They said. (written: ಹೇಳಿದರು)"
+          - kn: "ಇಲ್ಲಿ ಕೂತ್ಕೊಳ್ಳಿ."
+            en: "Sit here. (written: ಕುಳಿತುಕೊಳ್ಳಿ)"
+      - h: "The pattern: squash the middle"
+        explain: "Spoken Kannada drops the short **-ಉ** in the middle of a word. ಮಾಡುತ್ತೇನೆ → ಮಾಡ್ತೀನಿ. ಹೇಳಿದರು → ಹೇಳಿದ್ರು. ಬಂದರೆ → ಬಂದ್ರೆ. The endings get shorter too."
+        examples:
+          - kn: "ಮಳೆ ಬಂದ್ರೆ ಹೇಳಿ."
+            en: "If it rains, tell me. (written: ಬಂದರೆ)"
+          - kn: "ಅವನು ಊಟ ಮಾಡ್ತಾನೆ."
+            en: "He eats. (written: ಮಾಡುತ್ತಾನೆ)"
+      - h: "Which one to use?"
+        explain: "In daily life, shops, homes, taxis and offices: **spoken**. In exams, official letters, newspapers and TV news: **written**. You will understand people either way. If you speak with written forms, you sound like a book or a speech."
+        examples:
+          - kn: "ನೀರು ಬೇಕಾ?"
+            en: "Do you want water? (spoken)"
+          - kn: "ನಿಮಗೆ ನೀರು ಬೇಕೇ?"
+            en: "Do you want water? (written, formal)"
+      - h: "Forms to avoid"
+        explain: "Some village forms are regional, so a learner should skip them. **ಐತೆ** (for ಇದೆ) is one. Stay with ಇದೆ, ಇಲ್ಲ, ಇದ್ದಾರೆ. Many English words are normal in Bengaluru: ಫೋನ್, ಟೈಮ್, ಆಫೀಸ್, ಪ್ರಾಬ್ಲಮ್."
+        examples:
+          - kn: "ಟೈಮ್ ಇದೆ."
+            en: "There is time. (use ಇದೆ, not ಐತೆ)"
+          - kn: "ಆಫೀಸಲ್ಲಿ ಪ್ರಾಬ್ಲಮ್ ಇದೆ."
+            en: "There is a problem at the office."
+    tips:
+      - "ಇದೆ → **ಐತೆ** is rural. Do not use it. ಇದೆ is fine everywhere."
+      - "Also: ಹೋಗಲು (written) = ಹೋಗೋಕೆ (spoken). ಯಾಕೆ and ಎಲ್ಲಿ are the same in both."
+
+  - id: numbers-time
+    title: "Numbers, time, dates, money"
+    intro: "Learn 1–10 first, then the tens, then ನೂರು (100) and ಸಾವಿರ (1000). For time, 'half' is **-ಊವರೆ** and 'quarter' is **ಕಾಲು**."
+    points:
+      - h: "Numbers 1–20"
+        explain: "Memorise 1–10. The teens are built from 'ten + digit' and sound a bit different, so learn them as words."
+        table:
+          - [Number, Kannada, Number, Kannada]
+          - ["1", "ಒಂದು", "11", "ಹನ್ನೊಂದು"]
+          - ["2", "ಎರಡು", "12", "ಹನ್ನೆರಡು"]
+          - ["3", "ಮೂರು", "13", "ಹದಿಮೂರು"]
+          - ["4", "ನಾಲ್ಕು", "14", "ಹದಿನಾಲ್ಕು"]
+          - ["5", "ಐದು", "15", "ಹದಿನೈದು"]
+          - ["6", "ಆರು", "16", "ಹದಿನಾರು"]
+          - ["7", "ಏಳು", "17", "ಹದಿನೇಳು"]
+          - ["8", "ಎಂಟು", "18", "ಹದಿನೆಂಟು"]
+          - ["9", "ಒಂಬತ್ತು", "19", "ಹತ್ತೊಂಬತ್ತು"]
+          - ["10", "ಹತ್ತು", "20", "ಇಪ್ಪತ್ತು"]
+        examples:
+          - kn: "ಒಂದು, ಎರಡು, ಮೂರು, ನಾಲ್ಕು, ಐದು."
+            en: "One, two, three, four, five."
+          - kn: "ನನಗೆ ಇಪ್ಪತ್ತೆಂಟು ವರ್ಷ."
+            en: "I am twenty-eight years old."
+      - h: "Tens, hundreds, thousands"
+        explain: "Tens: 30 ಮೂವತ್ತು, 40 ನಲವತ್ತು, 50 ಐವತ್ತು, 60 ಅರವತ್ತು, 70 ಎಪ್ಪತ್ತು, 80 ಎಂಬತ್ತು, 90 ತೊಂಬತ್ತು. 100 ನೂರು, 200 ಇನ್ನೂರು, 300 ಮುನ್ನೂರು, 400 ನಾನೂರು, 500 ಐನೂರು. 1000 ಸಾವಿರ, 100000 ಲಕ್ಷ. Join them: 25 = ಇಪ್ಪತ್ತೈದು, 35 = ಮೂವತ್ತೈದು."
+        examples:
+          - kn: "ಇದರ ಬೆಲೆ ಐವತ್ತು ರೂಪಾಯಿ."
+            en: "The price of this is fifty rupees."
+          - kn: "ಬಾಡಿಗೆ ಹದಿನೈದು ಸಾವಿರ ರೂಪಾಯಿ."
+            en: "The rent is fifteen thousand rupees."
+      - h: "Money: how to say 2,450 rupees"
+        explain: "Say thousands first, then hundreds, then the rest. 2,450 = ಎರಡು ಸಾವಿರ (2000) + ನಾನೂರ (400) + ಐವತ್ತು (50). Notice ನಾನೂರು changes to **ನಾನೂರ** before another number. Ask the price with ಎಷ್ಟು."
+        table:
+          - [Number, Kannada]
+          - ["2,450", "ಎರಡು ಸಾವಿರದ ನಾನೂರ ಐವತ್ತು"]
+          - ["500", "ಐನೂರು"]
+          - ["1,00,000", "ಒಂದು ಲಕ್ಷ"]
+        examples:
+          - kn: "ಎರಡು ಸಾವಿರದ ನಾನೂರ ಐವತ್ತು ರೂಪಾಯಿ."
+            en: "Two thousand four hundred and fifty rupees."
+          - kn: "ಇದು ಎಷ್ಟು?"
+            en: "How much is this?"
+          - kn: "ಇದು ಎರಡು ಲಕ್ಷ ರೂಪಾಯಿ."
+            en: "This is two lakh rupees."
+      - h: "Time: ಗಂಟೆ, ಊವರೆ, ಕಾಲು"
+        explain: "Ask: ಈಗ ಎಷ್ಟು ಗಂಟೆ? Answer with the number + ಗಂಟೆ. **Half past** = number + ಊವರೆ (7:30 = ಏಳೂವರೆ). **Quarter past** = number + ಊ ಕಾಲು (7:15 = ಏಳೂ ಕಾಲು). **Quarter to** = number + ಊ ಮುಕ್ಕಾಲು (7:45 = ಏಳೂ ಮುಕ್ಕಾಲು). **At** a time adds -ಗೆ: ಏಳು ಗಂಟೆಗೆ. Many people also say '7:30' in English."
+        table:
+          - [Time, Kannada]
+          - ["7:00", "ಏಳು ಗಂಟೆ"]
+          - ["7:15", "ಏಳೂ ಕಾಲು"]
+          - ["7:30", "ಏಳೂವರೆ"]
+          - ["7:45", "ಏಳೂ ಮುಕ್ಕಾಲು"]
+          - ["1:30", "ಒಂದೂವರೆ"]
+          - ["2:30", "ಎರಡೂವರೆ"]
+        examples:
+          - kn: "ಈಗ ಎಷ್ಟು ಗಂಟೆ?"
+            en: "What time is it now?"
+          - kn: "ಏಳೂವರೆ ಆಯ್ತು."
+            en: "It is 7:30."
+          - kn: "ನಾನು ಬೆಳಿಗ್ಗೆ ಏಳು ಗಂಟೆಗೆ ಏಳ್ತೀನಿ."
+            en: "I get up at seven in the morning."
+          - kn: "ಬಸ್ ಎಂಟೂ ಕಾಲಿಗೆ ಬರುತ್ತೆ."
+            en: "The bus comes at 8:15."
+      - h: "Days, dates, time of day"
+        explain: "Days: ಸೋಮವಾರ (Mon), ಮಂಗಳವಾರ (Tue), ಬುಧವಾರ (Wed), ಗುರುವಾರ (Thu), ಶುಕ್ರವಾರ (Fri), ಶನಿವಾರ (Sat), ಭಾನುವಾರ (Sun). Parts of day: ಬೆಳಿಗ್ಗೆ (morning), ಮಧ್ಯಾಹ್ನ (afternoon), ಸಂಜೆ (evening), ರಾತ್ರಿ (night). Day words: ಇವತ್ತು (today), ನಾಳೆ (tomorrow), ನಿನ್ನೆ (yesterday). **12 March** = ಮಾರ್ಚ್ ಹನ್ನೆರಡು (month first), or ಮಾರ್ಚ್ ಹನ್ನೆರಡನೇ ತಾರೀಖು. For '-th' add -ನೇ: ಮೊದಲನೇ, ಎರಡನೇ, ಮೂರನೇ."
+        examples:
+          - kn: "ಇವತ್ತು ಮಾರ್ಚ್ ಹನ್ನೆರಡು."
+            en: "Today is 12 March."
+          - kn: "ನನ್ನ ಹುಟ್ಟುಹಬ್ಬ ಮಾರ್ಚ್ ಹನ್ನೆರಡನೇ ತಾರೀಖು."
+            en: "My birthday is on the 12th of March."
+          - kn: "ನಾವು ಭಾನುವಾರ ಸಂಜೆ ಭೇಟಿ ಮಾಡೋಣ."
+            en: "Let's meet on Sunday evening."
+    tips:
+      - "Time: ಎಷ್ಟು ಗಂಟೆ? The number comes before ಗಂಟೆ. Half = **-ಊವರೆ**."
+      - "Learn 1–10 first. With ನೂರು, ಸಾವಿರ and ಲಕ್ಷ you can say any price."
+
+  - id: tips
+    title: "Tips and tricks: shortcuts for fast speaking"
+    intro: "Short tricks to read once and come back to after each lesson. Each trick lets you build many sentences from one pattern."
+    points:
+      - h: "Fillers that make you sound natural"
+        explain: "Short words that Bengaluru people use all the time. They carry little meaning but make speech smooth: ಸರಿ (OK / right), ಅಂದ್ರೆ (I mean), ಹಾಗೆ (like that / as it is), ಅಷ್ಟೇ (that's all), ಹೌದು (yes)."
+        examples:
+          - kn: "ಸರಿ, ನಾನು ಬರ್ತೀನಿ."
+            en: "OK, I will come."
+          - kn: "ಹಾಗೇ ಇರಲಿ."
+            en: "Let it stay as it is."
+          - kn: "ಇಷ್ಟೇ ಸಾಕು."
+            en: "This much is enough."
+          - kn: "ಅಷ್ಟೇ."
+            en: "That's all."
+      - h: "ಆಯ್ತು: OK / done"
+        explain: "ಆಯ್ತು is the single most useful word. It means 'OK / done / fine / agreed'. Say it to accept a plan. As a question ಆಯ್ತಾ? means 'done?'."
+        examples:
+          - kn: "ಆಯ್ತು."
+            en: "OK. / Done."
+          - kn: "ಕೆಲಸ ಆಯ್ತಾ?"
+            en: "Is the work done?"
+          - kn: "ಆಯ್ತು, ನಾಳೆ ಬರ್ತೀನಿ."
+            en: "OK, I will come tomorrow."
+      - h: "Make any English word a verb"
+        explain: "Use **ಮಾಡು** after an English noun to make a verb: ಫೋನ್ ಮಾಡು (to phone), ಪ್ಲಾನ್ ಮಾಡು (to plan). Use **ಆಗು** for states: ಲೇಟ್ ಆಗು (to be late). This trick gives you hundreds of verbs for free."
+        examples:
+          - kn: "ನಾನು ನಿಮಗೆ ಫೋನ್ ಮಾಡ್ತೀನಿ."
+            en: "I will phone you."
+          - kn: "ನಾವು ಟ್ರಿಪ್ ಪ್ಲಾನ್ ಮಾಡಿದ್ವಿ."
+            en: "We planned a trip."
+          - kn: "ಲೇಟ್ ಆಯ್ತು, ಸಾರಿ."
+            en: "It got late, sorry."
+      - h: "Politeness words"
+        explain: "ದಯವಿಟ್ಟು = please. ಧನ್ಯವಾದ (or ಥ್ಯಾಂಕ್ಸ್) = thank you. ಕ್ಷಮಿಸಿ = excuse me / sorry. ಸ್ವಲ್ಪ = a little (softens anything). These are short and always welcome."
+        examples:
+          - kn: "ಕ್ಷಮಿಸಿ, ಇದು ಎಷ್ಟು?"
+            en: "Excuse me, how much is this?"
+          - kn: "ತುಂಬಾ ಧನ್ಯವಾದ."
+            en: "Thank you very much."
+          - kn: "ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಹೇಳಿ."
+            en: "Please say it a little slowly."
+    tips:
+      - "**ಇಲ್ಲ after a verb stem makes the past negative for every person**: ಬರ್ಲಿಲ್ಲ (didn't come), ಹೋಗ್ಲಿಲ್ಲ (didn't go)."
+      - "**-ಅಲ್ಲ after the stem makes the present negative for every person**: ಮಾಡಲ್ಲ, ಬರಲ್ಲ, ಹೋಗಲ್ಲ."
+      - "**-ತೀನಿ** is 'I' in the present. Learn it with one verb and you have the 'I' form of every verb."
+      - "**ನೀವು and the -ಇ form** are always safe with strangers. ನೀನು and the bare stem are only for friends and children."
+      - "**-ಆ** at the end turns any sentence into a yes/no question: ಬರ್ತೀಯಾ?, ಇದೆಯಾ?, ಬೇಕಾ?"
+      - "**ಅಲ್ಲ** = 'is not (a thing)', **ಇಲ್ಲ** = 'is not there', **ಬೇಡ** = 'not wanted / don't'."
+      - "**ನಂಗೆ** (to me) starts: ನಂಗೆ ಬೇಕು, ನಂಗೆ ಗೊತ್ತು, ನಂಗೆ ಬರುತ್ತೆ, ನಂಗೆ ಇಷ್ಟ."
+      - "**ಅಂತ** = quote bridge: ಬರ್ತೀನಿ ಅಂತ ಹೇಳಿದ."
+      - "**-ಓಕೆ** = 'to / in order to': ಕಲಿಯೋಕೆ, ಹೋಗೋಕೆ ಆಗಲ್ಲ."
+      - "**ಇದೆ** for things, **ಇದ್ದಾರೆ** for people."
+      - "**-ಓಣ** = let's: ಹೋಗೋಣ, ಮಾಡೋಣ."
+      - "**ಮೇಲೆ / ಮುಂಚೆ** after a noun: ಊಟ ಆದಮೇಲೆ (after the meal), ಊಟಕ್ಕೆ ಮುಂಚೆ (before the meal)."
+      - "**-ಊ** on any word means 'also / even': ನಾನೂ, ಅವನೂ, ಬಂದ್ರೂ."
+      - "**Verb last.** If a sentence ends in a noun, it probably needs a verb or an ಇದೆ."
+      - "**Drop ನಾನು / ನೀನು** in speech. Keep them only to stress."
+      - "**ಮಾಡು** makes English words into verbs: ಫೋನ್ ಮಾಡು, ಪ್ಲಾನ್ ಮಾಡು, ಟ್ರೈ ಮಾಡು."

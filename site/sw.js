@@ -1,6 +1,6 @@
 // Service worker: pages/css/js are network-first (updates arrive), audio is cache-first; all work offline.
 // Handles HTTP Range requests so audio seeking/scrubbing works from the offline cache.
-const CACHE = 'hs-v3';
+const CACHE = 'hs-v4';
 const isAudio = u => u.split('?')[0].endsWith('.mp3');
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil((async () => {
@@ -30,6 +30,7 @@ async function rangeResponse(res, range) {
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  if (new URL(req.url).origin !== self.location.origin) return;   // YouTube etc: never touch
   e.respondWith((async () => {
     const c = await caches.open(CACHE);
     const url = req.url.split('#')[0];

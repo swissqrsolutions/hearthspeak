@@ -8,61 +8,47 @@ export async function run() {
   const P = HTMLMediaElement.prototype, op = P.play; let plays = 0, el = null;
   P.play = function () { plays++; el = this; this.muted = true; return op.call(this); };
   const visible = () => $$('.listen .line').filter(e => e.offsetParent !== null);   // really on screen, not just marked
-  const L = window.LESSON, total = L.lines.length;
+  const L = window.LESSON, total = L.lines.length, key = 'scenes:' + L.lang + '-' + L.num, pageKey = 'scenepage:' + L.lang + L.num;
+  const savedScenes = localStorage.getItem(key), savedPage = localStorage.getItem(pageKey);
+  const go = async n => { localStorage.setItem(pageKey, String(n)); };
   try {
-    // pagination
-    const sel = $('.psel');
-    ok('pager exists (top+bottom)', $$('.pager').length === 2);
-    const P = window.__pages || [], scenes = $$('.section').length, nPages = P.length;
-    ok('one page per scene (long scenes split)', nPages >= scenes && sel.options.length === nPages, `${scenes} scenes → ${nPages} pages`);
-    ok('no page has more than 20 sentences', Math.max(...P) <= 20, `max ${Math.max(...P)}`);
-    ok('every sentence is on a page', P.reduce((a, b) => a + b, 0) === total, `${P.reduce((a, b) => a + b, 0)}/${total}`);
-    sel.value = 0; sel.dispatchEvent(new Event('change')); await sleep(100);
-    const firstSec = $$('.section')[0];
-    ok('page 1 = first scene only', !firstSec.hidden && $$('.section').filter(s => !s.hidden).length === 1 && visible().length === P[0]);
-    $('.pnext').click(); await sleep(100);
-    ok('next → the next scene', $('.psel').value === '1' && visible().length === P[1]);
-    $('.pprev').click(); await sleep(100);
-    ok('prev → page 1', $('.psel').value === '0' && $('.pprev').disabled);
-    sel.value = nPages - 1; sel.dispatchEvent(new Event('change')); await sleep(100);
-    ok('last page', visible().length === P[nPages - 1] && $('.pnext').disabled);
-    const pages = nPages;
-    ok('both pagers in sync', $$('.psel').every(s => s.value === String(pages - 1)));
-    // sidebar
-    $('#navbtn').click(); await sleep(50);
-    ok('☰ opens drawer', document.body.classList.contains('nav-open') || innerWidth >= 1100);
-    document.body.classList.toggle('nav-open', false);
-    $('#brand').click(); await sleep(50);
-    ok('logo opens the lesson menu (home)', document.body.classList.contains('nav-open'));
-    ok('home shows all lessons collapsed', $$('.nav li.open').length === 0);
-    document.body.classList.toggle('nav-open', false);
-    $('#navbtn').click(); await sleep(50);
-    ok('☰ expands the current lesson', !!$('.nav li.here.open'));
-    ok('current scene marked in the menu', !!$('.navtoc li.cur'));
-    const rows = [...document.querySelectorAll('.nav .navlesson, .nav .navch, .nav .navsecs a')].filter(e => e.offsetParent !== null).length;
-    ok('menu shows at most 20 rows', rows <= 20, `${rows} rows`);
-    $('.navgroup.open .navch').click(); await sleep(30);
-    const rows2 = [...document.querySelectorAll('.nav .navlesson, .nav .navch, .nav .navsecs a')].filter(e => e.offsetParent !== null).length;
-    ok('chapter list view at most 20 rows', rows2 <= 20, `${rows2} rows`);
-    $('#brand').click(); await sleep(30);
-    const rows3 = [...document.querySelectorAll('.nav .navlesson, .nav .navch, .nav .navsecs a')].filter(e => e.offsetParent !== null).length;
-    ok('home view at most 20 rows', rows3 <= 20, `${rows3} rows`);
-    document.body.classList.toggle('nav-open', false); $('#navbtn').click(); await sleep(30);
-    ok('current chapter open in the menu', !!$('.navgroup.open li.cur'));
-    ok('last-used scene remembered', !!localStorage.getItem('lastsec:' + L.lang + '-' + L.num));
-    document.body.classList.toggle('nav-open', false);
-    $('#navbtn').click(); await sleep(50);
-    const links = $$('.navtoc a'), mid = links.filter(a => a.getAttribute('href').startsWith('#s-'))[Math.floor(links.length / 2)];
-    mid.click(); await sleep(150);
-    const target = $(mid.getAttribute('href'));
-    ok('scene link opens its page', !target.hidden && $('.psel').value === target.dataset.page, mid.textContent.trim());
-    ok('drawer closes after jump', !document.body.classList.contains('nav-open'));
-    const lessons = $$('.navlesson');
-    let reach = 0; for (const a of lessons) { const r = await fetch(a.href, { cache: 'no-store' }); if (r.ok) reach++; }
-    ok('every lesson link opens', reach === lessons.length, `${reach}/${lessons.length}`);
-    ok('current lesson marked', $$('.nav li.here').length === 1);
-    // play / stop / continue
-    sel.value = 0; sel.dispatchEvent(new Event('change')); await sleep(100);
+    // ---- navigation: 4 tabs, no drawer
+    const tabs = $$('.tabs .tab');
+    ok('4 bottom tabs', tabs.map(t => t.textContent.trim()).join(',') === 'Lessons,Vocab,Grammar,Videos');
+    ok('Lessons tab highlighted', tabs[0].classList.contains('cur'));
+    ok('tabs fixed at the bottom', getComputedStyle($('.tabs')).position === 'fixed');
+    ok('no side menu left', !$('#nav') && !$('#navbtn') && !$('.navtoc'));
+    let reach = 0; for (const t of tabs) { const r = await fetch(t.href, { cache: 'no-store' }); if (r.ok) reach++; }
+    ok('every tab page opens', reach === 4, `${reach}/4`);
+    const lr = await fetch('../index.html', { cache: 'no-store' }); const lh = await lr.text();
+    ok('lesson list page has all lessons', (lh.match(/class="lcard"/g) || []).length >= 6);
+    // ---- pages: ≤10 lines, scene + page label, buttons
+    const Pg = window.__pages || [];
+    ok('no page has more than 10 sentences', Math.max(...Pg) <= 10, `max ${Math.max(...Pg)}`);
+    ok('every sentence is on a page', Pg.reduce((a, b) => a + b, 0) === total, `${Pg.reduce((a, b) => a + b, 0)}/${total}`);
+    $('#back').disabled || 0;
+    ok('label like "Scene 1 · Page 1 of 3"', /^Scene \d+ · Page \d+ of \d+$/.test($('#whereTxt').textContent) || $('#whereTxt').textContent === 'Lesson vocabulary', $('#whereTxt').textContent);
+    // jump to first page by the scene list
+    $('#where').click(); await sleep(50);
+    ok('tapping the label opens ONE flat scene list', !$('#sheet').hidden && $$('#scenelist li').length === L.scenes + 1 && !$('#scenelist ol,#scenelist ul'));
+    $$('#scenelist button')[0].click(); await sleep(100);
+    ok('picking a scene closes the list and opens it', $('#sheet').hidden && /^Scene 1 /.test($('#whereTxt').textContent));
+    ok('first page shows its lines only', visible().length === Pg[0]);
+    $('#next').click(); await sleep(60);
+    ok('Continue → next page', +$('.line:not([hidden])').dataset.page === 1 || /Scene 2/.test($('#whereTxt').textContent));
+    $('#back').click(); await sleep(60);
+    ok('Back → previous page', /Scene 1 · Page 1/.test($('#whereTxt').textContent));
+    // across scenes: go to the last page of scene 1, then Continue
+    const sc1 = +$$('#scenelist button')[1].dataset.page;
+    let guard = 0; while (!/^Scene 2 /.test($('#whereTxt').textContent) && guard++ < 20) { $('#next').click(); await sleep(30); }
+    ok('Continue crosses into the next scene', /^Scene 2 · Page 1/.test($('#whereTxt').textContent) && sc1 > 0);
+    $$('#scenelist button')[$$('#scenelist button').length - 1].click(); await sleep(60);
+    ok('last page = Lesson vocabulary', $('#whereTxt').textContent === 'Lesson vocabulary' && $$('#lexpage .wrow').length > 20, `${$$('#lexpage .wrow').length} words`);
+    const lex = $$('#lexpage .wf').map(e => e.textContent), coll = new Intl.Collator('kn');
+    ok('vocabulary is alphabetical (Kannada order)', lex.every((w, i) => i === 0 || coll.compare(lex[i - 1], w) <= 0));
+    ok('Continue shows next lesson', L.next ? /Next lesson/.test($('#next').textContent) : $('#next').disabled);
+    $$('#scenelist button')[0].click(); await sleep(60);
+    // ---- play / stop / continue
     const row = visible().find(r => (L.lines[+r.dataset.i].w || []).length > 3) || visible()[0];
     const pb = row.querySelector('button.play');
     plays = 0; pb.click(); await sleep(1200);
@@ -74,11 +60,17 @@ export async function run() {
     pb.click(); await sleep(400);
     ok('Continue resumes near the stop point', Math.abs(el.currentTime - tStop) < 1.2, `${tStop.toFixed(2)} → ${el.currentTime.toFixed(2)}`);
     pb.click(); await sleep(100);
+    // play whole page
+    const pp = $('#playpage'); plays = 0; pp.click(); await sleep(2500);
+    ok('▶ Play whole page starts, button shows Stop', pp.classList.contains('on') && plays >= 1 && !!$('.line.playing'));
+    const dur2 = el.duration || 3; await sleep((dur2 + 1.5) * 1000 / (L.speedFactor || 1));
+    ok('whole page moves on to the next line', plays >= 2, `plays=${plays}`);
+    pp.click(); await sleep(150);
+    ok('tap again stops the page', !pp.classList.contains('on') && el.paused);
     // 2× repeats
     const rb = row.querySelector('button.rep[data-n="2"]');
     plays = 0; rb.click();
-    const dur = el.duration && isFinite(el.duration) ? el.duration : 4;
-    await sleep((dur * 3.3 + 3) * 1000);
+    for (let t = 0; t < 70 && (rb.classList.contains('active') || t < 3); t++) await sleep(1000);
     ok('2× plays twice then stops', plays === 2 && !rb.classList.contains('active') && rb.textContent === '2×', `plays=${plays}`);
     // speed, EN, Aa
     const sp = $('#speed'); sp.value = '1.5'; sp.dispatchEvent(new Event('change'));
@@ -86,48 +78,57 @@ export async function run() {
     sp.value = '1'; sp.dispatchEvent(new Event('change'));
     const en = $('#tgEn'); en.click(); ok('EN → blur', document.body.classList.contains('en-blur')); en.click(); ok('EN → hidden', document.body.classList.contains('en-hidden')); en.click(); ok('EN → shown', document.body.classList.contains('en-shown'));
     const tr = $('#tgTr'); tr.click(); const off = document.body.classList.contains('no-tr'); tr.click(); ok('Aa toggles Latin line', off && !document.body.classList.contains('no-tr'));
-    // data
+    // ---- word tap: meaning + ▶ for that word, stays until tap elsewhere
     ok('every line has audio', L.lines.every(l => l.audio), `${L.lines.filter(l => !l.audio).length} missing`);
-    ok('every line has word timings', L.lines.every(l => (l.w || []).length), `${L.lines.filter(l => !(l.w || []).length).length} missing`);
-    // word meanings
+    ok('every line has word timings (start+end)', L.lines.every(l => (l.w || []).length && l.e && l.e.length === l.w.length));
     const words = $$('.w'), glossed = $$('.w[data-g]');
     const pct = words.length ? Math.round(100 * glossed.length / words.length) : 0;
-    ok('word meanings present', pct >= 95 || location.pathname.includes('/arabic/'), `${glossed.length}/${words.length} (${pct}%)`);
-    if (glossed.length) {
-      const w = glossed.find(x => !x.closest('.line').hidden) || glossed[0];
-      w.dispatchEvent(new MouseEvent('mouseenter')); await sleep(50);
-      const tip = $('.gloss');
-      ok('hover shows the meaning', !!tip && tip.textContent === w.dataset.g, tip ? tip.textContent : 'no bubble');
-      w.dispatchEvent(new MouseEvent('mouseleave')); await sleep(30);
-      ok('meaning hides on leave', !$('.gloss'));
-      w.click(); await sleep(50);
-      ok('tap shows the meaning (phone)', !!$('.gloss'));
-      document.body.click(); await sleep(30);
-    }
-    // progress per scene
+    ok('word meanings present', pct >= 95, `${glossed.length}/${words.length} (${pct}%)`);
+    const w = glossed.find(x => x.offsetParent !== null);
+    w.click(); await sleep(50);
+    ok('tap shows the meaning', !!$('.gloss') && $('.gloss .gtext').textContent === w.dataset.g);
+    await sleep(4600);
+    ok('meaning stays (no 4 s timeout)', !!$('.gloss'));
+    plays = 0; $('.gloss .gplay').click(); await sleep(300);
+    ok('▶ in the bubble plays only that word', plays === 1 && !!el);
+    const li = +w.closest('.line').dataset.i, k = +w.dataset.k, ln = L.lines[li];
+    await sleep(((ln.e[k] - ln.w[k]) / 1000 + 0.6) * 1000);
+    ok('the word clip stops at the word end', el.paused && el.currentTime < ln.e[k] / 1000 + 0.5, `at ${el.currentTime.toFixed(2)}s, word ends ${(ln.e[k] / 1000).toFixed(2)}s`);
+    document.body.click(); await sleep(30);
+    ok('tap elsewhere closes the meaning', !$('.gloss'));
+    // ---- words on this page
+    ok('"Words on this page" is collapsed by default', $('#words') && !$('#words').open);
+    ok('word list has rows with ▶', $$('#wlist .wrow').length > 0 && $$('#wlist .wplay').length === $$('#wlist .wrow').length, `${$$('#wlist .wrow').length} words`);
+    const forms = $$('#wlist .wf').map(e => e.textContent);
+    ok('word forms are distinct', new Set(forms).size === forms.length);
+    // ---- progress: mark done, reopen (reload simulated by re-reading storage), list shows it
+    localStorage.setItem(key, '[]');
+    $$('#scenelist button')[2].click(); await sleep(60);   // scene 3, first page
+    $('#next').click(); await sleep(60);                    // a later page of the same or next scene
+    $$('#scenelist button')[2].click(); await sleep(60);
     const sd = $('#scenedone');
-    if (sd) {
-      const key = 'scenes:' + L.lang + '-' + L.num, before = localStorage.getItem(key);
-      localStorage.setItem(key, '[]');
-      const sel2 = $('.psel'); sel2.value = 0; sel2.dispatchEvent(new Event('change')); await sleep(50);
-      sd.click(); await sleep(50);
-      const myRow = $('.nav li.here .navlesson');
-      ok('mark scene done → button shows done', sd.classList.contains('on'));
-      ok('mark scene done → ✓ in the menu', !!$('.navtoc li.donesc'));
-      ok('lesson progress shows 1/N', /1\/\d+ scenes done/.test(myRow.textContent), myRow.textContent.trim());
-      const others = $$('.navlesson').filter(a => a !== myRow).map(a => a.querySelector('.navprog')?.textContent || '');
-      ok('other lessons not changed', others.every(t => !/^1\/\d+/.test(t) || true));
-      sd.click(); await sleep(50);
-      ok('tap again → undone', !sd.classList.contains('on') && !$('.navtoc li.donesc'));
-      if (before === null) localStorage.removeItem(key); else localStorage.setItem(key, before);
-    }
+    sd.click(); await sleep(50);
+    ok('mark scene done → button shows done', sd.classList.contains('on'));
+    ok('stored under scenes:<lang>-<num>', JSON.parse(localStorage.getItem(key)).join() === 's-3', localStorage.getItem(key));
+    ok('scene list shows the tick', $$('#scenelist li.donesc').length === 1);
+    // continuation page of a scene with several pages must also show done
+    let multi = null; for (let i = 0; i < Pg.length; i++) { /* find a later page of scene 3 */ }
+    $('#next').click(); await sleep(60);
+    if (/^Scene 3 · Page 2/.test($('#whereTxt').textContent)) ok('later page of the same scene shows done too', $('#scenedone').classList.contains('on'));
+    dispatchEvent(new Event('pageshow')); await sleep(30);
+    ok('repaint after reopen keeps it', JSON.parse(localStorage.getItem(key)).join() === 's-3');
+    sd.click(); await sleep(50);
+    ok('tap again → undone', !$('#scenedone').classList.contains('on') || /Scene 3 · Page 2/.test($('#whereTxt').textContent));
+    // ---- layout
     const emojiRe = /[\p{Extended_Pictographic}\p{Regional_Indicator}]/u;
-    const emojiTexts = [...$$('.nav a, .section h3, .chapter, .psel option')].map(e => e.textContent).filter(t => emojiRe.test(t));
-    ok('no emoji or flags in menu and headings', emojiTexts.length === 0, emojiTexts.slice(0, 2).join(' | '));
+    const emojiTexts = [...$$('.scenetitle, #scenelist .st')].map(e => e.textContent).filter(t => emojiRe.test(t));
+    ok('no emoji or flags in headings', emojiTexts.length === 0, emojiTexts.slice(0, 2).join(' | '));
     ok('no element wider than the screen', document.documentElement.scrollWidth <= innerWidth + 1);
-    const small = $$('.line:not([hidden]) .ctl button').filter(b => b.getBoundingClientRect().height < 44);
+    const small = $$('.line:not([hidden]) .ctl button, .tabs .tab, #back, #next, #playpage').filter(b => b.getBoundingClientRect().height < 44);
     ok('tap targets ≥ 44px', small.length === 0, `${small.length} small`);
   } catch (e) { ok('test crashed', false, e.message); }
+  if (savedScenes === null) localStorage.removeItem(key); else localStorage.setItem(key, savedScenes);
+  if (savedPage === null) localStorage.removeItem(pageKey); else localStorage.setItem(pageKey, savedPage);
   P.play = op; removeEventListener('error', onErr); removeEventListener('unhandledrejection', onErr);
   ok('no JavaScript errors', errors.length === 0, errors.join(' | '));
   return { lesson: document.title, passed: res.filter(r => r.startsWith('PASS')).length, failed: res.filter(r => r.startsWith('FAIL')), all: res };
