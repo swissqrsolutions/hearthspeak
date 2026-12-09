@@ -290,6 +290,13 @@ body.sheet-open{overflow:hidden}
 .vline.playing .vplay .lbl{display:none}
 .vline.playing .vplay::after{content:"Stop"}
 .vrep{flex:0 0 56px;color:var(--accent)}
+.vctl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;max-width:420px;margin:6px auto 0}
+.vctl button{font:inherit;font-size:15px;font-weight:600;min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--accent);cursor:pointer}
+.vctl .vspd{min-width:52px}
+.vctl .vshadow{margin-left:auto;color:var(--accent)}
+.vctl .active{background:var(--accent)!important;border-color:var(--accent)!important;color:var(--accent-ink)!important}
+.vline.yourturnnow{border-color:#2e7d32;box-shadow:0 0 0 2px rgba(46,125,50,.25)}
+.vline.yourturnnow::before{content:"Your turn: say it";font-size:13px;font-weight:700;color:#2e7d32}
 .vrep.active{background:var(--accent)!important;border-color:var(--accent)!important;color:var(--accent-ink)!important}
 .yourturn{margin:28px 0 0}
 .turns{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}

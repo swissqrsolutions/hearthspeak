@@ -1,0 +1,1001 @@
+rank	kn	translit	en	pos	spoken	topic	ex_kn	ex_en
+1	ಮತ್ತು	mattu	and	conj		grammar-words	ಅಮ್ಮ ಮತ್ತು ಅಪ್ಪ ಮನೆಯಲ್ಲಿ ಇದ್ದಾರೆ.	Mum and dad are at home.
+2	ಈ	ii	this, these (near)	adj		grammar-words	ಈ ಪುಸ್ತಕ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	This book is very good.
+3	ಒಂದು	ondu	one; a, an	num		numbers	ನನಗೆ ಒಂದು ಲೋಟ ನೀರು ಕೊಡಿ.	Please give me a glass of water.
+4	ಇದು	idu	this (thing)	pron		grammar-words	ಇದು ನನ್ನ ಮನೆ.	This is my house.
+5	ಅದು	adu	that (thing), it	pron		grammar-words	ಅದು ಏನು?	What is that?
+6	ಆ	aa	that, those (far)	adj		grammar-words	ಆ ಹುಡುಗ ನನ್ನ ಗೆಳೆಯ.	That boy is my friend.
+7	ಅವರು	avaru	they; he or she (respectful)	pron		grammar-words	ಅವರು ನಮ್ಮ ಮೇಷ್ಟ್ರು.	He is our teacher.
+8	ಮಾಡು	maadu	to do, to make	verb		actions	ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ?	What do you do?
+9	ಇರು	iru	to be, to exist, to stay	verb		grammar-words	ನಾನು ಮನೆಯಲ್ಲಿ ಇರುತ್ತೇನೆ.	I will be at home.
+10	ಆಗು	aagu	to become, to happen, to be done	verb		actions	ನಾಳೆ ನನಗೆ ಕೆಲಸ ಆಗುತ್ತದೆ.	My work will get done tomorrow.
+11	ಬರು	baru	to come	verb		actions	ನೀನು ನಾಳೆ ಬರುತ್ತೀಯಾ?	Will you come tomorrow?
+12	ಅಥವಾ	athava	or	conj		grammar-words	ನಿಮಗೆ ಚಹಾ ಬೇಕೇ ಅಥವಾ ಕಾಫಿ ಬೇಕೇ?	Do you want tea or coffee?
+13	ಎಂದು	endu	that; saying; (quote marker)	particle	ಅಂತ	grammar-words	ಅವನು ಬರುತ್ತೇನೆ ಎಂದು ಹೇಳಿದನು.	He said that he would come.
+14	ಹೇಳು	helu	to say, to tell	verb		actions	ನನಗೆ ನಿಮ್ಮ ಹೆಸರು ಹೇಳಿ.	Tell me your name.
+15	ಆದರೆ	aadare	but, however	conj		grammar-words	ನಾನು ಹೋಗುತ್ತೇನೆ, ಆದರೆ ತಡವಾಗುತ್ತದೆ.	I will go, but I will be late.
+16	ಹೋಗು	hogu	to go	verb		actions	ನಾವು ಈಗ ಮನೆಗೆ ಹೋಗೋಣ.	Let us go home now.
+17	ಎರಡು	eradu	two	num		numbers	ನನಗೆ ಎರಡು ಇಡ್ಲಿ ಕೊಡಿ.	Give me two idlis.
+18	ಮೇಲೆ	mele	on, above, on top of	postp		grammar-words	ಪುಸ್ತಕ ಮೇಜಿನ ಮೇಲೆ ಇದೆ.	The book is on the table.
+19	ನಂತರ	nantara	after, afterwards	postp	ಆಮೇಲೆ	time	ಊಟದ ನಂತರ ನಾವು ಹೋಗುತ್ತೇವೆ.	We will go after the meal.
+20	ದಿನ	dina	day	noun		time	ಇವತ್ತು ಒಳ್ಳೆಯ ದಿನ.	Today is a good day.
+21	ಅವನು	avanu	he	pron		grammar-words	ಅವನು ನನ್ನ ತಮ್ಮ.	He is my younger brother.
+22	ವರ್ಷ	varsha	year	noun		time	ನಾನು ಇಲ್ಲಿ ಎರಡು ವರ್ಷದಿಂದ ಇದ್ದೇನೆ.	I have been here for two years.
+23	ಹೆಸರು	hesaru	name	noun		people	ನಿಮ್ಮ ಹೆಸರೇನು?	What is your name?
+24	ಕೊಡು	kodu	to give	verb		actions	ಈ ಪುಸ್ತಕವನ್ನು ಅವನಿಗೆ ಕೊಡಿ.	Give this book to him.
+25	ಕೆಲವು	kelavu	some, a few	adj		grammar-words	ನನಗೆ ಕೆಲವು ಪುಸ್ತಕ ಬೇಕು.	I want a few books.
+26	ಇಲ್ಲಿ	illi	here	adv		grammar-words	ದಯವಿಟ್ಟು ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ.	Please sit here.
+27	ಮೂರು	mooru	three	num		numbers	ಮೂರು ಗಂಟೆಗೆ ಬನ್ನಿ.	Come at three o'clock.
+28	ನೋಡು	noodu	to look, to watch, to see	verb		actions	ಇಲ್ಲಿ ನೋಡಿ, ಇದು ನನ್ನ ಫೋಟೋ.	Look here, this is my photo.
+29	ನಾನು	naanu	I	pron		grammar-words	ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇರುತ್ತೇನೆ.	I live in Bengaluru.
+30	ಕೆಲಸ	kelasa	work, job, task	noun		work	ನನಗೆ ಇವತ್ತು ತುಂಬಾ ಕೆಲಸ ಇದೆ.	I have a lot of work today.
+31	ಆದ್ದರಿಂದ	aaddarinda	therefore, so	conj	ಅದಕ್ಕೆ	grammar-words	ಮಳೆ ಬಂತು, ಆದ್ದರಿಂದ ನಾವು ಮನೆಯಲ್ಲಿ ಇದ್ದೆವು.	It rained, so we stayed at home.
+32	ತಮ್ಮ	tamma	younger brother; (also) their own, your (hon.)	noun		family	ನನ್ನ ತಮ್ಮ ಶಾಲೆಗೆ ಹೋಗುತ್ತಾನೆ.	My younger brother goes to school.
+33	ಅವಳು	avalu	she	pron		grammar-words	ಅವಳು ಶಾಲೆಗೆ ಹೋಗಿದ್ದಾಳೆ.	She has gone to school.
+34	ಜೊತೆ	jote	with, together, company	postp		grammar-words	ನಾನು ಅಮ್ಮನ ಜೊತೆ ಹೋದೆ.	I went with mum.
+35	ಸಮಯ	samaya	time, occasion	noun		time	ನನಗೆ ಈಗ ಸಮಯ ಇಲ್ಲ.	I do not have time now.
+36	ಬಗ್ಗೆ	bagge	about, regarding	postp		grammar-words	ನಿಮ್ಮ ಬಗ್ಗೆ ಹೇಳಿ.	Tell me about yourself.
+37	ಬಳಸು	balasu	to use	verb		actions	ನೀವು ಈ ಯಂತ್ರವನ್ನು ಹೇಗೆ ಬಳಸುತ್ತೀರಿ?	How do you use this machine?
+38	ಕಾಣು	kaanu	to be seen, to appear; to see	verb		actions	ದೂರದಲ್ಲಿ ಬೆಟ್ಟ ಕಾಣುತ್ತದೆ.	A hill can be seen in the distance.
+39	ಅಲ್ಲ	alla	is not (it is not so)	particle		grammar-words	ಇದು ನನ್ನ ಪುಸ್ತಕ ಅಲ್ಲ.	This is not my book.
+40	ಹೊಸ	hosa	new	adj		describing	ನಾನು ಹೊಸ ಮೊಬೈಲ್ ತೆಗೆದುಕೊಂಡೆ.	I bought a new mobile phone.
+41	ಈಗ	iiga	now	adv		time	ನಾನು ಈಗ ಊಟ ಮಾಡುತ್ತಿದ್ದೇನೆ.	I am eating now.
+42	ನೀರು	neeru	water	noun		food	ದಯವಿಟ್ಟು ಒಂದು ಲೋಟ ನೀರು ಕೊಡಿ.	Please give me a glass of water.
+43	ಮಾತ್ರ	maatra	only, just	particle		grammar-words	ನನಗೆ ಒಂದು ಮಾತ್ರ ಬೇಕು.	I only want one.
+44	ನಾವು	naavu	we	pron		grammar-words	ನಾವು ನಾಳೆ ಊರಿಗೆ ಹೋಗುತ್ತೇವೆ.	We are going to our hometown tomorrow.
+45	ಅಲ್ಲಿ	alli	there	adv		grammar-words	ಅಲ್ಲಿ ಒಂದು ಅಂಗಡಿ ಇದೆ.	There is a shop there.
+46	ಇಲ್ಲ	illa	no; not there; there is none	particle		grammar-words	ಮನೆಯಲ್ಲಿ ಹಾಲು ಇಲ್ಲ.	There is no milk at home.
+47	ದೊಡ್ಡ	dodda	big, large; elder	adj		describing	ಅವರದು ದೊಡ್ಡ ಮನೆ.	Theirs is a big house.
+48	ಜನ	jana	people; person	noun		people	ಇಲ್ಲಿ ತುಂಬಾ ಜನ ಇದ್ದಾರೆ.	There are many people here.
+49	ಅವು	avu	those (things)	pron		grammar-words	ಅವು ಯಾರ ಚೀಲಗಳು?	Whose bags are those?
+50	ಹಾಗೂ	haagoo	and, as well as	conj	ಮತ್ತೆ	grammar-words	ಅಕ್ಕಿ ಹಾಗೂ ಬೇಳೆ ತನ್ನಿ.	Bring rice and lentils.
+51	ಕೂಡ	kooda	also, too, even	particle		grammar-words	ನಾನು ಕೂಡ ನಿಮ್ಮ ಜೊತೆ ಬರುತ್ತೇನೆ.	I will also come with you.
+52	ನಾಲ್ಕು	naalku	four	num		numbers	ನಮ್ಮ ಮನೆಯಲ್ಲಿ ನಾಲ್ಕು ಜನ ಇದ್ದಾರೆ.	There are four people in our house.
+53	ಎಲ್ಲಾ	ellaa	all, every	adj	ಎಲ್ಲ	grammar-words	ಎಲ್ಲಾ ಮಕ್ಕಳು ಶಾಲೆಗೆ ಹೋಗಿದ್ದಾರೆ.	All the children have gone to school.
+54	ಸೇರು	seru	to join, to gather, to belong	verb		actions	ನಾನು ಹೊಸ ಕಂಪನಿಗೆ ಸೇರಿದೆ.	I joined a new company.
+55	ಹೆಚ್ಚು	hechchu	more, much, many	adj		describing	ನನಗೆ ಹೆಚ್ಚು ಸಮಯ ಇಲ್ಲ.	I do not have much time.
+56	ಬಹಳ	bahala	very, much, a great deal	adv		describing	ಇಂದು ಬಹಳ ಬಿಸಿಲು ಇದೆ.	It is very sunny today.
+57	ಮನೆ	mane	house, home	noun		home	ನಮ್ಮ ಮನೆ ಹತ್ತಿರದಲ್ಲಿ ಇದೆ.	Our house is nearby.
+58	ಹಾಗಿದ್ದರೂ	haagiddaroo	even so, nevertheless	conj		grammar-words	ಅವನು ಸೋತ, ಹಾಗಿದ್ದರೂ ಪ್ರಯತ್ನ ಬಿಡಲಿಲ್ಲ.	He lost; even so he did not give up.
+59	ಅಂದರೆ	andare	that is, meaning, in other words	conj		grammar-words	ಅಂದರೆ ನೀವು ನಾಳೆ ಬರುವುದಿಲ್ಲ.	So you will not come tomorrow.
+60	ಬೇಕು	beku	is needed; want, must	verb		grammar-words	ನನಗೆ ಒಂದು ಕಾಫಿ ಬೇಕು.	I want a coffee.
+61	ಆದರೂ	aadaroo	even so, still, nevertheless	conj		grammar-words	ಮಳೆ ಬರುತ್ತಿದೆ, ಆದರೂ ನಾನು ಹೋಗುತ್ತೇನೆ.	It is raining, still I will go.
+62	ತನ್ನ	tanna	his/her/its own (reflexive)	pron		grammar-words	ಅವನು ತನ್ನ ಕೆಲಸ ಮುಗಿಸಿದನು.	He finished his own work.
+63	ನೀವು	neevu	you (polite or plural)	pron		grammar-words	ನೀವು ಯಾವಾಗ ಬಂದಿರಿ?	When did you come?
+64	ಬೇರೆ	bere	other, different, else	adj		describing	ಬೇರೆ ಏನಾದರೂ ಬೇಕಾ?	Do you need anything else?
+65	ಹೀಗೆ	hiige	like this, in this way	adv		grammar-words	ಹೀಗೆ ಬನ್ನಿ.	Come this way.
+66	ಇರುವೆ	iruve	ant	noun		nature	ಸಕ್ಕರೆ ಮೇಲೆ ಇರುವೆ ಇದೆ.	There are ants on the sugar.
+67	ಎಲ್ಲಿ	elli	where	adv		grammar-words	ನಿಮ್ಮ ಮನೆ ಎಲ್ಲಿದೆ?	Where is your house?
+68	ಐದು	aidu	five	num		numbers	ಐದು ನಿಮಿಷ ಕಾಯಿರಿ.	Wait five minutes.
+69	ಭಾರತ	bhaarata	India	noun		news	ಭಾರತ ನನ್ನ ದೇಶ.	India is my country.
+70	ಹಣ	hana	money	noun		money	ನನ್ನ ಹತ್ತಿರ ಹಣ ಇಲ್ಲ.	I do not have money.
+71	ತೆಗೆದುಕೊಳ್ಳು	tegedukollu	to take, to buy, to accept	verb	ತಗೊಳ್ಳು	actions	ನಾನು ಎರಡು ಕಿಲೋ ಅಕ್ಕಿ ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.	I will take two kilos of rice.
+72	ಮೊದಲು	modalu	before; first	postp		time	ಊಟಕ್ಕೆ ಮೊದಲು ಕೈ ತೊಳೆಯಿರಿ.	Wash your hands before eating.
+73	ಮೂಲಕ	moolaka	through, by means of	postp		grammar-words	ನಾನು ಫೋನ್ ಮೂಲಕ ಹಣ ಕಳುಹಿಸಿದೆ.	I sent money through the phone.
+74	ನೀಡು	needu	to give, to offer, to provide	verb		news	ಸರ್ಕಾರ ಎಲ್ಲರಿಗೂ ಮನೆ ನೀಡುತ್ತದೆ.	The government provides houses to all.
+75	ನಗರ	nagara	city	noun		city	ಬೆಂಗಳೂರು ದೊಡ್ಡ ನಗರ.	Bengaluru is a big city.
+76	ಹೊಂದು	hondu	to have, to possess, to get	verb		news	ಈ ಊರು ಒಂದು ದೊಡ್ಡ ಕೆರೆ ಹೊಂದಿದೆ.	This town has a big lake.
+77	ಇನ್ನೂ	innoo	still, yet; even more	adv		time	ಅವನು ಇನ್ನೂ ಬಂದಿಲ್ಲ.	He has not come yet.
+78	ಹಾಕು	haaku	to put in, to wear, to pour, to throw	verb		actions	ಚಹಾಕ್ಕೆ ಸ್ವಲ್ಪ ಸಕ್ಕರೆ ಹಾಕಿ.	Put a little sugar in the tea.
+79	ಹೇಗೆ	hege	how	adv	ಹೆಂಗೆ	grammar-words	ಇದನ್ನು ಹೇಗೆ ಮಾಡುವುದು?	How do you make this?
+80	ರಾಜ್ಯ	raajya	state; kingdom	noun		news	ಕರ್ನಾಟಕ ದಕ್ಷಿಣ ಭಾರತದ ರಾಜ್ಯ.	Karnataka is a state in South India.
+81	ಮುಂದೆ	munde	in front, ahead; in future	postp		grammar-words	ಮನೆಯ ಮುಂದೆ ಒಂದು ಮರ ಇದೆ.	There is a tree in front of the house.
+82	ಆಗಲಿ	aagali	let it be, okay, fine	interj		grammar-words	ಆಗಲಿ, ನಾನು ನಾಳೆ ಬರುತ್ತೇನೆ.	Okay, I will come tomorrow.
+83	ಹಾಗೆ	haage	like that, in that way	adv		grammar-words	ಹಾಗೆ ಮಾಡಬೇಡಿ.	Do not do it like that.
+84	ದೇಶ	desha	country	noun		news	ಭಾರತ ದೊಡ್ಡ ದೇಶ.	India is a big country.
+85	ನೀನು	neenu	you (to a friend or child)	pron		grammar-words	ನೀನು ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತಿದ್ದೀಯ?	Where are you going?
+86	ಮತ್ತೆ	matte	again; then, and	adv		time	ನಾಳೆ ಮತ್ತೆ ಸಿಗೋಣ.	Let us meet again tomorrow.
+87	ಆರು	aaru	six	num		numbers	ಆರು ಗಂಟೆಗೆ ನಾನು ಏಳುತ್ತೇನೆ.	I get up at six o'clock.
+88	ಅನೇಕ	aneka	many, several	adj		grammar-words	ಅನೇಕ ಜನರು ಇಲ್ಲಿ ಬರುತ್ತಾರೆ.	Many people come here.
+89	ಸ್ವಲ್ಪ	svalpa	a little, a bit	adv		describing	ಸ್ವಲ್ಪ ಸಕ್ಕರೆ ಹಾಕಿ.	Add a little sugar.
+90	ಹತ್ತು	hattu	ten; (verb) to climb, to board	num		numbers	ಹತ್ತು ರೂಪಾಯಿ ಚಿಲ್ಲರೆ ಇದೆಯಾ?	Do you have ten rupees in change?
+91	ಎರಡನೇ	eradane	second (ordinal)	adj		numbers	ಎರಡನೇ ಮಹಡಿಯಲ್ಲಿ ನನ್ನ ಕೋಣೆ.	My room is on the second floor.
+92	ಯಾವ	yaava	which	adj		grammar-words	ನೀವು ಯಾವ ಊರಿನವರು?	Which town are you from?
+93	ಇವು	ivu	these (things)	pron		grammar-words	ಇವು ನನ್ನ ಪುಸ್ತಕಗಳು.	These are my books.
+94	ಹಿಂದೆ	hinde	behind; ago	postp		grammar-words	ಅವನು ನನ್ನ ಹಿಂದೆ ನಿಂತಿದ್ದಾನೆ.	He is standing behind me.
+95	ಒಬ್ಬ	obba	one person (m.), a certain person	pron		people	ಒಬ್ಬ ಹುಡುಗ ಬಂದ.	A boy came.
+96	ಏಳು	eelu	seven; (verb elu) to get up	num		numbers	ವಾರದಲ್ಲಿ ಏಳು ದಿನ ಇರುತ್ತವೆ.	There are seven days in a week.
+97	ಚಿತ್ರ	chitra	picture, film	noun		school	ಈ ಚಿತ್ರ ನೋಡಿ.	Look at this picture.
+98	ಕನ್ನಡ	kannada	Kannada	noun		school	ನಾನು ಕನ್ನಡ ಮಾತನಾಡುತ್ತೇನೆ.	I speak Kannada.
+99	ಮೊದಲನೇ	modalane	first (ordinal)	adj		numbers	ಇದು ನನ್ನ ಮೊದಲನೇ ಪ್ರಯಾಣ.	This is my first journey.
+100	ಸುಮಾರು	sumaaru	about, approximately	adv		grammar-words	ಇಲ್ಲಿಂದ ಸುಮಾರು ಹತ್ತು ಕಿಲೋಮೀಟರ್ ಇದೆ.	It is about ten kilometres from here.
+101	ನಮ್ಮ	namma	our	pron		grammar-words	ಇದು ನಮ್ಮ ಶಾಲೆ.	This is our school.
+102	ಇತರ	itara	other, others	adj		grammar-words	ಇತರ ಜನರನ್ನು ಗೌರವಿಸಿ.	Respect other people.
+103	ತರು	taru	to bring	verb		actions	ದಯವಿಟ್ಟು ಒಂದು ಲೋಟ ನೀರು ತನ್ನಿ.	Please bring a glass of water.
+104	ಎಷ್ಟು	eshtu	how much, how many	adv		grammar-words	ಇದರ ಬೆಲೆ ಎಷ್ಟು?	How much does this cost?
+105	ಅತ್ಯಂತ	atyanta	very, extremely, most	adv		describing	ಇದು ಅತ್ಯಂತ ಮುಖ್ಯ.	This is extremely important.
+106	ಉತ್ತರ	uttara	answer; north	noun		school	ನಿಮ್ಮ ಉತ್ತರ ಸರಿಯಾಗಿದೆ.	Your answer is correct.
+107	ಪದ	pada	word; step; verse	noun		school	ಈ ಪದ ನನಗೆ ಗೊತ್ತಿಲ್ಲ.	I do not know this word.
+108	ಭಾಷೆ	bhaashe	language	noun		school	ನಿಮಗೆ ಎಷ್ಟು ಭಾಷೆ ಬರುತ್ತದೆ?	How many languages do you know?
+109	ಚಿಕ್ಕ	chikka	small, little; younger	adj		describing	ಇದು ಚಿಕ್ಕ ಕೋಣೆ.	This is a small room.
+110	ತುಂಬಾ	tumba	very, a lot	adv		describing	ಈ ಊರು ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	This town is very nice.
+111	ಆಗ	aaga	then, at that time	adv		time	ಆಗ ನಾನು ಚಿಕ್ಕವನು.	I was small then.
+112	ಕುಟುಂಬ	kutumba	family	noun		family	ನಮ್ಮದು ದೊಡ್ಡ ಕುಟುಂಬ.	Ours is a big family.
+113	ಹೊರಗೆ	horage	outside	postp		grammar-words	ಮಕ್ಕಳು ಹೊರಗೆ ಆಡುತ್ತಿದ್ದಾರೆ.	The children are playing outside.
+114	ಕಡಿಮೆ	kadime	less, few, low	adj		describing	ಇಲ್ಲಿ ಜನ ಕಡಿಮೆ ಇದ್ದಾರೆ.	There are few people here.
+115	ಸಂಗೀತ	sangeeta	music	noun		school	ನನಗೆ ಸಂಗೀತ ಕೇಳುವುದು ಇಷ್ಟ.	I like listening to music.
+116	ಮೊದಲಿಗೆ	modalige	at first, firstly	adv		time	ಮೊದಲಿಗೆ ನನಗೆ ಹೆದರಿಕೆ ಇತ್ತು.	At first I was afraid.
+117	ಎಂಟು	entu	eight	num		numbers	ಎಂಟು ಗಂಟೆಗೆ ಬಸ್ ಬರುತ್ತದೆ.	The bus comes at eight o'clock.
+118	ಯಾರು	yaaru	who	pron		grammar-words	ಬಾಗಿಲಲ್ಲಿ ಯಾರು ಇದ್ದಾರೆ?	Who is at the door?
+119	ತೋರಿಸು	torisu	to show	verb		actions	ನನಗೆ ನಿಮ್ಮ ಫೋಟೋ ತೋರಿಸಿ.	Show me your photo.
+120	ಯಾವುದೇ	yaavude	any, whichever	adj		grammar-words	ಯಾವುದೇ ತೊಂದರೆ ಇಲ್ಲ.	There is no problem at all.
+121	ಕಟ್ಟು	kattu	to tie, to build, to pay	verb		actions	ಅವರು ಹೊಸ ಮನೆ ಕಟ್ಟುತ್ತಿದ್ದಾರೆ.	They are building a new house.
+122	ನದಿ	nadi	river	noun		nature	ಕಾವೇರಿ ದೊಡ್ಡ ನದಿ.	The Kaveri is a big river.
+123	ಕೆಳಗೆ	kelage	below, under, down	postp		grammar-words	ಬೆಕ್ಕು ಮೇಜಿನ ಕೆಳಗೆ ಇದೆ.	The cat is under the table.
+124	ತಂದೆ	tande	father (formal)	noun		family	ಅವರ ತಂದೆ ನಿವೃತ್ತರಾಗಿದ್ದಾರೆ.	His father has retired.
+125	ನನ್ನ	nanna	my	pron		grammar-words	ಇದು ನನ್ನ ಗೆಳೆಯ.	This is my friend.
+126	ಭಾಗ	bhaaga	part, portion	noun		describing	ಈ ಭಾಗ ನನಗೆ ಇಷ್ಟ.	I like this part.
+127	ನೇರ	nera	straight, direct	adj		travel	ನೇರವಾಗಿ ಹೋಗಿ.	Go straight.
+128	ರೀತಿ	reeti	way, manner, kind	noun		describing	ಈ ರೀತಿ ಮಾಡಿ.	Do it this way.
+129	ಕರ್ನಾಟಕ	karnaataka	Karnataka	noun		city	ಕರ್ನಾಟಕದ ಭಾಷೆ ಕನ್ನಡ.	The language of Karnataka is Kannada.
+130	ಜಿಲ್ಲೆ	jille	district	noun		news	ಮೈಸೂರು ನಮ್ಮ ಜಿಲ್ಲೆ.	Mysuru is our district.
+131	ಏನು	enu	what	pron		grammar-words	ನಿಮಗೆ ಏನು ಬೇಕು?	What do you want?
+132	ಇವರು	ivaru	this person (respectful), they (near)	pron		grammar-words	ಇವರು ನನ್ನ ಅಣ್ಣ.	This is my elder brother.
+133	ನಲ್ಲಿ	nalli	tap	noun		home	ನಲ್ಲಿ ಬಂದ್ ಮಾಡಿ.	Turn off the tap.
+134	ಆಡು	aadu	to play; to speak	verb		actions	ಮಕ್ಕಳು ಹೊರಗೆ ಆಡುತ್ತಿದ್ದಾರೆ.	The children are playing outside.
+135	ಮುಖ್ಯ	mukhya	important, main	adj		describing	ಇದು ಬಹಳ ಮುಖ್ಯವಾದ ವಿಷಯ.	This is a very important matter.
+136	ಅರ್ಥ	artha	meaning; sense	noun		school	ಈ ಪದದ ಅರ್ಥ ಏನು?	What is the meaning of this word?
+137	ಪ್ರಕಾರ	prakaara	according to; kind, type	postp		grammar-words	ಅವರ ಪ್ರಕಾರ ಇದು ಸರಿ.	According to him this is right.
+138	ತಿಳಿಸು	tilisu	to inform, to let know	verb		actions	ನೀವು ಬಂದಾಗ ನನಗೆ ತಿಳಿಸಿ.	Let me know when you arrive.
+139	ನಡೆಸು	nadesu	to conduct, to run, to hold	verb		work	ಅವರು ಒಂದು ಅಂಗಡಿ ನಡೆಸುತ್ತಾರೆ.	He runs a shop.
+140	ಹಲವು	halavu	several, many	adj		grammar-words	ನಾನು ಹಲವು ಬಾರಿ ಅಲ್ಲಿಗೆ ಹೋಗಿದ್ದೇನೆ.	I have gone there several times.
+141	ಚೆನ್ನಾಗಿ	chennaagi	well, nicely	adv		describing	ಅವಳು ಕನ್ನಡ ಚೆನ್ನಾಗಿ ಮಾತನಾಡುತ್ತಾಳೆ.	She speaks Kannada well.
+142	ಭೂಮಿ	bhoomi	earth, land	noun		nature	ಭೂಮಿ ಸೂರ್ಯನ ಸುತ್ತ ತಿರುಗುತ್ತದೆ.	The earth goes around the sun.
+143	ಏಕೆಂದರೆ	ekendare	because	conj	ಯಾಕಂದ್ರೆ	grammar-words	ನಾನು ಬರುವುದಿಲ್ಲ, ಏಕೆಂದರೆ ನನಗೆ ಜ್ವರ.	I will not come because I have a fever.
+144	ಕರೆಯು	kareyu	to be called; to call	verb		actions	ಈ ಹಣ್ಣನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನು ಕರೆಯುತ್ತಾರೆ?	What do they call this fruit in Kannada?
+145	ದಕ್ಷಿಣ	dakshina	south	noun		nature	ಕರ್ನಾಟಕ ದಕ್ಷಿಣ ಭಾರತದಲ್ಲಿ ಇದೆ.	Karnataka is in South India.
+146	ಕಾರಣ	kaarana	reason, cause	noun		describing	ನೀವು ತಡವಾದ ಕಾರಣ ಏನು?	What is the reason you are late?
+147	ಕೇಳು	kelu	to hear, to listen, to ask	verb		actions	ನಾನು ಹಾಡು ಕೇಳುತ್ತಿದ್ದೇನೆ.	I am listening to a song.
+148	ಜನರು	janaru	people	noun		people	ಅಲ್ಲಿ ತುಂಬಾ ಜನರು ಸೇರಿದ್ದರು.	Many people had gathered there.
+149	ತಾಯಿ	taayi	mother (formal)	noun		family	ತಾಯಿಯ ಪ್ರೀತಿ ಎಲ್ಲಕ್ಕಿಂತ ದೊಡ್ಡದು.	A mother's love is greater than everything.
+150	ಒಳ್ಳೆಯ	olleya	good	adj		describing	ಇದು ಒಳ್ಳೆಯ ಹೋಟೆಲ್.	This is a good restaurant.
+151	ಒಳಗೆ	olage	inside	postp		grammar-words	ದಯವಿಟ್ಟು ಒಳಗೆ ಬನ್ನಿ.	Please come inside.
+152	ಪ್ರತಿ	prati	each, every; copy	adj		grammar-words	ನಾನು ಪ್ರತಿ ದಿನ ಬೆಳಿಗ್ಗೆ ನಡೆಯುತ್ತೇನೆ.	I walk every morning.
+153	ಸಂಸ್ಥೆ	samsthe	organisation, institution	noun		work	ಅವರು ಒಂದು ಸಂಸ್ಥೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	He works in an organisation.
+154	ವಸ್ತು	vastu	thing, object, article	noun		home	ಈ ವಸ್ತು ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?	Where can I get this thing?
+155	ಹೌದು	haudu	yes, that is right	interj		grammar-words	ಹೌದು, ನಾನು ಬರುತ್ತೇನೆ.	Yes, I will come.
+156	ಇಂದು	indu	today	adv	ಇವತ್ತು	time	ಇಂದು ನನಗೆ ರಜೆ.	I have a holiday today.
+157	ಶಾಲೆ	shaale	school	noun		school	ಮಕ್ಕಳು ಬೆಳಿಗ್ಗೆ ಶಾಲೆಗೆ ಹೋಗುತ್ತಾರೆ.	The children go to school in the morning.
+158	ಮರ	mara	tree	noun		nature	ನಮ್ಮ ಮನೆಯ ಮುಂದೆ ದೊಡ್ಡ ಮರ ಇದೆ.	There is a big tree in front of our house.
+159	ಮೂರನೇ	mooraney	third	adj		numbers	ಇದು ನನ್ನ ಮೂರನೇ ಬಾರಿ.	This is my third time.
+160	ಯಾವಾಗ	yaavaaga	when	adv		time	ನೀವು ಯಾವಾಗ ಬರುತ್ತೀರಿ?	When will you come?
+161	ಹುಟ್ಟು	huttu	to be born; birth	verb		people	ನಾನು ಮೈಸೂರಿನಲ್ಲಿ ಹುಟ್ಟಿದೆ.	I was born in Mysuru.
+162	ಪ್ರಯತ್ನ	prayatna	effort, attempt	noun		actions	ಪ್ರಯತ್ನ ಮಾಡಿದರೆ ಯಶಸ್ಸು ಸಿಗುತ್ತದೆ.	If you make an effort, you will succeed.
+163	ಜೀವನ	jeevana	life	noun		people	ಜೀವನ ತುಂಬಾ ಸುಂದರ.	Life is very beautiful.
+164	ಪುಸ್ತಕ	pustaka	book	noun		school	ನಾನು ಒಂದು ಹೊಸ ಪುಸ್ತಕ ಓದುತ್ತಿದ್ದೇನೆ.	I am reading a new book.
+165	ಹಾಡು	haadu	to sing; song	verb		actions	ಅವಳು ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹಾಡುತ್ತಾಳೆ.	She sings very well.
+166	ಕೇವಲ	kevala	only, merely	adv		grammar-words	ನನಗೆ ಕೇವಲ ಒಂದು ನಿಮಿಷ ಬೇಕು.	I need only one minute.
+167	ಪ್ರಾಣಿ	praani	animal	noun		nature	ಇಲ್ಲಿ ಅನೇಕ ಪ್ರಾಣಿಗಳು ಇವೆ.	There are many animals here.
+168	ಪಂದ್ಯ	pandya	match, contest	noun		news	ಇಂದು ರಾತ್ರಿ ಕ್ರಿಕೆಟ್ ಪಂದ್ಯ ಇದೆ.	There is a cricket match tonight.
+169	ಸರ್ಕಾರ	sarkaara	government	noun		news	ಸರ್ಕಾರ ಹೊಸ ಯೋಜನೆ ಶುರು ಮಾಡಿದೆ.	The government has started a new scheme.
+170	ವಿರುದ್ಧ	viruddha	against, opposite	postp		grammar-words	ಅವರು ನಮ್ಮ ವಿರುದ್ಧ ಆಡಿದರು.	They played against us.
+171	ಎಲ್ಲಿಯೂ	elliyoo	anywhere; nowhere	adv		grammar-words	ನಾನು ಎಲ್ಲಿಯೂ ಹೋಗುವುದಿಲ್ಲ.	I am not going anywhere.
+172	ಶಿಕ್ಷಣ	shikshana	education	noun		school	ಮಕ್ಕಳಿಗೆ ಒಳ್ಳೆಯ ಶಿಕ್ಷಣ ಬೇಕು.	Children need a good education.
+173	ವಿಷಯ	vishaya	matter, subject, topic	noun		school	ಇದು ತುಂಬಾ ಮುಖ್ಯವಾದ ವಿಷಯ.	This is a very important matter.
+174	ವಿಮಾನ	vimaana	aeroplane	noun		travel	ವಿಮಾನ ಎರಡು ಗಂಟೆ ತಡವಾಗಿದೆ.	The flight is two hours late.
+175	ಬೆಳೆ	bele	to grow; a crop	verb		nature	ರೈತರು ಇಲ್ಲಿ ರಾಗಿ ಬೆಳೆಯುತ್ತಾರೆ.	Farmers grow ragi here.
+176	ನಡುವೆ	naduve	between, among, in the middle	postp		grammar-words	ಎರಡು ಮನೆಗಳ ನಡುವೆ ಒಂದು ರಸ್ತೆ ಇದೆ.	There is a road between two houses.
+177	ವಿಶೇಷ	vishesha	special, particular	adj		describing	ಇಂದು ವಿಶೇಷ ದಿನ.	Today is a special day.
+178	ಮಾರುಕಟ್ಟೆ	maarukatte	market	noun		city	ನಾನು ಮಾರುಕಟ್ಟೆಗೆ ತರಕಾರಿ ತರಲು ಹೋಗುತ್ತೇನೆ.	I go to the market to get vegetables.
+179	ಸ್ಥಳ	sthala	place, site	noun		city	ಇದು ಒಳ್ಳೆಯ ಸ್ಥಳ.	This is a good place.
+180	ಪ್ರಶಸ್ತಿ	prashasti	award, prize	noun		news	ಅವರಿಗೆ ಪ್ರಶಸ್ತಿ ಸಿಕ್ಕಿದೆ.	He has received an award.
+181	ವ್ಯಕ್ತಿ	vyakti	person, individual	noun		people	ಅವರು ಬಹಳ ಒಳ್ಳೆಯ ವ್ಯಕ್ತಿ.	He is a very good person.
+182	ಬದುಕು	baduku	to live; life	verb		people	ಅವರು ಹಳ್ಳಿಯಲ್ಲಿ ಬದುಕುತ್ತಾರೆ.	They live in a village.
+183	ಮಾತನಾಡು	maatanaadu	to speak, to talk	verb	ಮಾತಾಡು	actions	ನೀವು ಕನ್ನಡ ಮಾತನಾಡುತ್ತೀರಾ?	Do you speak Kannada?
+184	ಬಣ್ಣ	banna	colour, paint	noun		describing	ನಿಮಗೆ ಯಾವ ಬಣ್ಣ ಇಷ್ಟ?	Which colour do you like?
+185	ಒಂಬತ್ತು	ombattu	nine	num		numbers	ನನಗೆ ಒಂಬತ್ತು ಗಂಟೆಗೆ ಕೆಲಸ ಶುರು.	My work starts at nine o'clock.
+186	ಉದಾಹರಣೆ	udaaharane	example	noun		school	ಒಂದು ಉದಾಹರಣೆ ಹೇಳಿ.	Give an example.
+187	ಇಡು	idu	to put, to keep, to place	verb		actions	ಚೀಲವನ್ನು ಮೇಜಿನ ಮೇಲೆ ಇಡಿ.	Put the bag on the table.
+188	ಮಗ	maga	son	noun		family	ನನ್ನ ಮಗ ಈಗ ಎರಡನೇ ತರಗತಿಯಲ್ಲಿ ಇದ್ದಾನೆ.	My son is in second grade now.
+189	ಕಡೆ	kade	side, direction, towards	noun		travel	ಯಾವ ಕಡೆ ಹೋಗಬೇಕು?	Which way should we go?
+190	ಕೆಲವೊಮ್ಮೆ	kelavomme	sometimes	adv		time	ಕೆಲವೊಮ್ಮೆ ನಾನು ನಡೆದುಕೊಂಡು ಹೋಗುತ್ತೇನೆ.	Sometimes I go on foot.
+191	ಸಮುದ್ರ	samudra	sea, ocean	noun		nature	ನಾವು ಸಮುದ್ರದ ಹತ್ತಿರ ಹೋದೆವು.	We went near the sea.
+192	ಓದು	oodu	to read, to study	verb		school	ನಾನು ಪ್ರತಿದಿನ ಪತ್ರಿಕೆ ಓದುತ್ತೇನೆ.	I read the newspaper every day.
+193	ಹಕ್ಕಿ	hakki	bird	noun		nature	ಮರದ ಮೇಲೆ ಹಕ್ಕಿ ಕುಳಿತಿದೆ.	A bird is sitting on the tree.
+194	ಬೀಳು	beelu	to fall	verb		actions	ಮಗು ಕೆಳಗೆ ಬಿದ್ದಿತು.	The child fell down.
+195	ಕಂಪನಿ	kampani	company	noun		work	ನಾನು ಒಂದು ಕಂಪನಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ.	I work in a company.
+196	ರೋಗ	roga	disease, illness	noun		health	ಈ ರೋಗ ಗುಣವಾಗುತ್ತದೆ.	This disease can be cured.
+197	ಬೆಂಗಳೂರು	bengaluru	Bengaluru (Bangalore)	noun		city	ನಾನು ಬೆಂಗಳೂರಿಗೆ ಹೊಸಬನು.	I am new to Bengaluru.
+198	ಸಹಾಯ	sahaaya	help, assistance	noun		actions	ನನಗೆ ಸ್ವಲ್ಪ ಸಹಾಯ ಬೇಕು.	I need some help.
+199	ಕಲ್ಲು	kallu	stone, rock	noun		nature	ದಾರಿಯಲ್ಲಿ ಒಂದು ದೊಡ್ಡ ಕಲ್ಲು ಇದೆ.	There is a big stone on the road.
+200	ವಾಸಿಸು	vaasisu	to reside, to live in	verb		people	ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿ ವಾಸಿಸುತ್ತೇನೆ.	I live in Bengaluru.
+201	ಬಿಡು	bidu	to leave, to let go, to quit	verb		actions	ನನ್ನನ್ನು ಬಿಡಿ, ನಾನು ಹೋಗಬೇಕು.	Let me go, I have to leave.
+202	ತಂಡ	tanda	team, group	noun		news	ನಮ್ಮ ತಂಡ ಗೆದ್ದಿತು.	Our team won.
+203	ಪರಿಣಾಮ	parinaama	result, effect, consequence	noun		news	ಇದರ ಪರಿಣಾಮ ಏನು?	What is the effect of this?
+204	ಒಟ್ಟು	ottu	total; altogether	adj		grammar-words	ಒಟ್ಟು ಎಷ್ಟು ಆಯಿತು?	How much is the total?
+205	ಸಿಗು	sigu	to be found, to get, to meet	verb		actions	ಈ ಪುಸ್ತಕ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?	Where can I get this book?
+206	ಎಲೆ	ele	leaf	noun		nature	ಮರದಿಂದ ಎಲೆ ಬಿದ್ದಿತು.	A leaf fell from the tree.
+207	ತಿನ್ನು	tinnu	to eat	verb		food	ಮಕ್ಕಳು ಅನ್ನ ತಿನ್ನುತ್ತಿದ್ದಾರೆ.	The children are eating rice.
+208	ನೂರು	nooru	hundred	num		numbers	ಇದರ ಬೆಲೆ ನೂರು ರೂಪಾಯಿ.	This costs one hundred rupees.
+209	ಸಂಖ್ಯೆ	sankhye	number, count	noun		numbers	ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆ ಏನು?	What is your phone number?
+210	ಏಕೆ	eke	why	adv	ಯಾಕೆ	grammar-words	ನೀನು ಏಕೆ ಅಳುತ್ತಿದ್ದೀಯ?	Why are you crying?
+211	ಯೋಜನೆ	yojane	plan, scheme, project	noun		work	ನಿಮ್ಮ ಯೋಜನೆ ಏನು?	What is your plan?
+212	ಊಟ	oota	meal, food, eating	noun		food	ಊಟ ಆಯಿತಾ?	Have you eaten?
+213	ನಿಮ್ಮ	nimma	your (polite or plural)	pron		grammar-words	ನಿಮ್ಮ ಮನೆ ಎಲ್ಲಿದೆ?	Where is your house?
+214	ಮಣ್ಣು	mannu	soil, earth	noun		nature	ಈ ಮಣ್ಣು ತುಂಬಾ ಫಲವತ್ತಾಗಿದೆ.	This soil is very fertile.
+215	ಕಳುಹಿಸು	kaluhisu	to send	verb	ಕಳಿಸು	actions	ನಾನು ನಿಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸುತ್ತೇನೆ.	I will send you a message.
+216	ರಸ್ತೆ	raste	road, street	noun		city	ಈ ರಸ್ತೆ ತುಂಬಾ ಕಿರಿದು.	This road is very narrow.
+217	ದೂರ	doora	far, distance	adj		travel	ನಿಮ್ಮ ಮನೆ ಇಲ್ಲಿಂದ ದೂರವೇ?	Is your house far from here?
+218	ಪಡೆ	pade	to get, to receive, to obtain	verb		actions	ಅವನು ಒಳ್ಳೆಯ ಅಂಕ ಪಡೆದನು.	He got good marks.
+219	ಮಕ್ಕಳು	makkalu	children	noun		family	ಮಕ್ಕಳು ಶಾಲೆಯಿಂದ ಬಂದರು.	The children came back from school.
+220	ಬದಲಾಯಿಸು	badalaayisu	to change, to exchange	verb		actions	ನಾನು ನನ್ನ ಬಟ್ಟೆ ಬದಲಾಯಿಸಬೇಕು.	I have to change my clothes.
+221	ಕಥೆ	kathe	story	noun	ಕತೆ	school	ಅಜ್ಜಿ ನನಗೆ ಕಥೆ ಹೇಳಿದರು.	Grandmother told me a story.
+222	ಶಕ್ತಿ	shakti	strength, power, energy	noun		body	ನನಗೆ ಈಗ ಶಕ್ತಿ ಇಲ್ಲ.	I have no energy now.
+223	ಬೇಡ	beda	do not want; no thanks; do not	particle		grammar-words	ನನಗೆ ಸಕ್ಕರೆ ಬೇಡ.	I do not want sugar.
+224	ಆಟ	aata	game, play, sport	noun		actions	ಮಕ್ಕಳಿಗೆ ಆಟ ಅಂದರೆ ಇಷ್ಟ.	Children love playing.
+225	ಕೊಳ್ಳು	kollu	to buy	verb		money	ನಾನು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ತರಕಾರಿ ಕೊಳ್ಳುತ್ತೇನೆ.	I buy vegetables at the market.
+226	ನಿರ್ಮಿಸು	nirmisu	to build, to construct	verb		work	ಅವರು ಹೊಸ ಸೇತುವೆ ನಿರ್ಮಿಸಿದರು.	They built a new bridge.
+227	ದೇಹ	deha	body	noun		body	ದೇಹಕ್ಕೆ ವಿಶ್ರಾಂತಿ ಬೇಕು.	The body needs rest.
+228	ಕೊನೆಯ	koneya	last, final	adj		time	ಇದು ಕೊನೆಯ ಬಸ್.	This is the last bus.
+229	ಕಾರ್ಯ	kaarya	work, task, function, event	noun		work	ಈ ಕಾರ್ಯ ನಾಳೆ ಮುಗಿಯುತ್ತದೆ.	This task will finish tomorrow.
+230	ಪೂರ್ವ	poorva	east; previous	noun		nature	ಸೂರ್ಯ ಪೂರ್ವದಲ್ಲಿ ಉದಯಿಸುತ್ತಾನೆ.	The sun rises in the east.
+231	ಗಂಟೆ	gante	hour; o'clock; bell	noun		time	ಈಗ ಎಷ್ಟು ಗಂಟೆ?	What time is it now?
+232	ಒದಗಿಸು	odagisu	to provide, to supply	verb		work	ಕಂಪನಿ ಊಟ ಒದಗಿಸುತ್ತದೆ.	The company provides meals.
+233	ಸಾಮಾನ್ಯ	saamaanya	ordinary, common, general	adj		describing	ಇದು ಸಾಮಾನ್ಯ ವಿಷಯ.	This is a common matter.
+234	ಗಾಳಿ	gaali	wind, air	noun		weather	ಇಂದು ಜೋರಾಗಿ ಗಾಳಿ ಬೀಸುತ್ತಿದೆ.	The wind is blowing hard today.
+235	ಪಶ್ಚಿಮ	pashchima	west	noun		nature	ಸೂರ್ಯ ಪಶ್ಚಿಮದಲ್ಲಿ ಮುಳುಗುತ್ತಾನೆ.	The sun sets in the west.
+236	ಹತ್ತಿರ	hattira	near, close; with (someone)	adv		travel	ನನ್ನ ಹತ್ತಿರ ಒಂದು ಪೆನ್ ಇದೆ.	I have a pen with me.
+237	ಸರಿ	sari	right, correct, OK	adj		describing	ಸರಿ, ನಾನು ಬರುತ್ತೇನೆ.	OK, I will come.
+238	ಹಣ್ಣು	hannu	fruit; ripe	noun		food	ನನಗೆ ಮಾವಿನ ಹಣ್ಣು ಇಷ್ಟ.	I like mangoes.
+239	ರಾತ್ರಿ	raatri	night	noun		time	ರಾತ್ರಿ ಮಗು ಬೇಗ ಮಲಗಿತು.	The baby slept early at night.
+240	ನಾಲ್ಕನೇ	naalkane	fourth	adj		numbers	ನಾಲ್ಕನೇ ಮಹಡಿಗೆ ಬನ್ನಿ.	Come to the fourth floor.
+241	ಕಾಲೇಜು	kaalegu	college	noun		school	ನನ್ನ ಮಗ ಕಾಲೇಜಿಗೆ ಹೋಗುತ್ತಾನೆ.	My son goes to college.
+242	ಬಾರಿ	baari	time (occasion), turn	noun		time	ನಾನು ಮೂರು ಬಾರಿ ಅಲ್ಲಿಗೆ ಹೋಗಿದ್ದೇನೆ.	I have gone there three times.
+243	ಕರೆ	kare	to call, to invite; a call	verb		actions	ನಾಳೆ ನಾನು ನಿಮ್ಮನ್ನು ಕರೆಯುತ್ತೇನೆ.	I will call you tomorrow.
+244	ವ್ಯಾಪಾರ	vyaapaara	trade, business	noun		work	ಅವರು ಬಟ್ಟೆ ವ್ಯಾಪಾರ ಮಾಡುತ್ತಾರೆ.	They are in the cloth business.
+245	ಮಗು	magu	child, baby	noun		family	ಮಗು ನಗುತ್ತಿದೆ.	The baby is smiling.
+246	ಅಲ್ಲದೆ	alladde	besides, moreover; without	conj		grammar-words	ಅವನು ಬುದ್ಧಿವಂತ, ಅಲ್ಲದೆ ಒಳ್ಳೆಯವನು.	He is clever, and also kind.
+247	ಅಲ್ಲವೇ	allave	isn't it? right?	particle	ಅಲ್ವಾ	grammar-words	ಇದು ಚೆನ್ನಾಗಿದೆ, ಅಲ್ಲವೇ?	This is nice, isn't it?
+248	ಅವಕಾಶ	avakaasha	opportunity, chance, permission	noun		work	ನನಗೆ ಹೊಸ ಅವಕಾಶ ಸಿಕ್ಕಿದೆ.	I have got a new opportunity.
+249	ಬೆಟ್ಟ	betta	hill	noun		nature	ನಾವು ಭಾನುವಾರ ಬೆಟ್ಟ ಹತ್ತಿದೆವು.	We climbed a hill on Sunday.
+250	ದೇವಸ್ಥಾನ	devasthaana	temple	noun	ಗುಡಿ	city	ನಾವು ಭಾನುವಾರ ದೇವಸ್ಥಾನಕ್ಕೆ ಹೋಗುತ್ತೇವೆ.	We go to the temple on Sunday.
+251	ಅದೇ	ade	that very, the same	adj		grammar-words	ಅದೇ ಹುಡುಗ ನಿನ್ನೆ ಬಂದಿದ್ದ.	That same boy came yesterday.
+252	ಮುಚ್ಚು	mucchu	to close, to cover	verb		actions	ಕಿಟಕಿ ಮುಚ್ಚಿ.	Close the window.
+253	ಇನ್ನೊಂದು	innondu	another one	pron		grammar-words	ಇನ್ನೊಂದು ಕಪ್ ಚಹಾ ಕೊಡಿ.	Give me another cup of tea.
+254	ವಿದ್ಯಾರ್ಥಿ	vidyaarthi	student	noun		school	ಆ ವಿದ್ಯಾರ್ಥಿ ತುಂಬಾ ಬುದ್ಧಿವಂತ.	That student is very intelligent.
+255	ಸ್ಥಾಪಿಸು	sthaapisu	to establish, to found	verb		work	ಅವರು ಒಂದು ಶಾಲೆ ಸ್ಥಾಪಿಸಿದರು.	He established a school.
+256	ಬೆಳಕು	belaku	light, brightness	noun		describing	ಈ ಕೋಣೆಯಲ್ಲಿ ಬೆಳಕು ಕಡಿಮೆ ಇದೆ.	There is little light in this room.
+257	ಒಟ್ಟಿಗೆ	ottige	together	adv		describing	ನಾವು ಒಟ್ಟಿಗೆ ಊಟ ಮಾಡೋಣ.	Let us eat together.
+258	ಮಳೆ	male	rain	noun		weather	ಇಂದು ಸಂಜೆ ಮಳೆ ಬರುತ್ತದೆ.	It will rain this evening.
+259	ಗಳಿಸು	galisu	to earn, to gain	verb		money	ಅವನು ತಿಂಗಳಿಗೆ ಐವತ್ತು ಸಾವಿರ ಗಳಿಸುತ್ತಾನೆ.	He earns fifty thousand a month.
+260	ಕಾರ್ಯಕ್ರಮ	kaaryakrama	programme, event	noun		news	ನಾಳೆ ಶಾಲೆಯಲ್ಲಿ ಒಂದು ಕಾರ್ಯಕ್ರಮ ಇದೆ.	There is an event at school tomorrow.
+261	ಗುರುತಿಸು	gurutisu	to recognise, to identify	verb		actions	ನೀವು ಈ ವ್ಯಕ್ತಿಯನ್ನು ಗುರುತಿಸುತ್ತೀರಾ?	Do you recognise this person?
+262	ನಿಲ್ಲು	nillu	to stand, to stop, to stay	verb		actions	ಬಸ್ ಇಲ್ಲಿ ನಿಲ್ಲುತ್ತದೆ.	The bus stops here.
+263	ಸೂರ್ಯ	soorya	sun	noun		nature	ಸೂರ್ಯ ಪೂರ್ವದಲ್ಲಿ ಹುಟ್ಟುತ್ತಾನೆ.	The sun rises in the east.
+264	ಬೆಲೆ	bele	price, value	noun		money	ಇದರ ಬೆಲೆ ಎಷ್ಟು?	What is the price of this?
+265	ಎತ್ತರ	ettara	tall, high; height	adj		describing	ಆ ಕಟ್ಟಡ ತುಂಬಾ ಎತ್ತರ.	That building is very tall.
+266	ಮಾಹಿತಿ	maahiti	information	noun		tech	ಈ ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕು.	I need information about this.
+267	ಮಾರು	maaru	to sell	verb		money	ಅವರು ಹಣ್ಣುಗಳನ್ನು ಮಾರುತ್ತಾರೆ.	They sell fruit.
+268	ಕಾಡು	kaadu	forest, jungle	noun		nature	ಆ ಕಾಡಿನಲ್ಲಿ ಹುಲಿ ಇದೆ.	There are tigers in that forest.
+269	ರಕ್ತ	rakta	blood	noun		body	ಗಾಯದಿಂದ ರಕ್ತ ಬರುತ್ತಿದೆ.	Blood is coming from the wound.
+270	ನಾಟಕ	naataka	play, drama	noun		school	ನಾವು ನಾಳೆ ನಾಟಕ ನೋಡಲು ಹೋಗುತ್ತೇವೆ.	We are going to watch a play tomorrow.
+271	ಸಾಯು	saayu	to die	verb		people	ಮರ ಒಣಗಿ ಸತ್ತು ಹೋಯಿತು.	The tree dried up and died.
+272	ಆರೋಗ್ಯ	aarogya	health	noun		health	ಆರೋಗ್ಯ ಚೆನ್ನಾಗಿ ನೋಡಿಕೊಳ್ಳಿ.	Take good care of your health.
+273	ಊರು	ooru	town, village, hometown	noun		city	ನನ್ನ ಊರು ಮೈಸೂರು.	My hometown is Mysuru.
+274	ವಾರ	vaara	week	noun		time	ಮುಂದಿನ ವಾರ ನಾನು ಊರಿಗೆ ಹೋಗುತ್ತೇನೆ.	Next week I will go to my hometown.
+275	ಸಮಸ್ಯೆ	samasye	problem	noun		describing	ಇದರಲ್ಲಿ ಯಾವುದೇ ಸಮಸ್ಯೆ ಇಲ್ಲ.	There is no problem in this.
+276	ಮಾತು	maatu	word, speech, talk	noun		actions	ನನ್ನ ಮಾತು ಕೇಳಿ.	Listen to what I say.
+277	ರೈಲು	railu	train	noun		travel	ರೈಲು ಹತ್ತು ಗಂಟೆಗೆ ಹೊರಡುತ್ತದೆ.	The train leaves at ten o'clock.
+278	ಉಪಯೋಗಿಸು	upayogisu	to use, to utilise	verb		actions	ಈ ಯಂತ್ರವನ್ನು ಹೇಗೆ ಉಪಯೋಗಿಸುವುದು?	How do you use this machine?
+279	ಉತ್ತಮ	uttama	best, excellent, good	adj		describing	ಇದು ಉತ್ತಮ ಪುಸ್ತಕ.	This is an excellent book.
+280	ಕಣ್ಣು	kannu	eye	noun		body	ನನ್ನ ಕಣ್ಣು ನೋಯುತ್ತಿದೆ.	My eyes hurt.
+281	ಕಾಯು	kaayu	to wait; to protect	verb		actions	ನಾನು ಇಲ್ಲಿ ಕಾಯುತ್ತೇನೆ.	I will wait here.
+282	ಸಾಲ	saala	loan, debt	noun		money	ನಾನು ಬ್ಯಾಂಕಿನಿಂದ ಸಾಲ ತೆಗೆದುಕೊಂಡೆ.	I took a loan from the bank.
+283	ತಪ್ಪು	tappu	mistake, wrong	noun		describing	ಇದರಲ್ಲಿ ನನ್ನ ತಪ್ಪು ಇಲ್ಲ.	It is not my fault.
+284	ರಾಷ್ಟ್ರೀಯ	raashtreeya	national	adj		news	ಇದು ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿ.	This is a national highway.
+285	ವೇಗ	vega	speed	noun		describing	ಕಾರು ತುಂಬಾ ವೇಗವಾಗಿ ಹೋಯಿತು.	The car went very fast.
+286	ಸಂಪೂರ್ಣ	sampoorna	complete, entire, total	adj		describing	ನಾನು ಸಂಪೂರ್ಣ ಪುಸ್ತಕ ಓದಿದೆ.	I read the whole book.
+287	ಪರೀಕ್ಷೆ	pareekshe	exam, test	noun		school	ನಾಳೆ ನನಗೆ ಪರೀಕ್ಷೆ ಇದೆ.	I have an exam tomorrow.
+288	ಕೈ	kai	hand, arm	noun		body	ಊಟಕ್ಕೆ ಮೊದಲು ಕೈ ತೊಳೆಯಿರಿ.	Wash your hands before the meal.
+289	ಒಂದೇ	onde	only one, the same	adj		grammar-words	ನಾವು ಒಂದೇ ಊರಿನವರು.	We are from the same town.
+290	ಹಳ್ಳಿ	halli	village	noun		city	ನನ್ನ ಅಜ್ಜಿ ಹಳ್ಳಿಯಲ್ಲಿ ಇರುತ್ತಾರೆ.	My grandmother lives in a village.
+291	ಸಂಬಂಧ	sambandha	relation, connection	noun		people	ಅವರಿಗೂ ನನಗೂ ಏನು ಸಂಬಂಧ?	What relation do they and I have?
+292	ತಿಂಗಳು	tingalu	month; moon	noun		time	ಈ ತಿಂಗಳು ನನಗೆ ತುಂಬಾ ಕೆಲಸ ಇದೆ.	I have a lot of work this month.
+293	ಸ್ಥಳೀಯ	sthaleeya	local	adj		city	ಇದು ಸ್ಥಳೀಯ ಮಾರುಕಟ್ಟೆ.	This is a local market.
+294	ಹಳೆಯ	haleya	old (things)	adj		describing	ಇದು ನನ್ನ ಹಳೆಯ ಮನೆ.	This is my old house.
+295	ಬಳಿ	bali	near, by, with	postp		grammar-words	ಮರದ ಬಳಿ ಒಂದು ಬೆಂಚು ಇದೆ.	There is a bench near the tree.
+296	ಯುದ್ಧ	yuddha	war	noun		news	ಯುದ್ಧ ಯಾರಿಗೂ ಬೇಡ.	Nobody wants war.
+297	ಉದ್ದ	udda	long, length	adj		describing	ಈ ರಸ್ತೆ ತುಂಬಾ ಉದ್ದ.	This road is very long.
+298	ಪ್ರಭಾವ	prabhaava	influence, effect	noun		news	ಹವಾಮಾನದ ಪ್ರಭಾವ ಬೆಳೆಯ ಮೇಲೆ ಇದೆ.	The weather has an effect on the crops.
+299	ಹುಡುಕು	huduku	to search, to look for	verb		actions	ನಾನು ನನ್ನ ಕನ್ನಡಕ ಹುಡುಕುತ್ತಿದ್ದೇನೆ.	I am looking for my glasses.
+300	ಗುಂಪು	gumpu	group, crowd	noun		people	ಅಲ್ಲಿ ದೊಡ್ಡ ಗುಂಪು ಸೇರಿತ್ತು.	A big crowd had gathered there.
+301	ತಿಳಿ	tili	to know, to understand, to become aware	verb		actions	ನನಗೆ ಅದು ಗೊತ್ತಿಲ್ಲ, ನೀವು ತಿಳಿದರೆ ಹೇಳಿ.	I do not know that; tell me if you find out.
+302	ತೆರೆ	tere	to open	verb	ತೆಗಿ	actions	ದಯವಿಟ್ಟು ಬಾಗಿಲು ತೆರೆಯಿರಿ.	Please open the door.
+303	ಪತ್ರಿಕೆ	patrike	newspaper, magazine	noun		news	ನಾನು ಬೆಳಿಗ್ಗೆ ಪತ್ರಿಕೆ ಓದುತ್ತೇನೆ.	I read the newspaper in the morning.
+304	ದಾರಿ	daari	way, path	noun		city	ಬಸ್ ನಿಲ್ದಾಣಕ್ಕೆ ಹೋಗುವ ದಾರಿ ಯಾವುದು?	Which is the way to the bus stand?
+305	ಧರ್ಮ	dharma	religion; duty	noun		news	ಭಾರತದಲ್ಲಿ ಅನೇಕ ಧರ್ಮಗಳ ಜನರು ಇದ್ದಾರೆ.	People of many religions live in India.
+306	ವಾತಾವರಣ	vaataavarana	weather, atmosphere	noun		weather	ಇಂದು ವಾತಾವರಣ ತಂಪಾಗಿದೆ.	The weather is cool today.
+307	ಯಾವಾಗಲೂ	yaavaagaloo	always	adv		time	ಅವರು ಯಾವಾಗಲೂ ನಗುತ್ತಿರುತ್ತಾರೆ.	He is always smiling.
+308	ಸಾಕಷ್ಟು	saakashtu	enough, plenty	adv		describing	ನನಗೆ ಸಾಕಷ್ಟು ಹಣ ಇದೆ.	I have enough money.
+309	ಬಳಕೆ	balake	use, usage, habit	noun		tech	ಮೊಬೈಲ್ ಬಳಕೆ ಹೆಚ್ಚಾಗಿದೆ.	Mobile use has increased.
+310	ನಿಲ್ದಾಣ	nildaana	station, stop	noun		travel	ಬಸ್ ನಿಲ್ದಾಣ ಇಲ್ಲಿಂದ ದೂರ ಇಲ್ಲ.	The bus stand is not far from here.
+311	ತಲುಪು	talupu	to reach, to arrive	verb		travel	ನಾವು ಹನ್ನೊಂದು ಗಂಟೆಗೆ ತಲುಪಿದೆವು.	We reached at eleven o'clock.
+312	ನಿನ್ನ	ninna	your (informal)	pron		grammar-words	ನಿನ್ನ ಫೋನ್ ಎಲ್ಲಿದೆ?	Where is your phone?
+313	ನಂಬು	nambu	to believe, to trust	verb		feelings	ನಾನು ನಿಮ್ಮನ್ನು ನಂಬುತ್ತೇನೆ.	I trust you.
+314	ಇಂಗ್ಲಿಷ್	inglish	English	noun		school	ಅವನಿಗೆ ಇಂಗ್ಲಿಷ್ ಚೆನ್ನಾಗಿ ಬರುತ್ತದೆ.	He knows English well.
+315	ಕಲೆ	kale	art	noun		school	ಕನ್ನಡ ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ ಶ್ರೀಮಂತವಾಗಿದೆ.	Kannada art and culture are rich.
+316	ಉದ್ದೇಶ	uddesha	aim, purpose	noun		work	ನನ್ನ ಉದ್ದೇಶ ಕನ್ನಡ ಕಲಿಯುವುದು.	My aim is to learn Kannada.
+317	ಕೊನೆ	kone	end, last	noun		time	ಈ ತಿಂಗಳ ಕೊನೆಗೆ ನಾನು ಬರುತ್ತೇನೆ.	I will come at the end of this month.
+318	ಗಿಡ	gida	plant	noun		nature	ನಾವು ಮನೆಯಲ್ಲಿ ಒಂದು ಗಿಡ ನೆಟ್ಟೆವು.	We planted a plant at home.
+319	ಬ್ಯಾಂಕ್	bank	bank	noun		money	ಬ್ಯಾಂಕ್ ಹತ್ತು ಗಂಟೆಗೆ ತೆರೆಯುತ್ತದೆ.	The bank opens at ten o'clock.
+320	ಇದೇ	ide	this very, the same	adj		grammar-words	ನಾನು ಇದೇ ಮನೆಯಲ್ಲಿ ಇರುತ್ತೇನೆ.	I live in this very house.
+321	ಅಭಿವೃದ್ಧಿ	abhivruddhi	development, progress	noun		news	ನಮ್ಮ ಊರಿನ ಅಭಿವೃದ್ಧಿ ಆಗುತ್ತಿದೆ.	Our town is developing.
+322	ಇತಿಹಾಸ	itihaasa	history	noun		school	ನನಗೆ ಇತಿಹಾಸ ಇಷ್ಟ.	I like history.
+323	ವಿವರಿಸು	vivarisu	to explain, to describe	verb		actions	ನೀವು ಇದನ್ನು ವಿವರಿಸಿ ಹೇಳಿ.	Please explain this.
+324	ಮೀನು	meenu	fish	noun		food	ಅವರು ಪ್ರತಿ ಭಾನುವಾರ ಮೀನು ತಿನ್ನುತ್ತಾರೆ.	They eat fish every Sunday.
+325	ನಿಮಿಷ	nimisha	minute	noun		time	ಹತ್ತು ನಿಮಿಷದಲ್ಲಿ ನಾನು ಬರುತ್ತೇನೆ.	I will come in ten minutes.
+326	ಮಗಳು	magalu	daughter	noun		family	ಅವರ ಮಗಳು ಡಾಕ್ಟರ್.	Their daughter is a doctor.
+327	ಹಕ್ಕು	hakku	right, claim	noun		news	ಎಲ್ಲರಿಗೂ ಶಿಕ್ಷಣದ ಹಕ್ಕು ಇದೆ.	Everyone has the right to education.
+328	ಇತ್ಯಾದಿ	ityaadi	etcetera, and so on	adv		grammar-words	ಅಂಗಡಿಯಲ್ಲಿ ಅಕ್ಕಿ, ಬೇಳೆ ಇತ್ಯಾದಿ ಸಿಗುತ್ತದೆ.	Rice, lentils and so on are available in the shop.
+329	ಒಗೆ	oge	to wash clothes	verb		home	ಅಮ್ಮ ಬಟ್ಟೆ ಒಗೆಯುತ್ತಿದ್ದಾರೆ.	Mum is washing clothes.
+330	ತಲೆ	tale	head	noun		body	ನನಗೆ ತಲೆ ನೋವು ಇದೆ.	I have a headache.
+331	ಒಡೆ	ode	to break, to crack	verb		actions	ಲೋಟ ಬಿದ್ದು ಒಡೆದುಹೋಯಿತು.	The glass fell and broke.
+332	ಕಚೇರಿ	kacheri	office	noun	ಆಫೀಸ್	work	ನಾನು ಕಚೇರಿಗೆ ಬಸ್ ನಲ್ಲಿ ಹೋಗುತ್ತೇನೆ.	I go to the office by bus.
+333	ಪ್ರತಿಯೊಂದು	pratiyondu	each one, every single	pron		grammar-words	ಪ್ರತಿಯೊಂದು ಮನೆಯಲ್ಲೂ ದೀಪ ಇದೆ.	There is a light in every house.
+334	ಗ್ರಾಹಕ	graahaka	customer	noun		work	ಗ್ರಾಹಕರು ಅಂಗಡಿಯಲ್ಲಿ ಇದ್ದಾರೆ.	Customers are in the shop.
+335	ನಿಯಮ	niyama	rule	noun		news	ಇದು ಶಾಲೆಯ ನಿಯಮ.	This is a school rule.
+336	ಪ್ರಾರಂಭಿಸು	praarambhisu	to begin, to start	verb	ಶುರು ಮಾಡು	actions	ನಾವು ಕೆಲಸ ಪ್ರಾರಂಭಿಸೋಣ.	Let us begin the work.
+337	ಕಾನೂನು	kaanoonu	law	noun		news	ಕಾನೂನು ಎಲ್ಲರಿಗೂ ಒಂದೇ.	The law is the same for everyone.
+338	ಕಲಿಸು	kalisu	to teach	verb		school	ಅವರು ನನಗೆ ಕನ್ನಡ ಕಲಿಸುತ್ತಾರೆ.	He teaches me Kannada.
+339	ಸಮಾಜ	samaaja	society	noun		news	ಸಮಾಜದಲ್ಲಿ ಎಲ್ಲರೂ ಸಮಾನರು.	Everyone is equal in society.
+340	ಉಂಟಾಗು	untaagu	to arise, to occur, to be caused	verb		news	ಮಳೆಯಿಂದ ತೊಂದರೆ ಉಂಟಾಯಿತು.	The rain caused trouble.
+341	ಅಧಿಕಾರಿ	adhikaari	officer, official	noun		work	ಅಧಿಕಾರಿ ಕಚೇರಿಯಲ್ಲಿ ಇಲ್ಲ.	The officer is not in the office.
+342	ಹಿಂದಿನ	hindina	previous, last	adj		time	ಹಿಂದಿನ ತಿಂಗಳು ನಾನು ಊರಿಗೆ ಹೋಗಿದ್ದೆ.	I went to my hometown last month.
+343	ಹಾಲು	haalu	milk	noun		food	ಮಗು ಹಾಲು ಕುಡಿಯುತ್ತದೆ.	The baby drinks milk.
+344	ಸೇರಿಸು	serisu	to add, to include, to join	verb		actions	ಹಾಲಿಗೆ ಸ್ವಲ್ಪ ನೀರು ಸೇರಿಸಿ.	Add a little water to the milk.
+345	ಆಸ್ಪತ್ರೆ	aspatre	hospital	noun		health	ನನ್ನ ತಾಯಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಇದ್ದಾರೆ.	My mother is in the hospital.
+346	ಪರಿಸರ	parisara	environment, surroundings	noun		nature	ನಾವು ಪರಿಸರವನ್ನು ಕಾಪಾಡಬೇಕು.	We must protect the environment.
+347	ಚಂದ್ರ	chandra	moon	noun		nature	ಇಂದು ಚಂದ್ರ ತುಂಬಾ ಸುಂದರವಾಗಿದೆ.	The moon is very beautiful today.
+348	ಅಷ್ಟು	ashtu	that much, so much	adv		describing	ನನಗೆ ಅಷ್ಟು ಬೇಡ.	I do not want that much.
+349	ಕಟ್ಟಡ	kattada	building	noun		city	ಆ ಕಟ್ಟಡ ತುಂಬಾ ಎತ್ತರ.	That building is very tall.
+350	ವಿಜ್ಞಾನ	vijnaana	science	noun		school	ವಿಜ್ಞಾನ ನನ್ನ ಇಷ್ಟದ ವಿಷಯ.	Science is my favourite subject.
+351	ರೂಪ	roopa	form, shape, appearance	noun		describing	ಇದು ಬೇರೆ ರೂಪದಲ್ಲಿ ಬಂದಿದೆ.	It has come in a different form.
+352	ಹೆಂಡತಿ	hendati	wife	noun		family	ಅವನ ಹೆಂಡತಿ ಶಿಕ್ಷಕಿ.	His wife is a teacher.
+353	ಗೊತ್ತು	gottu	known; knowledge (ನನಗೆ ಗೊತ್ತು = I know)	noun		actions	ನನಗೆ ಆ ದಾರಿ ಗೊತ್ತು.	I know that road.
+354	ಮಧ್ಯ	madhya	middle, centre	noun		describing	ರಸ್ತೆಯ ಮಧ್ಯದಲ್ಲಿ ನಿಲ್ಲಬೇಡಿ.	Do not stand in the middle of the road.
+355	ಮೇಲಿನ	melina	upper, above	adj		describing	ಮೇಲಿನ ಮಹಡಿಗೆ ಹೋಗಿ.	Go to the upper floor.
+356	ಬದಲಾವಣೆ	badalaavane	change	noun		describing	ಇಲ್ಲಿ ತುಂಬಾ ಬದಲಾವಣೆ ಆಗಿದೆ.	A lot has changed here.
+357	ಕೆಂಪು	kempu	red	adj		describing	ಅವಳು ಕೆಂಪು ಸೀರೆ ಉಟ್ಟಿದ್ದಾಳೆ.	She is wearing a red sari.
+358	ತುಂಬು	tumbu	to fill; full	verb		actions	ಬಕೆಟ್ ನೀರಿನಿಂದ ತುಂಬಿದೆ.	The bucket is full of water.
+359	ವಿದ್ಯುತ್	vidyut	electricity	noun	ಕರೆಂಟ್	home	ನಮ್ಮ ಮನೆಯಲ್ಲಿ ವಿದ್ಯುತ್ ಇಲ್ಲ.	There is no electricity in our house.
+360	ಬದಲು	badalu	instead of, in place of	postp		grammar-words	ಚಹಾ ಬದಲು ಕಾಫಿ ಕೊಡಿ.	Give me coffee instead of tea.
+361	ಬಿಳಿ	bili	white	adj		describing	ಆ ಬಿಳಿ ಮನೆ ನಮ್ಮದು.	That white house is ours.
+362	ವರೆಗೆ	varege	until, up to	postp	ತನಕ	grammar-words	ನಾನು ಸಂಜೆ ವರೆಗೆ ಇಲ್ಲಿ ಇರುತ್ತೇನೆ.	I will be here until evening.
+363	ಕಪ್ಪು	kappu	black, dark	adj		describing	ಅವನು ಕಪ್ಪು ಶರ್ಟ್ ಹಾಕಿದ್ದಾನೆ.	He is wearing a black shirt.
+364	ಪ್ರಯಾಣ	prayaana	journey, travel	noun		travel	ನಿಮ್ಮ ಪ್ರಯಾಣ ಹೇಗಿತ್ತು?	How was your journey?
+365	ಕಾರು	kaaru	car	noun		travel	ಅವರ ಹತ್ತಿರ ಹೊಸ ಕಾರು ಇದೆ.	They have a new car.
+366	ಸಂಸ್ಕೃತಿ	samskruti	culture	noun		news	ಭಾರತದ ಸಂಸ್ಕೃತಿ ಹಳೆಯದು.	Indian culture is old.
+367	ಪ್ರಕಟಿಸು	prakatisu	to publish, to announce	verb		news	ಪತ್ರಿಕೆ ಈ ಸುದ್ದಿ ಪ್ರಕಟಿಸಿತು.	The newspaper published this news.
+368	ಮುಂದಿನ	mundina	next, coming	adj		time	ಮುಂದಿನ ವಾರ ಬನ್ನಿ.	Come next week.
+369	ಅಭಿಪ್ರಾಯ	abhipraaya	opinion	noun		describing	ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ಏನು?	What is your opinion?
+370	ಅಂತಿಮ	antima	final, last	adj		time	ಇದು ಅಂತಿಮ ತೀರ್ಮಾನ.	This is the final decision.
+371	ಸಭೆ	sabhe	meeting, assembly	noun		work	ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಸಭೆ ಇದೆ.	There is a meeting tomorrow morning.
+372	ಹಿರಿಯ	hiriya	elder, senior	adj		people	ಹಿರಿಯರಿಗೆ ಗೌರವ ಕೊಡಿ.	Give respect to elders.
+373	ಎಣ್ಣೆ	enne	oil	noun		food	ಬಾಣಲೆಗೆ ಸ್ವಲ್ಪ ಎಣ್ಣೆ ಹಾಕಿ.	Put a little oil in the pan.
+374	ಅನುಭವ	anubhava	experience	noun		work	ನನಗೆ ಈ ಕೆಲಸದಲ್ಲಿ ಹತ್ತು ವರ್ಷದ ಅನುಭವ ಇದೆ.	I have ten years of experience in this work.
+375	ಪೂರ್ಣ	poorna	full, complete	adj	ಪೂರ್ತಿ	describing	ಕೆಲಸ ಪೂರ್ಣವಾಗಿದೆ.	The work is complete.
+376	ಹಿಡಿ	hidi	to hold, to catch; a handful	verb		actions	ಈ ಚೀಲವನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ.	Hold this bag.
+377	ಬಟ್ಟೆ	batte	cloth, clothes	noun		home	ನಾನು ಬಟ್ಟೆ ಒಗೆಯುತ್ತಿದ್ದೇನೆ.	I am washing clothes.
+378	ಕವಿ	kavi	poet	noun		school	ಕುವೆಂಪು ದೊಡ್ಡ ಕವಿ.	Kuvempu is a great poet.
+379	ವರದಿ	varadi	report	noun		news	ನಾನು ವರದಿ ಬರೆಯುತ್ತಿದ್ದೇನೆ.	I am writing a report.
+380	ಹೃದಯ	hrudaya	heart	noun		body	ಅವರ ಹೃದಯ ತುಂಬಾ ಒಳ್ಳೆಯದು.	He has a very kind heart.
+381	ಪ್ರಸಿದ್ಧ	prasiddha	famous	adj		describing	ಮೈಸೂರು ಪಾಕ್ ತುಂಬಾ ಪ್ರಸಿದ್ಧ.	Mysore Pak is very famous.
+382	ಪದವಿ	padavi	degree	noun		school	ಅವಳು ಪದವಿ ಮುಗಿಸಿದ್ದಾಳೆ.	She has completed her degree.
+383	ಮುಖ	mukha	face	noun		body	ಮುಖ ತೊಳೆದುಕೊಳ್ಳಿ.	Wash your face.
+384	ವಯಸ್ಸು	vayassu	age	noun		people	ನಿಮ್ಮ ವಯಸ್ಸು ಎಷ್ಟು?	How old are you?
+385	ಎಲ್ಲರೂ	ellaru	everyone	pron		people	ಎಲ್ಲರೂ ಊಟಕ್ಕೆ ಬನ್ನಿ.	Everyone, come for the meal.
+386	ನಿರ್ಧರಿಸು	nirdharisu	to decide	verb		actions	ನಾನು ನಾಳೆ ಹೋಗಲು ನಿರ್ಧರಿಸಿದೆ.	I decided to go tomorrow.
+387	ಬೆಳವಣಿಗೆ	belavanige	growth	noun		news	ಮಗುವಿನ ಬೆಳವಣಿಗೆ ಚೆನ್ನಾಗಿದೆ.	The child's growth is good.
+388	ಮೇ	mee	May	noun		time	ಮೇ ತಿಂಗಳು ತುಂಬಾ ಬಿಸಿ.	May is very hot.
+389	ಸುತ್ತ	sutta	around	postp		grammar-words	ಮನೆಯ ಸುತ್ತ ತೋಟ ಇದೆ.	There is a garden around the house.
+390	ರಾಜ	raaja	king	noun		news	ಹಿಂದೆ ಒಬ್ಬ ರಾಜ ಇದ್ದ.	Once there was a king.
+391	ಪ್ರಶ್ನೆ	prashne	question	noun		school	ನನಗೆ ಒಂದು ಪ್ರಶ್ನೆ ಇದೆ.	I have a question.
+392	ಇನ್ನು	innu	from now on, further, still	adv		time	ಇನ್ನು ಮುಂದೆ ನಾನು ಕನ್ನಡ ಮಾತನಾಡುತ್ತೇನೆ.	From now on I will speak Kannada.
+393	ಹೆಚ್ಚಿಸು	hechchisu	to increase	verb		news	ಸರ್ಕಾರ ಬೆಲೆ ಹೆಚ್ಚಿಸಿದೆ.	The government has increased the price.
+394	ಯಂತ್ರ	yantra	machine	noun		tech	ಈ ಯಂತ್ರ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ.	This machine is not working.
+395	ಇಬ್ಬರು	ibbaru	two persons	num		people	ನಮ್ಮ ಮನೆಯಲ್ಲಿ ಇಬ್ಬರು ಮಕ್ಕಳು ಇದ್ದಾರೆ.	There are two children in our house.
+396	ತಾನು	taanu	oneself (reflexive)	pron		grammar-words	ಅವನು ತಾನು ಬರುತ್ತೇನೆ ಎಂದ.	He said he himself will come.
+397	ಸಕ್ಕರೆ	sakkare	sugar	noun		food	ಚಹಾದಲ್ಲಿ ಸಕ್ಕರೆ ಕಡಿಮೆ ಹಾಕಿ.	Put less sugar in the tea.
+398	ಬಯಸು	bayasu	to want, to wish, to desire	verb		feelings	ನಾನು ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಲು ಬಯಸುತ್ತೇನೆ.	I wish to meet you.
+399	ಸಂಪರ್ಕ	sampark	contact, connection	noun		tech	ನನಗೆ ಅವರ ಸಂಪರ್ಕ ಸಿಗಲಿಲ್ಲ.	I could not get in touch with him.
+400	ಇಂತಹ	intaha	such, this kind of	adj	ಇಂಥ	grammar-words	ಇಂತಹ ಮಳೆ ನಾನು ನೋಡಿಲ್ಲ.	I have not seen rain like this.
+401	ಕ್ರಿಕೆಟ್	kriket	cricket	noun		news	ಹುಡುಗರು ಮೈದಾನದಲ್ಲಿ ಕ್ರಿಕೆಟ್ ಆಡುತ್ತಿದ್ದಾರೆ.	The boys are playing cricket in the field.
+402	ಹುಡುಗಿ	hudugi	girl	noun		people	ಆ ಹುಡುಗಿ ನನ್ನ ಅಕ್ಕನ ಮಗಳು.	That girl is my sister's daughter.
+403	ಪ್ರೀತಿ	preeti	love, affection	noun		feelings	ತಾಯಿಯ ಪ್ರೀತಿ ಅಮೂಲ್ಯ.	A mother's love is priceless.
+404	ಬೆಂಕಿ	benki	fire	noun		nature	ಬೆಂಕಿ ಹತ್ತಿರ ಹೋಗಬೇಡಿ.	Do not go near the fire.
+405	ಕೂಡು	koodu	to join, to add; to sit	verb		actions	ಎಲ್ಲರೂ ಒಂದೆಡೆ ಕೂಡಿದರು.	Everyone gathered in one place.
+406	ಓಡು	oodu	to run	verb		actions	ಮಕ್ಕಳು ಮೈದಾನದಲ್ಲಿ ಓಡುತ್ತಿದ್ದಾರೆ.	The children are running in the field.
+407	ಸಾಕು	saaku	enough	adj		describing	ನನಗೆ ಇಷ್ಟು ಸಾಕು.	This much is enough for me.
+408	ಯಾವುದು	yaavudu	which one	pron		grammar-words	ನಿಮಗೆ ಯಾವುದು ಇಷ್ಟ?	Which one do you like?
+409	ಯಾರೂ	yaaroo	nobody; anyone	pron		people	ಮನೆಯಲ್ಲಿ ಯಾರೂ ಇಲ್ಲ.	There is nobody at home.
+410	ಜನವರಿ	janavari	January	noun		time	ಜನವರಿಯಲ್ಲಿ ಚಳಿ ಇರುತ್ತದೆ.	It is cold in January.
+411	ಹುಡುಗ	huduga	boy	noun		people	ಆ ಹುಡುಗ ತುಂಬಾ ಚುರುಕು.	That boy is very smart.
+412	ಆನೆ	aane	elephant	noun		nature	ಆನೆ ತುಂಬಾ ದೊಡ್ಡ ಪ್ರಾಣಿ.	The elephant is a very big animal.
+413	ನೆಲ	nela	floor, ground	noun		home	ನೆಲ ಸ್ವಚ್ಛ ಮಾಡಿ.	Clean the floor.
+414	ಮಲಗು	malagu	to lie down, to sleep	verb		home	ಮಗು ಈಗ ತಾನೇ ಮಲಗಿದೆ.	The baby has just gone to sleep.
+415	ಸಾವು	saavu	death	noun		people	ಆ ಸುದ್ದಿ ಕೇಳಿ ಎಲ್ಲರಿಗೂ ದುಃಖ ಆಯಿತು.	Everyone was sad to hear that news.
+416	ಹತ್ತಿರದ	hattirada	nearby	adj		travel	ಹತ್ತಿರದ ಅಂಗಡಿ ಎಲ್ಲಿದೆ?	Where is the nearest shop?
+417	ಔಷಧಿ	aushadhi	medicine	noun	ಮಾತ್ರೆ	health	ಈ ಔಷಧಿ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.	Take this medicine twice a day.
+418	ಲಾಭ	laabha	profit, benefit	noun		money	ವ್ಯಾಪಾರದಲ್ಲಿ ಲಾಭ ಬಂತು.	The business made a profit.
+419	ಅಂಗಡಿ	angadi	shop	noun		city	ಅಂಗಡಿ ಬೆಳಿಗ್ಗೆ ಒಂಬತ್ತಕ್ಕೆ ತೆರೆಯುತ್ತದೆ.	The shop opens at nine in the morning.
+420	ಉದ್ಯೋಗ	udyoga	job, employment	noun		work	ಅವನಿಗೆ ಒಳ್ಳೆಯ ಉದ್ಯೋಗ ಸಿಕ್ಕಿದೆ.	He has got a good job.
+421	ಜಗತ್ತು	jagattu	world	noun		news	ಜಗತ್ತು ತುಂಬಾ ದೊಡ್ಡದು.	The world is very big.
+422	ಹೂವು	hoovu	flower	noun	ಹೂ	nature	ಈ ಹೂವು ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	This flower is very pretty.
+423	ಅನುಸರಿಸು	anusarisu	to follow, to comply	verb		actions	ನಿಯಮಗಳನ್ನು ಅನುಸರಿಸಿ.	Follow the rules.
+424	ಸಂಜೆ	sanje	evening	noun		time	ಸಂಜೆ ನಾವು ಪಾರ್ಕಿಗೆ ಹೋಗುತ್ತೇವೆ.	We go to the park in the evening.
+425	ಜುಲೈ	julai	July	noun		time	ಜುಲೈನಲ್ಲಿ ಮಳೆ ಜಾಸ್ತಿ.	There is more rain in July.
+426	ನೋವು	novu	pain, ache	noun		health	ನನಗೆ ತುಂಬಾ ನೋವು ಆಗುತ್ತಿದೆ.	I am in a lot of pain.
+427	ತಂತ್ರಜ್ಞಾನ	tantrajnaana	technology	noun		tech	ತಂತ್ರಜ್ಞಾನ ಬೇಗ ಬದಲಾಗುತ್ತಿದೆ.	Technology is changing fast.
+428	ಪ್ರವಾಸ	pravaasa	tour, trip	noun		travel	ನಾವು ಮೈಸೂರಿಗೆ ಪ್ರವಾಸ ಹೋದೆವು.	We went on a trip to Mysuru.
+429	ಬಲ	bala	right (direction); strength	noun		travel	ಅಲ್ಲಿ ಬಲಕ್ಕೆ ತಿರುಗಿ.	Turn right there.
+430	ಕೋಣೆ	kone	room	noun		home	ನನ್ನ ಕೋಣೆ ಮೇಲೆ ಇದೆ.	My room is upstairs.
+431	ಪತ್ರ	patra	letter	noun		school	ನಾನು ಅಜ್ಜನಿಗೆ ಪತ್ರ ಬರೆದೆ.	I wrote a letter to grandfather.
+432	ಬದಲಾಗು	badalaagu	to change, to become different	verb		actions	ಹವಾಮಾನ ಬದಲಾಗಿದೆ.	The weather has changed.
+433	ಸಾವಿರ	saavira	thousand	num		numbers	ಈ ಪುಸ್ತಕ ಒಂದು ಸಾವಿರ ರೂಪಾಯಿ.	This book is one thousand rupees.
+434	ಬೇಗ	bega	quickly, early, soon	adv		time	ದಯವಿಟ್ಟು ಬೇಗ ಬನ್ನಿ.	Please come quickly.
+435	ಅಗತ್ಯ	agatya	necessary, need	noun		describing	ಇದು ಅಗತ್ಯ ವಸ್ತು.	This is an essential item.
+436	ಬಿಸಿ	bisi	hot, warm	adj		describing	ಬಿಸಿ ಚಹಾ ಕುಡಿಯುತ್ತೀರಾ?	Will you have hot tea?
+437	ಪೂಜೆ	pooje	worship, puja	noun		people	ಅಮ್ಮ ಬೆಳಿಗ್ಗೆ ಪೂಜೆ ಮಾಡುತ್ತಾರೆ.	Mum does puja in the morning.
+438	ಚುನಾವಣೆ	chunaavane	election	noun		news	ಮುಂದಿನ ತಿಂಗಳು ಚುನಾವಣೆ ಇದೆ.	There is an election next month.
+439	ಮೊಟ್ಟೆ	motte	egg	noun		food	ನಾನು ಬೆಳಿಗ್ಗೆ ಎರಡು ಮೊಟ್ಟೆ ತಿನ್ನುತ್ತೇನೆ.	I eat two eggs in the morning.
+440	ಸಾಧ್ಯವಾಗು	saadhyavaagu	to be possible	verb		actions	ನನಗೆ ನಾಳೆ ಬರಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ.	I will not be able to come tomorrow.
+441	ಜಾಗ	jaaga	place, space, room	noun		city	ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಲು ಜಾಗ ಇಲ್ಲ.	There is no space to sit here.
+442	ಇಷ್ಟು	ishtu	this much, so much	adv		describing	ಇಷ್ಟು ಸಾಕು.	This much is enough.
+443	ಸುಂದರ	sundara	beautiful, handsome	adj		describing	ಇದು ತುಂಬಾ ಸುಂದರವಾದ ಜಾಗ.	This is a very beautiful place.
+444	ಎಡ	eda	left	noun		travel	ಮುಂದೆ ಎಡಕ್ಕೆ ತಿರುಗಿ.	Turn left ahead.
+445	ಹೋಟೆಲ್	hotel	hotel; restaurant	noun		city	ಈ ಹೋಟೆಲ್ ನಲ್ಲಿ ದೋಸೆ ಚೆನ್ನಾಗಿರುತ್ತದೆ.	The dosa is good in this restaurant.
+446	ಸಂಭವಿಸು	sambhavisu	to happen, to occur	verb		news	ನಿನ್ನೆ ಒಂದು ಅಪಘಾತ ಸಂಭವಿಸಿತು.	An accident happened yesterday.
+447	ಗೆಳೆಯ	geleya	friend (male)	noun	ಫ್ರೆಂಡ್	people	ಅವನು ನನ್ನ ಬಾಲ್ಯದ ಗೆಳೆಯ.	He is my childhood friend.
+448	ಒಮ್ಮೆ	omme	once, one time	adv		time	ನೀವು ಒಮ್ಮೆ ನಮ್ಮ ಮನೆಗೆ ಬನ್ನಿ.	Please come to our house once.
+449	ಮಾಂಸ	maamsa	meat	noun		food	ಅವರು ಮಾಂಸ ತಿನ್ನುವುದಿಲ್ಲ.	They do not eat meat.
+450	ಭೇಟಿ	bheti	meeting, visit	noun		people	ನಿಮ್ಮ ಭೇಟಿ ಆದದ್ದು ಸಂತೋಷ.	It was a pleasure meeting you.
+451	ಬಾಯಿ	baayi	mouth	noun		body	ಬಾಯಿ ತೆರೆಯಿರಿ.	Open your mouth.
+452	ಗುಣ	guna	quality, virtue, nature	noun		describing	ಅವರ ಗುಣ ಒಳ್ಳೆಯದು.	His nature is good.
+453	ಬಸ್	bus	bus	noun		travel	ಬಸ್ ಇನ್ನೂ ಬಂದಿಲ್ಲ.	The bus has not come yet.
+454	ಪ್ರೀತಿಸು	preetisu	to love	verb		feelings	ಅವರು ತಮ್ಮ ಮಕ್ಕಳನ್ನು ಬಹಳ ಪ್ರೀತಿಸುತ್ತಾರೆ.	They love their children a lot.
+455	ಲಕ್ಷ	laksha	one hundred thousand (lakh)	num		numbers	ಅವರ ಸಂಬಳ ಒಂದು ಲಕ್ಷ ರೂಪಾಯಿ.	His salary is one lakh rupees.
+456	ಡಿಸೆಂಬರ್	disembar	December	noun		time	ಡಿಸೆಂಬರ್ ನಲ್ಲಿ ಚಳಿ ಹೆಚ್ಚು.	It is very cold in December.
+457	ಹಸಿರು	hasiru	green	adj		describing	ಈ ಬೆಟ್ಟ ಹಸಿರಾಗಿದೆ.	This hill is green.
+458	ಹೀಗಾಗಿ	heegaagi	therefore, thus	conj		grammar-words	ಮಳೆ ಬಂತು, ಹೀಗಾಗಿ ತಡವಾಯಿತು.	It rained, so we were late.
+459	ಕುಳಿತುಕೊಳ್ಳು	kulitukollu	to sit	verb	ಕೂತ್ಕೊಳ್ಳು	actions	ದಯವಿಟ್ಟು ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ.	Please sit here.
+460	ಎತ್ತು	ettu	to lift, to raise; ox	verb		actions	ಈ ಪೆಟ್ಟಿಗೆ ಎತ್ತಲು ಸಹಾಯ ಮಾಡಿ.	Help me lift this box.
+461	ಜೂನ್	joon	June	noun		time	ಜೂನ್ ನಲ್ಲಿ ಶಾಲೆ ಶುರು.	School starts in June.
+462	ತಿರುಗು	tirugu	to turn, to roam, to rotate	verb		travel	ಮುಂದಿನ ರಸ್ತೆಯಲ್ಲಿ ಬಲಕ್ಕೆ ತಿರುಗಿ.	Turn right at the next road.
+463	ಸಾರು	saaru	rasam, thin curry, broth	noun		food	ಅನ್ನಕ್ಕೆ ಸಾರು ಹಾಕಿ.	Pour rasam on the rice.
+464	ಏನೂ	enoo	nothing; anything	pron		grammar-words	ನನಗೆ ಏನೂ ಬೇಡ.	I do not want anything.
+465	ಮದುವೆ	maduve	wedding, marriage	noun		people	ನಾಳೆ ನನ್ನ ಗೆಳೆಯನ ಮದುವೆ.	My friend's wedding is tomorrow.
+466	ಗೋಡೆ	gode	wall	noun		home	ಗೋಡೆಗೆ ಬಣ್ಣ ಹಚ್ಚಿದ್ದಾರೆ.	They have painted the wall.
+467	ಆಕಾಶ	aakaasha	sky	noun		nature	ಆಕಾಶದಲ್ಲಿ ಮೋಡ ಇದೆ.	There are clouds in the sky.
+468	ಕಾಗದ	kaagada	paper; letter	noun		school	ಒಂದು ಕಾಗದ ಕೊಡಿ.	Give me a sheet of paper.
+469	ಕಷ್ಟ	kashta	difficult; hardship	adj		describing	ಇದು ನನಗೆ ತುಂಬಾ ಕಷ್ಟ.	This is very difficult for me.
+470	ಧರಿಸು	dharisu	to wear, to put on	verb		home	ಅವಳು ಹೊಸ ಬಟ್ಟೆ ಧರಿಸಿದ್ದಾಳೆ.	She is wearing new clothes.
+471	ಹೊದೆ	hode	to cover oneself (with a cloth), to wrap up	verb		home	ಚಳಿ ಇದೆ, ಹೊದಿಕೆ ಹೊದ್ದುಕೊಳ್ಳಿ.	It is cold; cover yourself with the blanket.
+472	ಕಂಪ್ಯೂಟರ್	kampyootar	computer	noun		tech	ಅವನು ಕಂಪ್ಯೂಟರ್ ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾನೆ.	He works on a computer.
+473	ಕಾಲು	kaalu	leg, foot; quarter	noun		body	ನನ್ನ ಕಾಲು ನೋಯುತ್ತಿದೆ.	My leg hurts.
+474	ಇತ್ತೀಚೆಗೆ	ittecchege	recently	adv		time	ಇತ್ತೀಚೆಗೆ ನಾನು ಬೆಂಗಳೂರಿಗೆ ಬಂದೆ.	I came to Bengaluru recently.
+475	ಅಣ್ಣ	anna	elder brother	noun		family	ನನ್ನ ಅಣ್ಣ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇದ್ದಾನೆ.	My elder brother is in Bengaluru.
+476	ಚಹಾ	chahaa	tea	noun	ಟೀ	food	ಬೆಳಿಗ್ಗೆ ನಾನು ಚಹಾ ಕುಡಿಯುತ್ತೇನೆ.	I drink tea in the morning.
+477	ಸಾಧನೆ	saadhane	achievement	noun		news	ಇದು ದೊಡ್ಡ ಸಾಧನೆ.	This is a big achievement.
+478	ಹೊತ್ತು	hottu	to carry; time, moment	verb		actions	ಅವರು ಭಾರವಾದ ಚೀಲ ಹೊತ್ತಿದ್ದಾರೆ.	He is carrying a heavy bag.
+479	ಮರಳು	maralu	to return, to go back; sand	verb		travel	ನಾನು ನಾಳೆ ಊರಿಗೆ ಮರಳುತ್ತೇನೆ.	I will return to my hometown tomorrow.
+480	ಹಚ್ಚು	hacchu	to apply, to light, to switch on	verb		home	ಸಂಜೆ ದೀಪ ಹಚ್ಚುತ್ತಾರೆ.	They light the lamp in the evening.
+481	ಯಶಸ್ಸು	yashassu	success	noun		work	ನಿಮಗೆ ಯಶಸ್ಸು ಸಿಗಲಿ.	May you have success.
+482	ಪರಿಹಾರ	parihaara	solution, relief	noun		describing	ಈ ಸಮಸ್ಯೆಗೆ ಪರಿಹಾರ ಏನು?	What is the solution to this problem?
+483	ಮಾರ್ಚ್	maarch	March	noun		time	ಮಾರ್ಚ್ ನಲ್ಲಿ ಬಿಸಿಲು ಶುರು.	The heat starts in March.
+484	ಗೌರವ	gourava	respect, honour	noun		feelings	ಹಿರಿಯರಿಗೆ ಗೌರವ ಕೊಡಿ.	Give respect to elders.
+485	ಬಹುಶಃ	bahushah	perhaps, probably	adv	ಬಹುಶಃ	grammar-words	ಬಹುಶಃ ಅವನು ನಾಳೆ ಬರುತ್ತಾನೆ.	Perhaps he will come tomorrow.
+486	ಆಮೇಲೆ	aamele	later, afterwards, then	adv		time	ಊಟ ಆದ ಆಮೇಲೆ ಮಾತನಾಡೋಣ.	Let us talk after the meal.
+487	ಜ್ಞಾನ	jnaana	knowledge, wisdom	noun		school	ಜ್ಞಾನ ಎಲ್ಲಕ್ಕಿಂತ ಮುಖ್ಯ.	Knowledge is more important than anything.
+488	ಹಬ್ಬ	habba	festival	noun		people	ದೀಪಾವಳಿ ನನ್ನ ಇಷ್ಟದ ಹಬ್ಬ.	Deepavali is my favourite festival.
+489	ಸಾಗು	saagu	to move along, to proceed	verb		actions	ಕೆಲಸ ಚೆನ್ನಾಗಿ ಸಾಗುತ್ತಿದೆ.	The work is going well.
+490	ಸಾಧ್ಯ	saadhya	possible	adj		describing	ಇದು ಸಾಧ್ಯ ಇಲ್ಲ.	This is not possible.
+491	ತಂಗಿ	tangi	younger sister	noun		family	ನನ್ನ ತಂಗಿ ಚೆನ್ನಾಗಿ ಹಾಡುತ್ತಾಳೆ.	My younger sister sings well.
+492	ಸಿನಿಮಾ	sinimaa	film, cinema	noun		city	ನಾವು ಇಂದು ಸಿನಿಮಾಕ್ಕೆ ಹೋಗೋಣ.	Let us go to a film today.
+493	ಸ್ವೀಕರಿಸು	sveekarisu	to accept, to receive	verb		actions	ಈ ಉಡುಗೊರೆ ಸ್ವೀಕರಿಸಿ.	Please accept this gift.
+494	ಧ್ವನಿ	dhvani	voice, sound	noun		body	ಅವಳ ಧ್ವನಿ ಇಂಪಾಗಿದೆ.	Her voice is sweet.
+495	ಆಟಗಾರ	aatagaara	player	noun		news	ಅವನು ಒಳ್ಳೆಯ ಕ್ರಿಕೆಟ್ ಆಟಗಾರ.	He is a good cricket player.
+496	ಉಪ್ಪು	uppu	salt	noun		food	ಸಾರಿಗೆ ಉಪ್ಪು ಸಾಕಾಗಿಲ್ಲ.	There is not enough salt in the rasam.
+497	ನವೆಂಬರ್	navembar	November	noun		time	ನವೆಂಬರ್ ಒಂದು ಕರ್ನಾಟಕ ರಾಜ್ಯೋತ್ಸವ.	The first of November is Karnataka Rajyotsava.
+498	ಅಕ್ಟೋಬರ್	aktobar	October	noun		time	ಅಕ್ಟೋಬರ್ ನಲ್ಲಿ ದಸರಾ.	Dasara is in October.
+499	ಹಳದಿ	haladi	yellow	adj		describing	ಹಳದಿ ಹೂವು ಅರಳಿದೆ.	A yellow flower has bloomed.
+500	ರೆಫ್ರಿಜರೇಟರ್	rephrijaretar	refrigerator	noun	ಫ್ರಿಜ್	home	ಹಾಲನ್ನು ಫ್ರಿಜ್ ನಲ್ಲಿ ಇಡಿ.	Keep the milk in the fridge.
+501	ಅಂಕ	anka	mark, score, digit	noun		school	ಅವಳಿಗೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಒಳ್ಳೆಯ ಅಂಕ ಬಂತು.	She got good marks in the exam.
+502	ನಾಯಿ	naayi	dog	noun		nature	ನಮ್ಮ ನಾಯಿ ತುಂಬಾ ಒಳ್ಳೆಯದು.	Our dog is very good.
+503	ಕತ್ತರಿಸು	kattarisu	to cut	verb		food	ತರಕಾರಿ ಕತ್ತರಿಸಿ.	Cut the vegetables.
+504	ಬಾಗಿಲು	baagilu	door	noun		home	ದಯವಿಟ್ಟು ಬಾಗಿಲು ಮುಚ್ಚಿ.	Please close the door.
+505	ತೊಂದರೆ	tondare	trouble, difficulty	noun		describing	ನಿಮಗೆ ತೊಂದರೆ ಕೊಟ್ಟಿದ್ದಕ್ಕೆ ಕ್ಷಮಿಸಿ.	Sorry for troubling you.
+506	ನಡೆ	nade	to walk; to happen, to go on	verb		actions	ನಾನು ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ನಡೆಯುತ್ತೇನೆ.	I walk every morning.
+507	ಬೆಳಿಗ್ಗೆ	beligge	morning; in the morning	adv	ಬೆಳಗ್ಗೆ	time	ನಾನು ಬೆಳಿಗ್ಗೆ ಆರು ಗಂಟೆಗೆ ಏಳುತ್ತೇನೆ.	I get up at six in the morning.
+508	ಶ್ರೀಮಂತ	shreemanta	rich, wealthy	adj		describing	ಅವರು ತುಂಬಾ ಶ್ರೀಮಂತರು.	They are very wealthy.
+509	ಅರ್ಧ	ardha	half	num		numbers	ಅರ್ಧ ಗಂಟೆ ಕಾಯಿರಿ.	Wait half an hour.
+510	ಒಪ್ಪು	oppu	to agree, to accept	verb		actions	ನಾನು ನಿಮ್ಮ ಮಾತಿಗೆ ಒಪ್ಪುತ್ತೇನೆ.	I agree with what you say.
+511	ಸಂದೇಶ	sandesha	message	noun	ಮೆಸೇಜ್	tech	ನಾನು ನಿಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿದ್ದೇನೆ.	I have sent you a message.
+512	ತೂಕ	tooka	weight	noun		body	ನನ್ನ ತೂಕ ಕಡಿಮೆ ಆಗಿದೆ.	My weight has gone down.
+513	ಖಾತೆ	khaate	account (bank)	noun		money	ನನ್ನ ಖಾತೆಗೆ ಹಣ ಹಾಕಿ.	Put the money in my account.
+514	ಹಲ್ಲು	hallu	tooth	noun		body	ನನ್ನ ಹಲ್ಲು ನೋಯುತ್ತಿದೆ.	My tooth hurts.
+515	ಸೆಪ್ಟೆಂಬರ್	septembar	September	noun		time	ಸೆಪ್ಟೆಂಬರ್ ನಲ್ಲಿ ಹಬ್ಬ ಬರುತ್ತದೆ.	A festival comes in September.
+516	ಗಡಿಯಾರ	gadiyaara	clock, watch	noun		home	ಗಡಿಯಾರದಲ್ಲಿ ಎಷ್ಟು ಗಂಟೆ?	What time is it on the clock?
+517	ಪೆಟ್ಟಿಗೆ	pettige	box, suitcase	noun		home	ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಬಟ್ಟೆ ಇಡಿ.	Put the clothes in the box.
+518	ಹಾಸಿಗೆ	haasige	bed, bedding	noun		home	ನಾನು ಹಾಸಿಗೆಯ ಮೇಲೆ ಮಲಗಿದೆ.	I lay down on the bed.
+519	ದೀಪ	deepa	lamp, light	noun		home	ದೀಪ ಹಚ್ಚಿ.	Switch on the light.
+520	ಎಳೆ	ele	to pull, to drag	verb		actions	ಬಾಗಿಲನ್ನು ಎಳೆಯಿರಿ.	Pull the door.
+521	ಸರಿಯಾಗಿ	sariyaagi	properly, correctly	adv		describing	ನೀವು ಸರಿಯಾಗಿ ಹೇಳಿದಿರಿ.	You said it correctly.
+522	ಏಪ್ರಿಲ್	epril	April	noun		time	ಏಪ್ರಿಲ್ ನಲ್ಲಿ ರಜೆ ಸಿಗುತ್ತದೆ.	We get holidays in April.
+523	ಕೋಟೆ	kote	fort	noun		city	ಹಳೆಯ ಕೋಟೆ ನೋಡಿದೆವು.	We saw the old fort.
+524	ಕೂದಲು	koodalu	hair	noun		body	ಅವಳ ಕೂದಲು ಉದ್ದ ಇದೆ.	Her hair is long.
+525	ಅಕ್ಕಿ	akki	rice (uncooked)	noun		food	ನನಗೆ ಎರಡು ಕಿಲೋ ಅಕ್ಕಿ ಬೇಕು.	I need two kilos of rice.
+526	ಅಡುಗೆ	aduge	cooking, cuisine	noun		food	ಅಮ್ಮನ ಅಡುಗೆ ನನಗೆ ತುಂಬಾ ಇಷ್ಟ.	I love mum's cooking.
+527	ಸೋಲು	solu	to lose; defeat	verb		actions	ನಮ್ಮ ತಂಡ ಈ ಪಂದ್ಯದಲ್ಲಿ ಸೋತಿತು.	Our team lost this match.
+528	ಕಾಫಿ	kaaphi	coffee	noun		food	ನನಗೆ ಒಂದು ಕಪ್ ಕಾಫಿ ಕೊಡಿ.	Give me a cup of coffee.
+529	ಆಗಸ್ಟ್	agast	August	noun		time	ಆಗಸ್ಟ್ ಹದಿನೈದು ಸ್ವಾತಂತ್ರ್ಯ ದಿನ.	August fifteenth is Independence Day.
+530	ಮೊಬೈಲ್	mobail	mobile phone	noun		tech	ನನ್ನ ಮೊಬೈಲ್ ನಲ್ಲಿ ಚಾರ್ಜ್ ಇಲ್ಲ.	My mobile has no charge.
+531	ವೈದ್ಯ	vaidya	doctor, physician	noun	ಡಾಕ್ಟರ್	health	ನಾವು ವೈದ್ಯರ ಹತ್ತಿರ ಹೋಗಬೇಕು.	We have to go to the doctor.
+532	ಕಾಯಿಲೆ	kaayile	illness, disease	noun		health	ಅವನಿಗೆ ಕಾಯಿಲೆ ಇದೆ.	He is ill.
+533	ಅನ್ನ	anna	cooked rice	noun		food	ನಾನು ಅನ್ನ ಮತ್ತು ಸಾಂಬಾರ್ ತಿಂದೆ.	I ate rice and sambar.
+534	ಅಭ್ಯಾಸ	abhyaasa	practice, habit, study	noun		school	ಪ್ರತಿದಿನ ಅಭ್ಯಾಸ ಮಾಡಿ.	Practise every day.
+535	ಗೆಲ್ಲು	gellu	to win	verb		actions	ನಾವು ಪಂದ್ಯ ಗೆದ್ದೆವು.	We won the match.
+536	ಸ್ವತಂತ್ರ	svatantra	independent, free	adj		news	ಭಾರತ ೧೯೪೭ ರಲ್ಲಿ ಸ್ವತಂತ್ರವಾಯಿತು.	India became independent in 1947.
+537	ಮಧ್ಯಾಹ್ನ	madhyaahna	noon, afternoon	noun		time	ಮಧ್ಯಾಹ್ನ ನಾವು ಊಟ ಮಾಡುತ್ತೇವೆ.	We have lunch at noon.
+538	ಬಿಸಿಲು	bisilu	sunshine, sun heat	noun		weather	ಇಂದು ತುಂಬಾ ಬಿಸಿಲು ಇದೆ.	It is very sunny today.
+539	ಫೆಬ್ರವರಿ	phebravari	February	noun		time	ಫೆಬ್ರವರಿಯಲ್ಲಿ ಪರೀಕ್ಷೆ ಇದೆ.	The exam is in February.
+540	ಆದಾಯ	aadaaya	income	noun		money	ಅವರ ಆದಾಯ ಹೆಚ್ಚಾಗಿದೆ.	Their income has increased.
+541	ತುದಿ	tudi	tip, end	noun		describing	ರಸ್ತೆಯ ತುದಿಯಲ್ಲಿ ಅಂಗಡಿ ಇದೆ.	There is a shop at the end of the road.
+542	ರುಚಿ	ruchi	taste, flavour	noun		food	ಈ ಊಟದ ರುಚಿ ಚೆನ್ನಾಗಿದೆ.	The taste of this meal is good.
+543	ಪಕ್ಕ	pakka	beside, next to; side	postp		grammar-words	ನನ್ನ ಪಕ್ಕ ಕುಳಿತುಕೊಳ್ಳಿ.	Sit beside me.
+544	ತರಕಾರಿ	tarakaari	vegetables	noun		food	ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ತರಕಾರಿ ತುಂಬಾ ಅಗ್ಗ.	Vegetables are very cheap at the market.
+545	ಆಕಾರ	aakaara	shape	noun		describing	ಇದರ ಆಕಾರ ದುಂಡಗೆ ಇದೆ.	Its shape is round.
+546	ತೆರಿಗೆ	terige	tax	noun		money	ತೆರಿಗೆ ಕಟ್ಟಬೇಕು.	You have to pay tax.
+547	ನಾಯಕ	naayaka	leader, hero	noun		news	ಅವರು ನಮ್ಮ ನಾಯಕರು.	He is our leader.
+548	ರೂಪಾಯಿ	roopaayi	rupee	noun		money	ಇದು ಐವತ್ತು ರೂಪಾಯಿ.	This is fifty rupees.
+549	ಹಸು	hasu	cow	noun		nature	ಹಸು ಹಾಲು ಕೊಡುತ್ತದೆ.	The cow gives milk.
+550	ಪಾತ್ರೆ	paatre	vessel, pot, utensil	noun		food	ಪಾತ್ರೆ ತೊಳೆದು ಇಡಿ.	Wash the vessels and keep them.
+551	ನೆನಪು	nenapu	memory, remembrance	noun		feelings	ನನಗೆ ಬಾಲ್ಯದ ನೆನಪು ಬರುತ್ತದೆ.	I remember my childhood.
+552	ಯಾರಾದರೂ	yaaraadaroo	someone, anyone	pron		grammar-words	ಯಾರಾದರೂ ಬಾಗಿಲು ತೆರೆಯಿರಿ.	Someone, please open the door.
+553	ಅಳು	alu	to cry, to weep	verb		feelings	ಮಗು ಯಾಕೆ ಅಳುತ್ತಿದೆ?	Why is the baby crying?
+554	ಸಿಹಿ	sihi	sweet; sweet dish	adj		food	ನನಗೆ ಸಿಹಿ ತಿನಿಸು ಇಷ್ಟ.	I like sweet things.
+555	ಗಂಡ	ganda	husband	noun		family	ಅವಳ ಗಂಡ ಬ್ಯಾಂಕಿನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	Her husband works in a bank.
+556	ತರಗತಿ	taragati	class, classroom	noun	ಕ್ಲಾಸ್	school	ತರಗತಿ ಒಂಬತ್ತು ಗಂಟೆಗೆ ಶುರು.	Class starts at nine o'clock.
+557	ನಟ	nata	actor	noun		city	ಅವನು ಪ್ರಸಿದ್ಧ ನಟ.	He is a famous actor.
+558	ಸೌಲಭ್ಯ	saulabhya	facility, amenity	noun		city	ಇಲ್ಲಿ ಎಲ್ಲಾ ಸೌಲಭ್ಯ ಇದೆ.	All facilities are available here.
+559	ಅಳತೆ	alate	measure, measurement	noun		numbers	ಈ ಬಟ್ಟೆಯ ಅಳತೆ ಎಷ್ಟು?	What is the measurement of this cloth?
+560	ಅಂತಹ	antaha	such, that kind of	adj	ಅಂಥ	grammar-words	ಅಂತಹ ಒಳ್ಳೆಯ ಮನುಷ್ಯ ಸಿಗುವುದಿಲ್ಲ.	You do not find such a good person.
+561	ಅಜ್ಜ	ajja	grandfather	noun		family	ಅಜ್ಜ ಕತೆ ಹೇಳುತ್ತಾರೆ.	Grandfather tells stories.
+562	ಗಾಯ	gaaya	wound, injury	noun		health	ಅವನ ಕೈಗೆ ಗಾಯ ಆಗಿದೆ.	He has a wound on his hand.
+563	ಅಕ್ಕ	akka	elder sister	noun		family	ಅಕ್ಕ ನನಗೆ ಚಾಕೊಲೇಟ್ ಕೊಟ್ಟಳು.	My elder sister gave me chocolate.
+564	ಕಾರ್ಮಿಕ	kaarmika	worker, labourer	noun		work	ಕಾರ್ಮಿಕರು ಕಟ್ಟಡ ಕಟ್ಟುತ್ತಿದ್ದಾರೆ.	The workers are building the building.
+565	ಕನಸು	kanasu	dream	noun		feelings	ನನಗೆ ನಿನ್ನೆ ರಾತ್ರಿ ಒಂದು ಕನಸು ಬಿತ್ತು.	I had a dream last night.
+566	ದೇವರು	devaru	god	noun		people	ದೇವರು ನಿಮಗೆ ಒಳ್ಳೆಯದು ಮಾಡಲಿ.	May God do good to you.
+567	ನೀಲಿ	neeli	blue	adj		describing	ಆಕಾಶ ನೀಲಿಯಾಗಿದೆ.	The sky is blue.
+568	ಬೆರಳು	beralu	finger	noun		body	ಅವನ ಬೆರಳಿಗೆ ಗಾಯ ಆಗಿದೆ.	He has a wound on his finger.
+569	ಖರ್ಚು	kharchu	expense, spending	noun		money	ಈ ತಿಂಗಳು ಖರ್ಚು ಜಾಸ್ತಿ ಆಯಿತು.	Expenses went up this month.
+570	ಚಿನ್ನ	chinna	gold	noun		money	ಚಿನ್ನದ ಬೆಲೆ ಏರಿದೆ.	The price of gold has risen.
+571	ಕೆರೆ	kere	lake, tank	noun		nature	ಊರಿನ ಕೆರೆ ತುಂಬಿದೆ.	The village lake is full.
+572	ಕ್ರೀಡೆ	kreede	sport, sports	noun		news	ಶಾಲೆಯಲ್ಲಿ ಕ್ರೀಡೆ ಇದೆ.	There are sports at school.
+573	ಕುಡಿ	kudi	to drink	verb		food	ನಾನು ಬೆಳಿಗ್ಗೆ ಕಾಫಿ ಕುಡಿಯುತ್ತೇನೆ.	I drink coffee in the morning.
+574	ಹಾರು	haaru	to fly, to jump	verb		actions	ಹಕ್ಕಿಗಳು ಆಕಾಶದಲ್ಲಿ ಹಾರುತ್ತಿವೆ.	Birds are flying in the sky.
+575	ರಕ್ಷಿಸು	rakshisu	to protect, to save	verb		actions	ನಾವು ಮರಗಳನ್ನು ರಕ್ಷಿಸಬೇಕು.	We must protect trees.
+576	ರೈತ	raita	farmer	noun		work	ರೈತ ಹೊಲದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾನೆ.	The farmer is working in the field.
+577	ವಿಮಾನ ನಿಲ್ದಾಣ	vimaana nildaana	airport	noun		travel	ವಿಮಾನ ನಿಲ್ದಾಣ ತುಂಬಾ ದೂರ ಇದೆ.	The airport is very far.
+578	ಹೊಟ್ಟೆ	hotte	stomach, belly	noun		body	ನನಗೆ ಹೊಟ್ಟೆ ನೋವು ಇದೆ.	I have a stomach ache.
+579	ಏನಾದರೂ	enaadaroo	something, anything	pron		grammar-words	ಏನಾದರೂ ಕುಡಿಯುತ್ತೀರಾ?	Will you have something to drink?
+580	ಅಗಲ	agala	wide, broad	adj		describing	ಈ ರಸ್ತೆ ಅಗಲವಾಗಿದೆ.	This road is wide.
+581	ನ್ಯಾಯಾಲಯ	nyaayaalaya	court	noun		news	ಅವರು ನ್ಯಾಯಾಲಯಕ್ಕೆ ಹೋದರು.	He went to court.
+582	ನಿಜ	nija	true; truth	adj		describing	ನೀವು ಹೇಳಿದ್ದು ನಿಜ.	What you said is true.
+583	ಬೇಸಿಗೆ	besige	summer	noun		weather	ಬೇಸಿಗೆಯಲ್ಲಿ ತುಂಬಾ ಬಿಸಿಲು ಇರುತ್ತದೆ.	It is very sunny in summer.
+584	ಅಕ್ಷರ	akshara	letter (of alphabet), syllable	noun		school	ಕನ್ನಡ ಅಕ್ಷರ ಕಲಿಯಿರಿ.	Learn the Kannada letters.
+585	ಇಷ್ಟ	ishta	liking, wish, favourite	noun		feelings	ನನಗೆ ಕನ್ನಡ ಹಾಡುಗಳು ಇಷ್ಟ.	I like Kannada songs.
+586	ಸದಸ್ಯ	sadasya	member	noun		people	ಅವರು ನಮ್ಮ ಕುಟುಂಬದ ಸದಸ್ಯ.	He is a member of our family.
+587	ಭಯ	bhaya	fear	noun		feelings	ನನಗೆ ಕತ್ತಲೆ ಅಂದರೆ ಭಯ.	I am afraid of the dark.
+588	ಶುಕ್ರವಾರ	shukravaara	Friday	noun		time	ಶುಕ್ರವಾರ ಸಂಜೆ ಪೂಜೆ ಇದೆ.	There is a puja on Friday evening.
+589	ಅಷ್ಟೇ	ashte	just that much, that is all	adv		grammar-words	ನನಗೆ ಬೇಕಾಗಿದ್ದು ಅಷ್ಟೇ.	That is all I need.
+590	ಸ್ನಾನ	snaana	bath	noun		home	ನಾನು ಬೆಳಿಗ್ಗೆ ಸ್ನಾನ ಮಾಡುತ್ತೇನೆ.	I take a bath in the morning.
+591	ಬೆಕ್ಕು	bekku	cat	noun		nature	ಬೆಕ್ಕು ಹಾಲು ಕುಡಿಯುತ್ತಿದೆ.	The cat is drinking milk.
+592	ಅರಮನೆ	aramane	palace	noun		city	ಮೈಸೂರು ಅರಮನೆ ಪ್ರಸಿದ್ಧ.	The Mysuru palace is famous.
+593	ಅಜ್ಜಿ	ajji	grandmother	noun		family	ಅಜ್ಜಿ ನನಗೆ ಹಾಲು ಕೊಟ್ಟರು.	Grandmother gave me milk.
+594	ಸೇತುವೆ	setuve	bridge	noun		city	ನದಿಗೆ ಹೊಸ ಸೇತುವೆ ಕಟ್ಟಿದ್ದಾರೆ.	They have built a new bridge over the river.
+595	ಕಲಾವಿದ	kalaavida	artist	noun		work	ಅವರು ಒಬ್ಬ ದೊಡ್ಡ ಕಲಾವಿದರು.	He is a great artist.
+596	ಕುಣಿ	kuni	to dance, to jump	verb		actions	ಮಕ್ಕಳು ಸಂತೋಷದಿಂದ ಕುಣಿದರು.	The children danced with joy.
+597	ಹೊಡೆ	hode	to hit, to beat, to strike	verb		actions	ಮಕ್ಕಳನ್ನು ಹೊಡೆಯಬೇಡಿ.	Do not hit children.
+598	ಹನ್ನೆರಡು	hanneradu	twelve	num		numbers	ಒಂದು ವರ್ಷದಲ್ಲಿ ಹನ್ನೆರಡು ತಿಂಗಳು.	There are twelve months in a year.
+599	ದಾಟು	daatu	to cross, to go across	verb		travel	ನಾವು ನದಿಯನ್ನು ದಾಟಿದೆವು.	We crossed the river.
+600	ಸುದ್ದಿ	suddi	news, information, rumour	noun		news	ನಿಮಗೆ ಒಂದು ಒಳ್ಳೆಯ ಸುದ್ದಿ ಇದೆ.	I have good news for you.
+601	ದಿನಾಂಕ	dinaanka	date	noun		time	ಇಂದಿನ ದಿನಾಂಕ ಏನು?	What is today's date?
+602	ಪಾಠ	paatha	lesson	noun		school	ಇಂದಿನ ಪಾಠ ಸುಲಭವಾಗಿತ್ತು.	Today's lesson was easy.
+603	ರುಬ್ಬು	rubbu	to grind	verb		food	ಅಮ್ಮ ದೋಸೆ ಹಿಟ್ಟು ರುಬ್ಬುತ್ತಿದ್ದಾರೆ.	Mum is grinding the dosa batter.
+604	ಸಂತೋಷ	santosha	happiness, joy	noun		feelings	ನನಗೆ ತುಂಬಾ ಸಂತೋಷ ಆಗಿದೆ.	I am very happy.
+605	ಕಲಸು	kalasu	to mix, to knead	verb		food	ಅನ್ನಕ್ಕೆ ಸಾರು ಕಲಸಿ.	Mix rasam with the rice.
+606	ಗುಡಿಸು	gudisu	to sweep	verb		home	ಬೆಳಿಗ್ಗೆ ಮನೆ ಗುಡಿಸುತ್ತೇನೆ.	I sweep the house in the morning.
+607	ಮೂಗು	moogu	nose	noun		body	ನನಗೆ ಮೂಗು ಕಟ್ಟಿದೆ.	My nose is blocked.
+608	ಒರೆಸು	oresu	to wipe	verb		home	ಮೇಜನ್ನು ಒರೆಸಿ.	Wipe the table.
+609	ಸುಲಭ	sulabha	easy	adj		describing	ಕನ್ನಡ ಕಲಿಯುವುದು ಸುಲಭ.	Learning Kannada is easy.
+610	ಭಾರ	bhaara	heavy; weight	adj		describing	ಈ ಚೀಲ ತುಂಬಾ ಭಾರ.	This bag is very heavy.
+611	ಶನಿವಾರ	shanivaara	Saturday	noun		time	ಶನಿವಾರ ನನಗೆ ರಜೆ.	I have a holiday on Saturday.
+612	ಜ್ವರ	jvara	fever	noun		health	ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ.	The child has a fever.
+613	ನಿದ್ರಿಸು	nidrisu	to sleep	verb		home	ಮಗು ಶಾಂತವಾಗಿ ನಿದ್ರಿಸುತ್ತಿದೆ.	The baby is sleeping peacefully.
+614	ಬೇಯಿಸು	beyisu	to cook (boil), to cause to cook	verb		food	ಅಕ್ಕಿಯನ್ನು ಚೆನ್ನಾಗಿ ಬೇಯಿಸಿ.	Cook the rice well.
+615	ಭಾನುವಾರ	bhaanuvaara	Sunday	noun		time	ಭಾನುವಾರ ನಾವು ಮನೆಯಲ್ಲಿ ಇರುತ್ತೇವೆ.	We stay at home on Sunday.
+616	ಟವೆಲ್	tavel	towel	noun		home	ಟವೆಲ್ ಕೊಡಿ.	Give me a towel.
+617	ಕೆಟ್ಟ	ketta	bad, evil; spoiled	adj		describing	ಇದು ಕೆಟ್ಟ ವಾಸನೆ.	This is a bad smell.
+618	ಮೋಡ	moda	cloud	noun		weather	ಆಕಾಶದಲ್ಲಿ ಕಪ್ಪು ಮೋಡ ಕವಿದಿದೆ.	Dark clouds have gathered in the sky.
+619	ಹೆಂಗಸು	hengasu	woman	noun		people	ಒಬ್ಬ ಹೆಂಗಸು ತರಕಾರಿ ಮಾರುತ್ತಿದ್ದಾರೆ.	A woman is selling vegetables.
+620	ನಿಜವಾದ	nijavaada	real, genuine	adj		describing	ಇದು ನಿಜವಾದ ಚಿನ್ನ.	This is real gold.
+621	ಚಳಿ	chali	cold (weather); winter chill	noun		weather	ಬೆಳಿಗ್ಗೆ ತುಂಬಾ ಚಳಿ ಇರುತ್ತದೆ.	It is very cold in the morning.
+622	ಕೊನೆಗೆ	konege	finally, at last	adv		time	ಕೊನೆಗೆ ಅವನು ಬಂದ.	Finally he came.
+623	ಕುದುರೆ	kudure	horse	noun		nature	ಕುದುರೆ ವೇಗವಾಗಿ ಓಡುತ್ತದೆ.	The horse runs fast.
+624	ಯೋಚಿಸು	yochisu	to think, to consider	verb		actions	ನಾನು ಈ ಬಗ್ಗೆ ಯೋಚಿಸುತ್ತೇನೆ.	I will think about this.
+625	ಅಮ್ಮ	amma	mother, mum	noun		family	ಅಮ್ಮ ಅಡುಗೆ ಮಾಡುತ್ತಿದ್ದಾರೆ.	Mum is cooking.
+626	ತಟ್ಟೆ	tatte	plate	noun		food	ತಟ್ಟೆಯಲ್ಲಿ ಅನ್ನ ಹಾಕಿ.	Put rice on the plate.
+627	ಕಿವಿ	kivi	ear	noun		body	ಅವನ ಕಿವಿ ಸರಿಯಾಗಿ ಕೇಳುವುದಿಲ್ಲ.	His ears do not hear properly.
+628	ಕೆಳಗಿನ	kelagina	lower, below	adj		describing	ಕೆಳಗಿನ ಕೋಣೆ ಖಾಲಿ ಇದೆ.	The lower room is empty.
+629	ಕಬ್ಬಿಣ	kabbina	iron	noun		home	ಈ ಬಾಗಿಲು ಕಬ್ಬಿಣದ್ದು.	This door is made of iron.
+630	ಮಂಗಳವಾರ	mangalavaara	Tuesday	noun		time	ಮಂಗಳವಾರ ಅಂಗಡಿ ಮುಚ್ಚಿರುತ್ತದೆ.	The shop is closed on Tuesday.
+631	ಅಪ್ಪ	appa	father, dad	noun		family	ಅಪ್ಪ ಕೆಲಸಕ್ಕೆ ಹೋಗಿದ್ದಾರೆ.	Dad has gone to work.
+632	ಚಳಿಗಾಲ	chaligaala	winter	noun		weather	ಚಳಿಗಾಲದಲ್ಲಿ ಸ್ವೆಟರ್ ಹಾಕುತ್ತಾರೆ.	People wear sweaters in winter.
+633	ಶ್ರೇಷ್ಠ	shreshtha	greatest, superior	adj		describing	ಅವರು ಶ್ರೇಷ್ಠ ಕವಿ.	He is a great poet.
+634	ಸೋಮವಾರ	somavaara	Monday	noun		time	ಸೋಮವಾರ ನನಗೆ ಕೆಲಸ ಇದೆ.	I have work on Monday.
+635	ಏರು	eru	to climb, to rise, to mount	verb		travel	ಬೆಲೆ ಏರಿದೆ.	The price has risen.
+636	ರಾಣಿ	raani	queen	noun		news	ರಾಣಿ ಅರಮನೆಯಲ್ಲಿ ಇದ್ದಳು.	The queen was in the palace.
+637	ವ್ಯಾಪಾರಿ	vyaapaari	trader, merchant	noun		work	ಆ ವ್ಯಾಪಾರಿ ತುಂಬಾ ಪ್ರಾಮಾಣಿಕ.	That trader is very honest.
+638	ಮತ್ತೊಮ್ಮೆ	mattomme	once more, again	adv		time	ದಯವಿಟ್ಟು ಮತ್ತೊಮ್ಮೆ ಹೇಳಿ.	Please say it once more.
+639	ತಡ	tada	late; delay	noun		time	ಕ್ಷಮಿಸಿ, ನನಗೆ ತಡವಾಯಿತು.	Sorry, I am late.
+640	ಫೋನ್	phon	phone	noun		tech	ನನ್ನ ಫೋನ್ ಕಳೆದುಹೋಗಿದೆ.	My phone is lost.
+641	ಹಿಂತಿರುಗು	hintirugu	to return, to go back	verb	ವಾಪಸ್ ಬರು	travel	ನಾನು ಸಂಜೆ ಹಿಂತಿರುಗುತ್ತೇನೆ.	I will return in the evening.
+642	ಬೆನ್ನು	bennu	back	noun		body	ನನ್ನ ಬೆನ್ನು ನೋಯುತ್ತಿದೆ.	My back hurts.
+643	ಮೈದಾನ	maidaana	field, ground	noun		city	ಹುಡುಗರು ಮೈದಾನದಲ್ಲಿ ಇದ್ದಾರೆ.	The boys are in the ground.
+644	ದಪ್ಪ	dappa	thick, fat	adj		describing	ಈ ಪುಸ್ತಕ ತುಂಬಾ ದಪ್ಪ.	This book is very thick.
+645	ಇವನು	ivanu	this man, he (near)	pron		grammar-words	ಇವನು ನನ್ನ ಮಗ.	This is my son.
+646	ಲೇಖಕ	lekhaka	writer, author	noun		school	ಈ ಪುಸ್ತಕದ ಲೇಖಕ ಯಾರು?	Who is the author of this book?
+647	ಚೀಲ	cheela	bag	noun		home	ನನ್ನ ಚೀಲದಲ್ಲಿ ಪುಸ್ತಕ ಇದೆ.	There is a book in my bag.
+648	ಗ್ರಂಥಾಲಯ	granthaalaya	library	noun		school	ನಾನು ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಪುಸ್ತಕ ಓದುತ್ತೇನೆ.	I read books in the library.
+649	ಜವಾಬ್ದಾರಿ	javaabdaari	responsibility	noun		work	ಇದು ನನ್ನ ಜವಾಬ್ದಾರಿ.	This is my responsibility.
+650	ಇಪ್ಪತ್ತು	ippattu	twenty	num		numbers	ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಕೊಡಿ.	Give twenty rupees.
+651	ತೋಟ	tota	garden, orchard	noun		nature	ನಮ್ಮ ಮನೆ ಹಿಂದೆ ಒಂದು ತೋಟ ಇದೆ.	There is a garden behind our house.
+652	ಬಾವಿ	baavi	well	noun		nature	ಬಾವಿಯಲ್ಲಿ ನೀರು ಇದೆ.	There is water in the well.
+653	ಶಿಕ್ಷಕ	shikshaka	teacher (male)	noun	ಮೇಷ್ಟ್ರು	school	ನನ್ನ ಶಿಕ್ಷಕರು ತುಂಬಾ ಒಳ್ಳೆಯವರು.	My teacher is very kind.
+654	ನಾಣ್ಯ	naanya	coin	noun		money	ಒಂದು ನಾಣ್ಯ ಕೊಡಿ.	Give me a coin.
+655	ಗುರುವಾರ	guruvaara	Thursday	noun		time	ಗುರುವಾರ ನನ್ನ ಪರೀಕ್ಷೆ ಇದೆ.	I have my exam on Thursday.
+656	ನಿಜವಾಗಿ	nijavaagi	really, truly	adv		describing	ನಿಜವಾಗಿ ನನಗೆ ಗೊತ್ತಿಲ್ಲ.	Honestly, I do not know.
+657	ಗಂಭೀರ	gambheera	serious, grave	adj		describing	ಇದು ಗಂಭೀರ ವಿಷಯ.	This is a serious matter.
+658	ಹೆದ್ದಾರಿ	heddaari	highway	noun		travel	ಹೆದ್ದಾರಿಯಲ್ಲಿ ಟ್ರಾಫಿಕ್ ಜಾಸ್ತಿ.	There is a lot of traffic on the highway.
+659	ಪ್ರತಿದಿನ	pratidina	every day	adv	ದಿನಾ	time	ನಾನು ಪ್ರತಿದಿನ ಕನ್ನಡ ಓದುತ್ತೇನೆ.	I read Kannada every day.
+660	ಮೈ	mai	body, skin	noun		body	ನನ್ನ ಮೈ ಬಿಸಿಯಾಗಿದೆ.	My body feels hot.
+661	ತಿಂಡಿ	tindi	breakfast, snack	noun		food	ತಿಂಡಿ ಆಯಿತಾ?	Have you had breakfast?
+662	ಇಲ್ಲದಿದ್ದರೆ	illadiddare	otherwise, if not	conj	ಇಲ್ಲಾಂದ್ರೆ	grammar-words	ಬೇಗ ಹೊರಡಿ, ಇಲ್ಲದಿದ್ದರೆ ತಡವಾಗುತ್ತದೆ.	Leave quickly, otherwise we will be late.
+663	ಅಂಚು	anchu	edge, border	noun		describing	ಮೇಜಿನ ಅಂಚಿನಲ್ಲಿ ಕುಳಿತಿದ್ದ.	He was sitting at the edge of the table.
+664	ಕಲಿ	kali	to learn	verb		school	ನಾನು ಕನ್ನಡ ಕಲಿಯುತ್ತಿದ್ದೇನೆ.	I am learning Kannada.
+665	ಶಾಂತಿ	shaanti	peace	noun		feelings	ನಮಗೆ ಶಾಂತಿ ಬೇಕು.	We want peace.
+666	ನ್ಯಾಯ	nyaaya	justice, fairness	noun		news	ನನಗೆ ನ್ಯಾಯ ಬೇಕು.	I want justice.
+667	ಹೊರಡು	horadu	to set out, to leave	verb		travel	ನಾವು ಬೆಳಿಗ್ಗೆ ಆರು ಗಂಟೆಗೆ ಹೊರಡುತ್ತೇವೆ.	We leave at six in the morning.
+668	ಎಂದಿಗೂ	endigoo	ever, never	adv		time	ನಾನು ಇದನ್ನು ಎಂದಿಗೂ ಮರೆಯುವುದಿಲ್ಲ.	I will never forget this.
+669	ದುಬಾರಿ	dubaari	expensive	adj		money	ಈಗ ತರಕಾರಿ ತುಂಬಾ ದುಬಾರಿ.	Vegetables are very expensive now.
+670	ಕೋಪ	kopa	anger	noun		feelings	ಅವನಿಗೆ ಬೇಗ ಕೋಪ ಬರುತ್ತದೆ.	He gets angry quickly.
+671	ತಳ್ಳು	tallu	to push	verb		actions	ಬಾಗಿಲನ್ನು ತಳ್ಳಿ.	Push the door.
+672	ಟಿವಿ	tivi	television	noun		tech	ಮಕ್ಕಳು ಟಿವಿ ನೋಡುತ್ತಿದ್ದಾರೆ.	The children are watching TV.
+673	ಕಿಟಕಿ	kitaki	window	noun		home	ಕಿಟಕಿ ತೆರೆಯಿರಿ, ಗಾಳಿ ಬರಲಿ.	Open the window and let the air in.
+674	ಕಿಲೋಮೀಟರ್	kilomeetar	kilometre	noun		numbers	ಇಲ್ಲಿಂದ ಐದು ಕಿಲೋಮೀಟರ್ ಇದೆ.	It is five kilometres from here.
+675	ಮೇಜು	meju	table	noun		home	ಪುಸ್ತಕ ಮೇಜಿನ ಮೇಲೆ ಇದೆ.	The book is on the table.
+676	ಸ್ನೇಹಿತ	snehita	friend (formal)	noun		people	ಅವರು ನನ್ನ ಸ್ನೇಹಿತರು.	He is my friend.
+677	ಪಾರ್ಕ್	paark	park	noun		city	ಮಕ್ಕಳು ಪಾರ್ಕಿನಲ್ಲಿ ಆಡುತ್ತಿದ್ದಾರೆ.	The children are playing in the park.
+678	ಬದನೆಕಾಯಿ	badanekaayi	brinjal, aubergine	noun		food	ಬದನೆಕಾಯಿ ಪಲ್ಯ ನನಗೆ ಇಷ್ಟ.	I like brinjal curry.
+679	ಮುಟ್ಟು	muttu	to touch	verb		actions	ಇದನ್ನು ಮುಟ್ಟಬೇಡಿ.	Do not touch this.
+680	ವಿಶ್ರಾಂತಿ	vishraanti	rest	noun		health	ನೀವು ಸ್ವಲ್ಪ ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಳ್ಳಿ.	You should take some rest.
+681	ಖಾಲಿ	khaali	empty	adj		describing	ಬಾಟಲಿ ಖಾಲಿ ಆಗಿದೆ.	The bottle is empty.
+682	ಅಗೆ	age	to dig	verb		actions	ರೈತ ಹೊಲ ಅಗೆಯುತ್ತಾನೆ.	The farmer digs the field.
+683	ಬರೆ	bare	to write	verb		school	ನಿಮ್ಮ ಹೆಸರನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ.	Write your name here.
+684	ಒಣ	ona	dry	adj		describing	ಒಣ ಬಟ್ಟೆ ತೆಗೆದುಕೊಳ್ಳಿ.	Take the dry clothes.
+685	ವಿಡಿಯೋ	vidiyo	video	noun		tech	ನಾನು ಒಂದು ವಿಡಿಯೋ ನೋಡಿದೆ.	I watched a video.
+686	ಮಾಲೀಕ	maaleeka	owner, proprietor	noun		work	ಅಂಗಡಿಯ ಮಾಲೀಕ ಬಂದರು.	The shop owner came.
+687	ಕಷ್ಟಪಡು	kashtapadu	to struggle, to work hard	verb		work	ಅವನು ತುಂಬಾ ಕಷ್ಟಪಟ್ಟು ಓದಿದ.	He studied with great effort.
+688	ಮೃದು	mrudu	soft, gentle	adj		describing	ಈ ಹಾಸಿಗೆ ತುಂಬಾ ಮೃದುವಾಗಿದೆ.	This bed is very soft.
+689	ಮೂಳೆ	moole	bone	noun		body	ಅವನ ಕೈ ಮೂಳೆ ಮುರಿದಿದೆ.	His arm bone is broken.
+690	ಪೊಲೀಸ್	poleesu	police	noun		city	ಪೊಲೀಸರು ರಸ್ತೆಯಲ್ಲಿ ನಿಂತಿದ್ದಾರೆ.	The police are standing on the road.
+691	ಲೆಕ್ಕ	lekka	count, calculation, account	noun		money	ಲೆಕ್ಕ ಸರಿಯಾಗಿ ನೋಡಿ.	Check the calculation properly.
+692	ಮಂತ್ರಿ	mantri	minister	noun		news	ಮುಖ್ಯಮಂತ್ರಿ ಇಂದು ಬರುತ್ತಾರೆ.	The chief minister is coming today.
+693	ಆಟೋ	aato	auto-rickshaw	noun		travel	ಒಂದು ಆಟೋ ಕರೆಯಿರಿ.	Call an auto.
+694	ಹದಿನೈದು	hadinaidu	fifteen	num		numbers	ಹದಿನೈದು ನಿಮಿಷ ಬಿಟ್ಟು ಬನ್ನಿ.	Come after fifteen minutes.
+695	ತುಪ್ಪ	tuppa	ghee	noun		food	ಅನ್ನಕ್ಕೆ ಸ್ವಲ್ಪ ತುಪ್ಪ ಹಾಕಿ.	Put a little ghee on the rice.
+696	ಚಿಲ್ಲರೆ	chillare	small change; retail	noun		money	ನಿಮ್ಮ ಹತ್ತಿರ ಚಿಲ್ಲರೆ ಇದೆಯಾ?	Do you have change?
+697	ಬಹುದು	bahudu	may, can (permission or possibility)	verb		grammar-words	ನೀವು ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಬಹುದು.	You may sit here.
+698	ಗಟ್ಟಿ	gatti	hard, firm, strong	adj		describing	ಈ ಬ್ರೆಡ್ ತುಂಬಾ ಗಟ್ಟಿಯಾಗಿದೆ.	This bread is very hard.
+699	ಉಳಿಸು	ulisu	to save, to keep, to spare	verb		money	ನಾನು ಪ್ರತಿ ತಿಂಗಳು ಸ್ವಲ್ಪ ಹಣ ಉಳಿಸುತ್ತೇನೆ.	I save a little money every month.
+700	ಬೆಳ್ಳಿ	belli	silver	noun		money	ಇದು ಬೆಳ್ಳಿಯ ಲೋಟ.	This is a silver glass.
+701	ಸಂಪತ್ತು	sampattu	wealth	noun		money	ಆರೋಗ್ಯವೇ ದೊಡ್ಡ ಸಂಪತ್ತು.	Health is the greatest wealth.
+702	ಸೈನಿಕ	sainika	soldier	noun		work	ಸೈನಿಕ ದೇಶವನ್ನು ಕಾಯುತ್ತಾನೆ.	A soldier guards the country.
+703	ಅತಿಥಿ	atithi	guest	noun		people	ಇಂದು ನಮ್ಮ ಮನೆಗೆ ಅತಿಥಿಗಳು ಬರುತ್ತಾರೆ.	Guests are coming to our house today.
+704	ಹೊರಗಿನ	horagina	outer, outside	adj		describing	ಹೊರಗಿನ ಗಾಳಿ ತಂಪಾಗಿದೆ.	The outside air is cool.
+705	ಕುತ್ತಿಗೆ	kuttige	neck	noun		body	ನನ್ನ ಕುತ್ತಿಗೆ ನೋಯುತ್ತಿದೆ.	My neck hurts.
+706	ಮೇಲ್ಭಾಗ	melbhaaga	top part	noun		describing	ಪೆಟ್ಟಿಗೆಯ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಇಡಿ.	Put it on the top of the box.
+707	ಬುಧವಾರ	budhavaara	Wednesday	noun		time	ಬುಧವಾರ ನಾವು ಸಿನಿಮಾಕ್ಕೆ ಹೋಗುತ್ತೇವೆ.	We go to the cinema on Wednesday.
+708	ಪಾವತಿ	paavati	payment	noun		money	ಪಾವತಿ ಹೇಗೆ ಮಾಡಬೇಕು?	How should I make the payment?
+709	ದುಃಖ	duhkha	sorrow, sadness	noun		feelings	ಅವರ ಸಾವಿನ ಸುದ್ದಿ ಕೇಳಿ ದುಃಖವಾಯಿತು.	I felt sad hearing the news of his death.
+710	ವಿಮೆ	vime	insurance	noun		money	ಕಾರಿಗೆ ವಿಮೆ ಇದೆಯಾ?	Does the car have insurance?
+711	ಹುಲಿ	huli	tiger	noun		nature	ಕಾಡಿನಲ್ಲಿ ಹುಲಿ ಇದೆ.	There is a tiger in the forest.
+712	ಕುರಿ	kuri	sheep	noun		nature	ಕುರಿಗಳು ಹುಲ್ಲು ತಿನ್ನುತ್ತಿವೆ.	The sheep are eating grass.
+713	ಅಂಚೆ	anche	post, mail	noun		city	ಅಂಚೆ ಕಚೇರಿ ಎಲ್ಲಿದೆ?	Where is the post office?
+714	ಆರಿಸು	aarisu	to choose, to select	verb		actions	ನಿಮಗೆ ಇಷ್ಟವಾದದ್ದನ್ನು ಆರಿಸಿ.	Choose the one you like.
+715	ಈರುಳ್ಳಿ	eerulli	onion	noun		food	ಈರುಳ್ಳಿ ಬೆಲೆ ಈಗ ಜಾಸ್ತಿ ಆಗಿದೆ.	Onion prices have gone up now.
+716	ಬಡ	bada	poor	adj		describing	ಅವನು ಬಡ ರೈತ.	He is a poor farmer.
+717	ಸಂಬಳ	sambala	salary, wages	noun		work	ನನಗೆ ತಿಂಗಳ ಕೊನೆಗೆ ಸಂಬಳ ಬರುತ್ತದೆ.	I get my salary at the end of the month.
+718	ಗೆಳತಿ	gelati	friend (female)	noun		people	ಅವಳು ನನ್ನ ಗೆಳತಿ.	She is my friend.
+719	ಪರಿಚಯ	parichaya	introduction, acquaintance	noun		people	ನನಗೆ ಅವರ ಪರಿಚಯ ಇದೆ.	I know him.
+720	ಆಸೆ	aase	desire, wish, hope	noun		feelings	ನನಗೆ ಹೊಸ ಕಾರು ತೆಗೆದುಕೊಳ್ಳುವ ಆಸೆ ಇದೆ.	I have a wish to buy a new car.
+721	ಐವತ್ತು	aivattu	fifty	num		numbers	ಇದು ಐವತ್ತು ರೂಪಾಯಿ.	This is fifty rupees.
+722	ಗಂಡಸು	gandasu	man	noun		people	ಒಬ್ಬ ಗಂಡಸು ಬಾಗಿಲಲ್ಲಿ ನಿಂತಿದ್ದಾರೆ.	A man is standing at the door.
+723	ಸುಳ್ಳು	sullu	lie, false	noun		describing	ಸುಳ್ಳು ಹೇಳಬೇಡಿ.	Do not tell lies.
+724	ಹೊಲ	hola	field, farmland	noun		nature	ರೈತ ಹೊಲಕ್ಕೆ ಹೋದ.	The farmer went to the field.
+725	ಸೀರೆ	seere	sari	noun		home	ಅಮ್ಮ ಹೊಸ ಸೀರೆ ಉಟ್ಟಿದ್ದಾರೆ.	Mum is wearing a new sari.
+726	ಹುಳಿ	huli	sour	adj		food	ಈ ಹಣ್ಣು ತುಂಬಾ ಹುಳಿ.	This fruit is very sour.
+727	ಕಾರ್ಡ್	kaard	card	noun		money	ನೀವು ಕಾರ್ಡ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತೀರಾ?	Do you take cards?
+728	ಹನ್ನೊಂದು	hannondu	eleven	num		numbers	ಹನ್ನೊಂದು ಗಂಟೆಗೆ ಬನ್ನಿ.	Come at eleven o'clock.
+729	ಬಲವಾದ	balavaada	strong	adj		describing	ಬಲವಾದ ಗಾಳಿ ಬೀಸುತ್ತಿದೆ.	A strong wind is blowing.
+730	ಮುಂಜಾನೆ	munjaane	early morning	noun		time	ಮುಂಜಾನೆ ಎದ್ದು ಓದುವುದು ಒಳ್ಳೆಯದು.	It is good to get up early and study.
+731	ನಗು	nagu	to laugh, to smile; a smile	verb		feelings	ಮಗು ನೋಡಿ ನಗುತ್ತಿದೆ.	The baby is laughing as it looks.
+732	ಹುಲ್ಲು	hullu	grass	noun		nature	ಹಸು ಹುಲ್ಲು ತಿನ್ನುತ್ತಿದೆ.	The cow is eating grass.
+733	ಬೀದಿ	beedi	street, lane	noun		city	ನಮ್ಮ ಬೀದಿ ತುಂಬಾ ಕಿರಿದು.	Our street is very narrow.
+734	ಹಾವು	haavu	snake	noun		nature	ಹಾವು ಕಂಡು ಹೆದರಿದೆ.	I got scared seeing a snake.
+735	ಸಂದರ್ಶನ	sandarshana	interview; visit	noun		work	ನಾಳೆ ನನಗೆ ಸಂದರ್ಶನ ಇದೆ.	I have an interview tomorrow.
+736	ಹಿಟ್ಟು	hittu	flour, dough, batter	noun		food	ದೋಸೆ ಹಿಟ್ಟು ಮುಗಿದಿದೆ.	The dosa batter has run out.
+737	ಹಂಚು	hanchu	to share, to distribute	verb		actions	ಮಕ್ಕಳಿಗೆ ಸಿಹಿ ಹಂಚಿದರು.	They distributed sweets to the children.
+738	ಇಳಿ	ili	to get down, to descend	verb		travel	ನಾನು ಮುಂದಿನ ನಿಲ್ದಾಣದಲ್ಲಿ ಇಳಿಯುತ್ತೇನೆ.	I will get down at the next stop.
+739	ಅಗ್ಗ	agga	cheap	adj		money	ಈ ಅಂಗಡಿಯಲ್ಲಿ ಎಲ್ಲಾ ಅಗ್ಗ.	Everything is cheap in this shop.
+740	ಸ್ನೇಹ	sneha	friendship	noun		people	ನಮ್ಮ ಸ್ನೇಹ ಹಳೆಯದು.	Our friendship is old.
+741	ಕಳೆದುಕೊಳ್ಳು	kaledukollu	to lose	verb	ಕಳ್ಕೊಳ್ಳು	actions	ನಾನು ನನ್ನ ಪರ್ಸ್ ಕಳೆದುಕೊಂಡೆ.	I lost my purse.
+742	ಈಜು	eeju	to swim	verb		actions	ನನಗೆ ಈಜಲು ಬರುತ್ತದೆ.	I know how to swim.
+743	ಗಣಿತ	ganita	mathematics	noun		school	ನನಗೆ ಗಣಿತ ಕಷ್ಟ.	Maths is hard for me.
+744	ಬಾಡಿಗೆ	baadige	rent	noun		money	ಮನೆ ಬಾಡಿಗೆ ಎಷ್ಟು?	How much is the house rent?
+745	ಪ್ರಪಂಚ	prapancha	world, universe	noun		news	ಪ್ರಪಂಚದ ಎಲ್ಲೆಡೆ ಕನ್ನಡಿಗರು ಇದ್ದಾರೆ.	There are Kannadigas all over the world.
+746	ಅಧ್ಯಾಯ	adhyaaya	chapter	noun		school	ಮೂರನೇ ಅಧ್ಯಾಯ ಓದಿ.	Read the third chapter.
+747	ಗೊತ್ತಾಗು	gottaagu	to become known, to understand	verb		actions	ನನಗೆ ನೀವು ಹೇಳಿದ್ದು ಗೊತ್ತಾಯಿತು.	I understood what you said.
+748	ಉಪಯುಕ್ತ	upayukta	useful	adj		describing	ಈ ಪುಸ್ತಕ ತುಂಬಾ ಉಪಯುಕ್ತ.	This book is very useful.
+749	ಬ್ರೆಡ್	bred	bread	noun		food	ನಾನು ಬೆಳಿಗ್ಗೆ ಬ್ರೆಡ್ ತಿನ್ನುತ್ತೇನೆ.	I eat bread in the morning.
+750	ಟಿಕೆಟ್	tiket	ticket	noun		travel	ನಾನು ಎರಡು ಟಿಕೆಟ್ ತೆಗೆದುಕೊಂಡೆ.	I bought two tickets.
+751	ಚಮಚ	chamacha	spoon	noun		food	ಒಂದು ಚಮಚ ಕೊಡಿ.	Give me a spoon.
+752	ವಾಕ್ಯ	vaakya	sentence	noun		school	ಒಂದು ವಾಕ್ಯ ಬರೆಯಿರಿ.	Write one sentence.
+753	ತೀರ್ಮಾನ	teermaana	decision	noun		work	ನೀವು ಏನು ತೀರ್ಮಾನ ಮಾಡಿದಿರಿ?	What did you decide?
+754	ಮಹಡಿ	mahadi	floor, storey	noun		home	ನಮ್ಮ ಮನೆ ಮೂರನೇ ಮಹಡಿಯಲ್ಲಿ ಇದೆ.	Our house is on the third floor.
+755	ನಿದ್ದೆ	nidde	sleep	noun		feelings	ನನಗೆ ತುಂಬಾ ನಿದ್ದೆ ಬರುತ್ತಿದೆ.	I am feeling very sleepy.
+756	ಒಳಗಿನ	olagina	inner, inside	adj		describing	ಒಳಗಿನ ಕೋಣೆ ಸ್ವಚ್ಛವಾಗಿದೆ.	The inner room is clean.
+757	ಪ್ರಶ್ನಿಸು	prashnisu	to question	verb		school	ಶಿಕ್ಷಕರು ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಪ್ರಶ್ನಿಸಿದರು.	The teacher questioned the students.
+758	ಬೇಕಾಗು	bekaagu	to be needed	verb		actions	ನನಗೆ ಇನ್ನೂ ಸ್ವಲ್ಪ ಸಮಯ ಬೇಕಾಗುತ್ತದೆ.	I will need a little more time.
+759	ಆಲೂಗಡ್ಡೆ	aaloogadde	potato	noun		food	ಮಕ್ಕಳಿಗೆ ಆಲೂಗಡ್ಡೆ ಇಷ್ಟ.	The children like potatoes.
+760	ಹಗುರ	haguru	light (weight)	adj		describing	ಈ ಪೆಟ್ಟಿಗೆ ಹಗುರವಾಗಿದೆ.	This box is light.
+761	ಸಾಬೂನು	saaboonu	soap	noun		home	ಕೈಗೆ ಸಾಬೂನು ಹಚ್ಚಿ.	Apply soap to your hands.
+762	ಹೆದರು	hedaru	to be afraid	verb		feelings	ಮಗು ನಾಯಿ ನೋಡಿ ಹೆದರಿತು.	The child got scared seeing the dog.
+763	ಮೊಸರು	mosaru	curd, yoghurt	noun		food	ಊಟಕ್ಕೆ ಮೊಸರು ಬೇಕು.	I want curd for the meal.
+764	ನೆಮ್ಮದಿ	nemmadi	peace of mind, comfort	noun		feelings	ಹಳ್ಳಿಯಲ್ಲಿ ನನಗೆ ನೆಮ್ಮದಿ ಸಿಗುತ್ತದೆ.	I find peace in the village.
+765	ಕುರ್ಚಿ	kurchi	chair	noun		home	ಈ ಕುರ್ಚಿಯಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ.	Sit on this chair.
+766	ಅಪಘಾತ	apaghaata	accident	noun		news	ರಸ್ತೆಯಲ್ಲಿ ಅಪಘಾತ ಆಯಿತು.	An accident happened on the road.
+767	ಮೆಟ್ಟಿಲು	mettilu	step, staircase	noun		home	ಮೆಟ್ಟಿಲು ಹತ್ತಿ ಮೇಲೆ ಬನ್ನಿ.	Climb the steps and come up.
+768	ಸಾಮಾನು	saamaanu	goods, luggage, groceries	noun		home	ಅಂಗಡಿಯಿಂದ ಸಾಮಾನು ತನ್ನಿ.	Bring groceries from the shop.
+769	ಎಲ್ಲೆಡೆ	ellede	everywhere	adv		grammar-words	ಎಲ್ಲೆಡೆ ಜನ ಇದ್ದಾರೆ.	There are people everywhere.
+770	ಬೀಗ	beega	lock	noun		home	ಬಾಗಿಲಿಗೆ ಬೀಗ ಹಾಕಿ.	Lock the door.
+771	ಎದೆ	ede	chest, breast	noun		body	ನನಗೆ ಎದೆ ನೋವು ಇದೆ.	I have chest pain.
+772	ಬಿಲ್	bil	bill	noun		money	ಬಿಲ್ ತನ್ನಿ.	Bring the bill.
+773	ಹೊದಿಕೆ	hodike	blanket, cover	noun		home	ಚಳಿ ಇದೆ, ಹೊದಿಕೆ ಕೊಡಿ.	It is cold, give me a blanket.
+774	ಮುಳುಗು	mulugu	to sink, to set (sun)	verb		nature	ಸೂರ್ಯ ಮುಳುಗಿದ.	The sun set.
+775	ವಿಳಾಸ	vilaasa	address	noun		city	ನಿಮ್ಮ ವಿಳಾಸ ಬರೆಯಿರಿ.	Write your address.
+776	ನಾಳೆ	naale	tomorrow	adv		time	ನಾಳೆ ನಾವು ಭೇಟಿ ಮಾಡೋಣ.	Let us meet tomorrow.
+777	ದುರ್ಬಲ	durbala	weak	adj		describing	ಅವರು ತುಂಬಾ ದುರ್ಬಲರಾಗಿದ್ದಾರೆ.	He is very weak.
+778	ಸದ್ದು	saddu	sound, noise	noun		describing	ಸದ್ದು ಮಾಡಬೇಡಿ, ಮಗು ಮಲಗಿದೆ.	Do not make noise; the baby is sleeping.
+779	ಇಂಟರ್ನೆಟ್	intarnet	internet	noun		tech	ಇಲ್ಲಿ ಇಂಟರ್ನೆಟ್ ಇದೆಯಾ?	Is there internet here?
+780	ಕ್ಷಣ	kshana	moment, instant	noun		time	ಒಂದು ಕ್ಷಣ ಕಾಯಿರಿ.	Wait a moment.
+781	ಖಂಡಿತ	khandita	certainly, definitely	adv		grammar-words	ಖಂಡಿತ ನಾನು ಬರುತ್ತೇನೆ.	I will definitely come.
+782	ಉಳಿ	uli	to remain, to be left	verb		actions	ನನ್ನ ಹತ್ತಿರ ಸ್ವಲ್ಪ ಹಣ ಉಳಿದಿದೆ.	I have a little money left.
+783	ಯುವಕ	yuvaka	young man, youth	noun		people	ಆ ಯುವಕ ನನ್ನ ಅಣ್ಣನ ಗೆಳೆಯ.	That young man is my brother's friend.
+784	ಶುರು	shuru	start, beginning	noun		actions	ಕೆಲಸ ಯಾವಾಗ ಶುರು?	When does the work start?
+785	ಒಂಟಿ	onti	alone, single	adj		describing	ನಾನು ಒಂಟಿಯಾಗಿ ಇದ್ದೇನೆ.	I am alone.
+786	ಮಳೆಗಾಲ	malegaala	rainy season, monsoon	noun		weather	ಮಳೆಗಾಲದಲ್ಲಿ ಕೊಡೆ ಬೇಕು.	You need an umbrella in the rainy season.
+787	ಕ್ಯಾಮೆರಾ	kyaameraa	camera	noun		tech	ಈ ಫೋನ್ ನ ಕ್ಯಾಮೆರಾ ಚೆನ್ನಾಗಿದೆ.	This phone's camera is good.
+788	ಬೈ	bai	to scold	verb		actions	ಅಮ್ಮ ನನ್ನನ್ನು ಬೈದರು.	Mum scolded me.
+789	ಚಾಲಕ	chaalaka	driver	noun	ಡ್ರೈವರ್	work	ಬಸ್ ಚಾಲಕ ನಿಧಾನವಾಗಿ ಓಡಿಸುತ್ತಾರೆ.	The bus driver drives slowly.
+790	ನೆನಪಿಸು	nenapisu	to remind, to recall	verb		actions	ನಾಳೆ ಇದನ್ನು ನನಗೆ ನೆನಪಿಸಿ.	Remind me of this tomorrow.
+791	ಸಿದ್ಧ	siddha	ready, prepared	adj	ರೆಡಿ	describing	ಊಟ ಸಿದ್ಧವಾಗಿದೆ.	The meal is ready.
+792	ರೊಟ್ಟಿ	rotti	roti, flatbread	noun		food	ಉತ್ತರ ಕರ್ನಾಟಕದಲ್ಲಿ ಜೋಳದ ರೊಟ್ಟಿ ಪ್ರಸಿದ್ಧ.	Jowar roti is famous in North Karnataka.
+793	ವಿಶ್ವಾಸ	vishvaasa	trust, confidence	noun		feelings	ನನಗೆ ನಿಮ್ಮ ಮೇಲೆ ವಿಶ್ವಾಸ ಇದೆ.	I have trust in you.
+794	ಪೆನ್	pen	pen	noun		school	ನನಗೆ ಒಂದು ಪೆನ್ ಕೊಡಿ.	Give me a pen.
+795	ವಿದ್ಯೆ	vidye	learning, education	noun		school	ವಿದ್ಯೆ ಎಲ್ಲಕ್ಕಿಂತ ದೊಡ್ಡ ಸಂಪತ್ತು.	Learning is the greatest wealth.
+796	ಸೊಪ್ಪು	soppu	leafy greens	noun		food	ಇಂದು ಸೊಪ್ಪಿನ ಪಲ್ಯ ಮಾಡಿದ್ದೇನೆ.	I have made a leafy-greens curry today.
+797	ಹಾಗಾದರೆ	haagaadare	in that case, then	conj		grammar-words	ಹಾಗಾದರೆ ನಾವು ಈಗಲೇ ಹೋಗೋಣ.	In that case, let us go right now.
+798	ಬೆರೆಸು	beresu	to mix	verb		food	ಹಿಟ್ಟಿಗೆ ನೀರು ಬೆರೆಸಿ.	Mix water into the flour.
+799	ಕಳೆ	kale	to subtract; to spend (time); to lose	verb		numbers	ನಾನು ಇಲ್ಲಿ ಎರಡು ವರ್ಷ ಕಳೆದೆ.	I spent two years here.
+800	ಉತ್ಸಾಹ	utsaaha	enthusiasm	noun		feelings	ಮಕ್ಕಳಿಗೆ ಹಬ್ಬದ ಉತ್ಸಾಹ.	The children are excited for the festival.
+801	ಕೂಗು	koogu	to shout, to call out	verb		actions	ಅವನು ಜೋರಾಗಿ ಕೂಗಿದ.	He shouted loudly.
+802	ಬೇಸರ	besara	boredom, annoyance, sadness	noun		feelings	ನನಗೆ ಮನೆಯಲ್ಲಿ ಬೇಸರ ಆಗುತ್ತಿದೆ.	I am getting bored at home.
+803	ಹಸಿವು	hasivu	hunger	noun		food	ನನಗೆ ತುಂಬಾ ಹಸಿವಾಗುತ್ತಿದೆ.	I am very hungry.
+804	ಗೋಧಿ	godhi	wheat	noun		food	ಚಪಾತಿ ಗೋಧಿಯಿಂದ ಮಾಡುತ್ತಾರೆ.	Chapati is made from wheat.
+805	ಕೋಳಿ	koli	hen, chicken	noun		nature	ಹಳ್ಳಿಯಲ್ಲಿ ಕೋಳಿ ಸಾಕುತ್ತಾರೆ.	They rear hens in the village.
+806	ಕಸ	kasa	rubbish, garbage	noun		home	ಕಸ ಕಸದ ಬುಟ್ಟಿಗೆ ಹಾಕಿ.	Put the rubbish in the dustbin.
+807	ಎಷ್ಟೋ	eshto	so many, quite a lot	adv	ಎಷ್ಟೋ	grammar-words	ಎಷ್ಟೋ ವರ್ಷ ಆಯಿತು.	It has been many years.
+808	ಸ್ವಚ್ಛ	svachchha	clean	adj	ಕ್ಲೀನ್	describing	ಈ ಕೋಣೆ ತುಂಬಾ ಸ್ವಚ್ಛವಾಗಿದೆ.	This room is very clean.
+809	ಚೌಕ	chouka	square	noun		describing	ಇದು ಚೌಕ ಆಕಾರದ ಕೋಣೆ.	This is a square-shaped room.
+810	ರಾಗಿ	raagi	ragi, finger millet	noun		food	ರಾಗಿ ಮುದ್ದೆ ನಮ್ಮ ಊರಿನ ಊಟ.	Ragi balls are the food of our region.
+811	ಖಾರ	khaara	spicy, hot (taste)	adj		food	ಈ ಪಲ್ಯ ತುಂಬಾ ಖಾರ.	This curry is very spicy.
+812	ಖುಷಿ	khushi	joy, happiness (colloq.)	noun		feelings	ನಿಮ್ಮನ್ನು ನೋಡಿ ಖುಷಿಯಾಯಿತು.	I was happy to see you.
+813	ತಣ್ಣಗೆ	tannage	cold, cool	adj	ತಂಪು	describing	ಈ ನೀರು ತಣ್ಣಗೆ ಇದೆ.	This water is cold.
+814	ಉಡುಗೊರೆ	udugore	gift, present	noun		people	ನಾನು ಅವಳಿಗೆ ಒಂದು ಉಡುಗೊರೆ ಕೊಟ್ಟೆ.	I gave her a gift.
+815	ಮರೆ	mare	to forget	verb		actions	ನಾನು ನಿಮ್ಮ ಹೆಸರು ಮರೆತುಬಿಟ್ಟೆ.	I forgot your name.
+816	ಒಳ್ಳೆಯದು	olleyadu	good thing; good, fine	noun		describing	ಒಳ್ಳೆಯದು, ನಾನು ಬರುತ್ತೇನೆ.	Fine, I will come.
+817	ಧೈರ್ಯ	dhairya	courage	noun		feelings	ಧೈರ್ಯ ಇರಲಿ, ಎಲ್ಲಾ ಸರಿ ಆಗುತ್ತದೆ.	Have courage, everything will be fine.
+818	ಇಷ್ಟಪಡು	ishtapadu	to like	verb		feelings	ನಾನು ಕಾಫಿ ಇಷ್ಟಪಡುತ್ತೇನೆ.	I like coffee.
+819	ಲೀಟರ್	leetar	litre	noun		numbers	ಎರಡು ಲೀಟರ್ ಹಾಲು ಕೊಡಿ.	Give me two litres of milk.
+820	ತಂಪು	tampu	cool, coolness	adj		weather	ಇಲ್ಲಿ ತುಂಬಾ ತಂಪು ಇದೆ.	It is very cool here.
+821	ಹೆಮ್ಮೆ	hemme	pride	noun		feelings	ನನಗೆ ನನ್ನ ಮಗನ ಬಗ್ಗೆ ಹೆಮ್ಮೆ ಇದೆ.	I am proud of my son.
+822	ನಿಧಾನ	nidhaana	slow, slowly	adv		describing	ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ.	Please speak slowly.
+823	ಕನ್ನಡಿ	kannadi	mirror	noun		home	ಕನ್ನಡಿಯಲ್ಲಿ ನೋಡಿ.	Look in the mirror.
+824	ಕೆಮ್ಮು	kemmu	cough	noun		health	ಅವನಿಗೆ ಎರಡು ದಿನದಿಂದ ಕೆಮ್ಮು ಇದೆ.	He has had a cough for two days.
+825	ಮೂವತ್ತು	moovattu	thirty	num		numbers	ಮೂವತ್ತು ರೂಪಾಯಿ ಕೊಡಿ.	Give thirty rupees.
+826	ಸ್ವಾಗತ	svaagata	welcome	noun		people	ನಮ್ಮ ಮನೆಗೆ ಸ್ವಾಗತ.	Welcome to our house.
+827	ಚಿಕ್ಕಪ್ಪ	chikkappa	uncle (father's younger brother)	noun		family	ಚಿಕ್ಕಪ್ಪ ನಮಗೆ ಉಡುಗೊರೆ ತಂದರು.	Uncle brought us a gift.
+828	ಹಗ್ಗ	hagga	rope	noun		home	ಹಗ್ಗದಿಂದ ಕಟ್ಟಿ.	Tie it with rope.
+829	ರಜೆ	raje	holiday, leave	noun		work	ನಾಳೆ ಶಾಲೆಗೆ ರಜೆ.	There is a school holiday tomorrow.
+830	ಕನ್ನಡಕ	kannadaka	spectacles, glasses	noun		body	ನನ್ನ ಕನ್ನಡಕ ಎಲ್ಲಿದೆ?	Where are my glasses?
+831	ದೋಸೆ	dose	dosa	noun		food	ಮಸಾಲೆ ದೋಸೆ ತುಂಬಾ ರುಚಿಯಾಗಿರುತ್ತದೆ.	Masala dosa is very tasty.
+832	ಕಿತ್ತಳೆ	kittale	orange	noun		food	ಒಂದು ಕಿತ್ತಳೆ ಹಣ್ಣು ತಿನ್ನಿ.	Eat an orange.
+833	ಚಿಂತೆ	chinte	worry, anxiety	noun		feelings	ಚಿಂತೆ ಮಾಡಬೇಡಿ, ಎಲ್ಲಾ ಸರಿ ಆಗುತ್ತದೆ.	Do not worry, everything will be fine.
+834	ಭುಜ	bhuja	shoulder	noun		body	ನನ್ನ ಭುಜ ನೋಯುತ್ತಿದೆ.	My shoulder hurts.
+835	ಅರ್ಥವಾಗು	arthavaagu	to be understood	verb		actions	ನನಗೆ ಈ ಪದ ಅರ್ಥವಾಗಲಿಲ್ಲ.	I did not understand this word.
+836	ಛಾವಣಿ	chhaavani	roof	noun		home	ಮಳೆಯಿಂದ ಛಾವಣಿ ಸೋರುತ್ತಿದೆ.	The roof is leaking because of the rain.
+837	ಶಾಂತ	shaanta	calm, quiet, peaceful	adj		describing	ಈ ಊರು ತುಂಬಾ ಶಾಂತವಾಗಿದೆ.	This town is very peaceful.
+838	ಮಸಾಲೆ	masaale	spice, masala	noun		food	ಈ ಅಡುಗೆಗೆ ಮಸಾಲೆ ಹಾಕಿ.	Add spices to this dish.
+839	ಸೊನ್ನೆ	sonne	zero	num		numbers	ನನ್ನ ಫೋನ್ ಸಂಖ್ಯೆ ಸೊನ್ನೆಯಿಂದ ಶುರು.	My phone number starts with zero.
+840	ಬಡಿಸು	badisu	to serve (food)	verb		food	ಅಮ್ಮ ಎಲ್ಲರಿಗೂ ಊಟ ಬಡಿಸಿದರು.	Mum served food to everyone.
+841	ಮಾತ್ರೆ	maatre	tablet, pill	noun		health	ಈ ಮಾತ್ರೆ ರಾತ್ರಿ ತೆಗೆದುಕೊಳ್ಳಿ.	Take this tablet at night.
+842	ಬಿತ್ತು	bittu	to sow	verb		nature	ಮಳೆ ಬಂದ ಮೇಲೆ ಬೀಜ ಬಿತ್ತುತ್ತಾರೆ.	They sow seeds after the rain comes.
+843	ಗಾಡಿ	gaadi	vehicle, cart	noun		travel	ನಿಮ್ಮ ಗಾಡಿ ಎಲ್ಲಿ ನಿಲ್ಲಿಸಿದ್ದೀರಿ?	Where have you parked your vehicle?
+844	ಕೀಲಿ	keeli	key	noun	ಕೀ	home	ನನ್ನ ಕೀಲಿ ಕಳೆದುಹೋಗಿದೆ.	My key is lost.
+845	ಬೆಣ್ಣೆ	benne	butter	noun		food	ದೋಸೆಗೆ ಬೆಣ್ಣೆ ಹಚ್ಚಿ.	Spread butter on the dosa.
+846	ಹಲಗೆ	halage	board, slate	noun		school	ಹಲಗೆಯ ಮೇಲೆ ಬರೆಯಿರಿ.	Write on the board.
+847	ಕತ್ತಲೆ	kattale	darkness, dark	noun		describing	ಕತ್ತಲೆ ಆಯಿತು, ದೀಪ ಹಚ್ಚಿ.	It has become dark; switch on the light.
+848	ಒಲೆ	ole	stove, hearth	noun		food	ಒಲೆಯ ಮೇಲೆ ಹಾಲು ಇದೆ.	The milk is on the stove.
+849	ಇವಳು	ivalu	this woman, she (near)	pron		grammar-words	ಇವಳು ನನ್ನ ಮಗಳು.	This is my daughter.
+850	ಕಿಲೋ	kilo	kilo	noun		numbers	ನನಗೆ ಒಂದು ಕಿಲೋ ಸಕ್ಕರೆ ಬೇಕು.	I want one kilo of sugar.
+851	ಬಾಳೆಹಣ್ಣು	baalehannu	banana	noun		food	ಮಂಗ ಬಾಳೆಹಣ್ಣು ತಿನ್ನುತ್ತಿದೆ.	The monkey is eating a banana.
+852	ಬಲಗೈ	balagai	right hand	noun		body	ಬಲಗೈ ಕೊಡಿ.	Give your right hand.
+853	ಬೇಳೆ	bele	lentils, dal	noun		food	ಇಂದು ಬೇಳೆ ಸಾರು ಮಾಡಿದ್ದೇನೆ.	I have made dal curry today.
+854	ತಯಾರಿ	tayaari	preparation	noun		actions	ಪರೀಕ್ಷೆಗೆ ತಯಾರಿ ನಡೆಯುತ್ತಿದೆ.	Preparation for the exam is going on.
+855	ಎಂಜಿನಿಯರ್	enjiniyar	engineer	noun		work	ನನ್ನ ಅಣ್ಣ ಎಂಜಿನಿಯರ್.	My brother is an engineer.
+856	ಜಗಳ	jagala	quarrel, fight	noun		people	ಮಕ್ಕಳು ಜಗಳ ಆಡುತ್ತಿದ್ದಾರೆ.	The children are quarrelling.
+857	ಬುಟ್ಟಿ	butti	basket	noun		home	ಬುಟ್ಟಿಯಲ್ಲಿ ಹಣ್ಣು ಇದೆ.	There is fruit in the basket.
+858	ನಲವತ್ತು	nalavattu	forty	num		numbers	ನನಗೆ ನಲವತ್ತು ವರ್ಷ.	I am forty years old.
+859	ಇಡ್ಲಿ	idli	idli	noun		food	ನನಗೆ ಎರಡು ಇಡ್ಲಿ ಮತ್ತು ವಡೆ ಬೇಕು.	I would like two idlis and a vada.
+860	ತೆಂಗಿನಕಾಯಿ	tenginakaayi	coconut	noun		food	ಚಟ್ನಿಗೆ ತೆಂಗಿನಕಾಯಿ ಬೇಕು.	We need coconut for the chutney.
+861	ಕುತೂಹಲ	kutoohala	curiosity	noun		feelings	ನನಗೆ ತಿಳಿಯಲು ಕುತೂಹಲ.	I am curious to know.
+862	ನೋಟು	notu	banknote	noun		money	ಐನೂರು ರೂಪಾಯಿ ನೋಟು ಕೊಡಿ.	Give me a five-hundred-rupee note.
+863	ಎಣಿಸು	enisu	to count	verb		numbers	ಹಣ ಎಣಿಸಿ ನೋಡಿ.	Count the money and see.
+864	ಸೈಕಲ್	saikal	bicycle	noun		travel	ಮಗು ಸೈಕಲ್ ತುಳಿಯುತ್ತಿದೆ.	The child is pedalling a bicycle.
+865	ಗಿಡ್ಡ	gidda	short (height)	adj		describing	ಅವನು ಸ್ವಲ್ಪ ಗಿಡ್ಡ.	He is a little short.
+866	ಎಚ್ಚರ	echchara	awake, alert; caution	noun		feelings	ನನಗೆ ರಾತ್ರಿ ಎಚ್ಚರ ಆಯಿತು.	I woke up in the night.
+867	ನೆಡು	nedu	to plant	verb		nature	ನಾವು ಮನೆಯ ಮುಂದೆ ಮರ ನೆಟ್ಟೆವು.	We planted a tree in front of the house.
+868	ಸುಡು	sudu	to burn, to roast	verb		food	ಬೆಂಕಿ ಕೈ ಸುಡುತ್ತದೆ.	Fire burns the hand.
+869	ಫೋಟೋ	photo	photo	noun		tech	ನನ್ನ ಫೋಟೋ ತೆಗೆಯಿರಿ.	Take my photo.
+870	ಅರಳು	aralu	to bloom, to open up	verb		nature	ಬೆಳಿಗ್ಗೆ ಹೂವು ಅರಳುತ್ತದೆ.	Flowers bloom in the morning.
+871	ಮೆಣಸಿನಕಾಯಿ	menasinakaayi	chilli	noun	ಮೆಣಸು	food	ಮೆಣಸಿನಕಾಯಿ ತುಂಬಾ ಖಾರ.	The chilli is very hot.
+872	ಗಂಟಲು	gantalu	throat	noun		body	ನನ್ನ ಗಂಟಲು ನೋಯುತ್ತಿದೆ.	My throat hurts.
+873	ಲೋಟ	lota	glass, tumbler	noun		food	ಒಂದು ಲೋಟ ಹಾಲು ಕೊಡಿ.	Give me a glass of milk.
+874	ಚಾರ್ಜ್	chaarj	charge, charging	noun		tech	ನನ್ನ ಫೋನ್ ಚಾರ್ಜ್ ಮಾಡಬೇಕು.	I need to charge my phone.
+875	ಚುರುಕು	churuku	quick, smart, lively	adj		describing	ಈ ಹುಡುಗ ತುಂಬಾ ಚುರುಕು.	This boy is very quick.
+876	ಬಂಧು	bandhu	relative, kin	noun	ಸಂಬಂಧಿ	family	ಮದುವೆಗೆ ಬಂಧುಗಳು ಬಂದಿದ್ದಾರೆ.	Relatives have come for the wedding.
+877	ಚಾಕು	chaaku	knife	noun		food	ಚಾಕು ಜಾಗ್ರತೆ ಹಿಡಿಯಿರಿ.	Hold the knife carefully.
+878	ಬೆಲ್ಲ	bella	jaggery	noun		food	ಚಹಾಕ್ಕೆ ಬೆಲ್ಲ ಹಾಕಿ.	Put jaggery in the tea.
+879	ಸಿಗ್ನಲ್	signal	traffic signal	noun		city	ಸಿಗ್ನಲ್ ನಲ್ಲಿ ಗಾಡಿ ನಿಲ್ಲಿಸಿ.	Stop the vehicle at the signal.
+880	ಸೂಜಿ	sooji	needle	noun		home	ಸೂಜಿಗೆ ದಾರ ಹಾಕಿ.	Thread the needle.
+881	ಪ್ರಾಮಾಣಿಕ	praamaanika	honest	adj		describing	ಅವರು ತುಂಬಾ ಪ್ರಾಮಾಣಿಕ ವ್ಯಕ್ತಿ.	He is a very honest person.
+882	ಬುದ್ಧಿವಂತ	buddhivanta	intelligent, clever	adj		describing	ನಿನ್ನ ತಂಗಿ ತುಂಬಾ ಬುದ್ಧಿವಂತೆ.	Your younger sister is very clever.
+883	ಎಡಗೈ	edagai	left hand	noun		body	ಅವನು ಎಡಗೈಯಲ್ಲಿ ಬರೆಯುತ್ತಾನೆ.	He writes with his left hand.
+884	ಮೌನ	mouna	silence	noun		describing	ಸಭೆಯಲ್ಲಿ ಎಲ್ಲರೂ ಮೌನವಾಗಿದ್ದರು.	Everyone was silent in the meeting.
+885	ನಿನ್ನೆ	ninne	yesterday	adv		time	ನಿನ್ನೆ ತುಂಬಾ ಮಳೆ ಬಂತು.	It rained a lot yesterday.
+886	ದ್ರಾಕ್ಷಿ	draakshi	grapes	noun		food	ಈ ದ್ರಾಕ್ಷಿ ಸಿಹಿ ಇದೆ.	These grapes are sweet.
+887	ಉರಿ	uri	to burn, to blaze	verb		home	ಒಲೆ ಉರಿಯುತ್ತಿದೆ.	The stove is burning.
+888	ಚಿಟ್ಟೆ	chitte	butterfly	noun		nature	ಹೂವಿನ ಮೇಲೆ ಚಿಟ್ಟೆ ಕುಳಿತಿದೆ.	A butterfly is sitting on the flower.
+889	ಸೊಳ್ಳೆ	solle	mosquito	noun		nature	ರಾತ್ರಿ ಸೊಳ್ಳೆ ಜಾಸ್ತಿ.	There are many mosquitoes at night.
+890	ಏನೋ	eno	something (unknown)	pron		grammar-words	ಏನೋ ಸದ್ದು ಕೇಳಿಸಿತು.	I heard some sound.
+891	ಸೇಬು	sebu	apple	noun		food	ದಿನಕ್ಕೆ ಒಂದು ಸೇಬು ತಿನ್ನಿ.	Eat an apple a day.
+892	ಬಾಯಾರಿಕೆ	baayaarike	thirst	noun		food	ನನಗೆ ಬಾಯಾರಿಕೆ ಆಗಿದೆ.	I am thirsty.
+893	ಹಣೆ	hane	forehead	noun		body	ಅವಳು ಹಣೆಗೆ ಕುಂಕುಮ ಇಟ್ಟಿದ್ದಾಳೆ.	She has put kumkum on her forehead.
+894	ಅಡುಗೆಮನೆ	adugemane	kitchen	noun		home	ಅಮ್ಮ ಅಡುಗೆಮನೆಯಲ್ಲಿ ಇದ್ದಾರೆ.	Mum is in the kitchen.
+895	ವಕೀಲ	vakeela	lawyer	noun		work	ಅವರು ಪ್ರಸಿದ್ಧ ವಕೀಲರು.	He is a famous lawyer.
+896	ರಿಯಾಯಿತಿ	riyaayiti	discount, concession	noun		money	ಈ ಅಂಗಡಿಯಲ್ಲಿ ರಿಯಾಯಿತಿ ಇದೆ.	There is a discount in this shop.
+897	ಗ್ಯಾಸ್	gyaas	gas (cooking gas)	noun		food	ಮನೆಯಲ್ಲಿ ಗ್ಯಾಸ್ ಮುಗಿದಿದೆ.	The cooking gas has run out at home.
+898	ಪೆಟ್ರೋಲ್	petrol	petrol	noun		travel	ಬೈಕಿಗೆ ಪೆಟ್ರೋಲ್ ಹಾಕಿಸಿ.	Fill petrol in the bike.
+899	ಯಾರೋ	yaaro	somebody (unknown)	pron		grammar-words	ಯಾರೋ ಬಾಗಿಲು ತಟ್ಟುತ್ತಿದ್ದಾರೆ.	Somebody is knocking at the door.
+900	ಆಪ್	aap	app	noun		tech	ಈ ಆಪ್ ತುಂಬಾ ಉಪಯುಕ್ತ.	This app is very useful.
+901	ತುಟಿ	tuti	lip	noun		body	ಅವಳ ತುಟಿ ಒಣಗಿದೆ.	Her lips are dry.
+902	ಉಸಿರು	usiru	breath	noun		body	ಆಳವಾಗಿ ಉಸಿರು ತೆಗೆದುಕೊಳ್ಳಿ.	Take a deep breath.
+903	ಹುರಿ	huri	to fry, to roast	verb		food	ಕಡಲೆ ಬೀಜ ಹುರಿಯಿರಿ.	Roast the groundnuts.
+904	ಚಿಕ್ಕಮ್ಮ	chikkamma	aunt (mother's younger sister)	noun		family	ಚಿಕ್ಕಮ್ಮ ನಮ್ಮ ಮನೆಗೆ ಬಂದರು.	Aunt came to our house.
+905	ಒಂದೂವರೆ	ondoovare	one and a half	num		numbers	ಒಂದೂವರೆ ಗಂಟೆ ಬೇಕು.	It needs one and a half hours.
+906	ಕೋತಿ	koti	monkey	noun		nature	ಕೋತಿ ಮರದ ಮೇಲೆ ಇದೆ.	The monkey is on the tree.
+907	ತಲೆನೋವು	talenovu	headache	noun		health	ನನಗೆ ತುಂಬಾ ತಲೆನೋವು ಇದೆ.	I have a bad headache.
+908	ಸೊಸೆ	sose	daughter-in-law	noun		family	ಅವರ ಸೊಸೆ ಡಾಕ್ಟರ್.	Their daughter-in-law is a doctor.
+909	ನಮಸ್ಕಾರ	namaskaara	hello; greetings; salutation	interj		people	ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?	Hello, how are you?
+910	ಅತ್ತೆ	atte	mother-in-law; aunt (father's sister)	noun		family	ನನ್ನ ಅತ್ತೆ ಊರಿಗೆ ಹೋಗಿದ್ದಾರೆ.	My mother-in-law has gone to her town.
+911	ಧನ್ಯವಾದ	dhanyavaada	thanks, thank you	noun	ಥ್ಯಾಂಕ್ಸ್	grammar-words	ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ಧನ್ಯವಾದ.	Thank you for your help.
+912	ಉಗುರು	uguru	nail	noun		body	ಉಗುರು ಕತ್ತರಿಸಿ.	Cut your nails.
+913	ಅರವತ್ತು	aravattu	sixty	num		numbers	ಒಂದು ಗಂಟೆಗೆ ಅರವತ್ತು ನಿಮಿಷ.	There are sixty minutes in an hour.
+914	ಯಜಮಾನ	yajamaana	master, head of house, owner	noun		people	ಮನೆಯ ಯಜಮಾನರು ಇಲ್ಲ.	The head of the house is not in.
+915	ಟೊಮೇಟೊ	tometo	tomato	noun		food	ಒಂದು ಕಿಲೋ ಟೊಮೇಟೊ ಕೊಡಿ.	Give me one kilo of tomatoes.
+916	ಕಡಲೆ	kadale	chickpea, gram	noun		food	ಕಡಲೆ ಬೇಳೆ ಹಾಕಿ.	Add the gram dal.
+917	ಗುಣವಾಗು	gunavaagu	to recover, to get cured	verb		health	ಈ ಔಷಧಿಯಿಂದ ಜ್ವರ ಗುಣವಾಗುತ್ತದೆ.	The fever will get cured with this medicine.
+918	ಸಂಕಟ	sankata	distress, pain, agony	noun		feelings	ನನಗೆ ತುಂಬಾ ಸಂಕಟ ಆಗುತ್ತಿದೆ.	I feel a lot of distress.
+919	ಸಮಾಧಾನ	samaadhaana	comfort, satisfaction, calm	noun		feelings	ನನಗೆ ಈಗ ಸಮಾಧಾನ ಆಯಿತು.	I feel relieved now.
+920	ಜೇನುತುಪ್ಪ	jenutuppa	honey	noun		food	ಹಾಲಿಗೆ ಜೇನುತುಪ್ಪ ಹಾಕಿ.	Add honey to the milk.
+921	ಮಾವ	maava	uncle (mother's brother); father-in-law	noun		family	ನನ್ನ ಮಾವ ಮೈಸೂರಿನಲ್ಲಿ ಇದ್ದಾರೆ.	My uncle lives in Mysuru.
+922	ಬೆಳ್ಳುಳ್ಳಿ	belluli	garlic	noun		food	ಬೆಳ್ಳುಳ್ಳಿ ಸ್ವಲ್ಪ ಹಾಕಿ.	Add a little garlic.
+923	ಆಶ್ಚರ್ಯ	aashcharya	surprise, wonder	noun		feelings	ಇದು ನನಗೆ ಆಶ್ಚರ್ಯ ಆಯಿತು.	This surprised me.
+924	ನಾಲಿಗೆ	naalige	tongue	noun		body	ನಾಲಿಗೆ ಹೊರಗೆ ಚಾಚಿ.	Stick your tongue out.
+925	ಎಲ್ಲೋ	ello	somewhere	adv		grammar-words	ನನ್ನ ಕೀಲಿ ಎಲ್ಲೋ ಇದೆ.	My key is somewhere.
+926	ಚಟ್ನಿ	chatni	chutney	noun		food	ಇಡ್ಲಿಗೆ ಚಟ್ನಿ ಚೆನ್ನಾಗಿರುತ್ತದೆ.	Chutney goes well with idli.
+927	ಶರ್ಟ್	shart	shirt	noun		home	ಅವನು ಬಿಳಿ ಶರ್ಟ್ ಹಾಕಿದ್ದಾನೆ.	He is wearing a white shirt.
+928	ತೊಳೆ	tole	to wash	verb		home	ಊಟದ ಮೊದಲು ಕೈ ತೊಳೆಯಿರಿ.	Wash your hands before eating.
+929	ಛತ್ರಿ	chhatri	umbrella	noun	ಕೊಡೆ	home	ಮಳೆ ಬರುತ್ತಿದೆ, ಛತ್ರಿ ತೆಗೆದುಕೊಳ್ಳಿ.	It is raining, take an umbrella.
+930	ಕಣ್ಣೀರು	kanneeru	tears	noun		feelings	ಅವಳ ಕಣ್ಣಲ್ಲಿ ಕಣ್ಣೀರು ಬಂತು.	Tears came in her eyes.
+931	ಎಮ್ಮೆ	emme	buffalo	noun		nature	ಎಮ್ಮೆ ಹಾಲು ದಪ್ಪ ಇರುತ್ತದೆ.	Buffalo milk is thick.
+932	ಬಾರದು	baaradu	should not	verb		grammar-words	ನೀವು ಹೀಗೆ ಮಾಡಬಾರದು.	You should not do like this.
+933	ಶಿಕ್ಷಕಿ	shikshaki	teacher (female)	noun	ಟೀಚರ್	school	ನಮ್ಮ ಶಿಕ್ಷಕಿ ತುಂಬಾ ಒಳ್ಳೆಯವರು.	Our teacher is very kind.
+934	ಕೊಳಕು	kolaku	dirty	adj		describing	ನಿಮ್ಮ ಬಟ್ಟೆ ಕೊಳಕಾಗಿದೆ.	Your clothes are dirty.
+935	ಹಾಳು	haalu	ruined, spoiled, waste	adj		describing	ನನ್ನ ಫೋನ್ ಹಾಳಾಗಿದೆ.	My phone is spoilt.
+936	ಚಪ್ಪಲಿ	chappali	sandals, footwear	noun		home	ನನ್ನ ಚಪ್ಪಲಿ ಎಲ್ಲಿದೆ?	Where are my sandals?
+937	ಮೊಣಕಾಲು	monakaalu	knee	noun		body	ನನ್ನ ಮೊಣಕಾಲು ನೋಯುತ್ತಿದೆ.	My knee hurts.
+938	ಕೊತ್ತಂಬರಿ	kottambari	coriander	noun		food	ಸಾರಿಗೆ ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಹಾಕಿ.	Add coriander leaves to the rasam.
+939	ಮಜ್ಜಿಗೆ	majjige	buttermilk	noun		food	ಬಿಸಿಲಿಗೆ ಮಜ್ಜಿಗೆ ಕುಡಿಯಿರಿ.	Drink buttermilk in the heat.
+940	ಸ್ವಿಚ್	svich	switch	noun		home	ಸ್ವಿಚ್ ಎಲ್ಲಿದೆ?	Where is the switch?
+941	ಟ್ರಾಫಿಕ್	traaphik	traffic	noun		city	ಬೆಂಗಳೂರಿನಲ್ಲಿ ಟ್ರಾಫಿಕ್ ಜಾಸ್ತಿ.	There is a lot of traffic in Bengaluru.
+942	ದುಂಡು	dundu	round	adj		describing	ದುಂಡಗಿನ ಮೇಜು ಬೇಕು.	I want a round table.
+943	ತಮಾಷೆ	tamaashe	joke, fun	noun		feelings	ತಮಾಷೆ ಮಾಡಬೇಡಿ.	Do not joke.
+944	ಶುಭಾಶಯ	shubhaashaya	greeting, good wishes	noun		people	ನಿಮಗೆ ಹುಟ್ಟುಹಬ್ಬದ ಶುಭಾಶಯಗಳು.	Birthday greetings to you.
+945	ದಯವಿಟ್ಟು	dayavittu	please	particle		grammar-words	ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಕಾಯಿರಿ.	Please wait a little.
+946	ನೆಗಡಿ	negadi	cold (illness)	noun		health	ಮಗುವಿಗೆ ನೆಗಡಿ ಆಗಿದೆ.	The child has a cold.
+947	ನಿರಾಶೆ	niraashe	disappointment	noun		feelings	ಫಲಿತಾಂಶ ನೋಡಿ ನಿರಾಶೆ ಆಯಿತು.	I felt disappointed seeing the result.
+948	ಸೌತೆಕಾಯಿ	sautekaayi	cucumber	noun		food	ಬಿಸಿಲಿಗೆ ಸೌತೆಕಾಯಿ ತಿನ್ನಿ.	Eat cucumber in the heat.
+949	ಮುಕ್ಕಾಲು	mukkaalu	three quarters	num		numbers	ಮುಕ್ಕಾಲು ಗಂಟೆ ಕಾಯಿರಿ.	Wait three quarters of an hour.
+950	ನಾಚಿಕೆ	naachike	shyness, shame	noun		feelings	ಮಗುವಿಗೆ ನಾಚಿಕೆ.	The child is shy.
+951	ತೊಂಬತ್ತು	tombattu	ninety	num		numbers	ಇದು ತೊಂಬತ್ತು ರೂಪಾಯಿ.	This is ninety rupees.
+952	ಇಷ್ಟವಾಗು	ishtavaagu	to be liked, to appeal	verb		feelings	ನನಗೆ ಈ ಊರು ಇಷ್ಟವಾಯಿತು.	I liked this town.
+953	ಬೈಕ್	baik	motorbike	noun		travel	ನಾನು ಬೈಕ್ ನಲ್ಲಿ ಕಚೇರಿಗೆ ಹೋಗುತ್ತೇನೆ.	I go to the office by bike.
+954	ಜಾಗ್ರತೆ	jaagrate	care, caution	noun		describing	ಜಾಗ್ರತೆಯಾಗಿ ಹೋಗಿ.	Go carefully.
+955	ಗಡ್ಡ	gadda	beard	noun		body	ಅವರಿಗೆ ಬಿಳಿ ಗಡ್ಡ ಇದೆ.	He has a white beard.
+956	ಒದ್ದೆ	odde	wet	adj		describing	ಮಳೆಯಲ್ಲಿ ನನ್ನ ಬಟ್ಟೆ ಒದ್ದೆ ಆಯಿತು.	My clothes got wet in the rain.
+957	ಮಂಚ	mancha	cot, bed	noun		home	ಮಂಚದ ಮೇಲೆ ಹಾಸಿಗೆ ಇದೆ.	There is a mattress on the cot.
+958	ಇಮೇಲ್	imel	email	noun		tech	ನಾನು ನಿಮಗೆ ಇಮೇಲ್ ಕಳುಹಿಸುತ್ತೇನೆ.	I will send you an email.
+959	ಕತ್ತರಿ	kattari	scissors	noun		home	ಕತ್ತರಿ ಕೊಡಿ.	Give me the scissors.
+960	ಮೆಲ್ಲಗೆ	mellage	softly, gently, slowly	adv		describing	ಮೆಲ್ಲಗೆ ಮಾತನಾಡಿ, ಮಗು ಮಲಗಿದೆ.	Speak softly, the baby is asleep.
+961	ಸ್ವಸ್ಥ	svastha	well, healthy	adj		health	ನೀವು ಈಗ ಸ್ವಸ್ಥರಾಗಿದ್ದೀರಾ?	Are you well now?
+962	ಪಲ್ಯ	palya	dry vegetable curry	noun		food	ಈ ಪಲ್ಯ ತುಂಬಾ ರುಚಿ.	This vegetable curry is very tasty.
+963	ದಯೆ	daye	kindness, mercy	noun		feelings	ಪ್ರಾಣಿಗಳ ಮೇಲೆ ದಯೆ ಇರಲಿ.	Be kind to animals.
+964	ಫ್ಯಾನ್	phyaan	fan	noun		home	ಫ್ಯಾನ್ ಹಾಕಿ.	Switch on the fan.
+965	ಪೆನ್ಸಿಲ್	pensil	pencil	noun		school	ಪೆನ್ಸಿಲ್ ಇದೆಯಾ?	Do you have a pencil?
+966	ಕುದಿ	kudi	to boil	verb		food	ನೀರು ಕುದಿಯುತ್ತಿದೆ.	The water is boiling.
+967	ಪಾಯಸ	paayasa	payasa (sweet pudding)	noun		food	ಹಬ್ಬಕ್ಕೆ ಪಾಯಸ ಮಾಡುತ್ತಾರೆ.	They make payasa for festivals.
+968	ಈಗಲೇ	eegale	right now	adv		time	ಈಗಲೇ ಹೊರಡಿ.	Leave right now.
+969	ಲ್ಯಾಪ್‌ಟಾಪ್	lyaaptaap	laptop	noun		tech	ನನ್ನ ಲ್ಯಾಪ್‌ಟಾಪ್ ಹಾಳಾಗಿದೆ.	My laptop is broken.
+970	ಕ್ಯಾರೆಟ್	kyaaret	carrot	noun		food	ಒಂದು ಕಿಲೋ ಕ್ಯಾರೆಟ್ ಕೊಡಿ.	Give me one kilo of carrots.
+971	ದೊಡ್ಡಪ್ಪ	doddappa	uncle (father's elder brother)	noun		family	ನಮ್ಮ ದೊಡ್ಡಪ್ಪ ಹಳ್ಳಿಯಲ್ಲಿ ಇರುತ್ತಾರೆ.	Our uncle lives in the village.
+972	ಜೋರು	joru	loud, strong, fast	adj		describing	ಜೋರಾಗಿ ಮಳೆ ಬರುತ್ತಿದೆ.	It is raining heavily.
+973	ಜ್ಯೂಸ್	jyoos	juice	noun		food	ಒಂದು ಗ್ಲಾಸ್ ಜ್ಯೂಸ್ ಕೊಡಿ.	Give me a glass of juice.
+974	ಬಕೆಟ್	baket	bucket	noun		home	ಬಕೆಟ್ ನಲ್ಲಿ ನೀರು ಇದೆ.	There is water in the bucket.
+975	ಬಿಸ್ಕತ್ತು	biskattu	biscuit	noun		food	ಮಗು ಬಿಸ್ಕತ್ತು ತಿನ್ನುತ್ತಿದೆ.	The child is eating a biscuit.
+976	ಚಪಾತಿ	chapaati	chapati	noun		food	ಅಮ್ಮ ರಾತ್ರಿ ಚಪಾತಿ ಮಾಡಿದರು.	Mum made chapatis at night.
+977	ಅಯ್ಯೋ	ayyo	oh no! alas!	interj		feelings	ಅಯ್ಯೋ, ನನ್ನ ಫೋನ್ ಬಿದ್ದುಹೋಯಿತು!	Oh no, my phone has fallen!
+978	ನೆರೆಯವರು	nereyavaru	neighbours	noun	ಪಕ್ಕದ ಮನೆಯವರು	people	ನಮ್ಮ ನೆರೆಯವರು ತುಂಬಾ ಒಳ್ಳೆಯವರು.	Our neighbours are very nice.
+979	ಬಿರಿಯಾನಿ	biriyaani	biryani	noun		food	ನಮಗೆ ಎರಡು ಬಿರಿಯಾನಿ ಕೊಡಿ.	Give us two biryanis.
+980	ಸುಸ್ತು	sustu	tiredness, fatigue	noun		health	ನನಗೆ ತುಂಬಾ ಸುಸ್ತಾಗಿದೆ.	I am very tired.
+981	ವೈಫೈ	vaiphai	wifi	noun		tech	ಇಲ್ಲಿ ವೈಫೈ ಪಾಸ್ವರ್ಡ್ ಏನು?	What is the wifi password here?
+982	ಮುಗಿ	mugi	to end, to finish	verb		actions	ನನ್ನ ಕೆಲಸ ಮುಗಿಯಿತು.	My work is finished.
+983	ಹೊಲಿ	holi	to sew, to stitch	verb		home	ಅಜ್ಜಿ ಬಟ್ಟೆ ಹೊಲಿಯುತ್ತಾರೆ.	Grandmother sews clothes.
+984	ಮುದುಕ	muduka	old man	noun	ಮುದುಕ	people	ಒಬ್ಬ ಮುದುಕ ರಸ್ತೆ ದಾಟುತ್ತಿದ್ದರು.	An old man was crossing the road.
+985	ಪಾಸ್ವರ್ಡ್	paasvard	password	noun		tech	ನನ್ನ ಪಾಸ್ವರ್ಡ್ ಮರೆತುಹೋಯಿತು.	I forgot my password.
+986	ಕ್ಷಮಿಸು	kshamisu	to forgive, to excuse	verb		actions	ಕ್ಷಮಿಸಿ, ನನಗೆ ತಡವಾಯಿತು.	Sorry, I am late.
+987	ಸುರಿ	suri	to pour; to pour down	verb		food	ಲೋಟಕ್ಕೆ ನೀರು ಸುರಿಯಿರಿ.	Pour water into the glass.
+988	ದಿಂಬು	dimbu	pillow	noun		home	ನನಗೆ ಇನ್ನೊಂದು ದಿಂಬು ಬೇಕು.	I need another pillow.
+989	ವಾರಾಂತ್ಯ	vaaraantya	weekend	noun		time	ವಾರಾಂತ್ಯದಲ್ಲಿ ನಾವು ಊರಿಗೆ ಹೋಗುತ್ತೇವೆ.	We go to our hometown on weekends.
+990	ಸೋಮಾರಿ	somaari	lazy	adj		describing	ಅವನು ಸ್ವಲ್ಪ ಸೋಮಾರಿ.	He is a bit lazy.
+991	ನಿಂಬೆಹಣ್ಣು	nimbehannu	lemon	noun		food	ನೀರಿಗೆ ನಿಂಬೆಹಣ್ಣು ಹಿಂಡಿ.	Squeeze lemon into the water.
+992	ಬಾಟಲಿ	baatali	bottle	noun		home	ಒಂದು ಬಾಟಲಿ ನೀರು ಕೊಡಿ.	Give me a bottle of water.
+993	ಮಾವಿನಹಣ್ಣು	maavinahannu	mango	noun		food	ಬೇಸಿಗೆಯಲ್ಲಿ ಮಾವಿನಹಣ್ಣು ಸಿಗುತ್ತದೆ.	Mangoes are available in summer.
+994	ಉತ್ತೀರ್ಣ	utteerna	passed (exam)	adj		school	ಅವನು ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣನಾದ.	He passed the exam.
+995	ಕೆನ್ನೆ	kenne	cheek	noun		body	ಮಗುವಿನ ಕೆನ್ನೆ ಮೃದು.	The child's cheeks are soft.
+996	ಕೊಯ್ಯು	koyyu	to cut, to harvest, to pluck	verb		food	ರೈತರು ಬೆಳೆ ಕೊಯ್ಯುತ್ತಿದ್ದಾರೆ.	The farmers are harvesting the crop.
+997	ತಟ್ಟು	tattu	to knock, to pat, to tap	verb		actions	ಯಾರೋ ಬಾಗಿಲು ತಟ್ಟಿದರು.	Somebody knocked on the door.
+998	ಬೆಂಡೆಕಾಯಿ	bendekaayi	okra, ladies' finger	noun		food	ಬೆಂಡೆಕಾಯಿ ಪಲ್ಯ ಮಾಡಿ.	Make okra curry.
+999	ರಸೀದಿ	raseedi	receipt	noun		money	ರಸೀದಿ ಕೊಡಿ.	Give me a receipt.
+1000	ಹೊಸಬ	hosaba	newcomer, stranger	noun		people	ನಾನು ಈ ಊರಿಗೆ ಹೊಸಬ.	I am new to this town.

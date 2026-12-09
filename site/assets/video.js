@@ -4,6 +4,8 @@
   const rows = $$('.vline');
   const lines = rows.map(r => ({ row: r, start: +r.dataset.start, end: +r.dataset.end }));
   const box = $('#ytbox'), frame = $('#yt'), net = $('#vnet');
+  let rate = HS.store ? HS.store.get('vrate', 1) : 1, shadowing = false;
+  try { rate = JSON.parse(localStorage.getItem('vrate')) || 1; } catch {}
   let yt = null, ready = false, vtoken = 0, seg = null, selfPause = false, hiTimer = 0, lastHi = -1;
 
   // tap a word = its meaning (no audio for single words here)
@@ -57,7 +59,7 @@
       const ok = await waitEnd(my, ln.end);
       if (!ok || my !== vtoken) return;
       selfPause = true; yt.pauseVideo(); setTimeout(() => { selfPause = false; }, 400);
-      if (k < n) await sleep(Math.max(1200, (ln.end - ln.start) * 1000 * 1.1));
+      if (k < n) await sleep(Math.max(1200, (ln.end - ln.start) * 1000 * 1.1 / rate));
     }
     if (my === vtoken) { seg = null; resetUi(); }
   }
@@ -67,11 +69,43 @@
   });
   HS.onStop(() => { if (seg) stopSeg(false); });
 
+  // ---------- speed and shadow mode (listen to a line, then say it yourself in the pause) ----------
+  const ctl = document.createElement('div'); ctl.className = 'vctl';
+  ctl.innerHTML = '<span class="small">Speed</span>' + [0.5, 0.75, 1].map(r => `<button type="button" class="vspd" data-r="${r}">${r}×</button>`).join('') +
+    '<button type="button" class="vshadow">Shadow mode</button>';
+  box.after(ctl);
+  const paintSpd = () => $$('.vspd', ctl).forEach(b => b.classList.toggle('active', +b.dataset.r === rate));
+  const applyRate = () => { if (ready) try { yt.setPlaybackRate(rate); } catch {} };
+  $$('.vspd', ctl).forEach(b => b.onclick = () => { rate = +b.dataset.r; try { localStorage.setItem('vrate', JSON.stringify(rate)); } catch {} paintSpd(); applyRate(); });
+  paintSpd();
+  const shBtn = $('.vshadow', ctl);
+  const stopShadow = () => { shadowing = false; shBtn.classList.remove('active'); shBtn.textContent = 'Shadow mode'; };
+  shBtn.onclick = async () => {
+    if (shadowing) { stopShadow(); stopSeg(); return; }
+    if (needVideo()) return;
+    HS.stop(); stopSeg(); stopFollow();
+    shadowing = true; shBtn.classList.add('active'); shBtn.textContent = '■ Stop shadowing';
+    for (let i = Math.max(0, lastHi); i < lines.length && shadowing; i++) {
+      const my = ++vtoken, ln = lines[i];
+      seg = { i, n: 1 }; rows.forEach(r => r.classList.remove('playing')); ln.row.classList.add('playing'); highlight(i);
+      yt.seekTo(ln.start, true); yt.playVideo();
+      const ok = await waitEnd(my, ln.end);
+      if (!ok || !shadowing) break;
+      selfPause = true; yt.pauseVideo(); setTimeout(() => { selfPause = false; }, 400);
+      ln.row.classList.remove('playing'); ln.row.classList.add('yourturnnow');
+      await sleep(Math.max(1800, (ln.end - ln.start) * 1000 * 1.3 / rate));   // your turn: say the line
+      ln.row.classList.remove('yourturnnow');
+      if (my !== vtoken) break;
+    }
+    seg = null; resetUi(); stopShadow();
+  };
+  HS.onStop(() => { if (shadowing) stopShadow(); });
+
   // ---------- the YouTube player ----------
   const onState = e => {
     // 1 playing, 2 paused, 0 ended
     if (e.data === 1) { if (!seg) startFollow(); }
-    else if (e.data === 2 || e.data === 0) { stopFollow(); if (seg && !selfPause) stopSeg(false); }
+    else if (e.data === 2 || e.data === 0) { stopFollow(); if (seg && !selfPause) { stopSeg(false); stopShadow(); } }
   };
   const boot = () => {
     if (!navigator.onLine) return offline('offline');
@@ -79,7 +113,7 @@
     frame.src = frame.dataset.src + origin;
     let loaded = false;
     window.onYouTubeIframeAPIReady = () => {
-      yt = new YT.Player(frame, { events: { onReady: () => { ready = true; loaded = true; $('.ytwait') && $('.ytwait').remove(); }, onStateChange: onState, onError: () => offline('blocked') } });
+      yt = new YT.Player(frame, { events: { onReady: () => { ready = true; loaded = true; applyRate(); $('.ytwait') && $('.ytwait').remove(); }, onStateChange: onState, onError: () => offline('blocked') } });
     };
     const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; s.onerror = () => offline('blocked');
     document.head.append(s);
