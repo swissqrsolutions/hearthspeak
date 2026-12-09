@@ -67,7 +67,7 @@
   const toggleEx = tx => {
     const li = tx.closest('.vrow'), ex = $('.vex', li), r = rows.find(x => x[0] === +li.dataset.r);
     if (ex.hidden && !ex.innerHTML) {
-      ex.innerHTML = r[7] ? `<div class="exkn script" dir="ltr">${esc(r[7])}</div><div class="exen">${esc(r[8])}</div>${r[10] ? `<button class="wplay" type="button" data-src="audio/e${r[0]}.mp3" aria-label="Play example">${PLAY}${STOP}</button>` : ''}` : '<div class="small">No example yet.</div>';
+      ex.innerHTML = r[7] ? `<div class="exkn script" dir="ltr">${esc(r[7])}</div>${r[11] ? `<div class="tr">${esc(r[11])}</div>` : ''}<div class="exen">${esc(r[8])}</div>${r[10] ? `<button class="wplay" type="button" data-src="audio/e${r[0]}.mp3" aria-label="Play example">${PLAY}${STOP}</button>` : ''}` : '<div class="small">No example yet.</div>';
     }
     ex.hidden = !ex.hidden; tx.setAttribute('aria-expanded', String(!ex.hidden)); li.classList.toggle('open', !ex.hidden);
   };

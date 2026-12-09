@@ -45,6 +45,36 @@ function glossFor(langKey) {
     for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.tsv') && !f.startsWith('video-'))) readGloss(path.join(dir, f), m);
   return (glossCache[langKey] = m);
 }
+
+// Kannada script -> Latin, same style as the lesson `tr` lines (ā ē ō ṭ ḍ ṇ ḷ ś ṣ, ch for ಚ, anusvara by the next consonant)
+const KV = { 'ಅ':'a','ಆ':'ā','ಇ':'i','ಈ':'ī','ಉ':'u','ಊ':'ū','ಋ':'r̥','ಎ':'e','ಏ':'ē','ಐ':'ai','ಒ':'o','ಓ':'ō','ಔ':'au' };
+const KC = { 'ಕ':'k','ಖ':'kh','ಗ':'g','ಘ':'gh','ಙ':'ṅ','ಚ':'ch','ಛ':'chh','ಜ':'j','ಝ':'jh','ಞ':'ñ','ಟ':'ṭ','ಠ':'ṭh','ಡ':'ḍ','ಢ':'ḍh','ಣ':'ṇ','ತ':'t','ಥ':'th','ದ':'d','ಧ':'dh','ನ':'n','ಪ':'p','ಫ':'ph','ಬ':'b','ಭ':'bh','ಮ':'m','ಯ':'y','ರ':'r','ಱ':'ṟ','ಲ':'l','ಳ':'ḷ','ವ':'v','ಶ':'ś','ಷ':'ṣ','ಸ':'s','ಹ':'h','ೞ':'ḻ' };
+const KM = { 'ಾ':'ā','ಿ':'i','ೀ':'ī','ು':'u','ೂ':'ū','ೃ':'r̥','ೆ':'e','ೇ':'ē','ೈ':'ai','ೊ':'o','ೋ':'ō','ೌ':'au' };
+const KD = '೦೧೨೩೪೫೬೭೮೯';
+function anus(next) {
+  const c = KC[next] || '';
+  if (/^(k|g)/.test(c)) return 'ṅ'; if (/^(ch|j)/.test(c)) return 'ñ'; if (/^(ṭ|ḍ)/.test(c)) return 'ṇ';
+  if (/^(t|d|n)/.test(c)) return 'n'; if (/^(p|b|m)/.test(c)) return 'm'; return 'ṃ';
+}
+function translitKn(text) {
+  const a = [...String(text || '').replace(/\u200c|\u200d/g, '')]; let out = '';
+  for (let i = 0; i < a.length; i++) {
+    const ch = a[i];
+    if (KC[ch]) {
+      let base = KC[ch];
+      if (a[i + 1] === '಼') { base = ch === 'ಫ' ? 'f' : ch === 'ಜ' ? 'z' : base; i++; }
+      const n = a[i + 1];
+      if (n === '್') { out += base; i++; }
+      else if (KM[n]) { out += base + KM[n]; i++; }
+      else out += base + 'a';
+    } else if (KV[ch]) out += KV[ch];
+    else if (ch === 'ಂ') out += anus(a[i + 1]);
+    else if (ch === 'ಃ') out += 'ḥ';
+    else if (KD.includes(ch)) out += KD.indexOf(ch);
+    else out += ch;
+  }
+  return out.replace(/(^|[.!?…]\s+)(\p{Ll})/gu, (m, p, c) => p + c.toUpperCase());
+}
 const ICON = {
   play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',
   stop: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5" fill="currentColor"/></svg>',
@@ -220,7 +250,7 @@ function buildVocab() {
     const has = (kind, rank) => exists(path.join(kdir, 'audio', `${kind}${rank}.mp3`)) ? 1 : 0;
     const data = rows.filter(r => r[1]).map(r => {
       const rank = +r[0] || 0;
-      return [rank, r[1], r[2] || '', r[3] || '', r[4] || '', r[5] || '', r[6] || '', r[7] || '', r[8] || '', has('w', rank), has('e', rank)];
+      return [rank, r[1], r[2] || '', r[3] || '', r[4] || '', r[5] || '', r[6] || '', r[7] || '', r[8] || '', has('w', rank), has('e', rank), translitKn(r[7] || '')];
     });
     write(path.join(kdir, 'core.json'), JSON.stringify({ v: 1, rows: data }));
     note = `${data.length} words`;
@@ -255,7 +285,7 @@ function buildGrammar() {
   write(path.join(kdir, 'index.html'), shell({ title: 'Hearthspeak · Grammar', root: '../../', kroot: '../', tab: 'grammar', head: topbar('Grammar'), main: idxMain, scripts: [jsTag('../../', 'app.js', ASSETV.js)], pageClass: 'listpage' }));
   topics.forEach((t, ti) => {
     const audioFor = (pi, ei) => { const f = `${slug(t.id)}-${pi}-${ei}.mp3`, p = path.join(kdir, 'audio', f); return exists(p) ? `../audio/${f}?v=${ver(p)}` : ''; };
-    const ex = (e, pi, ei) => { const au = audioFor(pi, ei); return `<li class="ex"><div class="exkn script" dir="ltr">${esc(e.kn)}</div><div class="exen">${esc(e.en)}${e.from ? ` <small class="from">(${esc(e.from)})</small>` : ''}</div>${au ? `<button class="aplay" type="button" data-src="${au}" aria-label="Play">${ICON.play}${ICON.stop}</button>` : ''}</li>`; };
+    const ex = (e, pi, ei) => { const au = audioFor(pi, ei); return `<li class="ex"><div class="exkn script" dir="ltr">${esc(e.kn)}</div><div class="tr">${esc(translitKn(e.kn))}</div><div class="exen">${esc(e.en)}${e.from ? ` <small class="from">(${esc(e.from)})</small>` : ''}</div>${au ? `<button class="aplay" type="button" data-src="${au}" aria-label="Play">${ICON.play}${ICON.stop}</button>` : ''}</li>`; };
     const points = (t.points || []).map((p, pi) => `
       <section class="gpoint">
         <h2>${md(p.h)}</h2>
@@ -292,6 +322,7 @@ function buildVideos(lessonGloss) {
     const lines = (v.lines || []).map((l, i) => `
     <div class="vline" data-i="${i}" data-start="${+l.start || 0}" data-end="${+l.end || 0}">
       <div class="vkn script" dir="ltr">${wrap(l.kn)}</div>
+      <div class="tr">${esc(translitKn(l.kn))}</div>
       <div class="ven">${esc(l.en)}</div>
       <div class="ctl">
         <button class="vplay" type="button" aria-label="Play this part of the video">${ICON.play}${ICON.stop}<span class="lbl">Play</span></button>
@@ -302,7 +333,7 @@ function buildVideos(lessonGloss) {
     </div>`).join('');
     const turns = (v.yourturn || []).map((y, i) => {
       const f = `${slug(v.id)}-yt${i}.mp3`, p = path.join(kdir, 'audio', f), au = exists(p) ? `../audio/${f}?v=${ver(p)}` : '';
-      return `<li class="turn"><div class="turnq">${esc(y.en)}</div><button class="reveal" type="button">Show model answer</button><div class="turna" hidden><div class="script" dir="ltr">${esc(y.kn)}</div>${au ? `<button class="aplay" type="button" data-src="${au}" aria-label="Play model answer">${ICON.play}${ICON.stop}</button>` : ''}</div></li>`;
+      return `<li class="turn"><div class="turnq">${esc(y.en)}</div><button class="reveal" type="button">Show model answer</button><div class="turna" hidden><div class="script" dir="ltr">${esc(y.kn)}</div><div class="tr">${esc(translitKn(y.kn))}</div>${au ? `<button class="aplay" type="button" data-src="${au}" aria-label="Play model answer">${ICON.play}${ICON.stop}</button>` : ''}</div></li>`;
     }).join('');
     const main = `<a class="backlink" href="../index.html">◀ All videos</a>
 <h1 class="gtitle">${esc(v.title)}</h1>
