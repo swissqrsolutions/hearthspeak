@@ -1,0 +1,644 @@
+lines:
+  - chapter: Chapter 1 — The first morning meeting
+  - section: Gate, rules and the morning meeting
+    learn: 'newsroom words: suddimane (newsroom), vārte (bulletin), saṃpādaka (editor), iṇṭarn (intern), aiḍi kārḍ, rātri pāḷi (night shift) · obligations: ... irabēku (must be), ... hōgabāradu (must not go) · polite requests: sahi māḍi, kēḷi, banni · dates and days: navembar 23, sōmavāra (Monday), tārīkhu (date) · ordinals: modalanēya, eraḍanēya, mūranēya · time: ombattu gaṇṭe, ombattūvare (9:30)'
+  - scene: Monday, 23 November 2026, 9:00 in the morning. The gate of the studio of Namma Nadu Vaarte, a three-storey building in Rajajinagar, Bengaluru. Chaitra stands with a new notebook and a file of certificates. Santosh, the cameraman, sits in the gatehouse beside a camera bag and the visitors' register.
+  - who: santosh
+    t: ನೀವು ಹೊಸ ಇಂಟರ್ನ್ ಅಲ್ವಾ? ಚೈತ್ರಾ ಗೌಡ?
+    tr: Nīvu hosa iṇṭarn alvā? Chaitrā Gauḍa?
+    en: You're the new intern, aren't you? Chaitra Gowda?
+  - who: chaitra
+    t: ಹೌದು. ಇವತ್ತು ನನ್ನ ಮೊದಲ ದಿನ. ನಾನು ಮಂಡ್ಯದ ಹುಡುಗಿ, ಈಗ ನಾಗರಭಾವಿಯಲ್ಲಿ ಇದ್ದೀವಿ. ಬೇಗ ಬಂದುಬಿಟ್ಟೆ, ಇನ್ನೂ ಒಂಬತ್ತು ಗಂಟೆ ಅಷ್ಟೇ.
+    tr: Hauḍu. Ivattu nanna modala dina. Nānu Maṇḍyada huḍugi, īga Nāgarabhāviyalli iddīvi. Bēga bandubiṭṭe, innū ombattu gaṇṭe aṣṭē.
+    en: Yes. Today is my first day. I'm a Mandya girl, and we live in Nagarbhavi now. I've come early; it's only nine o'clock.
+  - who: santosh
+    t: ಒಳ್ಳೆಯದು. ನಾನು ಸಂತೋಷ್, ಛಾಯಾಗ್ರಾಹಕ. ಕ್ಯಾಮೆರಾ ತಗೊಂಡು ಹೊರಗೆ ಹೋಗೋದು ನನ್ನ ಕೆಲಸ. ಐಡಿ ಕಾರ್ಡ್ ರಿಸೆಪ್ಷನ್‌ನಲ್ಲಿ ಸಿಗ್ತದೆ. ಈ ರಿಜಿಸ್ಟರ್‌ನಲ್ಲಿ ಸಹಿ ಮಾಡಿ.
+    tr: Oḷḷeyadu. Nānu Santōṣ, chāyāgrāhaka. Kyāmerā tagoṇḍu horage hōgōdu nanna kelasa. Aiḍi kārḍ risepṣan-nalli sigtade. Ī rijisṭar-nalli sahi māḍi.
+    en: Good. I'm Santosh, the cameraman. My job is to take the camera and go out. Your ID card is issued at reception. Please sign in this register.
+  - who: chaitra
+    t: ಸರ್, ನಿಮ್ಮನ್ನ ಏನಂತ ಕರೆಯಬೇಕು?
+    tr: Sar, nimmanna ēnanta kareyabēku?
+    en: Sir, what should I call you?
+  - who: santosh
+    t: ಸರ್ ಬೇಡ, ಸಂತೋಷ್ ಅಂದ್ರೆ ಸಾಕು. ಇಲ್ಲಿ ಮೇಡಂ ಅಂತ ಕರೆಯೋದು ಸಂಪಾದಕರನ್ನ ಮಾತ್ರ. ಬಾಕಿ ಎಲ್ರೂ ಹೆಸರು ಹಿಡಿದೇ ಕರೀತಾರೆ.
+    tr: Sar bēḍa, Santōṣ andre sāku. Illi mēḍaṃ anta karēyōdu saṃpādakarannu mātra. Bāki ellrū hesaru hiḍidē karītāre.
+    en: No ‘sir’, ‘Santosh’ is enough. Here only the editor is called ‘madam’. Everybody else is called by name.
+  - who: chaitra
+    t: ಸಂದರ್ಶನಕ್ಕೆ ಬಂದಾಗ ಸ್ಟುಡಿಯೋ ತುಂಬಾ ದೊಡ್ಡದು ಅನ್ನಿಸಿತ್ತು. ಈಗ ಒಳಗೆ ಹೋಗೋದಕ್ಕೆ ಸ್ವಲ್ಪ ಭಯ ಆಗ್ತಿದೆ.
+    tr: Sandarśanakke bandāga sṭuḍiyō tuṁbā doḍḍadu annisittu. Īga oḷage hōgōdakke svalpa bhaya āgtide.
+    en: When I came for the interview the studio felt very big. Now I'm a little afraid to go in.
+  - who: santosh
+    t: ಭಯ ಬೇಡ. ಮೊದಲ ದಿನ ಎಲ್ರಿಗೂ ಹಾಗೇ ಆಗ್ತದೆ. ಮೂರನೇ ಮಹಡಿಯಲ್ಲಿ ಸುದ್ದಿಮನೆ, ಎರಡನೇ ಮಹಡಿಯಲ್ಲಿ ಸ್ಟುಡಿಯೋ. ಮೇಡಂ ನಿಮ್ಮನ್ನ ಕಾಯ್ತಿದಾರೆ.
+    tr: Bhaya bēḍa. Modala dina ellrigū hāgē āgtade. Mūranē mahaḍiyalli suddimane, eraḍanē mahaḍiyalli sṭuḍiyō. Mēḍaṃ nimmanna kāytidāre.
+    en: Don't be afraid. It happens to everybody on the first day. The newsroom is on the third floor, the studio on the second. Madam is waiting for you.
+  - scene: The editor's glass-walled room on the third floor. Shailaja Nayak, the news editor, stands to meet her with a printed rota in her hand.
+  - who: shailaja
+    t: ಚೈತ್ರಾ, ಸ್ವಾಗತ. ಸುದ್ದಿಮನೆಗೆ ಬಂದಿರುವುದಕ್ಕೆ ಅಭಿನಂದನೆಗಳು. ಇಲ್ಲಿ ಕೆಲಸ ಮಾಡುವ ಮೊದಲು ಕೆಲವು ನಿಯಮಗಳನ್ನು ತಿಳಿದುಕೊಳ್ಳಬೇಕು.
+    tr: Chaitrā, svāgata. Suddimanege bandiruvudakke abhinandanegaḷu. Illi kelasa māḍuva modalu kelavu niyamagaḷannu tiḷidukoḷḷabēku.
+    en: Chaitra, welcome. Congratulations on joining the newsroom. Before you work here you must know a few rules.
+  - who: shailaja
+    t: ಮೊದಲನೆಯದಾಗಿ, ಐಡಿ ಕಾರ್ಡ್ ಯಾವಾಗಲೂ ಕುತ್ತಿಗೆಯಲ್ಲಿ ಇರಬೇಕು. ಎರಡನೆಯದಾಗಿ, ಕಂಟ್ರೋಲ್ ರೂಮ್‌ನೊಳಗೆ ಮೊಬೈಲ್ ಫೋನ್ ತೆಗೆದುಕೊಂಡು ಹೋಗಬಾರದು.
+    tr: Modalaneyadāgi, aiḍi kārḍ yāvāgalū kuttigeyalli irabēku. Eraḍaneyadāgi, kanṭrōl rūm-noḷage mobail phōn tegedukoṇḍu hōgabāradu.
+    en: First, your ID card must always be around your neck. Second, you must not carry a mobile phone into the control room.
+  - who: chaitra
+    t: ಸರಿ ಮೇಡಂ. ಕೆಲಸದ ಸಮಯ ಎಷ್ಟು ಗಂಟೆಯಿಂದ ಎಷ್ಟರವರೆಗೆ ಇರುತ್ತದೆ?
+    tr: Sari mēḍaṃ. Kelasada samaya eṣṭu gaṇṭeyinda eṣṭaravarege iruttade?
+    en: Understood, madam. From what time to what time are the working hours?
+  - who: shailaja
+    t: ಈ ವಾರ ಬೆಳಗಿನ ಪಾಳಿ. ಒಂಬತ್ತು ಗಂಟೆಯಿಂದ ಸಂಜೆ ಆರು ಗಂಟೆಯವರೆಗೆ. ರಾತ್ರಿ ಪಾಳಿಯಲ್ಲಿ ಇಂಟರ್ನ್‌ಗಳು ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ. ಅದನ್ನು ರವೀಂದ್ರ ಅವರ ತಂಡ ನೋಡಿಕೊಳ್ಳುತ್ತದೆ.
+    tr: Ī vāra beḷagina pāḷi. Ombattu gaṇṭeyinda saṃjē āru gaṇṭeyavarege. Rātri pāḷiyalli iṇṭarn-gaḷu kelasa māḍuvudilla. Adannu Ravīndra avara taṃḍa nōḍikoḷḷuttade.
+    en: This week it is the morning shift, from nine o'clock to six in the evening. Interns do not work the night shift. Ravindra's team takes care of that.
+  - who: chaitra
+    t: ಒಂಬತ್ತೂವರೆಗೆ ಬೆಳಗಿನ ಸಭೆ ಇದೆ ಅಂತ ಇಮೇಲ್‌ನಲ್ಲಿತ್ತು. ನಾನು ನೋಟ್‌ಬುಕ್ ತಂದಿದೀನಿ.
+    tr: Ombattūvarege beḷagina sabhe ide anta imēl-nallittu. Nānu nōṭbuk tandidīni.
+    en: The email said there is a morning meeting at nine-thirty. I've brought a notebook.
+  - who: shailaja
+    t: ಒಳ್ಳೆಯದು. ಸಭೆಯಲ್ಲಿ ಕೇಳಿಸಿಕೊಳ್ಳಿ, ಬರೆದುಕೊಳ್ಳಿ. ಪ್ರಶ್ನೆ ಇದ್ದರೆ ಸಭೆ ಮುಗಿದ ಮೇಲೆ ಕೇಳಿ. ಸಭೆಯ ನಡುವೆ ಯಾರೂ ಅಡ್ಡಿಪಡಿಸಬಾರದು.
+    tr: Oḷḷeyadu. Sabheyalli kēḷisikoḷḷi, baredukoḷḷi. Praśne iddare sabhe mugida mēle kēḷi. Sabheya naḍuve yārū aḍḍipaḍisabāradu.
+    en: Good. Listen and take notes in the meeting. If you have questions, ask after the meeting is over. Nobody should interrupt in the middle.
+  - section: The nine-thirty meeting
+    learn: 'beats: krīḍā vibhāga (sports desk), vāṇijya suddi (business news), aparādha suddi (crime news), mukhya suddi (top story) · reported speech: ... eṃdu tiḷisiddāre (formal) ↔ ... anta hēḷidāre (spoken) · sources: suddi mūla (news source), suddi saṃsthe (news agency), pratyakṣadarśi (eyewitness), khachitapaḍisu (confirm) · the week''s rota: iṃdu havāmāna, nāḷe krīḍe, budhavāra vijñāna'
+  - scene: '9:30. The newsroom: twelve desks, a wall of television screens, a whiteboard with the day''s topics in red marker. Shailaja stands at the whiteboard. Manju, Sunanda, Farhan and Ravindra sit in a half circle with tea. Chaitra sits at the end with her notebook.'
+  - who: shailaja
+    t: ಸರಿ, ಬೆಳಗಿನ ಸಭೆ ಶುರು ಮಾಡೋಣ. ಇಂದು ನವೆಂಬರ್ 23, ಸೋಮವಾರ. ಮೊದಲು ಒಂದು ಪರಿಚಯ. ಇವರು ಚೈತ್ರಾ ಗೌಡ, ಈ ವಾರದ ಇಂಟರ್ನ್. ಪತ್ರಿಕೋದ್ಯಮದಲ್ಲಿ ಸ್ನಾತಕೋತ್ತರ ಪದವಿ ಪಡೆದಿದ್ದಾರೆ.
+    tr: Sari, beḷagina sabhe śuru māḍōṇa. Iṃdu navembar 23, sōmavāra. Modalu omdu parichaya. Ivaru Chaitrā Gauḍa, ī vārada iṇṭarn. Patrikōdyamadalli snātakōttara padavi paḍediddāre.
+    en: All right, let's begin the morning meeting. Today is Monday, November 23. First, an introduction. This is Chaitra Gowda, this week's intern. She holds a master's degree in journalism.
+  - who: manju
+    t: ನಮಸ್ಕಾರ ಚೈತ್ರಾ. ನಾನು ಮಂಜುನಾಥ ನಾಯ್ಕ, ಕ್ರೀಡಾ ವಿಭಾಗ. ನಾಳೆ ನಿಮ್ಮ ಕ್ರಿಕೆಟ್ ಜ್ಞಾನ ಎಷ್ಟಿದೆ ಅಂತ ನೋಡ್ತೀನಿ, ತಯಾರಾಗಿರಿ.
+    tr: Namaskāra Chaitrā. Nānu Mañjunātha Nāyk, krīḍā vibhāga. Nāḷe nimma krikeṭ jñāna eṣṭide anta nōḍtīni, tayārāgiri.
+    en: Namaskara, Chaitra. I'm Manjunath Naik, sports desk. Tomorrow I'll see how much cricket you know, so be ready.
+  - who: chaitra
+    t: ನಮಸ್ಕಾರ ಸರ್. ಪ್ರಯತ್ನ ಮಾಡ್ತೀನಿ.
+    tr: Namaskāra sar. Prayatna māḍtīni.
+    en: Namaskara, sir. I'll try.
+  - who: shailaja
+    t: ಈಗ ಮುಖ್ಯ ಸುದ್ದಿಗಳು. ಸುನಂದಾ, ಹವಾಮಾನದಿಂದ ಶುರು ಮಾಡಿ.
+    tr: Īga mukhya suddigaḷu. Sunandā, havāmānadinda śuru māḍi.
+    en: Now the top stories. Sunanda, please start with the weather.
+  - who: sunanda
+    t: ಹಿಂಗಾರು ಮಳೆಯ ಕಾಲ ಇನ್ನೂ ಮುಗಿದಿಲ್ಲ. ಇಂದು ಹವಾಮಾನ ಇಲಾಖೆಯ ಮುನ್ಸೂಚನೆಯನ್ನು ನೋಡಿ ಒಂದು ಸಂಕ್ಷಿಪ್ತ ವರದಿ ಸಿದ್ಧಪಡಿಸುತ್ತೇನೆ. ಚೈತ್ರಾ ನನ್ನ ಜೊತೆ ಇರಲಿ.
+    tr: Hiṅgāru maḷeya kāla innū mugidilla. Iṃdu havāmāna ilākheya munsūchaneyannu nōḍi omdu saṅkṣipta varadi siddhapaḍisuttēne. Chaitrā nanna jote irali.
+    en: The post-monsoon rains season has not ended yet. Today I will look at the meteorological department's forecast and prepare a brief report. Let Chaitra stay with me.
+  - who: manju
+    t: ಕ್ರೀಡೆಯಲ್ಲಿ ಇಂದು ದೊಡ್ಡ ಸುದ್ದಿ ಇಲ್ಲ. ಆದರೆ ವರ್ಷ ಮುಗಿಯುತ್ತಿದೆ. ಅದಕ್ಕೆ ‘ವರ್ಷದ ಹಿನ್ನೋಟ 2026’ ಅನ್ನೋ ವಿಶೇಷ ಕಾರ್ಯಕ್ರಮ ಯೋಜಿಸಿದೀನಿ. ಅದರ ಕೆಲಸ ಶುರುವಾಗಿದೆ.
+    tr: Krīḍeyalli iṃdu doḍḍa suddi illa. Ādare varṣa mugiyuttide. Adakke ‘varṣada hinnōṭa 2026’ annō viśēṣa kāryakrama yōjisidīni. Adara kelasa śuruvāgide.
+    en: There is no big news in sports today. But the year is ending. For that I've planned a special programme called ‘Year in Review 2026’. The work on it has started.
+  - who: farhan
+    t: ಕಳೆದ ವಾರ ನಡೆದ ಬೆಂಗಳೂರು ಟೆಕ್ ಸಮ್ಮಿಟ್‌ನ ಫಾಲೋ-ಅಪ್ ಮಾಡ್ತಿದೀನಿ. ಜೊತೆಗೆ ಐಟಿ ಕಂಪನಿಗಳಲ್ಲಿ ಉದ್ಯೋಗದ ಬಗ್ಗೆ ಜನರಿಗೆ ಚಿಂತೆ ಇದೆ. ಅದರ ಮೇಲೂ ಕೆಲಸ ಮಾಡ್ತಿದೀನಿ.
+    tr: Kaḷeda vāra naḍeda Beṅgaḷūru ṭek sammiṭ-na phālō-ap māḍtidīni. Jotege aiṭi kampanigaḷalli udyōgada bagge janarige chinte ide. Adara mēlū kelasa māḍtidīni.
+    en: I'm doing a follow-up on the Bengaluru Tech Summit that was held last week. Also, people are worried about jobs in IT companies. I'm working on that too.
+  - who: shailaja
+    t: ಈ ವರ್ಷದ ಬೆಂಗಳೂರು ಟೆಕ್ ಸಮ್ಮಿಟ್ ನವೆಂಬರ್ 17ರಿಂದ 19ರವರೆಗೆ ನಡೆಯಿತು. ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅವರು 17ರಂದು ಉದ್ಘಾಟಿಸಿದರು. ‘ಎಐ ಮತ್ತು ಅದರಾಚೆ’ ಎಂಬುದು ಈ ಸಲದ ವಿಷಯವಾಗಿತ್ತು. ಅದರ ಹಿನ್ನೆಲೆ ವರದಿ ಗುರುವಾರ ಬೇಕು.
+    tr: Ī varṣada Beṅgaḷūru ṭek sammiṭ navembar 17rinda 19ravarege naḍeyitu. Mukhyamantri Ḍi.Ke. Śivakumār avaru 17randu udghāṭisidaru. ‘Ei mattu adarāche’ eṃbudu ī salada viṣayavāgittu. Adara hinnele varadi guruvāra bēku.
+    en: This year's Bengaluru Tech Summit was held from November 17 to 19. Chief Minister D.K. Shivakumar inaugurated it on the 17th. ‘AI and Beyond’ was this time's theme. I need the background report on Thursday.
+  - who: shailaja
+    t: ಅಪರಾಧ ಮತ್ತು ನಾಗರಿಕ ಸುದ್ದಿಗಳನ್ನು ನಾನೇ ನೋಡಿಕೊಳ್ಳುತ್ತೇನೆ. ಪ್ರತಿ ಸುದ್ದಿಯ ಕೆಳಗೆ ಸುದ್ದಿ ಮೂಲವನ್ನು ಬರೆಯಿರಿ. ಮೂಲ ಇಲ್ಲದ ಸುದ್ದಿ ಬುಲೆಟಿನ್‌ಗೆ ಹೋಗುವುದಿಲ್ಲ.
+    tr: Aparādha mattu nāgarika suddigaḷannu nānē nōḍikoḷḷuttēne. Prati suddiya keḷage suddi mūlavannu bareyiri. Mūla illada suddi buleṭin-ge hōguvudilla.
+    en: I will look after the crime and civic news myself. Write the news source beneath every story. A story without a source does not go into the bulletin.
+  - who: chaitra
+    t: ಮೇಡಂ, ಮೂಲ ಅಂದ್ರೆ ಸುದ್ದಿ ಸಂಸ್ಥೆನಾ, ಅಥವಾ ನಾವೇ ಮಾತಾಡಿದ ವ್ಯಕ್ತಿನಾ?
+    tr: Mēḍaṃ, mūla andre suddi saṃsthenā, athavā nāvē mātāḍida vyaktinā?
+    en: Madam, does ‘source’ mean a news agency, or the person we ourselves spoke to?
+  - who: shailaja
+    t: ಎರಡೂ ಆಗಬಹುದು. ಸುದ್ದಿ ಸಂಸ್ಥೆಯ ವರದಿ ಇರಬಹುದು, ಅಧಿಕೃತ ಪ್ರಕಟಣೆ ಇರಬಹುದು, ಪ್ರತ್ಯಕ್ಷದರ್ಶಿ ಇರಬಹುದು. ಆದರೆ ಯಾವುದೇ ಸಂಖ್ಯೆಯನ್ನು ಎರಡನೇ ಮೂಲದಿಂದ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳದೆ ಪ್ರಸಾರ ಮಾಡುವಂತಿಲ್ಲ.
+    tr: Eraḍū āgabahudu. Suddi saṃsthe-ya varadi irabahudu, adhikṛta prakaṭaṇe irabahudu, pratyakṣadarśi irabahudu. Ādare yāvudē saṅkhyeyannu eraḍanē mūladinda khachitapaḍisikoḷḷade prasāra māḍuvantilla.
+    en: It can be either. It may be a news agency report, an official announcement or an eyewitness. But no number may be broadcast without being confirmed from a second source.
+  - who: shailaja
+    t: ಈಗ ಈ ವಾರದ ಹಂಚಿಕೆ. ಇಂದು ಹವಾಮಾನ, ನಾಳೆ ಕ್ರೀಡೆ, ಬುಧವಾರ ವಿಜ್ಞಾನ, ಗುರುವಾರ ಐಟಿ, ಶುಕ್ರವಾರ ಸಂಚಾರ ನಿಯಮಗಳು. ಶನಿವಾರದ ಬಗ್ಗೆ ಆಮೇಲೆ ಹೇಳುತ್ತೇನೆ.
+    tr: Īga ī vārada hañchike. Iṃdu havāmāna, nāḷe krīḍe, budhavāra vijñāna, guruvāra aiṭi, śukravāra sañchāra niyamagaḷu. Śanivārada bagge āmēle hēḷuttēne.
+    en: Now this week's allocation. Weather today, sports tomorrow, science on Wednesday, IT on Thursday, traffic rules on Friday. I'll tell you about Saturday later.
+  - who: chaitra
+    t: ಸರಿ ಮೇಡಂ. ಇಂದು ಸುನಂದಾ ಅವರ ಜೊತೆ ಹವಾಮಾನ ಡೆಸ್ಕ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡ್ತೀನಿ.
+    tr: Sari mēḍaṃ. Iṃdu Sunandā avara jote havāmāna ḍesk-nalli kelasa māḍtīni.
+    en: Fine, madam. Today I'll work on the weather desk with Sunanda.
+  - who: ravindra
+    t: ಸಭೆ ಮುಗಿದ ಮೇಲೆ ಹತ್ತು ನಿಮಿಷ ನನ್ನ ಬಳಿ ಬನ್ನಿ, ಚೈತ್ರಾ. ಕಾಪಿ ಡೆಸ್ಕ್‌ನ ಸ್ಟೈಲ್ ಶೀಟ್ ವಿವರಿಸುತ್ತೇನೆ. ಇಲ್ಲಿ ಬರೆಯುವುದು ಬೇರೆ, ಹೇಳುವುದು ಬೇರೆ.
+    tr: Sabhe mugida mēle hattu nimiṣa nanna baḷi banni, Chaitrā. Kāpi ḍesk-na sṭail śīṭ vivarisuttēne. Illi bareyuvudu bēre, hēḷuvudu bēre.
+    en: After the meeting come to me for ten minutes, Chaitra. I'll explain the copy desk's style sheet. Here, writing is one thing and speaking is another.
+  - who: manju
+    t: ರವೀಂದ್ರ ಸರ್ ಕಟ್ಟುನಿಟ್ಟು ಅಂತ ಹೆಸರು. ಆದ್ರೆ ಅವರ ತಿದ್ದುಪಡಿಯಿಂದ ಕಲಿಯೋದು ತುಂಬಾ ಇದೆ.
+    tr: Ravīndra sar kaṭṭuniṭṭu anta hesaru. Ādre avara tiddupaḍiyinda kaliyōdu tuṁbā ide.
+    en: Ravindra sir has a name for being strict. But there is a lot to learn from his corrections.
+  - section: 'The style sheet: write for the ear'
+    learn: 'formal ↔ spoken pairs: iṃdu ↔ ivattu · hēḷuttāre ↔ hēḷtāre · hēḷiddāre ↔ hēḷidāre · iddare ↔ iddre · eṃdare ↔ andre · formal -ddāre for a person, -ide for an institution (ilākhe tiḷiside) · one idea per sentence · dates: navembar 23randu · numbers need two sources · correction policy: tiddupaḍi prakaṭisuttēve (we publish a correction)'
+  - scene: '10:15. Ravindra''s desk, the copy desk: a long table, a red pen, a thick printed style sheet in a plastic folder. Chaitra''s practice draft lies on a sheet of paper between them.'
+  - who: ravindra
+    t: ಕುಳಿತುಕೊಳ್ಳಿ, ಚೈತ್ರಾ. ನಿಮ್ಮ ಮೊದಲ ಅಭ್ಯಾಸ ಕರಡು ನೋಡೋಣ. ಏನು ಬರೆದಿದ್ದೀರಿ, ಓದಿ.
+    tr: Kuḷitukoḷḷi, Chaitrā. Nimma modala abhyāsa karaḍu nōḍōṇa. Ēnu bareddīri, ōdi.
+    en: Please sit down, Chaitra. Let's look at your first practice draft. Read out what you've written.
+  - who: chaitra
+    t: ಇದು ಹವಾಮಾನದ ಬಗ್ಗೆ ಉದಾಹರಣೆಗೆ ಬರೆದ ಸಾಲು. ನಿಜವಾದ ಮುನ್ಸೂಚನೆ ಅಲ್ಲ. ‘ಇವತ್ತು ಬೆಂಗಳೂರಲ್ಲಿ ಮಳೆ ಬರ್ತದೆ ಅಂತ ಹವಾಮಾನ ಇಲಾಖೆಯವರು ಹೇಳ್ತಾರೆ.’
+    tr: Idu havāmānada bagge udāharaṇege bareda sālu. Nijavāda munsūchane alla. ‘Ivattu Beṅgaḷūralli maḷe bartade anta havāmāna ilākheyavaru hēḷtāre.’
+    en: This is a sample line I wrote about the weather. It's not a real forecast. ‘Today it will rain in Bengaluru, the weather department people say.’
+  - who: ravindra
+    t: ಓದಿದ್ದು ಸರಿ. ಆದರೆ ಬರೆದದ್ದು ಬೇರೆ ರೀತಿ ಇರಬೇಕು. ಮೊದಲ ತಪ್ಪು ‘ಇವತ್ತು’. ಸುದ್ದಿ ಪಾಠದಲ್ಲಿ ‘ಇಂದು’ ಎಂದು ಬರೆಯುತ್ತೇವೆ.
+    tr: Ōdiddu sari. Ādare baredaddu bēre rīti irabēku. Modala tappu ‘ivattu’. Suddi pāṭhadalli ‘iṃdu’ eṃdu bareyuttēve.
+    en: You read it correctly. But what is written must be in a different style. The first mistake is ‘ivattu’. In news text we write ‘indu’.
+  - who: chaitra
+    t: ಇವತ್ತು ಮತ್ತು ಇಂದು ಅರ್ಥ ಒಂದೇ ಅಲ್ವಾ ಸರ್? ಯಾಕೆ ಬದಲಿಸಬೇಕು?
+    tr: Ivattu mattu iṃdu artha ondē alvā sar? Yāke badalisabēku?
+    en: ‘Ivattu’ and ‘indu’ mean the same, don't they, sir? Why change it?
+  - who: ravindra
+    t: ಅರ್ಥ ಒಂದೇ. ಆದರೆ ವಾರ್ತೆ ಎಂದರೆ ವೀಕ್ಷಕರಿಗೆ ಒಂದು ನಿರ್ದಿಷ್ಟ ಧ್ವನಿ. ಮನೆಯಲ್ಲಿ ‘ಇವತ್ತು’ ಎನ್ನುತ್ತೇವೆ, ವಾರ್ತೆಯಲ್ಲಿ ‘ಇಂದು’. ಅದೇ ವಿಶ್ವಾಸ ಮೂಡಿಸುತ್ತದೆ.
+    tr: Artha ondē. Ādare vārte eṃdare vīkṣakarige omdu nirdiṣṭa dhvani. Maneyalli ‘ivattu’ ennuttēve, vārteyalli ‘iṃdu’. Adē viśvāsa mūḍisuttade.
+    en: The meaning is the same. But for viewers, a bulletin has a particular voice. At home we say ‘ivattu’; in a bulletin, ‘indu’. That is what builds trust.
+  - who: ravindra
+    t: ಎರಡನೆಯ ತಪ್ಪು ‘ಹೇಳ್ತಾರೆ’. ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ಪೂರ್ಣ ರೂಪ ಬೇಕು. ಮತ್ತೆ ಹವಾಮಾನ ಇಲಾಖೆ ಮುನ್ಸೂಚನೆಯನ್ನು ಈಗಾಗಲೇ ಪ್ರಕಟಿಸಿದೆ. ಹಾಗಾಗಿ ‘ತಿಳಿಸಿದೆ’ ಎಂದು ಪೂರ್ಣಗೊಂಡ ರೂಪದಲ್ಲಿ ಬರೆಯಿರಿ.
+    tr: Eraḍaneya tappu ‘hēḷtāre’. Skript-nalli pūrṇa rūpa bēku. Matte havāmāna ilākhe munsūchaneyannu īgāgalē prakaṭiside. Hāgāgi ‘tiḷiside’ eṃdu pūrṇagoṇḍa rūpadalli bareyiri.
+    en: The second mistake is ‘heltaare’. A script needs the full form. Besides, the weather department has already published the forecast. So write ‘has informed’ in the completed form.
+  - who: chaitra
+    t: ಅಂದರೆ ಮಾತಿನಲ್ಲಿ ‘ಹೇಳಿದಾರೆ’, ಬರಹದಲ್ಲಿ ‘ಹೇಳಿದ್ದಾರೆ’. ಗೌರವದ ರೂಪದಲ್ಲಿ ‘-ದ್ದಾರೆ’ ಅಂತ ಬರಬೇಕು, ಅಲ್ವಾ?
+    tr: Aṃdare mātinalli ‘hēḷidāre’, barahadalli ‘hēḷiddāre’. Gauravada rūpadalli ‘-ddāre’ anta barabēku, alvā?
+    en: So in speech it's ‘helidaare’, in writing ‘heliddaare’. In the honorific form it has to come as ‘-ddaare’, right?
+  - who: ravindra
+    t: ಸರಿಯಾಗಿ ಗ್ರಹಿಸಿದಿರಿ. ವ್ಯಕ್ತಿಗೆ ‘-ದ್ದಾರೆ’. ಇಲಾಖೆ ವ್ಯಕ್ತಿ ಅಲ್ಲ, ಸಂಸ್ಥೆ. ಆದ್ದರಿಂದ ‘ಹವಾಮಾನ ಇಲಾಖೆ ತಿಳಿಸಿದೆ’. ಮಾತಿನ ಪದಗಳು ಉದ್ಧರಣ ಚಿಹ್ನೆಯೊಳಗೆ ಮಾತ್ರ ಬರಬಹುದು, ಅದೂ ಯಾರಾದರೂ ನಿಜವಾಗಿ ಹಾಗೆ ಹೇಳಿದ್ದರೆ.
+    tr: Sariyāgi grahisidiri. Vyaktige ‘-ddāre’. Ilākhe vyakti alla, saṃsthe. Āddarinda ‘havāmāna ilākhe tiḷiside’. Mātina padagaḷu uddharaṇa chihneyoḷage mātra barabahudu, adū yārādarū nijavāgi hāge hēḷiddare.
+    en: You understood correctly. ‘-ddaare’ for a person. A department is not a person but an institution, so ‘the weather department has informed’ takes ‘-ide’. Spoken words may appear only inside quotation marks, and only if somebody really said them that way.
+  - who: chaitra
+    t: ‘ಮಳೆ ಬರ್ತದೆ’ ಅನ್ನೋದು? ಮುನ್ಸೂಚನೆಯಲ್ಲಿ ಅದು ಖಚಿತ ಅನ್ನೋ ಹಾಗೆ ಕೇಳಿಸ್ತದೆ ಅಲ್ವಾ?
+    tr: ‘Maḷe bartade’ annōdu? Munsūchaneyalli adu khachita annō hāge kēḷistade alvā?
+    en: And ‘it will rain’? In a forecast that sounds as if it's certain, doesn't it?
+  - who: ravindra
+    t: ಸರಿಯಾದ ಗಮನ. ಮುನ್ಸೂಚನೆಯಲ್ಲಿ ಖಚಿತತೆ ಇರುವುದಿಲ್ಲ. ‘ಮಳೆಯ ಸಾಧ್ಯತೆ ಇದೆ’ ಎಂದು ಬರೆಯಿರಿ. ಇನ್ನೊಂದು ನಿಯಮ. ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಒಂದೇ ವಿಷಯ. ಓದುವವರು ಉಸಿರು ತೆಗೆದುಕೊಳ್ಳಬೇಕು.
+    tr: Sariyāda gamana. Munsūchaneyalli khachitate iruvudilla. ‘Maḷeya sādhyate ide’ eṃdu bareyiri. Innondu niyama. Omdu vākyadalli omdē viṣaya. Ōduvavaru usiru tegedukoḷḷabēku.
+    en: 'A good observation. A forecast carries no certainty. Write ‘there is a possibility of rain’. Another rule: one idea in one sentence. The reader must be able to breathe.'
+  - who: chaitra
+    t: ಹಾಗಾದರೆ ಹೀಗೆ ಬರೆಯಲೇ? ‘ಇಂದು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮಳೆಯ ಸಾಧ್ಯತೆ ಇದೆ ಎಂದು ಹವಾಮಾನ ಇಲಾಖೆ ತಿಳಿಸಿದೆ.’
+    tr: Hāgādare hīge bareyalē? ‘Iṃdu Beṅgaḷūrinalli maḷeya sādhyate ide eṃdu havāmāna ilākhe tiḷiside.’
+    en: Then may I write it like this? ‘Today there is a possibility of rain in Bengaluru, the weather department has informed.’
+  - who: ravindra
+    t: ಒಳ್ಳೆಯದು. ಇನ್ನೆರಡು ವಿಷಯ. ದಿನಾಂಕ ‘ನವೆಂಬರ್ 23ರಂದು’ ಎಂದು ಬರೆಯಿರಿ. ಮತ್ತೆ ಯಾವುದೇ ಸಂಖ್ಯೆ ಎರಡು ಮೂಲಗಳಿಂದ ಖಚಿತವಾಗದೆ ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ಬರುವಂತಿಲ್ಲ.
+    tr: Oḷḷeyadu. Innaraḍu viṣaya. Dināṅka ‘navembar 23randu’ eṃdu bareyiri. Matte yāvudē saṅkhye eraḍu mūlagaḷinda khachitavāgade skript-nalli baruvantilla.
+    en: Good. Two more things. Write the date as ‘on November 23’. And no number may enter a script unless it is confirmed by two sources.
+  - who: chaitra
+    t: ತಪ್ಪಾಗಿ ಪ್ರಸಾರ ಆದ್ರೆ ಏನು ಮಾಡ್ತೀರಿ ಸರ್?
+    tr: Tappāgi prasāra ādre ēnu māḍtīri sar?
+    en: What do you do if something is broadcast wrongly, sir?
+  - who: ravindra
+    t: ತಪ್ಪನ್ನು ಮುಚ್ಚುವುದಿಲ್ಲ. ಅದೇ ದಿನ, ಅದೇ ವಾರ್ತೆಯಲ್ಲಿ ತಿದ್ದುಪಡಿ ಪ್ರಕಟಿಸುತ್ತೇವೆ. ವೀಕ್ಷಕರ ನಂಬಿಕೆ ನಮ್ಮ ಬಂಡವಾಳ.
+    tr: Tappannu muchchuvudilla. Adē dina, adē vārteyalli tiddupaḍi prakaṭisuttēve. Vīkṣakara naṃbike namma baṇḍavāḷa.
+    en: We do not hide the mistake. The same day, in the same bulletin, we publish a correction. The viewers' trust is our capital.
+  - section: 'From the control room: a bulletin, heard for the first time'
+    learn: 'bulletin voice: ... udghāṭisidaru (inaugurated), ... sañcharisuttittu (used to run), ... sañcharisalide (will run), ... kōralāgide (it is requested) · numbers read in words: hattombattu kilōmīṭar, hadināru nildāṇa · dates with case: 2025ra āgasṭ 10randu · headline style: noun phrases · teleprompter: ṭelipraṃpṭar'
+  - scene: '11:00. The control room: a glass wall onto the studio, a row of monitors, a sound desk. Chaitra''s phone is in a locker outside. Pallavi Kamath sits at the anchor desk under the lights. Ravindra and Chaitra stand behind the producer''s chair. This is a training drill: a practice bulletin that will not be broadcast.'
+  - scene: BULLETIN. Practice script, read by Pallavi.
+  - who: pallavi
+    t: ನಮಸ್ಕಾರ. ಮುಖ್ಯಾಂಶಗಳು. ನಮ್ಮ ಮೆಟ್ರೋ ಹಳದಿ ಮಾರ್ಗ. ಆರ್.ವಿ. ರಸ್ತೆಯಿಂದ ಬೊಮ್ಮಸಂದ್ರದವರೆಗೆ ಮೆಟ್ರೋ ಸೇವೆ.
+    tr: Namaskāra. Mukhyāṃśagaḷu. Namma meṭrō haḷadi mārga. Ār.Vi. rasteyinda Bommasandradavarege meṭrō sēve.
+    en: Namaskara. The headlines. Namma Metro's Yellow Line. Metro service from R.V. Road to Bommasandra.
+  - who: pallavi
+    t: ಬೆಂಗಳೂರಿನ ನಮ್ಮ ಮೆಟ್ರೋದ ಹಳದಿ ಮಾರ್ಗವು ಆರ್.ವಿ. ರಸ್ತೆಯಿಂದ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿ ಮೂಲಕ ಬೊಮ್ಮಸಂದ್ರದವರೆಗೆ ಹತ್ತೊಂಬತ್ತು ಕಿಲೋಮೀಟರ್ ಉದ್ದವಿದ್ದು, ಹದಿನಾರು ನಿಲ್ದಾಣಗಳನ್ನು ಹೊಂದಿದೆ.
+    tr: Beṅgaḷūrina namma meṭrōda haḷadi mārgavu Ār.Vi. rasteyinda elektrānik siṭi mūlaka Bommasandradavarege hattombattu kilōmīṭar uddaviddu, hadināru nildāṇagaḷannu hoṃdide.
+    en: The Yellow Line of Bengaluru's Namma Metro runs from R.V. Road through Electronic City to Bommasandra. It is nineteen kilometres long and has sixteen stations.
+  - who: pallavi
+    t: ಪ್ರಧಾನಮಂತ್ರಿಯವರು 2025ರ ಆಗಸ್ಟ್ 10ರಂದು ಈ ಮಾರ್ಗವನ್ನು ಉದ್ಘಾಟಿಸಿದರು. ಸಾರ್ವಜನಿಕ ಸೇವೆ ಆಗಸ್ಟ್ 11ರಿಂದ ಆರಂಭವಾಯಿತು.
+    tr: Pradhānamantriyavaru 2025ra āgasṭ 10randu ī mārgavannu udghāṭisidaru. Sārvajanika sēve āgasṭ 11rinda ārambhavāyitu.
+    en: The Prime Minister inaugurated this line on August 10, 2025. Public service began on August 11.
+  - who: pallavi
+    t: ಆರಂಭದಲ್ಲಿ ಸುಮಾರು ಇಪ್ಪತ್ತೈದು ನಿಮಿಷಗಳಿಗೊಮ್ಮೆ ರೈಲು ಸಂಚರಿಸುತ್ತಿತ್ತು. ಸೆಪ್ಟೆಂಬರ್ 10ರಿಂದ ಹತ್ತೊಂಬತ್ತು ನಿಮಿಷಗಳಿಗೊಮ್ಮೆ ಸಂಚರಿಸಲಿದೆ ಎಂದು ಆಗ ತಿಳಿಸಲಾಗಿತ್ತು.
+    tr: Ārambhadalli sumāru ippattaidu nimiṣagaḷigomme railu sañcharisuttittu. Septembar 10rinda hattombattu nimiṣagaḷigomme sañcharisalide eṃdu āga tiḷisalāgittu.
+    en: At the start, a train ran about once every twenty-five minutes. It was announced at the time that from September 10 it would run once every nineteen minutes.
+  - who: pallavi
+    t: ಪ್ರಯಾಣಿಕರು ಸಮಯಪಟ್ಟಿಗಾಗಿ ನಮ್ಮ ಮೆಟ್ರೋದ ಅಧಿಕೃತ ಪ್ರಕಟಣೆಯನ್ನು ನೋಡಬೇಕೆಂದು ಕೋರಲಾಗಿದೆ.
+    tr: Prayāṇikaru samayapaṭṭigāgi namma meṭrōda adhikṛta prakaṭaṇeyannu nōḍabēkeṃdu kōralāgide.
+    en: Passengers are requested to consult Namma Metro's official announcement for the timetable.
+  - who: chaitra
+    t: ಸರ್, ಈ ಪದಗಳೆಲ್ಲ ನನಗೆ ಗೊತ್ತು. ನಿಲ್ದಾಣ, ಉದ್ಘಾಟಿಸಿದರು, ಸಂಚರಿಸುತ್ತಿತ್ತು. ಆದರೆ ಈ ಧ್ವನಿಯಲ್ಲಿ ಇದುವರೆಗೆ ಕೇಳಿರಲಿಲ್ಲ. ಮನೆಯಲ್ಲಿ ‘ಸ್ಟೇಷನ್’ ಅಂತೀವಿ, ‘ಓಡಾಡ್ತಿತ್ತು’ ಅಂತೀವಿ.
+    tr: Sar, ī padagaḷella nanage gottu. Nildāṇa, udghāṭisidaru, sañcharisuttittu. Ādare ī dhvaniyalli iduvarege kēḷiralilla. Maneyalli ‘sṭēṣan’ antīvi, ‘ōḍāḍtittu’ antīvi.
+    en: 'Sir, I know all these words: station, inaugurated, was running. But I had never heard them in this voice. At home we say ‘station’ and ‘odaadtittu’.'
+  - who: ravindra
+    t: ಅದೇ ವ್ಯತ್ಯಾಸ. ಪಲ್ಲವಿ ಅವರು ಓದುವುದು ಟೆಲಿಪ್ರಾಂಪ್ಟರ್‌ನಲ್ಲಿ. ನಾವು ಬರೆದ ಸ್ಕ್ರಿಪ್ಟ್ ಅಲ್ಲಿ ಉರುಳುತ್ತದೆ. ಒಂದು ತಪ್ಪು ಪದ ಇದ್ದರೂ ಮನೆಮನೆಯಲ್ಲಿ ಜನ ಕೇಳುತ್ತಾರೆ.
+    tr: Adē vyatyāsa. Pallavi avaru ōduvudu ṭelipraṃpṭar-nalli. Nāvu bareda skript alli uruḷuttade. Omdu tappu pada iddarū manemaneyalli jana kēḷuttāre.
+    en: That is exactly the difference. Pallavi reads from the teleprompter. The script we write scrolls there. Even a single wrong word is heard by people in house after house.
+  - who: pallavi
+    t: ಚೈತ್ರಾ, ಮೊದಲ ಸಲ ಸ್ಟುಡಿಯೋ ನೋಡಿದರೆ ಎಲ್ಲರಿಗೂ ಹೀಗೇ ಆಗುತ್ತದೆ. ನಾನು ಓದುವ ಮೊದಲು ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಯಾವಾಗಲೂ ಎರಡು ಸಲ ಗಟ್ಟಿಯಾಗಿ ಓದಿಕೊಳ್ಳುತ್ತೇನೆ.
+    tr: Chaitrā, modala sala sṭuḍiyō nōḍidare ellarigū hīgē āguttade. Nānu ōduva modalu skript annu yāvāgalū eraḍu sala gaṭṭiyāgi ōdikoḷḷuttēne.
+    en: Chaitra, everybody feels this way when they see the studio for the first time. Before I read, I always read the script aloud twice.
+  - who: chaitra
+    t: ಇದನ್ನು ನಿಜವಾಗಿ ಪ್ರಸಾರ ಮಾಡ್ತೀರಾ?
+    tr: Idannu nijavāgi prasāra māḍtīrā?
+    en: Will you really broadcast this?
+  - who: ravindra
+    t: ಇಲ್ಲ. ಇದು ತರಬೇತಿಗಾಗಿ ಓದಿದ ಅಭ್ಯಾಸ ವಾರ್ತೆ. ಆದರೆ ಮೆಟ್ರೋ ವಿವರಗಳು ನಿಜ. ಎರಡು ಮೂಲಗಳಿಂದ ಖಚಿತಪಡಿಸಿದ್ದೇವೆ.
+    tr: Illa. Idu tarabētigāgi ōdida abhyāsa vārte. Ādare meṭrō vivaragaḷu nija. Eraḍu mūlagaḷinda khachitapaḍisiddēve.
+    en: No. This is a practice bulletin read for training. But the metro details are true. We have confirmed them from two sources.
+  - who: shailaja
+    t: ಚೈತ್ರಾ, ಒಂದು ಮಾತು. ನಿಮ್ಮ ಶುಕ್ರವಾರದ ಸ್ಕ್ರಿಪ್ಟ್ ತಪ್ಪಿಲ್ಲದೆ ಇದ್ದರೆ, ಶನಿವಾರ ನೀವೇ ನಲವತ್ತು ಸೆಕೆಂಡ್‌ನ ಒಂದು ಸುದ್ದಿಯನ್ನು ಪ್ರಸಾರದಲ್ಲಿ ಓದುತ್ತೀರಿ. ಹಾಗೆಂದು ನಾನು ಈಗಲೇ ಹೇಳುತ್ತಿದ್ದೇನೆ.
+    tr: Chaitrā, omdu mātu. Nimma śukravārada skript tappillade iddare, śanivāra nīvē nalavattu sekeṇḍ-na omdu suddiyannu prasāradalli ōduttīri. Hāgeṃdu nānu īgalē hēḷuttiddēne.
+    en: Chaitra, one word. If your Friday script is clean, on Saturday you yourself will read one forty-second item on air. I am telling you so right now.
+  - who: chaitra
+    t: ನಿಜವಾಗಿಯೂ ಮೇಡಂ? ನನ್ನಿಂದ ಆಗುತ್ತಾ?
+    tr: Nijavāgiyū mēḍaṃ? Nanninda āguttā?
+    en: Really, madam? Can I do it?
+  - who: shailaja
+    t: ಆಗುತ್ತದೆಯೋ ಇಲ್ಲವೋ ಎಂಬುದನ್ನು ಶುಕ್ರವಾರದ ಸ್ಕ್ರಿಪ್ಟ್ ನಿರ್ಧರಿಸುತ್ತದೆ. ಈಗ ಸುನಂದಾ ಅವರ ಡೆಸ್ಕ್‌ಗೆ ಹೋಗಿ. ಇಂದಿನ ಹವಾಮಾನ ನಿಮ್ಮ ಕೆಲಸ.
+    tr: Āguttadēyō illavō eṃbudannu śukravārada skript nirdharisuttade. Īga Sunandā avara ḍesk-ge hōgi. Iṃdina havāmāna nimma kelasa.
+    en: Whether you can or not, Friday's script will decide. Now go to Sunanda's desk. Today's weather is your job.
+  - section: '9 p.m.: the family news ritual'
+    learn: 'spoken retelling: ... anta hēḷidāre, ... āgtade anta, ... koḍtāraṃte · hearsay: -aṃte (hēḷidāraṃte) · everyday words: ivattu, ēnu suddi?, kūtkō · formal ↔ spoken: ‘tiḷisiddāre’ ↔ ‘hēḷidāraṃte’ · habit: prati dina ombattu gaṇṭe vārte nōḍōdu'
+  - scene: 9:00 at night. The living room in Nagarbhavi. Vasantha sits on the sofa with the remote. Ajja sits next to the window, with the day's Prajavani folded on his knee and his spectacles on his nose. Raghu has two newspapers beside him. Karthik is on the carpet with his phone. Chaitra comes in, changed, with her notebook.
+  - who: vasantha
+    t: ಒಂಬತ್ತು ಗಂಟೆ ಆಯ್ತು, ಸುದ್ದಿ ಶುರು. ಚೈತ್ರಾ, ಬಾ ಕೂತ್ಕೋ. ಇವತ್ತಿನಿಂದ ಈ ಸುದ್ದಿ ತಯಾರಾಗೋ ಜಾಗದಲ್ಲಿ ನೀನೇ ಇದೀಯ ಅಲ್ವಾ?
+    tr: Ombattu gaṇṭe āytu, suddi śuru. Chaitrā, bā kūtkō. Ivattininda ī suddi tayārāgō jāgadalli nīnē idīya alvā?
+    en: It's nine o'clock, the news is starting. Chaitra, come and sit. From today you are in the place where all this news is prepared, aren't you?
+  - who: thimme
+    t: ಏನವ್ವ, ಇವತ್ತಿನ ಸುದ್ದಿ ಏನು? ಪೇಪರ್ ಓದಿದೆ, ಆದ್ರೆ ನಿನ್ ಬಾಯಲ್ಲಿ ಕೇಳ್ಬೇಕು ಅನ್ನಿಸ್ತದೆ.
+    tr: Ēnavva, ivattina suddi ēnu? Pēpar ōdide, ādre nin bāyalli kēḷbēku annistade.
+    en: Well, child, what's today's news? I've read the paper, but I want to hear it from your mouth.
+  - who: chaitra
+    t: ಅಜ್ಜ, ಇವತ್ತು ನಾನು ಸುದ್ದಿ ಬರೆದಿಲ್ಲ. ಸುದ್ದಿ ಹೇಗೆ ಬರೆಯೋದು ಅಂತ ಕಲಿತೆ. ಅಷ್ಟೇ. ಇವತ್ತು ಕಲಿಕೆಯ ದಿನ.
+    tr: Ajja, ivattu nānu suddi baredilla. Suddi hēge bareyōdu anta kalite. Aṣṭē. Ivattu kalikeya dina.
+    en: Ajja, today I didn't write news. I learned how to write it. That's all. Today was a day of learning.
+  - who: raghu
+    t: ಮೊದಲ ದಿನ ಹೇಗಿತ್ತು? ಜನ ಹೇಗಿದಾರೆ? ಸಂಪಾದಕರು ಕಟ್ಟುನಿಟ್ಟಾ?
+    tr: Modala dina hēgittu? Jana hēgidāre? Saṃpādakaru kaṭṭuniṭṭā?
+    en: How was the first day? What are the people like? Is the editor strict?
+  - who: chaitra
+    t: ಕಟ್ಟುನಿಟ್ಟು, ಆದ್ರೆ ನ್ಯಾಯವಾಗಿ ಇದಾರೆ ಅಪ್ಪ. ಶೈಲಜಾ ಮೇಡಂ ಹೇಳಿದಾರೆ, ಯಾವ ಸಂಖ್ಯೆಯನ್ನೂ ಎರಡು ಮೂಲದಿಂದ ಖಚಿತಪಡಿಸದೆ ಓದಬಾರದು ಅಂತ.
+    tr: Kaṭṭuniṭṭu, ādre nyāyavāgi idāre appa. Śailaja mēḍaṃ hēḷidāre, yāva saṅkhyeyannū eraḍu mūladinda khachitapaḍisade ōdabāradu anta.
+    en: Strict, but fair, Appa. Shailaja madam has said that no number should be read without confirming it from two sources.
+  - who: raghu
+    t: ಅದು ಒಳ್ಳೆ ನಿಯಮ. ಬ್ಯಾಂಕಿನಲ್ಲೂ ಹಾಗೇ. ಲೆಕ್ಕ ಎರಡು ಸಲ ತಾಳೆ ಮಾಡ್ತಿದ್ದೆವು.
+    tr: Adu oḷḷe niyama. Byāṅkinallū hāgē. Lekka eraḍu sala tāḷe māḍtiddevu.
+    en: That is a good rule. In the bank too, we used to tally the accounts twice.
+  - who: karthik
+    t: ಚೈತ್ರಾ, ನೀನು ಯಾವಾಗ ಟಿವಿಲಿ ಬರ್ತೀಯ? ನಾವೆಲ್ಲ ನೋಡ್ಬೇಕು, ಮುಂಚೆನೇ ಹೇಳು.
+    tr: Chaitrā, nīnu yāvāga ṭiviyalli bartīya? Nāvella nōḍbēku, muṅchenē hēḷu.
+    en: Chaitra, when will you appear on TV? We all want to watch; tell us in advance.
+  - who: chaitra
+    t: ಇನ್ನೂ ಖಚಿತ ಇಲ್ಲ. ಮೇಡಂ ಹೇಳಿದ್ರು, ಶುಕ್ರವಾರದ ಸ್ಕ್ರಿಪ್ಟ್ ಸರಿಯಾದ್ರೆ ಶನಿವಾರ ನಲವತ್ತು ಸೆಕೆಂಡ್ ಓದೋಕೆ ಕೊಡ್ತಾರಂತೆ.
+    tr: Innū khachita illa. Mēḍaṃ hēḷidru, śukravārada skript sariyādre śanivāra nalavattu sekeṇḍ ōdōke koḍtāraṃte.
+    en: Not certain yet. Madam said that if Friday's script is right, they will let me read for forty seconds on Saturday, apparently.
+  - who: karthik
+    t: ಚೈತ್ರಾ, ಶನಿವಾರ ಟಿವಿಲಿ ನಿನ್ನ ನೋಡ್ಬೇಕು ಅಂತ ನಾನು ಆಫೀಸಲ್ಲಿ ಎಲ್ರಿಗೂ ಹೇಳ್ತೀನಿ. ಆದ್ರೆ ತಪ್ಪಿಲ್ಲದೆ ಓದು, ಆಯ್ತಾ?
+    tr: Chaitrā, śanivāra ṭiviyalli ninna nōḍbēku anta nānu āphīsalli ellarigū hēḷtīni. Ādre tappillade ōdu, āytā?
+    en: Chaitra, I'll tell everyone at the office to watch you on TV on Saturday. But read without mistakes, all right?
+  - who: raghu
+    t: ಆತುರ ಬೇಡ, ಕಾರ್ತಿಕ್. ಮೊದಲು ಶುಕ್ರವಾರದ ಸ್ಕ್ರಿಪ್ಟ್ ಆಗಲಿ. ಆಮೇಲೆ ಎಲ್ರಿಗೂ ಹೇಳು.
+    tr: Ātura bēḍa, Kārtik. Modalu śukravārada skript āgali. Āmēle ellarigū hēḷu.
+    en: Don't be hasty, Karthik. First let Friday's script be done. Then tell everyone.
+  - who: vasantha
+    t: ನಲವತ್ತು ಸೆಕೆಂಡ್ ಅಂದ್ರೂ ಅದು ದೊಡ್ಡ ಜವಾಬ್ದಾರಿ. ನಿಧಾನವಾಗಿ, ಸ್ಪಷ್ಟವಾಗಿ ಓದು, ಮಗಳೇ.
+    tr: Nalavattu sekeṇḍ andrū adu doḍḍa javābdāri. Nidhānavāgi, spaṣṭavāgi ōdu, magaḷē.
+    en: Even forty seconds is a big responsibility. Read slowly and clearly, daughter.
+  - who: thimme
+    t: ಟಿವಿಲಿ ಹೇಳೋದನ್ನೆಲ್ಲ ಜನ ನಂಬ್ತಾರೆ. ಅದಕ್ಕೇ ಸರಿಯಾಗಿ ಹೇಳ್ಬೇಕು.
+    tr: Ṭiviyalli hēḷōdannella jana naṃbtāre. Adakkē sariyāgi hēḷbēku.
+    en: People believe everything that is said on TV. That is why it has to be said correctly.
+  - who: chaitra
+    t: ಅಜ್ಜ, ಸುದ್ದಿ ಓದೋಕೆ ಮುಂಚೆ ಏನೇನು ಆಗ್ತದೆ ಗೊತ್ತಾ? ಮೊದಲು ವರದಿಗಾರ ಸುದ್ದಿ ತರ್ತಾರೆ. ಆಮೇಲೆ ಬರೀತಾರೆ, ಸಂಪಾದಕರು ತಿದ್ದ್ತಾರೆ, ಸಂಖ್ಯೆಯನ್ನ ಎರಡನೇ ಮೂಲದಿಂದ ಖಚಿತಪಡಿಸ್ತಾರೆ.
+    tr: Ajja, suddi ōdōke muṅche ēnēnu āgtade gottā? Modalu varadigāra suddi tartāre. Āmēle barītāre, saṃpādakaru tiddtāre, saṅkhyeyanna eraḍanē mūladinda khachitapaḍistāre.
+    en: Ajja, do you know what happens before the news is read? First a reporter brings the news. Then he writes it, the editor corrects it, and they confirm the numbers from a second source.
+  - who: chaitra
+    t: ಆಮೇಲೆ ಸ್ಕ್ರಿಪ್ಟ್ ಟೆಲಿಪ್ರಾಂಪ್ಟರ್‌ಗೆ ಹೋಗ್ತದೆ, ನಿರೂಪಕರು ಅದನ್ನ ಓದ್ತಾರೆ. ಅದಕ್ಕೇ ಬರೆಯೋ ಭಾಷೆ ಬೇರೆ, ಮನೇಲಿ ಮಾತಾಡೋ ಭಾಷೆ ಬೇರೆ.
+    tr: Āmēle skript ṭelipraṃpṭar-ge hōgtade, nirūpakaru adanna ōdtāre. Adakkē bareyō bhāṣe bēre, manēli mātāḍō bhāṣe bēre.
+    en: Then the script goes to the teleprompter and the anchors read it. That's why the language of writing is different from the language we speak at home.
+  - who: raghu
+    t: ಹಾಗಂದ್ರೆ ಟಿವಿಯಲ್ಲಿ ‘ತಿಳಿಸಿದ್ದಾರೆ’ ಅಂತ ಹೇಳೋದನ್ನ ನಾವು ಮನೇಲಿ ‘ಹೇಳಿದಾರಂತೆ’ ಅಂತ ಹೇಳ್ತೀವಿ, ಅಲ್ವಾ?
+    tr: Hāgandre ṭiviyalli ‘tiḷisiddāre’ anta hēḷōdanna nāvu manēli ‘hēḷidāraṃte’ anta hēḷtīvi, alvā?
+    en: So what they say on TV as ‘have informed’, we at home say as ‘they say, apparently’, don't we?
+  - who: chaitra
+    t: ಹೌದಪ್ಪ! ನಾಳೆಯಿಂದ ಅದೇ ಅಭ್ಯಾಸ ಮಾಡೋಣ. ಟಿವಿಯಲ್ಲಿ ಒಂದು ಸುದ್ದಿ ಕೇಳಿ, ನಾನು ಅದನ್ನ ಮನೆ ಭಾಷೆಯಲ್ಲಿ ಹೇಳ್ತೀನಿ.
+    tr: Hauḍappa! Nāḷeyinda adē abhyāsa māḍōṇa. Ṭiviyalli omdu suddi kēḷi, nānu adanna mane bhāṣeyalli hēḷtīni.
+    en: Yes, Appa! From tomorrow let's practise exactly that. Listen to one news item on TV, and I'll tell it in our home language.
+  - who: vasantha
+    t: ಸರಿ, ಸುದ್ದಿ ಶುರುವಾಯ್ತು. ಎಲ್ರೂ ಸುಮ್ನೆ ಕೇಳಿ.
+    tr: Sari, suddi śuruvāytu. Ellrū sumne kēḷi.
+    en: All right, the news has started. Everybody listen quietly.
+  - chapter: Chapter 2 — The weather desk
+  - section: 'The desk: satellite, map and colour code'
+    learn: 'weather words: havāmāna (weather), munsūchane (forecast), maḷeya sādhyate ide (rain is likely), bhāri maḷe (heavy rain), hiṅgāru (post-monsoon rains), kittaḷe (orange) · ranges: 64 riṃda 115 milimīṭar, 204 milimīṭargiṃta heccu · possibility: sādhyate ide, -abahudu · permission and doubt: ide, illa, gottilla · asking meaning: ... andre ēnu?'
+  - scene: 'Monday, 11:30. Sunanda''s desk: two monitors. One shows a satellite image of clouds over the Bay of Bengal and the Arabian Sea, the other a map of Karnataka in blocks of colour. A printed table is pinned beside the screen.'
+  - who: sunanda
+    t: ಬನ್ನಿ ಚೈತ್ರಾ. ಇದು ಉಪಗ್ರಹ ಚಿತ್ರ, ಇದು ಕರ್ನಾಟಕದ ನಕ್ಷೆ. ನಕ್ಷೆಯಲ್ಲಿ ಹಸಿರು, ಹಳದಿ, ಕಿತ್ತಳೆ, ಕೆಂಪು ಬಣ್ಣಗಳನ್ನು ಹವಾಮಾನ ಇಲಾಖೆ ಬಳಸುತ್ತದೆ.
+    tr: Banni Chaitrā. Idu upagraha chitra, idu Karnāṭakada nakṣe. Nakṣeyalli hasiru, haḷadi, kittaḷe, keṃpu baṇṇagaḷannu havāmāna ilākhe baḷasuttade.
+    en: Come, Chaitra. This is the satellite image, this is the map of Karnataka. On the map the weather department uses the colours green, yellow, orange and red.
+  - who: chaitra
+    t: ಹಸಿರು ಅಂದ್ರೆ ಏನೂ ಇಲ್ಲ, ಹಳದಿ ಅಂದ್ರೆ ಸ್ವಲ್ಪ ಭಯ, ಕೆಂಪು ಅಂದ್ರೆ ದೊಡ್ಡ ಅಪಾಯ. ಹೀಗಾ?
+    tr: Hasiru andre ēnū illa, haḷadi andre svalpa bhaya, keṃpu andre doḍḍa apāya. Hīgā?
+    en: Green means nothing, yellow means a little fear, red means great danger. Is that it?
+  - who: sunanda
+    t: ಸುಮಾರು ಹಾಗೆಯೇ, ಆದರೆ ‘ಭಯ’ ಎಂಬ ಪದ ಬೇಡ. ಬಣ್ಣ ಎಷ್ಟು ಮಳೆ ಬರಬಹುದು ಮತ್ತು ಏನು ಮಾಡಬೇಕು ಎಂಬುದನ್ನು ಹೇಳುತ್ತದೆ. ಈ ಕೋಷ್ಟಕ ಓದಿ.
+    tr: Sumāru hāgeyē, ādare ‘bhaya’ eṃba pada bēḍa. Baṇṇa eṣṭu maḷe barabahudu mattu ēnu māḍabēku eṃbudannu hēḷuttade. Ī kōṣṭaka ōdi.
+    en: Roughly so, but let's not use the word ‘fear’. The colour tells how much rain may come and what must be done. Read this table.
+  - who: chaitra
+    t: ಹಳದಿ, ಸುಮಾರು 64 ರಿಂದ 115 ಮಿಲಿಮೀಟರ್. ಕಿತ್ತಳೆ, 115 ರಿಂದ 204 ಮಿಲಿಮೀಟರ್. ಕೆಂಪು, 204 ಮಿಲಿಮೀಟರ್‌ಗಿಂತ ಹೆಚ್ಚು. ಇಪ್ಪತ್ತನಾಲ್ಕು ಗಂಟೆಗಳಲ್ಲಿ ಬೀಳುವ ಮಳೆ.
+    tr: Haḷadi, sumāru 64 rinda 115 milimīṭar. Kittaḷe, 115 rinda 204 milimīṭar. Keṃpu, 204 milimīṭar-giṃta heccu. Ippattanālku gaṇṭegaḷalli bīḷuva maḷe.
+    en: Yellow, about 64 to 115 millimetres. Orange, 115 to 204 millimetres. Red, more than 204 millimetres. That's the rain falling in twenty-four hours.
+  - who: sunanda
+    t: ಸರಿ. ಒಂದು ಮಿಲಿಮೀಟರ್ ಎಂದರೆ ಒಂದು ಚದರ ಮೀಟರ್ ನೆಲದ ಮೇಲೆ ಒಂದು ಲೀಟರ್ ನೀರು. ಹಾಗಾದರೆ ನೂರು ಮಿಲಿಮೀಟರ್ ಎಂದರೆ ಎಷ್ಟು?
+    tr: Sari. Omdu milimīṭar eṃdare omdu chadara mīṭar nelada mēle omdu līṭar nīru. Hāgādare nūru milimīṭar eṃdare eṣṭu?
+    en: Right. One millimetre means one litre of water on one square metre of ground. So what is a hundred millimetres?
+  - who: chaitra
+    t: ಒಂದು ಚದರ ಮೀಟರ್‌ಗೆ ನೂರು ಲೀಟರ್. ಒಂದೇ ದಿನದಲ್ಲಿ! ಅಷ್ಟು ಬಿದ್ರೆ ತಗ್ಗು ಪ್ರದೇಶಗಳಲ್ಲಿ ನೀರು ನುಗ್ಗದೇ ಇರಲ್ಲ.
+    tr: Omdu chadara mīṭar-ge nūru līṭar. Omdē dinadalli! Aṣṭu bidre taggu pradēśagaḷalli nīru nuggadē iralla.
+    en: A hundred litres for every square metre. In a single day! If that much falls, water is bound to enter low-lying areas.
+  - who: sunanda
+    t: ಹೌದು. ಅದಕ್ಕೇ ಸಂಖ್ಯೆ ಮಾತ್ರ ಹೇಳಿದರೆ ಸಾಲದು. ಜನರಿಗೆ ಅದರ ಅರ್ಥ ಹೇಳಬೇಕು. ಮಧ್ಯಾಹ್ನ ಡಾ. ಗೀತಾ ಪ್ರಸಾದ್ ಅವರ ಸಂದರ್ಶನ ಇದೆ. ಅವರು ಹವಾಮಾನ ವಿಜ್ಞಾನಿ.
+    tr: Hauḍu. Adakkē saṅkhye mātra hēḷidare sāladu. Janarige adara artha hēḷabēku. Madhyāhna Ḍā. Gītā Prasād avara sandarśana ide. Avaru havāmāna vijñāni.
+    en: Yes. That is why stating the number alone is not enough. We must tell people what it means. At noon there is an interview with Dr Geetha Prasad. She is a weather scientist.
+  - who: chaitra
+    t: ಇಂದು ಬೆಂಗಳೂರಿಗೆ ಯಾವ ಬಣ್ಣ ಇದೆ ಮೇಡಂ?
+    tr: Iṃdu Beṅgaḷūrige yāva baṇṇa ide mēḍaṃ?
+    en: Which colour does Bengaluru have today, madam?
+  - who: sunanda
+    t: ಈ ನಕ್ಷೆ ತರಬೇತಿಗಾಗಿ ತೋರಿಸಿದ ಹಳೆಯ ನಕ್ಷೆ. ಇಂದಿನ ಅಧಿಕೃತ ನಕ್ಷೆ ಹನ್ನೆರಡು ಗಂಟೆಗೆ ಬರುತ್ತದೆ. ಅದನ್ನು ನೋಡದೆ ನಾವು ಏನನ್ನೂ ಹೇಳುವುದಿಲ್ಲ.
+    tr: Ī nakṣe tarabētigāgi tōrisida haḷeya nakṣe. Iṃdina adhikṛta nakṣe hannereḍu gaṇṭege baruttade. Adannu nōḍade nāvu ēnannū hēḷuvudilla.
+    en: This map is an old one shown for training. Today's official map arrives at twelve o'clock. We will not say anything without seeing it.
+  - who: chaitra
+    t: ಹಿಂಗಾರು ಅಂದ್ರೆ ಏನು ಮೇಡಂ? ನಮ್ಮ ಅಜ್ಜ ಹಿಂಗಾರು ಅಂತಾರೆ. ಆದ್ರೆ ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ಏನು ಬರೆಯಬೇಕು?
+    tr: Hiṅgāru andre ēnu mēḍaṃ? Namma ajja hiṅgāru antāre. Ādre skript-nalli ēnu bareyabēku?
+    en: What does ‘hingaaru’ mean, madam? My grandfather says ‘hingaaru’. But what should I write in a script?
+  - who: sunanda
+    t: ಹಿಂಗಾರು ಎಂದರೆ ಮುಂಗಾರಿನ ನಂತರದ ಮಳೆ. ಅಕ್ಟೋಬರ್‌ನಿಂದ ಡಿಸೆಂಬರ್‌ವರೆಗಿನ ಈಶಾನ್ಯ ಮಾರುತದ ಮಳೆ. ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲೂ ‘ಹಿಂಗಾರು’ ಎಂದೇ ಬರೆಯಬಹುದು. ಜನರಿಗೆ ಅದು ಪರಿಚಿತ ಪದ.
+    tr: Hiṅgāru eṃdare muṅgārina naṃtarada maḷe. Aktōbar-ninda ḍisembar-varegina īśānya mārutada maḷe. Skript-nallū ‘hiṅgāru’ eṃdē bareyabahudu. Janarige adu parichita pada.
+    en: ‘Hingaaru’ means the rain after the monsoon, the north-easterly wind rains from October to December. In the script too you can write ‘hingaaru’. It is a familiar word to people.
+  - who: chaitra
+    t: ಸರಿ. ಹಾಗಾದರೆ ‘ಹಿಂಗಾರು ಋತುವಿನಲ್ಲಿ ಕೆಲವೆಡೆ ಭಾರಿ ಮಳೆ ಸಾಧ್ಯತೆ’ ಅಂತ ತಲೆಬರಹ ಬರೀತೀನಿ.
+    tr: Sari. Hāgādare ‘hiṅgāru ṛtuvinalli kelavede bhāri maḷe sādhyate’ anta talebaraha barītīni.
+    en: Right. Then I'll write a headline like ‘Heavy rain likely in places in the post-monsoon season’.
+  - who: sunanda
+    t: ತಲೆಬರಹದ ರೂಪ ಸರಿ. ಆದರೆ ಅಧಿಕೃತ ಮುನ್ಸೂಚನೆ ಬಂದ ಮೇಲೆ ಮಾತ್ರ ಬರೆಯಿರಿ. ಸಂಖ್ಯೆ ಕೋಷ್ಟಕದಿಂದಲೇ ಬರಬೇಕು. ನಾನು ಮಿತಿಗಳನ್ನು ಹೊಂದಿಸಿ ನೋಡುತ್ತೇನೆ.
+    tr: Talebarahada rūpa sari. Ādare adhikṛta munsūchane bandamēle mātra bareyiri. Saṅkhye kōṣṭakadindalē barabēku. Nānu mitigaḷannu hoṃdisi nōḍuttēne.
+    en: The headline form is right. But write it only after the official forecast arrives. The numbers must come from the table itself. I will check the thresholds.
+  - section: 'Interview: Dr Geetha Prasad'
+    learn: 'forecast and probability: ... sādhyate ide, bandē barutade eṃdalla (it doesn''t mean it will certainly come) · colour meanings: hasiru, haḷadi (gamanisi), kittaḷe (siddharāgiri), keṃpu (krama kaigoḷḷi) · alert vs warning: alarṭ ↔ vārniṅg, echcharike · causes: ... āddarinda, ... kāraṇa, mūru kāraṇagaḷu · low-lying area: taggu pradēśa, jalāvṛta (waterlogged), nīru nuggu (water enters)'
+  - scene: 2:00 in the afternoon. A small meeting room used as an interview set. Santosh has set up the camera and a light. Dr Geetha Prasad, a scientist at a Bengaluru meteorological centre, sits with a folder. Chaitra holds a card with her questions. Sunanda sits to one side and listens.
+  - who: chaitra
+    t: ನಮಸ್ಕಾರ ಡಾಕ್ಟರ್. ನಮ್ಮ ನಾಡು ವಾರ್ತೆಗೆ ಸ್ವಾಗತ. ಮೊದಲ ಪ್ರಶ್ನೆ. ಒಂದು ಮುನ್ಸೂಚನೆ ಹೇಗೆ ತಯಾರಾಗುತ್ತದೆ?
+    tr: Namaskāra ḍākṭar. Namma nāḍu vārtege svāgata. Modala praśne. Omdu munsūchane hēge tayārāguttade?
+    en: 'Namaskara, Doctor. Welcome to Namma Nadu Vaarte. First question: how is a forecast prepared?'
+  - who: geetha
+    t: ನಮಸ್ಕಾರ. ಉಪಗ್ರಹ ಚಿತ್ರಗಳು, ಭೂಮಿಯ ಮೇಲಿನ ಹವಾಮಾನ ಕೇಂದ್ರಗಳ ಅಳತೆಗಳು ಮತ್ತು ಕಂಪ್ಯೂಟರ್ ಮಾದರಿಗಳು. ಮೂರನ್ನೂ ಒಟ್ಟಿಗೆ ನೋಡಿ ವಿಜ್ಞಾನಿಗಳು ಮುನ್ಸೂಚನೆ ಸಿದ್ಧಪಡಿಸುತ್ತಾರೆ.
+    tr: Namaskāra. Upagraha chitragaḷu, bhūmiya mēlina havāmāna kēndragaḷa aḷategaḷu mattu kampyūṭar mādarigaḷu. Mūrannū oṭṭige nōḍi vijñānigaḷu munsūchane siddhapaḍisuttāre.
+    en: Namaskara. Satellite images, measurements from weather stations on the ground, and computer models. Scientists look at all three together and prepare the forecast.
+  - who: geetha
+    t: ಆದರೆ ಒಂದು ವಿಷಯ ಮುಖ್ಯ. ಮುನ್ಸೂಚನೆ ಎಂದರೆ ಖಚಿತ ಹೇಳಿಕೆ ಅಲ್ಲ. ಅದು ಸಾಧ್ಯತೆಯ ಅಂದಾಜು. ‘ಮಳೆಯ ಸಾಧ್ಯತೆ ಇದೆ’ ಎಂದರೆ ಮಳೆ ಬಂದೇ ಬರುತ್ತದೆ ಎಂದಲ್ಲ.
+    tr: Ādare omdu viṣaya mukhya. Munsūchane eṃdare khachita hēḷike alla. Adu sādhyateya aṃdāja. ‘Maḷeya sādhyate ide’ eṃdare maḷe bandē baruttade eṃdalla.
+    en: But one thing is important. A forecast is not a certain statement. It is an estimate of possibility. ‘There is a possibility of rain’ does not mean that rain will certainly come.
+  - who: chaitra
+    t: ಜನರಿಗೆ ಅದನ್ನು ಹೇಗೆ ಅರ್ಥ ಮಾಡಿಸಬೇಕು? ಬಹಳ ಜನ ಮುನ್ಸೂಚನೆ ತಪ್ಪಾಯ್ತು ಅಂತಾರೆ.
+    tr: Janarige adannu hēge artha māḍisabēku? Bahaḷa jana munsūchane tappāytu antāre.
+    en: How should we make people understand that? Many people say the forecast was wrong.
+  - who: geetha
+    t: ಮಳೆ ಬಂದ ಜಾಗದಲ್ಲಿ ಮುನ್ಸೂಚನೆ ಸರಿ, ಬರದ ಜಾಗದಲ್ಲಿ ತಪ್ಪು ಎಂದಲ್ಲ. ಮೋಡ ಒಂದು ಬಡಾವಣೆಯ ಮೇಲೆ ಸುರಿದು ಪಕ್ಕದ ಬಡಾವಣೆಗೆ ಹೋಗದೆ ಇರಬಹುದು. ಮುನ್ಸೂಚನೆ ಹೇಳುವುದು ಸಂಭವವನ್ನು.
+    tr: Maḷe banda jāgadalli munsūchane sari, barada jāgadalli tappu eṃdalla. Mōḍa omdu baḍāvaṇeya mēle suridu pakkada baḍāvaṇege hōgade irabahudu. Munsūchane hēḷuvudu sambhavavannu.
+    en: It is not that the forecast is right where the rain fell and wrong where it did not. A cloud may pour on one locality and not move to the next. A forecast speaks of likelihood.
+  - who: chaitra
+    t: ಈಗ ಬಣ್ಣಗಳ ವಿಷಯ. ಹಸಿರು, ಹಳದಿ, ಕಿತ್ತಳೆ, ಕೆಂಪು. ಪ್ರತಿಯೊಂದರ ಅರ್ಥ ಏನು?
+    tr: Īga baṇṇagaḷa viṣaya. Hasiru, haḷadi, kittaḷe, keṃpu. Pratiyondara artha ēnu?
+    en: Now the matter of colours. Green, yellow, orange, red. What does each one mean?
+  - who: geetha
+    t: ಹಸಿರು ಎಂದರೆ ಯಾವುದೇ ಕ್ರಮ ಬೇಕಿಲ್ಲ. ಹಳದಿ ಎಂದರೆ ‘ಗಮನಿಸಿ’. ಭಾರಿ ಮಳೆಯ ಸಾಧ್ಯತೆ, ಇಪ್ಪತ್ತನಾಲ್ಕು ಗಂಟೆಗಳಲ್ಲಿ ಸುಮಾರು 64 ರಿಂದ 115 ಮಿಲಿಮೀಟರ್.
+    tr: Hasiru eṃdare yāvudē krama bēkilla. Haḷadi eṃdare ‘gamanisi’. Bhāri maḷeya sādhyate, ippattanālku gaṇṭegaḷalli sumāru 64 rinda 115 milimīṭar.
+    en: 'Green means no action is needed. Yellow means ‘be watchful’: a possibility of heavy rain, about 64 to 115 millimetres in twenty-four hours.'
+  - who: geetha
+    t: ಕಿತ್ತಳೆ ಎಂದರೆ ‘ಸಿದ್ಧರಾಗಿರಿ’. ಸುಮಾರು 115 ರಿಂದ 204 ಮಿಲಿಮೀಟರ್. ಕೆಂಪು ಎಂದರೆ ‘ಕ್ರಮ ಕೈಗೊಳ್ಳಿ’. 204 ಮಿಲಿಮೀಟರ್‌ಗಿಂತ ಹೆಚ್ಚು. ಕರ್ನಾಟಕದ ವರದಿಗಳಲ್ಲಿ ಸೆಂಟಿಮೀಟರ್‌ಗಳಲ್ಲೂ ಹೇಳುತ್ತಾರೆ. ಹಳದಿಗೆ ಆರರಿಂದ ಹನ್ನೊಂದು, ಕಿತ್ತಳೆಗೆ ಹನ್ನೊಂದರಿಂದ ಇಪ್ಪತ್ತು.
+    tr: Kittaḷe eṃdare ‘siddharāgiri’. Sumāru 115 rinda 204 milimīṭar. Keṃpu eṃdare ‘krama kaigoḷḷi’. 204 milimīṭar-giṃta heccu. Karnāṭakada varadigaḷalli seṃṭimīṭar-gaḷallū hēḷuttāre. Haḷadige ārariṃda hannoṃdu, kittaḷege hannoṃdariṃda ippattu.
+    en: 'Orange means ‘be prepared’: about 115 to 204 millimetres. Red means ‘take action’: more than 204 millimetres. Karnataka reports also give this in centimetres: six to eleven for yellow, eleven to twenty for orange.'
+  - who: chaitra
+    t: ಅಲರ್ಟ್ ಮತ್ತು ವಾರ್ನಿಂಗ್. ಈ ಎರಡು ಪದಗಳ ವ್ಯತ್ಯಾಸ ಏನು? ಪತ್ರಿಕೆಗಳಲ್ಲಿ ಎರಡನ್ನೂ ಬಳಸುತ್ತಾರೆ.
+    tr: Alarṭ mattu vārniṅg. Ī eraḍu padagaḷa vyatyāsa ēnu? Patrikegaḷalli eraḍannū baḷasuttāre.
+    en: Alert and warning. What is the difference between these two words? Newspapers use both.
+  - who: geetha
+    t: ಸಾಮಾನ್ಯವಾಗಿ ‘ಅಲರ್ಟ್’ ಎಂದರೆ ಮುಂಚಿತವಾಗಿ ಕೊಡುವ ಸೂಚನೆ. ಪರಿಸ್ಥಿತಿ ಹದಗೆಡಬಹುದು, ಸಿದ್ಧರಾಗಿರಿ ಎಂದು. ‘ವಾರ್ನಿಂಗ್’ ಎಂದರೆ ತಕ್ಷಣ ಕ್ರಮ ಬೇಕಾದ ಸ್ಥಿತಿ. ಕನ್ನಡದಲ್ಲಿ ಎರಡಕ್ಕೂ ‘ಎಚ್ಚರಿಕೆ’ ಎನ್ನುತ್ತಾರೆ. ಆದ್ದರಿಂದ ಬಣ್ಣದ ಜೊತೆ ಜನ ಏನು ಮಾಡಬೇಕು ಎಂಬುದನ್ನೂ ಹೇಳುವುದು ಒಳ್ಳೆಯದು.
+    tr: Sāmānyavāgi ‘alarṭ’ eṃdare muṅchitavāgi koḍuva sūchane. Paristhiti hadagebahudu, siddharāgiri eṃdu. ‘Vārniṅg’ eṃdare takṣaṇa krama bēkāda sthiti. Kannaḍadalli eraḍakkū ‘echcharike’ ennuttāre. Āddarinda baṇṇada jote jana ēnu māḍabēku eṃbudannū hēḷuvudu oḷḷeyadu.
+    en: 'Generally an ‘alert’ is an advance notice: the situation may worsen, be ready. A ‘warning’ is a situation that needs immediate action. In Kannada both are called ‘echcharike’. So it is good to say, along with the colour, what people should do.'
+  - who: chaitra
+    t: ಬೆಂಗಳೂರಿನಲ್ಲಿ ಭಾರಿ ಮಳೆಯಾದಾಗ ಯಾಕೆ ಇಷ್ಟು ಬೇಗ ರಸ್ತೆಗಳು ಜಲಾವೃತ ಆಗ್ತವೆ?
+    tr: Beṅgaḷūrinalli bhāri maḷeyādāga yāke iṣṭu bēga rastegaḷu jalāvṛta āgtave?
+    en: When heavy rain falls in Bengaluru, why do the roads get waterlogged so quickly?
+  - who: geetha
+    t: ಸಾಮಾನ್ಯವಾಗಿ ತಜ್ಞರು ಮೂರು ಕಾರಣ ಹೇಳುತ್ತಾರೆ. ಮೊದಲನೆಯದು, ಕಾಂಕ್ರೀಟ್ ಹೆಚ್ಚಾದಂತೆ ನೀರು ನೆಲಕ್ಕೆ ಇಳಿಯುವುದಿಲ್ಲ. ಎರಡನೆಯದು, ಹಳೆಯ ಕೆರೆಗಳ ಜಾಗದಲ್ಲಿ ಬಡಾವಣೆಗಳು ಬಂದಿವೆ. ಮೂರನೆಯದು, ಚರಂಡಿಗಳು ಕಿರಿದಾಗಿವೆ ಅಥವಾ ಕಸದಿಂದ ಮುಚ್ಚಿವೆ.
+    tr: Sāmānyavāgi tajñaru mūru kāraṇa hēḷuttāre. Modalaneyadu, kāṅkrīṭ heccādaṃte nīru nelakke iḷiyuvudilla. Eraḍaneyadu, haḷeya keregaḷa jāgadalli baḍāvaṇegaḷu bandive. Mūraneyadu, charaṇḍigaḷu kiridāgive athavā kasadinda muchchive.
+    en: Experts generally give three reasons. First, as concrete increases, water does not soak into the ground. Second, layouts have come up where old lakes used to be. Third, the drains have become narrow or are blocked with garbage.
+  - who: geetha
+    t: ಆಗ ತಗ್ಗು ಪ್ರದೇಶಗಳಲ್ಲಿ ಮನೆಗಳೊಳಗೆ ನೀರು ನುಗ್ಗುತ್ತದೆ. ಹಿಂದಿನ ವರ್ಷಗಳ ಅನುಭವ ಅದನ್ನೇ ತೋರಿಸಿದೆ.
+    tr: Āga taggu pradēśagaḷalli manegaḷoḷage nīru nugguttade. Hiṃdina varṣagaḷa anubhava adannē tōriside.
+    en: Then water enters homes in low-lying areas. The experience of earlier years has shown exactly that.
+  - who: chaitra
+    t: ಕಿತ್ತಳೆ ಎಚ್ಚರಿಕೆ ಬಂದಾಗ ಜನ ಏನು ಮಾಡಬೇಕು?
+    tr: Kittaḷe echcharike baṃdāga jana ēnu māḍabēku?
+    en: When an orange alert comes, what should people do?
+  - who: geetha
+    t: ಅನಗತ್ಯ ಪ್ರಯಾಣ ಬೇಡ. ತಗ್ಗು ಪ್ರದೇಶದ ಜನ ಎತ್ತರದ ಪ್ರದೇಶದಲ್ಲಿ ಸುರಕ್ಷಿತ ಸ್ಥಳ ಗೊತ್ತು ಮಾಡಿಕೊಳ್ಳಬೇಕು. ವಿದ್ಯುತ್ ಕಂಬ ಮತ್ತು ತುಂಬಿದ ರಸ್ತೆಯ ನೀರಿನಿಂದ ದೂರ ಇರಬೇಕು. ಸ್ಥಳೀಯ ಆಡಳಿತದ ಸೂಚನೆಗಳನ್ನು ಪಾಲಿಸಬೇಕು.
+    tr: Anagatya prayāṇa bēḍa. Taggu pradēśada jana ettarada pradēśadalli surakṣita sthaḷa gottu māḍikoḷḷabēku. Vidyut kaṃba mattu tuṃbida rasteya nīrininda dūra irabēku. Sthaḷīya āḍaḷitada sūchanegaḷannu pāḷisabēku.
+    en: No unnecessary travel. People in low-lying areas must identify a safe place on higher ground. They must stay away from electric poles and from the water on flooded roads. They must follow the instructions of the local administration.
+  - who: chaitra
+    t: ಮೀನುಗಾರರು ಮತ್ತು ರೈತರಿಗೆ ಬೇರೆ ಮುನ್ಸೂಚನೆ ಇರುತ್ತದೆಯೇ?
+    tr: Mīnugāraru mattu raitarige bēre munsūchane iruttadeyē?
+    en: Is there a separate forecast for fishermen and farmers?
+  - who: geetha
+    t: ಹೌದು. ಕರಾವಳಿಯಲ್ಲಿ ಸಮುದ್ರದ ಪರಿಸ್ಥಿತಿ ಮತ್ತು ಬಿರುಗಾಳಿಯ ಬಗ್ಗೆ ಮೀನುಗಾರರಿಗೆ ಪ್ರತ್ಯೇಕ ಸೂಚನೆ ಕೊಡಲಾಗುತ್ತದೆ. ರೈತರಿಗೆ ಬಿತ್ತನೆ, ಕಟಾವು ಮತ್ತು ನೀರಾವರಿಯ ಬಗ್ಗೆ ಕೃಷಿ ಹವಾಮಾನ ಸಲಹೆ ಇರುತ್ತದೆ.
+    tr: Hauḍu. Karāvaḷiyalli samudrada paristhiti mattu birugāḷiya bagge mīnugārarige pratyēka sūchane koḍalāguttade. Raitarige bittane, kaṭāvu mattu nīrāvariya bagge kṛṣi havāmāna salahe iruttade.
+    en: Yes. On the coast, separate advice is given to fishermen about sea conditions and storms. Farmers get agricultural weather advice on sowing, harvesting and irrigation.
+  - who: chaitra
+    t: ಒಂದು ವಾರದ ಮುನ್ಸೂಚನೆಯನ್ನು ಎಷ್ಟು ನಂಬಬಹುದು?
+    tr: Omdu vārada munsūchaneyannu eṣṭu naṃbabahudu?
+    en: How far can a week's forecast be trusted?
+  - who: geetha
+    t: ಹತ್ತಿರದ ದಿನಗಳ ಮುನ್ಸೂಚನೆ ಹೆಚ್ಚು ನಿಖರ. ದೂರದ ದಿನಗಳಲ್ಲಿ ಅನಿಶ್ಚಿತತೆ ಹೆಚ್ಚು. ಆದ್ದರಿಂದ ಪ್ರತಿ ದಿನ ಹೊಸ ಮುನ್ಸೂಚನೆ ನೋಡಿ.
+    tr: Hattirada dinagaḷa munsūchane heccu nikhara. Dūrada dinagaḷalli aniśchitate heccu. Āddarinda prati dina hosa munsūchane nōḍi.
+    en: The forecast for nearby days is more accurate. For distant days, the uncertainty is greater. So look at the new forecast every day.
+  - who: chaitra
+    t: ತುಂಬಾ ಧನ್ಯವಾದಗಳು, ಡಾಕ್ಟರ್.
+    tr: Tuṃbā dhanyavādagaḷu, ḍākṭar.
+    en: Thank you very much, Doctor.
+  - who: geetha
+    t: ಧನ್ಯವಾದ. ನಿಮ್ಮ ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ‘ಸಾಧ್ಯತೆ’ ಎಂಬ ಪದ ಮರೆಯಬೇಡಿ. ಅದು ವಿಜ್ಞಾನದ ಪ್ರಾಮಾಣಿಕತೆ.
+    tr: Dhanyavāda. Nimma skript-nalli ‘sādhyate’ eṃba pada mareyabēḍi. Adu vijñānada prāmāṇikate.
+    en: Thank you. Do not forget the word ‘possibility’ in your script. It is the honesty of science.
+  - section: 'Bulletin: the colours of the alert'
+    learn: 'bulletin voice: ... hoṛaḍisuttade (issues), ... nirīkṣisalāguttade (is expected), ... tiḷiside (has informed), ... āvarisitu (covered)· numbers, dates and percent: jūn 4randu, jūlai 9randu, śēkaḍā 87 · comparison: -giṃta: jūn 1kkiṃta mūru dina taḍa (three days later than June 1) · reporting with attribution: ilākhe tiḷiside, ilākheya māhiti tiḷisuttade · what is left out: ... sēralilla'
+  - scene: '6:00 in the evening. The studio: Pallavi at the anchor desk. This is an explainer item written that afternoon by Chaitra and Sunanda. The official alert map of the day is shown by the graphics team separately.'
+  - scene: BULLETIN. Weather segment, read by Pallavi.
+  - who: pallavi
+    t: ನಮಸ್ಕಾರ. ಹವಾಮಾನ ವಿಭಾಗದ ಮುಖ್ಯಾಂಶ. ಮಳೆಯ ಎಚ್ಚರಿಕೆಯ ಬಣ್ಣಗಳು. ಯಾವ ಬಣ್ಣಕ್ಕೆ ಏನು ಅರ್ಥ?
+    tr: Namaskāra. Havāmāna vibhāgada mukhyāṃśa. Maḷeya echcharikeya baṇṇagaḷu. Yāva baṇṇakke ēnu artha?
+    en: Namaskara. The weather segment headline. The colours of the rain alert. What does each colour mean?
+  - who: pallavi
+    t: ಹವಾಮಾನ ಇಲಾಖೆಯು ಮಳೆಯ ತೀವ್ರತೆಗೆ ಅನುಗುಣವಾಗಿ ಹಸಿರು, ಹಳದಿ, ಕಿತ್ತಳೆ ಮತ್ತು ಕೆಂಪು ಬಣ್ಣದ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಹೊರಡಿಸುತ್ತದೆ. ಹಳದಿ ಎಚ್ಚರಿಕೆ ಎಂದರೆ ಇಪ್ಪತ್ತನಾಲ್ಕು ಗಂಟೆಗಳಲ್ಲಿ ಸುಮಾರು 64 ರಿಂದ 115 ಮಿಲಿಮೀಟರ್ ಭಾರಿ ಮಳೆಯ ಸಾಧ್ಯತೆ.
+    tr: Havāmāna ilākheyu maḷeya tīvratege anuguṇavāgi hasiru, haḷadi, kittaḷe mattu keṃpu baṇṇada echcharikegaḷannu hoṛaḍisuttade. Haḷadi echcharike eṃdare ippattanālku gaṇṭegaḷalli sumāru 64 rinda 115 milimīṭar bhāri maḷeya sādhyate.
+    en: The weather department issues green, yellow, orange and red alerts according to the intensity of rain. A yellow alert means a possibility of heavy rain of about 64 to 115 millimetres in twenty-four hours.
+  - who: pallavi
+    t: ಕಿತ್ತಳೆ ಎಚ್ಚರಿಕೆಯಲ್ಲಿ ಸುಮಾರು 115 ರಿಂದ 204 ಮಿಲಿಮೀಟರ್ ಮಳೆ ನಿರೀಕ್ಷಿಸಲಾಗುತ್ತದೆ. ಸಾರ್ವಜನಿಕರು ಸಿದ್ಧರಾಗಿರಬೇಕು. ಕೆಂಪು ಎಚ್ಚರಿಕೆ ಎಂದರೆ 204 ಮಿಲಿಮೀಟರ್‌ಗಿಂತ ಹೆಚ್ಚು ಮಳೆಯ ಸಾಧ್ಯತೆ. ಆಗ ತಕ್ಷಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕು.
+    tr: Kittaḷe echcharikeyalli sumāru 115 rinda 204 milimīṭar maḷe nirīkṣisalāguttade. Sārvajanikaru siddharāgirabēku. Keṃpu echcharike eṃdare 204 milimīṭar-giṃta heccu maḷeya sādhyate. Āga takṣaṇa krama kaigoḷḷabēku.
+    en: In an orange alert, about 115 to 204 millimetres of rain is expected. The public must be prepared. A red alert means a possibility of more than 204 millimetres of rain. Then immediate action must be taken.
+  - who: pallavi
+    t: ಈ ವರ್ಷದ ನೈಋತ್ಯ ಮುಂಗಾರು ಜೂನ್ 4ರಂದು ಕೇರಳಕ್ಕೆ ಪ್ರವೇಶಿಸಿತು ಎಂದು ಹವಾಮಾನ ಇಲಾಖೆ ತಿಳಿಸಿದೆ. ಇದು ಸಾಮಾನ್ಯ ದಿನಾಂಕವಾದ ಜೂನ್ 1ಕ್ಕಿಂತ ಮೂರು ದಿನ ತಡ.
+    tr: Ī varṣada nairutya muṅgāru jūn 4randu kēraḷakke pravēśisitu eṃdu havāmāna ilākhe tiḷiside. Idu sāmānya dināṅkavāda jūn 1kkiṃta mūru dina taḍa.
+    en: This year's south-west monsoon entered Kerala on June 4, the weather department has informed. That is three days later than the normal date, June 1.
+  - who: pallavi
+    t: ಜುಲೈ 9ರಂದು ಮುಂಗಾರು ಇಡೀ ದೇಶವನ್ನು ಆವರಿಸಿತು. ಸಾಮಾನ್ಯವಾಗಿ ಇದು ಜುಲೈ 8ರಂದು ಆಗುತ್ತದೆ. ಇಡೀ ಋತುವಿನಲ್ಲಿ ದೇಶದ ಒಟ್ಟು ಮಳೆ ದೀರ್ಘಾವಧಿ ಸರಾಸರಿಯ ಶೇಕಡಾ 87ರಷ್ಟಿತ್ತು ಎಂದು ಇಲಾಖೆಯ ಮಾಹಿತಿ ತಿಳಿಸುತ್ತದೆ.
+    tr: Jūlai 9randu muṅgāru iḍī dēśavannu āvarisitu. Sāmānyavāgi idu jūlai 8randu āguttade. Iḍī ṛtuvinalli dēśada oṭṭu maḷe dīrghāvadhi sarāsariya śēkaḍā 87raṣṭittu eṃdu ilākheya māhiti tiḷisuttade.
+    en: On July 9 the monsoon covered the entire country. Normally this happens on July 8. The department's information states that the country's total rainfall over the whole season was 87 per cent of the long-period average.
+  - who: pallavi
+    t: ಋತು ಆರಂಭಕ್ಕೆ ಮುನ್ನ ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಕಡಿಮೆ ಮಳೆಯ ಮುನ್ಸೂಚನೆ ಇತ್ತು. ಅದನ್ನು ಎಲ್ ನಿನೋ ಜೊತೆ ಸಂಬಂಧಿಸಿ ವರದಿ ಮಾಡಲಾಗಿತ್ತು. ಕರ್ನಾಟಕದ ಪ್ರತ್ಯೇಕ ಅಂಕಿಅಂಶಗಳು ಈ ವರದಿಯಲ್ಲಿ ಸೇರಿಲ್ಲ.
+    tr: Ṛtu ārambhakke munna sāmānyakkiṃta kaḍime maḷeya munsūchane ittu. Adannu El Ninō jote saṃbaṃdhisi varadi māḍalāgittu. Karnāṭakada pratyēka aṅkiaṃśagaḷu ī varadiyalli sēralilla.
+    en: Before the season began there was a forecast of below-normal rain. It had been reported in connection with El Nino. Separate figures for Karnataka are not included in this report.
+  - who: pallavi
+    t: ಈ ವಾರದ ಅಧಿಕೃತ ಮುನ್ಸೂಚನೆಗಾಗಿ ಹವಾಮಾನ ಇಲಾಖೆಯ ಪ್ರಕಟಣೆಯನ್ನು ಗಮನಿಸಬೇಕೆಂದು ಕೋರಲಾಗಿದೆ. ಇದು ನಮ್ಮ ನಾಡು ವಾರ್ತೆಯ ಹವಾಮಾನ ವರದಿ.
+    tr: Ī vārada adhikṛta munsūchanegāgi havāmāna ilākheya prakaṭaṇeyannu gamanisabēkeṃdu kōralāgide. Idu namma nāḍu vārteya havāmāna varadi.
+    en: Viewers are requested to watch the weather department's announcement for this week's official forecast. This was the weather report of Namma Nadu Vaarte.
+  - section: 'Revision: ‘yellow alert means don''t be afraid’'
+    learn: 'correction talk: tappu, tiddu, sari māḍu, hāgāgi bareyōṇa · register fix: andre → eṃdare · meaning of yellow: haḷadi echcharike eṃdare bhāri maḷeya sādhyate ide eṃdartha · cautions: bhaya bēḍa vs nirlakṣya bēḍa (don''t panic, don''t ignore) · one idea per sentence'
+  - scene: 7:00 in the evening, after the bulletin. Shailaja has Chaitra's website caption open on her screen. Sunanda stands behind her chair.
+  - who: shailaja
+    t: ಚೈತ್ರಾ, ವೆಬ್‌ಸೈಟ್‌ಗೆ ನೀವು ಕೊಟ್ಟ ಸಾಲನ್ನು ನೋಡಿದೆ. ಓದಿ ನೋಡಿ. ‘ಹಳದಿ ಅಲರ್ಟ್ ಅಂದ್ರೆ ಭಯ ಬೇಡ.’
+    tr: Chaitrā, veb-saiṭ-ge nīvu koṭṭa sālannu nōḍide. Ōdi nōḍi. ‘Haḷadi alarṭ andre bhaya bēḍa.’
+    en: Chaitra, I saw the line you gave for the website. Read it. ‘Yellow alert means no need to be afraid.’
+  - who: chaitra
+    t: ಹೌದು ಮೇಡಂ. ಜನ ಹೆದರಬಾರದು ಅಂತ ಹಾಗೆ ಬರೆದೆ.
+    tr: Hauḍu mēḍaṃ. Jana hedarabāradu anta hāge baredē.
+    en: Yes, madam. I wrote that so that people would not get scared.
+  - who: shailaja
+    t: ಉದ್ದೇಶ ಒಳ್ಳೆಯದು. ಆದರೆ ಎರಡು ತೊಂದರೆ ಇದೆ. ಮೊದಲನೆಯದು, ಸುದ್ದಿ ಪಾಠದಲ್ಲಿ ‘ಅಂದ್ರೆ’ ಎಂಬ ಮಾತಿನ ರೂಪ ಬರಬಾರದು. ‘ಎಂದರೆ’ ಎಂದು ಬರೆಯಬೇಕು.
+    tr: Uddēśa oḷḷeyadu. Ādare eraḍu toṃdare ide. Modalaneyadu, suddi pāṭhadalli ‘andre’ eṃba mātina rūpa barabāradu. ‘Eṃdare’ eṃdu bareyabēku.
+    en: The intention is good. But there are two problems. First, the spoken form ‘andre’ must not appear in news text. You must write ‘endare’.
+  - who: shailaja
+    t: ಎರಡನೆಯದು ಇನ್ನೂ ಮುಖ್ಯ. ಇದು ತಪ್ಪು. ಹಳದಿ ಎಚ್ಚರಿಕೆ ಎಂದರೆ ‘ಗಮನಿಸಿ’. ‘ಭಯ ಬೇಡ’ ಎಂದು ಹೇಳಿದರೆ ಜನ ಅಲಕ್ಷ್ಯ ಮಾಡುತ್ತಾರೆ. ಭಾರಿ ಮಳೆಯ ಸಾಧ್ಯತೆ ಇದೆ ಎಂಬುದೇ ವಾಸ್ತವ.
+    tr: Eraḍaneyadu innū mukhya. Idu tappu. Haḷadi echcharike eṃdare ‘gamanisi’. ‘Bhaya bēḍa’ eṃdu hēḷidare jana alakṣya māḍuttāre. Bhāri maḷeya sādhyate ide eṃbudē vāstava.
+    en: The second is even more important. This is wrong. A yellow alert means ‘be watchful’. If you say ‘no need to be afraid’, people will take it lightly. The fact is that heavy rain is possible.
+  - who: sunanda
+    t: ನಾನೂ ಅದನ್ನು ಹೇಳಬೇಕಿತ್ತು. ಗಾಬರಿ ಬೇಡ, ಆದರೆ ನಿರ್ಲಕ್ಷ್ಯವೂ ಬೇಡ. ಎರಡನ್ನೂ ಒಂದೇ ವಾಕ್ಯದಲ್ಲಿ ಹೇಳುವುದು ಕಷ್ಟ.
+    tr: Nānū adannu hēḷabēkittu. Gābari bēḍa, ādare nirlakṣyavū bēḍa. Eraḍannū omdē vākyadalli hēḷuvudu kaṣṭa.
+    en: I should have said that too. No panic, but no negligence either. It is hard to say both in one sentence.
+  - who: chaitra
+    t: ಹಾಗಾದರೆ ಹೀಗೆ ಬರೆಯಲೇ? ‘ಹಳದಿ ಎಚ್ಚರಿಕೆ ಎಂದರೆ ಭಾರಿ ಮಳೆಯ ಸಾಧ್ಯತೆ. ಜನ ಗಮನಿಸಬೇಕು.’
+    tr: Hāgādare hīge bareyalē? ‘Haḷadi echcharike eṃdare bhāri maḷeya sādhyate. Jana gamanisabēku.’
+    en: Then may I write it like this? ‘A yellow alert means a possibility of heavy rain. People must take note.’
+  - who: shailaja
+    t: ಹತ್ತಿರ ಬಂತು. ಇನ್ನೂ ಸ್ಪಷ್ಟವಾಗಿ ಬರೆಯೋಣ. ‘ಹಳದಿ ಎಚ್ಚರಿಕೆ ಎಂದರೆ ಭಾರಿ ಮಳೆಯ ಸಾಧ್ಯತೆ ಇದೆ ಎಂದರ್ಥ. ಸಾರ್ವಜನಿಕರು ಹವಾಮಾನ ಇಲಾಖೆಯ ಮುಂದಿನ ಸೂಚನೆಗಳನ್ನು ಗಮನಿಸುತ್ತಿರಬೇಕು.’ ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಒಂದು ವಿಷಯ.
+    tr: Hattira baṃtu. Innū spaṣṭavāgi barēyōṇa. ‘Haḷadi echcharike eṃdare bhāri maḷeya sādhyate ide eṃdartha. Sārvajanikaru havāmāna ilākheya muṃdina sūchanegaḷannu gamanisuttirabēku.’ Omdu vākyadalli omdu viṣaya.
+    en: Getting close. Let's write it even more clearly. ‘A yellow alert means that heavy rain is possible. The public should keep following the weather department's further instructions.’ One idea in one sentence.
+  - who: shailaja
+    t: ಮಿತಿಗಳನ್ನು ನಾನು ಅಧಿಕೃತ ಕೋಷ್ಟಕದ ಜೊತೆ ತಾಳೆ ಮಾಡಿದೆ. ಹಳದಿ, ಕಿತ್ತಳೆ, ಕೆಂಪು ಮೂರೂ ಸರಿಯಾಗಿವೆ. ಒಂದು ತಿದ್ದುಪಡಿ ಮಾತ್ರ. ‘ಅಂದ್ರೆ’.
+    tr: Mitigaḷannu nānu adhikṛta kōṣṭakada jote tāḷe māḍide. Haḷadi, kittaḷe, keṃpu mūrū sariyāgive. Omdu tiddupaḍi mātra. ‘Andre’.
+    en: 'I have tallied the thresholds with the official table. Yellow, orange, red, all three are correct. Only one correction: ‘andre’.'
+  - who: chaitra
+    t: ಸಂಖ್ಯೆ ಸರಿಯಿತ್ತು, ಭಾಷೆ ಮತ್ತು ವಾಕ್ಯದ ಅರ್ಥ ತಪ್ಪಿತ್ತು. ಮುಂದಿನ ಸಲ ನಾನೇ ಎರಡನ್ನೂ ಪರಿಶೀಲಿಸ್ತೀನಿ.
+    tr: Saṅkhye sariyittu, bhāṣe mattu vākyada artha tappittu. Muṃdina sala nānē eraḍannū parīśīlisutīni.
+    en: The numbers were right; the language and the meaning of the sentence were wrong. Next time I will check both myself.
+  - who: shailaja
+    t: ಅದೇ ನಿರೀಕ್ಷೆ. ನಿಮ್ಮ ಕರಡು ಅನುಮೋದನೆ ಆಗಿದೆ, ಒಂದು ತಿದ್ದುಪಡಿಯೊಂದಿಗೆ. ಈಗ ಮನೆಗೆ ಹೋಗಿ, ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಳ್ಳಿ.
+    tr: Adē nirīkṣe. Nimma karaḍu anumōdane āgide, omdu tiddupaḍiyoṃdige. Īga manege hōgi, viśrānti tegedukoḷḷi.
+    en: That is the expectation. Your draft is approved, with one correction. Now go home and rest.
+  - section: 'At home: the same news, in the language of the house'
+    learn: 'hearsay and retelling: yellō alarṭ koṭṭidāraṃte (they''ve given a yellow alert, it seems) · formal ↔ spoken: ‘ilākhe haḷadi echcharike nīdide’ ↔ ‘yellō alarṭ koṭṭidāraṃte’ · conditionals: maḷe jōrādre, ... bandre · units: ond iñchu = sumāru ippattaidu milimīṭar · doubt and advice: gottilla, mudalu nōḍōṇa · worry: ēnu āguttō gottilla'
+  - scene: 8:00 in the evening, Nagarbhavi. The window is open to a cool evening. Ajja has the Prajavani, Vasantha sits sorting rice into a steel plate, Raghu reads his second newspaper, Karthik is on the sofa with his laptop and headphones around his neck. Chaitra sits down with a glass of buttermilk.
+  - who: thimme
+    t: ಏನವ್ವ, ಹವಾಮಾನದ ಕೆಲಸ ಅಂದೆಯಲ್ಲ, ಈ ಹಿಂಗಾರು ಮಳೆ ಇನ್ನೂ ಹೊಡೀತದಾ? ಊರಲ್ಲಿ ಹೊಲದಾಗ ರಾಗಿ ಕೊಯ್ದು ಒಕ್ಕಣೆಗೆ ಹಾಕಿದೀವಿ.
+    tr: Ēnavva, havāmānada kelasa andeyalla, ī hiṅgāru maḷe innū hoḍītadā? Ūralli holadāga rāgi koydu okkaṇege hākidīvi.
+    en: Well, child, you said you were on the weather work. Is this post-monsoon rain still striking? In the village we've harvested the ragi in the field and put it for threshing.
+  - who: chaitra
+    t: ಅಜ್ಜ, ಇವತ್ತು ಹವಾಮಾನ ಇಲಾಖೆಯ ವಿಜ್ಞಾನಿ ಒಬ್ರನ್ನ ಇಂಟರ್ವ್ಯೂ ಮಾಡಿದೆ. ಅವರು ಹೇಳಿದ್ರು, ಮುನ್ಸೂಚನೆ ಅಂದ್ರೆ ಖಚಿತ ಅಲ್ಲ, ಸಾಧ್ಯತೆ ಅಂತ.
+    tr: Ajja, ivattu havāmāna ilākheya vijñāni obranna iṇṭarvyū māḍide. Avaru hēḷidru, munsūchane andre khachita alla, sādhyate anta.
+    en: Ajja, today I interviewed a scientist from the weather department. She said that a forecast is not certain, it is a possibility.
+  - who: thimme
+    t: ಅದು ನಮಗೂ ಗೊತ್ತು ಕಣವ್ವ. ನಮ್ ಅಜ್ಜ ಆಕಾಶ ನೋಡಿ ಹೇಳ್ತಿದ್ರು. ಮೋಡ ಇದ್ರೂ ಮಳೆ ಬರ್ತದೆ ಅಂತ ಹೇಳೋಕಾಗಲ್ಲ ಅಂತ.
+    tr: Adu namagū gottu kaṇavva. Nam ajja ākāśa nōḍi hēḷtidru. Mōḍa iddrū maḷe bartade anta hēḷōkāgalla anta.
+    en: 'We know that too, child. My grandfather used to look at the sky and say: even if there are clouds you can''t say the rain will come.'
+  - who: chaitra
+    t: ಈಗ ಒಂದು ಹೊಸದು ಹೇಳ್ತೀನಿ ಅಜ್ಜ. ಟಿವಿಯಲ್ಲಿ ‘ಹವಾಮಾನ ಇಲಾಖೆ ಹಳದಿ ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ’ ಅಂತ ಹೇಳ್ತಾರೆ. ನಾವು ಮನೇಲಿ ‘ಯೆಲ್ಲೋ ಅಲರ್ಟ್ ಕೊಟ್ಟಿದಾರಂತೆ’ ಅಂತೀವಿ. ಒಂದೇ ಸುದ್ದಿ, ಎರಡು ಭಾಷೆ.
+    tr: Īga omdu hosadu hēḷtīni ajja. Ṭiviyalli ‘havāmāna ilākhe haḷadi echcharike nīdide’ anta hēḷtāre. Nāvu manēli ‘yellō alarṭ koṭṭidāraṃte’ antīvi. Omdē suddi, eraḍu bhāṣe.
+    en: Now I'll tell you something new, Ajja. On TV they say ‘the weather department has issued a yellow warning’. At home we say ‘they've given a yellow alert, it seems’. One news, two languages.
+  - who: thimme
+    t: ಹಳದಿ ಅಲರ್ಟ್ ಅಂದ್ರೆ ಎಷ್ಟು ಮಳೆ? ನಮ್ಮಲ್ಲಿ ಮಳೆಗೆ ‘ಇಂಚು’ ಅಂತೀವಿ. ಒಂದು ಇಂಚು ಮಳೆ ಬಂತು ಅಂತ.
+    tr: Haḷadi alarṭ andre eṣṭu maḷe? Nammalli maḷege ‘iñchu’ antīvi. Omdu iñchu maḷe baṃtu anta.
+    en: How much rain is a yellow alert? Among us, we say ‘inch’ for rain. ‘One inch of rain came’, we say.
+  - who: chaitra
+    t: ಒಂದು ಇಂಚು ಅಂದ್ರೆ ಸುಮಾರು ಇಪ್ಪತ್ತೈದು ಮಿಲಿಮೀಟರ್. ಹಾಗಾದ್ರೆ ಹಳದಿ ಅಲರ್ಟ್ ಅಂದ್ರೆ ಒಂದೇ ದಿನದಲ್ಲಿ ಸುಮಾರು ಎರಡೂವರೆಯಿಂದ ನಾಲ್ಕೂವರೆ ಇಂಚು.
+    tr: Omdu iñchu andre sumāru ippattaidu milimīṭar. Hāgādre haḷadi alarṭ andre omdē dinadalli sumāru eraḍūvareyiṃda nālkūvare iñchu.
+    en: One inch is about twenty-five millimetres. So a yellow alert means about two and a half to four and a half inches in a single day.
+  - who: thimme
+    t: ನಾಲ್ಕೂವರೆ ಇಂಚು ಒಂದೇ ದಿನಕ್ಕೆ? ಅಷ್ಟು ಬಂದ್ರೆ ಕಬ್ಬಿನ ಗದ್ದೆಯಲ್ಲಿ ನೀರು ನಿಲ್ತದೆ. ಕಟಾವು ಮಾಡಿದ ಕಬ್ಬು ಸಾಗಿಸೋಕೆ ದಾರಿ ಇರಲ್ಲ. ರಾಗಿ ಒಕ್ಕಣೆ ಮಾಡಿ ಹರಡಿದ್ರೆ ಒದ್ದೆ ಆಗ್ತದೆ, ಮೊಳಕೆ ಬರ್ತದೆ.
+    tr: Nālkūvare iñchu omdē dinakke? Aṣṭu bandre kabbina gaddeyalli nīru nilttade. Kaṭāvu māḍida kabbu sāgisōke dāri iralla. Rāgi okkaṇe māḍi haraḍidre odde āgtade, moḷake bartade.
+    en: Four and a half inches in one day? If that much comes, water stands in the sugarcane field. There's no way to carry the cut cane. If ragi is threshed and spread out, it gets wet and sprouts.
+  - who: raghu
+    t: ಅಪ್ಪಾಜಿ, ಇದು ಈ ವರ್ಷದ ಬಗ್ಗೆ ಅಲ್ಲ. ಚೈತ್ರಾ ಹೇಳ್ತಿರೋದು ಬಣ್ಣದ ಅರ್ಥ ಏನು ಅಂತ ಮಾತ್ರ.
+    tr: Appāji, idu ī varṣada bagge alla. Chaitrā hēḷtirōdu baṇṇada artha ēnu anta mātra.
+    en: Appaji, this is not about this year. Chaitra is only explaining what the colours mean.
+  - who: thimme
+    t: ಗೊತ್ತು ಗೊತ್ತು. ಆದ್ರೆ ರೈತನಿಗೆ ಬಣ್ಣಕ್ಕಿಂತ ಹೊಲ ಮುಖ್ಯ. ಯಾವ ತಾಲ್ಲೂಕಿಗೆ ಅಲರ್ಟ್ ಅಂತ ಹೇಳ್ತಾರೆ? ಅದನ್ನ ಟಿವಿಲಿ ತೋರಿಸ್ತಾರಾ?
+    tr: Gottu gottu. Ādre raitanige baṇṇakkiṃta hola mukhya. Yāva tāllūkige alarṭ anta hēḷtāre? Adanna ṭiviyalli tōristārā?
+    en: I know, I know. But for a farmer the field matters more than the colour. For which taluk do they say there is an alert? Do they show that on TV?
+  - who: chaitra
+    t: ನಕ್ಷೆಯಲ್ಲಿ ತೋರಿಸ್ತಾರೆ ಅಜ್ಜ. ಜಿಲ್ಲೆವಾರು ಬಣ್ಣ ಇರ್ತದೆ. ಆದ್ರೆ ತಾಲ್ಲೂಕು ಮಟ್ಟದ ವಿವರ ಎಲ್ಲ ಸಲ ಇರೋದಿಲ್ಲ. ನಾನು ಅದನ್ನ ನಾಳೆ ಮೇಡಂಗೆ ಕೇಳ್ತೀನಿ.
+    tr: Nakṣeyalli tōristāre ajja. Jillevāru baṇṇa irtade. Ādre tāllūku maṭṭada vivara ella sala irōdilla. Nānu adanna nāḷe mēḍaṃge kēḷtīni.
+    en: They show it on the map, Ajja. There is a colour for each district. But taluk-level details are not always there. I'll ask madam about it tomorrow.
+  - who: vasantha
+    t: ಮಳೆ ಅಂದ್ರೆ ನಂಗೆ ಉಡುಪಿ ಹತ್ರ ಇರೋ ನನ್ನ ತಂಗಿ ನೆನಪಾಗ್ತಾಳೆ. ಕರಾವಳಿಯಲ್ಲಿ ಮಳೆ ಜೋರಾದ್ರೆ ಅವರ ಮನೆ ಹತ್ರ ನೀರು ಬರ್ತದೆ ಅಂತ ಹಿಂದೆ ಹೇಳಿದ್ದಳು. ಈಗ ಫೋನ್ ಮಾಡ್ತೀನಿ.
+    tr: Maḷe andre nange Uḍupi hatra irō nanna taṅgi nenapāgtāḷe. Karāvaḷiyalli maḷe jōrādre avara mane hatra nīru bartade anta hiṃde hēḷiddaḷu. Īga phōn māḍtīni.
+    en: When I hear ‘rain’ I remember my sister near Udupi. She once told me that when the rain is heavy on the coast, water comes near their house. I'll phone her now.
+  - who: chaitra
+    t: ಅಮ್ಮ, ಕರಾವಳಿಗೆ ಈಗ ಯಾವ ಅಲರ್ಟ್ ಇದೆ ಅಂತ ನಂಗೂ ಗೊತ್ತಿಲ್ಲ. ಮೊದಲು ಅಧಿಕೃತ ಮುನ್ಸೂಚನೆ ನೋಡೋಣ, ಆಮೇಲೆ ಫೋನ್ ಮಾಡು.
+    tr: Amma, karāvaḷige īga yāva alarṭ ide anta nangū gottilla. Modalu adhikṛta munsūchane nōḍōṇa, āmēle phōn māḍu.
+    en: Amma, I too don't know what alert the coast has now. Let's first look at the official forecast, and then phone.
+  - who: raghu
+    t: ಹೌದು, ವದಂತಿ ನಂಬಬೇಡಿ. ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಬರೋ ‘ರೆಡ್ ಅಲರ್ಟ್’ ಸಂದೇಶಗಳು ಕೆಲವು ಸಲ ಹಳೆಯವು.
+    tr: Hauḍu, vadanti naṃbabēḍi. Vāṭsāp-nalli barō ‘reḍ alarṭ’ sandēśagaḷu kelavu sala haḷeyavu.
+    en: Yes, don't believe rumours. The ‘red alert’ messages that come on WhatsApp are sometimes old ones.
+  - who: raghu
+    t: ನಂಗೆ 2022ರ ಮೇ ತಿಂಗಳ ಬೆಂಗಳೂರಿನ ಪ್ರವಾಹ ನೆನಪಿದೆ. ಭಾರಿ ಮಳೆಯಾಗಿ ಬಡಾವಣೆಗಳು ಜಲಾವೃತ ಆದವು. ಕೆಲವರು ಪ್ರಾಣ ಕಳ್ಕೊಂಡ್ರು. ಆಗ ರಸ್ತೆಯಲ್ಲಿ ಮೊಣಕಾಲಿನವರೆಗೆ ನೀರು ನಿಂತಿದ್ದು ನೋಡಿದೆ.
+    tr: Nange 2022ra mē tiṅgaḷa Beṅgaḷūrina pravāha nenapide. Bhāri maḷeyāgi baḍāvaṇegaḷu jalāvṛta ādavu. Kelavaru prāṇa kaḷkoṇḍru. Āga rasteyalli moṇakālinavarege nīru nintiddu nōḍide.
+    en: I remember the Bengaluru floods of May 2022. After heavy rain, localities were waterlogged. Some people lost their lives. I saw water standing knee-deep on the road then.
+  - who: karthik
+    t: ಅಪ್ಪ, ನಮ್ಮ ಟೀಂನವರಲ್ಲಿ ಹಲವರು ಮಳೆ ದಿನ ವರ್ಕ್ ಫ್ರಮ್ ಹೋಮ್ ಮಾಡ್ತಾರೆ. ಅಲರ್ಟ್ ಇದ್ರೆ ಆಫೀಸಿಗೆ ಹೋಗೋದು ಕಷ್ಟ.
+    tr: Appa, namma ṭīṃnavaralli halavaru maḷe dina varkphramhōm māḍtāre. Alarṭ idre āphīsige hōgōdu kaṣṭa.
+    en: Appa, many on our team work from home on rainy days. If there's an alert, going to the office is hard.
+  - who: thimme
+    t: ಹಾಗಾದ್ರೆ ಟಿವಿಯವರ ಮಾತು ಒಂದು ಥರ, ನಮ್ಮ ಮಾತು ಒಂದು ಥರ. ಅರ್ಥ ಒಂದೇ.
+    tr: Hāgādre ṭiviyavara mātu omdu thara, namma mātu omdu thara. Artha omdē.
+    en: So the TV people's speech is one kind and ours another kind. The meaning is the same.
+  - who: chaitra
+    t: ಹೌದು ಅಜ್ಜ. ಆದ್ರೆ ಇವತ್ತು ನಂಗೆ ಇನ್ನೊಂದು ಅರ್ಥ ಆಯ್ತು. ನೂರು ಮಿಲಿಮೀಟರ್ ಅಂದ್ರೆ ಒಂದು ಚದರ ಮೀಟರ್‌ಗೆ ನೂರು ಲೀಟರ್ ನೀರು. ಆ ಸಂಖ್ಯೆ ಕೇಳೋದು ಬೇರೆ, ಅದು ಯಾರ ಮನೆಗೆ ನುಗ್ಗುತ್ತೆ ಅಂತ ಅರ್ಥ ಮಾಡ್ಕೊಳ್ಳೋದು ಬೇರೆ.
+    tr: Hauḍu ajja. Ādre ivattu nange innondu artha āytu. Nūru milimīṭar andre omdu chadara mīṭar-ge nūru līṭar nīru. Ā saṅkhye kēḷōdu bēre, adu yāra manege nuggutte anta artha māḍkoḷḷōdu bēre.
+    en: Yes, Ajja. But today I understood one more thing. A hundred millimetres means a hundred litres of water on every square metre. Hearing that number is one thing; understanding whose house it will enter is another.
+  - who: raghu
+    t: ಅದೇ ಪತ್ರಿಕೋದ್ಯಮದ ಕೆಲಸ ಮಗಳೇ. ಸಂಖ್ಯೆಯನ್ನ ಜನರ ಬದುಕಿಗೆ ಜೋಡಿಸೋದು.
+    tr: Adē patrikōdyamada kelasa magaḷē. Saṅkhyeyanna janara badukige jōḍisōdu.
+    en: That is the work of journalism, daughter. Connecting the number to people's lives.
+  - who: karthik
+    t: ಅಜ್ಜ, ನಿಮ್ಮ ಪ್ರಜಾವಾಣಿಯಲ್ಲೂ ನಾಳೆ ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ ಬರ್ತದೆ ಅಲ್ವಾ? ಅದರ ಕೆಳಗೆ ಯಾವ ಬಣ್ಣದ ಅಲರ್ಟ್ ಅಂತ ಇದ್ರೆ ಚೈತ್ರಾ ಹೇಳಿದ್ದನ್ನ ಒಮ್ಮೆ ಹೋಲಿಸಿ ನೋಡಿ.
+    tr: Ajja, nimma Prajāvāṇiyallū nāḷe havāmāna munsūchane bartade alvā? Adara keḷage yāva baṇṇada alarṭ anta idre Chaitrā hēḷiddanna omme hōlisi nōḍi.
+    en: Ajja, tomorrow's Prajavani will also carry the weather forecast, won't it? If it shows which colour of alert it is, compare it once with what Chaitra said.
+  - who: thimme
+    t: ನೋಡ್ತೀನಿ ಮಗ. ಪೇಪರ್‌ನಲ್ಲಿ ಇರೋದೂ, ಈ ಹುಡುಗಿ ಹೇಳೋದೂ ಒಂದೇ ಆದ್ರೆ ಅವಳ ಕೆಲಸ ಸರಿ ಅಂತ ಅರ್ಥ.
+    tr: Nōḍtīni maga. Pēparnalli irōdū, ī huḍugi hēḷōdū omdē ādre avaḷa kelasa sari anta artha.
+    en: I'll see, my boy. If what is in the paper and what this girl says are the same, it means her work is right.
+  - who: vasantha
+    t: ನಾನು ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಸುದ್ದಿ ನೋಡಿ ತಂಗಿಗೆ ಫೋನ್ ಮಾಡ್ತೀನಿ. ಚೈತ್ರಾ, ನಿನ್ನ ಬಾಯಲ್ಲಿ ಕೇಳಿದ್ರೆ ಧೈರ್ಯ ಬರ್ತದೆ.
+    tr: Nānu nāḷe beḷigge suddi nōḍi taṅgige phōn māḍtīni. Chaitrā, ninna bāyalli kēḷidre dhairya bartade.
+    en: Tomorrow morning I'll watch the news and phone my sister. Chaitra, hearing it from your mouth gives me courage.
+  - who: thimme
+    t: ರಾಗಿ ಒಣಗಿಸೋಕೆ ಇನ್ನೂ ಎರಡು ವಾರ ಬೇಕು. ಹಿಂಗಾರು ಮಳೆ ಹುಷಾರು ಅಂತ ನಮ್ ತಮ್ಮನಿಗೆ ಫೋನ್ ಮಾಡಿ ಹೇಳ್ತೀನಿ.
+    tr: Rāgi oṇagisōke innū eraḍu vāra bēku. Hiṅgāru maḷe huśāru anta nam tammanige phōn māḍi hēḷtīni.
+    en: Drying the ragi needs two more weeks. I'll phone my younger brother and tell him to be careful about the post-monsoon rain.
+  - who: chaitra
+    t: ಅಜ್ಜ, ಯಾವ ದಿನ ಮಳೆ ಬರ್ತದೆ ಅಂತ ಈಗ ನಂಗೆ ಗೊತ್ತಿಲ್ಲ. ಆದ್ರೆ ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಹವಾಮಾನ ಇಲಾಖೆಯ ಹೊಸ ಮುನ್ಸೂಚನೆ ನೋಡಿ ನಿಮಗೆ ಹೇಳ್ತೀನಿ. ಮಾತು ಕೊಡ್ತೀನಿ.
+    tr: Ajja, yāva dina maḷe bartade anta īga nange gottilla. Ādre nāḷe beḷigge havāmāna ilākheya hosa munsūchane nōḍi nimage hēḷtīni. Mātu koḍtīni.
+    en: Ajja, I don't know now on which day the rain will come. But tomorrow morning I'll look at the department's new forecast and tell you. I promise.
+  - who: thimme
+    t: ಸರಿ ಅವ್ವ. ನೀನು ಹೇಳಿದ್ರೆ ನಂಬ್ತೀನಿ. ಆದ್ರೆ ಸರಿಯಾಗಿ ಹೇಳು. ಹೊಲ ಹಾಳಾದ್ರೆ ಯಾರೂ ಮರಳಿ ಕೊಡಲ್ಲ.
+    tr: Sari avva. Nīnu hēḷidre naṃbtīni. Ādre sariyāgi hēḷu. Hola hāḷādre yārū maraḷi koḍalla.
+    en: All right, child. If you say it, I'll believe it. But say it correctly. If the field is ruined, nobody gives it back.
+  - who: raghu
+    t: ಈ ಮಾತನ್ನ ನಿನ್ನ ಡೈರಿಯಲ್ಲಿ ಬರ್ಕೋ, ಚೈತ್ರಾ.
+    tr: Ī mātanna ninna ḍairiyalli barkō, Chaitrā.
+    en: Write this remark in your diary, Chaitra.
+  - who: chaitra
+    t: ಬರ್ಕೊಂಡೆ ಅಪ್ಪ. ಸಂಖ್ಯೆ ಸರಿ ಇದ್ರೂ ಸಾಲದು ಅಂತ ಇವತ್ತು ಎರಡು ಸಲ ಕಲಿತೆ. ಒಮ್ಮೆ ಮೇಡಂ ತಿದ್ದಿದಾಗ, ಒಮ್ಮೆ ಅಜ್ಜನ ಹತ್ರ ಮಾತಾಡಿದಾಗ.
+    tr: Barkoṇḍe appa. Saṅkhye sari iddrū sāladu anta ivattu eraḍu sala kalite. Omme mēḍaṃ tiddidāga, omme ajjana hatra mātāḍidāga.
+    en: I've written it, Appa. Today I learned twice that having the right number is not enough. Once when madam corrected me, once when I talked to Ajja.
+  - who: karthik
+    t: ಚೈತ್ರಾ, ನಾಳೆ ಕ್ರೀಡಾ ವಿಭಾಗ ಅಲ್ವಾ? ಕ್ರಿಕೆಟ್ ಬಗ್ಗೆ ನಾನು ಸಹಾಯ ಮಾಡ್ತೀನಿ. ಆದ್ರೆ ಅಲ್ಲಿ ಅಭಿಮಾನದ ಮಾತು ಬರೀಬೇಡ, ಸ್ಕೋರ್ ಮಾತ್ರ.
+    tr: Chaitrā, nāḷe krīḍā vibhāga alvā? Krikeṭ bagge nānu sahāya māḍtīni. Ādre alli abhimānada mātu barībēḍa, skōr mātra.
+    en: Chaitra, tomorrow is the sports desk, isn't it? I'll help you with cricket. But don't write fan talk there, only the score.
+  - who: chaitra
+    t: ಗೊತ್ತು. ಸ್ಕೋರ್, ಮೂಲ, ಎರಡನೇ ಮೂಲ.
+    tr: Gottu. Skōr, mūla, eraḍanē mūla.
+    en: I know. Score, source, second source.
+  - who: vasantha
+    t: ಈಗ ಊಟಕ್ಕೆ ಬನ್ನಿ ಎಲ್ರೂ. ಇವತ್ತು ರಾಗಿ ಮುದ್ದೆ ಮಾಡಿದೀನಿ.
+    tr: Īga ūṭakke banni ellrū. Ivattu rāgi mudde māḍidīni.
+    en: Come for dinner now, everyone. Today I've made ragi mudde.

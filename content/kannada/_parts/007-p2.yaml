@@ -1,0 +1,688 @@
+lines:
+  - chapter: Chapter 3 — The sports desk
+  - section: 'Manju''s desk: how a match report is built'
+    learn: 'report structure: phalitāṃśa (result), mukhya kṣaṇagaḷu (key moments), aṃki-aṃśa (figures), hinnele (background) · margins: 96 ran-gaḷa aṃtaradiṃda · superlative: atyadhika (highest), atyuttama (best) · awards: paṃdyaśrēṣṭha (player of the match) vs saraṇiśrēṣṭha / paṃdyāvaḷiya śrēṣṭha āṭagāra (player of the tournament) · opinion vs report: ‘adbhuta’ is an opinion, ‘96 ran’ is a fact · maths check: 255 minus 159 is 96'
+  - scene: 'Tuesday, 24 November 2026, 10:00 in the morning. The sports desk: Manjunath''s corner of the newsroom, with a wall calendar, two monitors and a whiteboard headed ‘Varshada Hinnota 2026’ (Year in Review 2026). Chaitra sits beside him with her laptop.'
+  - who: manju
+    t: ಬನ್ನಿ ಚೈತ್ರಾ, ಕೂತ್ಕೊಳ್ಳಿ. ಇವತ್ತು ಕ್ರೀಡಾ ವಿಭಾಗ. ವರ್ಷದ ಕೊನೆಗೆ ‘ವರ್ಷದ ಹಿನ್ನೋಟ 2026’ ಅಂತ ಒಂದು ವಿಶೇಷ ಕಾರ್ಯಕ್ರಮ ಮಾಡ್ತೀವಿ. ಅದರ ಕರಡು ಈಗಲೇ ಶುರುವಾಗ್ಬೇಕು.
+    tr: Banni Chaitrā, kūtkoḷḷi. Ivattu krīḍā vibhāga. Varṣada konege ‘Varṣada hinnōṭa 2026’ anta omdu viśēṣa kāryakrama māḍtīvi. Adara karaḍu īgalē śuruvāgbēku.
+    en: Come, Chaitra, sit down. Today is the sports desk. At the end of the year we make a special programme, ‘Year in Review 2026’. Its draft has to start right now.
+  - who: chaitra
+    t: ಸರ್, ನಂಗೆ ಕ್ರಿಕೆಟ್ ಅಷ್ಟೇನೂ ಗೊತ್ತಿಲ್ಲ. ಮನೇಲಿ ಅಣ್ಣ ಮಾತಾಡ್ತಾನೆ, ನಾನು ಕೇಳ್ತೀನಿ ಅಷ್ಟೇ. ಆದ್ರೆ ಕಲಿಯೋಕೆ ಸಿದ್ಧ.
+    tr: Sar, nange krikeṭ aṣṭēnū gottilla. Manēli aṇṇa mātāḍtāne, nānu kēḷtīni aṣṭē. Ādre kaliyōke siddha.
+    en: Sir, I don't know much about cricket. At home my brother talks about it and I only listen. But I'm ready to learn.
+  - who: manju
+    t: ಒಳ್ಳೇದು. ಒಂದು ಪಂದ್ಯದ ವರದಿಗೆ ನಾಲ್ಕು ಭಾಗ ಇರ್ತವೆ. ಮೊದಲು ಫಲಿತಾಂಶ, ಅಂದ್ರೆ ಯಾರು ಗೆದ್ರು, ಎಷ್ಟು ಅಂತರದಿಂದ. ನಂತರ ಮುಖ್ಯ ಕ್ಷಣಗಳು. ಆಮೇಲೆ ಅಂಕಿ-ಅಂಶ. ಕೊನೆಗೆ ಹಿನ್ನೆಲೆ.
+    tr: Oḷḷēdu. Omdu paṃdyada varadige nālku bhāga irtave. Modalu phalitāṃśa, aṃdre yāru gedru, eṣṭu aṃtaradiṃda. Naṃtara mukhya kṣaṇagaḷu. Āmēle aṃki-aṃśa. Konege hinnele.
+    en: Good. A match report has four parts. First the result, that is, who won and by what margin. Then the key moments. Then the figures. Finally the background.
+  - who: chaitra
+    t: ಮೊದಲ ವಾಕ್ಯದಲ್ಲೇ ಫಲಿತಾಂಶ ಹೇಳ್ಬೇಕು, ಅಲ್ವಾ ಸರ್? ಕೇಳುಗರು ಕಾಯೋದಿಲ್ಲ.
+    tr: Modala vākyadallē phalitāṃśa hēḷbēku, alvā sar? Kēḷugaru kāyōdilla.
+    en: The result must come in the very first sentence, mustn't it, sir? Listeners won't wait.
+  - who: manju
+    t: ಹೌದು. ಪಂದ್ಯ ಮುಗಿದ ಮೇಲೆ ಅಭಿಮಾನಿ ಬೇರೆ, ವರದಿಗಾರ ಬೇರೆ. ‘ಅದ್ಭುತ’, ‘ಅಮೋಘ’ ಅನ್ನೋ ಪದ ಬೇಡ. ಸ್ಕೋರ್ ಹೇಳಿ, ಯಾರು ಹೇಗೆ ಆಡಿದ್ರು ಅಂತ ಹೇಳಿ.
+    tr: Haudu. Paṃdya mugida mēle abhimāni bēre, varadigāra bēre. ‘Adbhuta’, ‘amōgha’ annō pada bēḍa. Skōr hēḷi, yāru hēge āḍidru anta hēḷi.
+    en: Yes. Once the match is over, the fan is one person and the reporter is another. No words like ‘wonderful’ or ‘superb’. Give the score and say who played how.
+  - who: chaitra
+    t: 'ಸರಿ ಸರ್. ಟಿ20 ವಿಶ್ವಕಪ್ ಬಗ್ಗೆ ನನ್ನ ಕರಡು ಇದು: ‘ಅಹಮದಾಬಾದ್‌ನಲ್ಲಿ ನಡೆದ ಫೈನಲ್‌ನಲ್ಲಿ ಭಾರತ ಅದ್ಭುತವಾಗಿ ಆಡಿ ನ್ಯೂಜಿಲೆಂಡ್ ಅನ್ನು ಬಹಳ ದೊಡ್ಡ ಅಂತರದಿಂದ ಸೋಲಿಸಿತು. ಎಲ್ಲರಿಗೂ ಹೆಮ್ಮೆ.’'
+    tr: 'Sari sar. Ṭi-tventi viśvakap bagge nanna karaḍu idu: ‘Ahamadābād-nalli naḍeda phainal-nalli Bhārata adbhutavāgi āḍi nyūjilaṃḍ annu bahaḷa doḍḍa aṃtaradiṃda sōlisitu. Ellarigū hemme.’'
+    en: 'All right, sir. Here is my draft on the T20 World Cup: ‘In the final held in Ahmedabad, India played brilliantly and defeated New Zealand by a very large margin. Everyone is proud.’'
+  - who: manju
+    t: ಎರಡು ತಪ್ಪು. ‘ಅದ್ಭುತವಾಗಿ’ ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ, ವರದಿ ಅಲ್ಲ. ‘ಬಹಳ ದೊಡ್ಡ ಅಂತರ’ ಅಂದ್ರೆ ಎಷ್ಟು? ಸಂಖ್ಯೆ ಹೇಳಿ. ‘ಎಲ್ಲರಿಗೂ ಹೆಮ್ಮೆ’ ಅಂತ ನೀವು ಹೇಗೆ ಹೇಳ್ತೀರಿ? ಎಲ್ಲರನ್ನೂ ಕೇಳಿದ್ದೀರಾ?
+    tr: Eraḍu tappu. ‘Adbhutavāgi’ nimma abhiprāya, varadi alla. ‘Bahaḷa doḍḍa aṃtara’ aṃdre eṣṭu? Saṅkhye hēḷi. ‘Ellarigū hemme’ anta nīvu hēge hēḷtīri? Ellarannū kēḷiddīrā?
+    en: Two mistakes. ‘Brilliantly’ is your opinion, not a report. ‘A very large margin’ — how much? Give the number. How can you say ‘everyone is proud’? Have you asked everyone?
+  - who: chaitra
+    t: ಇಲ್ಲ ಸರ್. ಮತ್ತೆ ಬರೀತೀನಿ. ‘ಭಾರತ ನ್ಯೂಜಿಲೆಂಡ್ ಅನ್ನು 96 ರನ್‌ಗಳ ಅಂತರದಿಂದ ಸೋಲಿಸಿತು.’ ಇದು ಸರಿ ಅಲ್ವಾ?
+    tr: Illa sar. Matte barītīni. ‘Bhārata nyūjilaṃḍ annu tombattāru ran-gaḷa aṃtaradiṃda sōlisitu.’ Idu sari alvā?
+    en: No, sir. I'll write it again. ‘India defeated New Zealand by 96 runs.’ That's right, isn't it?
+  - who: manju
+    t: ಸರಿ. ಈಗ ‘ಹೇಗೆ’ ಹೇಳಿ. ಭಾರತದ ಮೊತ್ತ ಎಷ್ಟು? ಎದುರಾಳಿ ಎಷ್ಟಕ್ಕೆ ಆಲೌಟ್ ಆದ್ರು?
+    tr: Sari. Īga ‘hēge’ hēḷi. Bhāratada motta eṣṭu? Edurāḷi eṣṭakke ālauṭ ādru?
+    en: Right. Now tell me ‘how’. What was India's total? What was the opposition all out for?
+  - who: chaitra
+    t: ಭಾರತ ಐದು ವಿಕೆಟ್‌ಗೆ ಇನ್ನೂರ ಐವತ್ತೈದು ರನ್ ಗಳಿಸಿತು. ನ್ಯೂಜಿಲೆಂಡ್ ಹತ್ತೊಂಬತ್ತು ಓವರ್‌ಗಳಲ್ಲಿ ನೂರ ಐವತ್ತೊಂಬತ್ತಕ್ಕೆ ಆಲೌಟ್ ಆಯ್ತು. ಇನ್ನೂರ ಐವತ್ತೈದರಿಂದ ನೂರ ಐವತ್ತೊಂಬತ್ತು ತೆಗೆದ್ರೆ ತೊಂಬತ್ತಾರು. ಲೆಕ್ಕ ಸರಿ ಇದೆ.
+    tr: Bhārata aidu vikeṭ-ge innūra aivattaidu ran gaḷisitu. Nyūjilaṃḍ hattombattu ōvar-gaḷalli nūra aivattombattakke ālauṭ āytu. Innūra aivattaidarinda nūra aivattombattu tegedre tombattāru. Lekka sari ide.
+    en: India scored 255 for five wickets. New Zealand were all out for 159 in nineteen overs. Take 159 from 255 and you get 96. The arithmetic is right.
+  - who: manju
+    t: 'ಒಳ್ಳೇ ಅಭ್ಯಾಸ, ಲೆಕ್ಕ ಹಾಕಿ ನೋಡೋದು. ಇನ್ನೊಂದು ವಿಷಯ: ಟಿ20 ವಿಶ್ವಕಪ್ ಫೈನಲ್‌ನಲ್ಲಿ ಭಾರತದ ಇನ್ನೂರ ಐವತ್ತೈದು ಈವರೆಗಿನ ಅತ್ಯಧಿಕ ಮೊತ್ತ. ‘ಫೈನಲ್‌ನಲ್ಲಿ’ ಅನ್ನೋ ಪದ ಬಿಡಬೇಡಿ.'
+    tr: 'Oḷḷē abhyāsa, lekka hāki nōḍōdu. Innoṃdu viṣaya: ṭi-tventi viśvakap phainal-nalli Bhāratada innūra aivattaidu īvarigina atyadhika motta. ‘Phainal-nalli’ annō pada biḍabēḍi.'
+    en: 'A good habit, checking the sums. One more thing: India''s 255 is the highest total ever in a T20 World Cup final. Don''t drop the words ‘in a final’.'
+  - who: chaitra
+    t: ಆಟಗಾರರ ಬಗ್ಗೆ ಏನು ಬರೀಲಿ ಸರ್?
+    tr: Āṭagārara bagge ēnu barīli sar?
+    en: What should I write about the players, sir?
+  - who: manju
+    t: ಸಂಜು ಸ್ಯಾಮ್ಸನ್ ಎಂಬತ್ತೊಂಬತ್ತು ರನ್ ಹೊಡೆದ್ರು, ಅವರೇ ಪಂದ್ಯಾವಳಿಯ ಶ್ರೇಷ್ಠ ಆಟಗಾರ. ಜಸ್ಪ್ರೀತ್ ಬುಮ್ರಾ ಹದಿನೈದು ರನ್ನಿಗೆ ನಾಲ್ಕು ವಿಕೆಟ್ ಪಡೆದು ಫೈನಲ್‌ನ ಪಂದ್ಯಶ್ರೇಷ್ಠ ಆದ್ರು.
+    tr: Saṃju Syāmsan eṃbattombattu ran hoḍedru, avarē paṃdyāvaḷiya śrēṣṭha āṭagāra. Jasprīt Bumrā hadinaidu rannige nālku vikeṭ paḍedu phainal-na paṃdyaśrēṣṭha ādru.
+    en: Sanju Samson hit 89, and he was the best player of the tournament. Jasprit Bumrah took four wickets for 15 runs and was player of the match in the final.
+  - who: chaitra
+    t: ಸರ್, ‘ಪಂದ್ಯಶ್ರೇಷ್ಠ’ ಮತ್ತು ‘ಸರಣಿಶ್ರೇಷ್ಠ’ ಎರಡಕ್ಕೂ ವ್ಯತ್ಯಾಸ ಏನು?
+    tr: Sar, ‘paṃdyaśrēṣṭha’ mattu ‘saraṇiśrēṣṭha’ eraḍakkū vyatyāsa ēnu?
+    en: Sir, what is the difference between ‘player of the match’ and ‘player of the series’?
+  - who: manju
+    t: ಪಂದ್ಯಶ್ರೇಷ್ಠ ಒಂದು ಪಂದ್ಯಕ್ಕೆ. ಸರಣಿಶ್ರೇಷ್ಠ ಇಡೀ ಸರಣಿ ಅಥವಾ ಪಂದ್ಯಾವಳಿಗೆ. ಫೈನಲ್‌ನಲ್ಲಿ ಬುಮ್ರಾ ಪಂದ್ಯಶ್ರೇಷ್ಠ. ಇಡೀ ಪಂದ್ಯಾವಳಿಯಲ್ಲಿ ಸ್ಯಾಮ್ಸನ್ ಶ್ರೇಷ್ಠ.
+    tr: Paṃdyaśrēṣṭha omdu paṃdyakke. Saraṇiśrēṣṭha iḍī saraṇi athavā paṃdyāvaḷige. Phainal-nalli Bumrā paṃdyaśrēṣṭha. Iḍī paṃdyāvaḷiyalli Syāmsan śrēṣṭha.
+    en: Player of the match is for one match. Player of the series is for a whole series or tournament. In the final Bumrah was player of the match. Over the whole tournament Samson was the best.
+  - who: chaitra
+    t: ಅರ್ಥವಾಯ್ತು ಸರ್. ಬುಲೆಟಿನ್‌ಗೆ ಹೀಗೇ ಬರೀತೀನಿ.
+    tr: Arthavāytu sar. Buleṭin-ge hīgē barītīni.
+    en: Understood, sir. I'll write it exactly like this for the bulletin.
+  - section: 'Bulletin: the final, in the past tense'
+    learn: 'formal past: sōlisitu (the team defeated), sōlisidaru (he/she defeated), gaḷisitu, āyitu, pade-daru · formal perfect: gedda (who won), naḍeda paṃdya (the match that was held) · titles: mūraneya prashasti, mottamodala (first ever), sataṭa eraḍu viśvakap · formal ↔ spoken: sōlisitu ↔ sōlisidru / hoḍedru · causative: gellisu (make win) vs sōlisu (defeat)'
+  - scene: BULLETIN. Sports item, read by Pallavi.
+  - who: pallavi
+    t: 'ನಮಸ್ಕಾರ. ಕ್ರೀಡಾ ಸುದ್ದಿ. ಟಿ20 ವಿಶ್ವಕಪ್: ಭಾರತಕ್ಕೆ ಮೂರನೇ ಪ್ರಶಸ್ತಿ.'
+    tr: 'Namaskāra. Krīḍā suddi. Ṭi-tventi viśvakap: Bhāratakke mūranē praśasti.'
+    en: 'Namaskara. Sports news. T20 World Cup: a third title for India.'
+  - who: pallavi
+    t: ಮಾರ್ಚ್ 8ರಂದು ಅಹಮದಾಬಾದ್‌ನ ನರೇಂದ್ರ ಮೋದಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆದ ಫೈನಲ್ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ತಂಡವು ನ್ಯೂಜಿಲೆಂಡ್ ಅನ್ನು 96 ರನ್‌ಗಳ ಅಂತರದಿಂದ ಸೋಲಿಸಿತು.
+    tr: Mārc 8randu Ahamadābād-na Narēṃdra Mōdi krīḍāṅgaṇadalli naḍeda phainal paṃdyadalli Bhārata taṃḍavu nyūjilaṃḍ annu tombattāru ran-gaḷa aṃtaradiṃda sōlisitu.
+    en: In the final played on March 8 at the Narendra Modi Stadium in Ahmedabad, the Indian team defeated New Zealand by 96 runs.
+  - who: pallavi
+    t: ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ ಭಾರತ ಐದು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 255 ರನ್ ಗಳಿಸಿತು. ಟಿ20 ವಿಶ್ವಕಪ್ ಫೈನಲ್‌ನಲ್ಲಿ ಇದು ಈವರೆಗಿನ ಅತಿ ಹೆಚ್ಚು ಮೊತ್ತವಾಗಿದೆ.
+    tr: Modalu byāṭ māḍida Bhārata aidu vikeṭ naṣṭakke 255 ran gaḷisitu. Ṭi-tventi viśvakap phainal-nalli idu īvarigina ati heccu mottavāgide.
+    en: Batting first, India scored 255 for the loss of five wickets. This is the highest total so far in a T20 World Cup final.
+  - who: pallavi
+    t: ಇದಕ್ಕೆ ಉತ್ತರವಾಗಿ ನ್ಯೂಜಿಲೆಂಡ್ 19 ಓವರ್‌ಗಳಲ್ಲಿ 159 ರನ್‌ಗಳಿಗೆ ಆಲೌಟ್ ಆಯಿತು.
+    tr: Idakke uttaravāgi nyūjilaṃḍ 19 ōvar-gaḷalli 159 ran-gaḷige ālauṭ āyitu.
+    en: In reply, New Zealand were all out for 159 in 19 overs.
+  - who: pallavi
+    t: ಸಂಜು ಸ್ಯಾಮ್ಸನ್ ಅವರು 89 ರನ್ ಗಳಿಸಿ ಪಂದ್ಯಾವಳಿಯ ಶ್ರೇಷ್ಠ ಆಟಗಾರ ಪ್ರಶಸ್ತಿ ಪಡೆದರು. ಜಸ್ಪ್ರೀತ್ ಬುಮ್ರಾ ಅವರು 15 ರನ್ ನೀಡಿ ನಾಲ್ಕು ವಿಕೆಟ್ ಪಡೆದು ಪಂದ್ಯಶ್ರೇಷ್ಠರಾದರು.
+    tr: Saṃju Syāmsan avaru 89 ran gaḷisi paṃdyāvaḷiya śrēṣṭha āṭagāra praśasti paḍedaru. Jasprīt Bumrā avaru 15 ran nīḍi nālku vikeṭ paḍedu paṃdyaśrēṣṭharādaru.
+    en: Sanju Samson scored 89 and received the player of the tournament award. Jasprit Bumrah conceded 15 runs, took four wickets and was named player of the match.
+  - who: pallavi
+    t: ಇದು ಭಾರತದ ಮೂರನೇ ಟಿ20 ವಿಶ್ವಕಪ್ ಪ್ರಶಸ್ತಿ. ಸತತ ಎರಡು ವಿಶ್ವಕಪ್‌ಗಳನ್ನು ಗೆದ್ದ ಮೊದಲ ತಂಡ ಎಂಬ ಹೆಗ್ಗಳಿಕೆಗೂ ಭಾರತ ಪಾತ್ರವಾಗಿದೆ.
+    tr: Idu Bhāratada mūranē ṭi-tventi viśvakap praśasti. Satata eraḍu viśvakap-gaḷannu gedda modala taṃḍa eṃba heggaḷikegū Bhārata pātravāgide.
+    en: This is India's third T20 World Cup title. India has also earned the distinction of being the first team to win two World Cups in a row.
+  - who: pallavi
+    t: ಇದು ಕ್ರೀಡಾ ಸುದ್ದಿ. ಮುಂದಿನ ಸುದ್ದಿಗಳಿಗಾಗಿ ನಮ್ಮೊಂದಿಗೆ ಇರಿ.
+    tr: Idu krīḍā suddi. Muṃdina suddigaḷigāgi nammoṃdige iri.
+    en: That was the sports news. Stay with us for the next stories.
+  - who: chaitra
+    t: ಸರ್, ಇದೇ ಸುದ್ದಿ ಮಾತಲ್ಲಿ ಹೇಳೋದಾದ್ರೆ ‘ನಮ್ಮವ್ರು ನ್ಯೂಜಿಲ್ಯಾಂಡ್‌ನ ತೊಂಬತ್ತಾರು ರನ್ನಿಂದ ಹೊಡೆದ್ರು’ ಅಂತ ಅಲ್ವಾ?
+    tr: Sar, idē suddi mātalli hēḷōdādre ‘nammavru nyūjilyāṃḍ-na tombattāru rannimda hoḍedru’ anta alvā?
+    en: Sir, if I say this same news in speech, it would be ‘our boys thrashed New Zealand by ninety-six runs’, wouldn't it?
+  - who: manju
+    t: ಹೌದು. ಬುಲೆಟಿನ್‌ನಲ್ಲಿ ‘ಸೋಲಿಸಿತು’, ಮಾತಲ್ಲಿ ‘ಸೋಲಿಸಿದ್ರು’ ಅಥವಾ ‘ಹೊಡೆದ್ರು’. ತಂಡ ಅಂದ್ರೆ ನಪುಂಸಕ — ‘ತಂಡ ಸೋಲಿಸಿತು’. ಆಟಗಾರ ಅಂದ್ರೆ ‘ಅವರು’ — ‘ಸೋಲಿಸಿದರು’.
+    tr: Haudu. Buleṭin-nalli ‘sōlisitu’, mātalli ‘sōlisidru’ athavā ‘hoḍedru’. Taṃḍa aṃdre napuṃsaka — ‘taṃḍa sōlisitu’. Āṭagāra aṃdre ‘avaru’ — ‘sōlisidaru’.
+    en: Yes. In the bulletin it's ‘sōlisitu’, in speech ‘sōlisidru’ or ‘hoḍedru’. A team takes the neuter verb ending — ‘the team sōlisitu’. A player takes the respectful ‘avaru’ — ‘sōlisidaru’.
+  - who: chaitra
+    t: ಒಂದು ಸಂದೇಹ ಸರ್. ‘ಸೋಲಿಸು’ ಮತ್ತು ‘ಗೆಲ್ಲಿಸು’ ಒಂದೇ ಅಲ್ವಾ?
+    tr: Omdu saṃdēha sar. ‘Sōlisu’ mattu ‘gellisu’ omdē alvā?
+    en: One doubt, sir. ‘Sōlisu’ and ‘gellisu’ are the same, aren't they?
+  - who: manju
+    t: 'ಇಲ್ಲ. ‘ಸೋಲಿಸು’ ಅಂದ್ರೆ ಎದುರಾಳಿಯನ್ನ ಸೋಲಿಸೋದು. ‘ಗೆಲ್ಲಿಸು’ ಅಂದ್ರೆ ಗೆಲ್ಲೋ ಹಾಗೆ ಮಾಡೋದು: ‘ಸ್ಯಾಮ್ಸನ್ ಅವರ ಆಟ ಭಾರತವನ್ನು ಗೆಲ್ಲಿಸಿತು’. ಇದು ವರದಿಯಲ್ಲ, ವಿಶ್ಲೇಷಣೆ. ಹಾಗಾಗಿ ಎಚ್ಚರದಿಂದ ಬಳಸಿ.'
+    tr: 'Illa. ‘Sōlisu’ aṃdre edurāḷiyanna sōlisōdu. ‘Gellisu’ aṃdre gellō hāge māḍōdu: ‘Syāmsan avara āṭa Bhāratavannu gellisitu’. Idu varadiyalla, viślēṣaṇe. Hāgāgi eccaradiṃda baḷasi.'
+    en: 'No. ‘Sōlisu’ means to defeat the opponent. ‘Gellisu’ means to make someone win: ‘Samson''s innings made India win’. That is analysis, not reporting. So use it carefully.'
+  - who: manju
+    t: ವರದಿಯಲ್ಲಿ ‘ಜಯ’ ಅಂತಲೂ ಬರೀತೀವಿ — ‘ಭಾರತಕ್ಕೆ ಜಯ’. ಮಾತಲ್ಲಿ ‘ಗೆಲುವು’. ಎರಡೂ ಒಂದೇ ಅರ್ಥ, ಬೇರೆ ಬೇರೆ ಸ್ಥಾನ.
+    tr: Varadiyalli ‘jaya’ antalū barītīvi — ‘Bhāratakke jaya’. Mātalli ‘geluvu’. Eraḍū omdē artha, bēre bēre sthāna.
+    en: In reports we also write ‘jaya’ — ‘Victory for India’. In speech it's ‘geluvu’. Both mean the same, but they sit in different places.
+  - section: The women's World Cup and kabaddi
+    learn: 'ordinals and firsts: modala bāri (for the first time), eraḍanē (second), ennenē āvṛtti (the eighth edition) · margins in two forms: 52 ran-gaḷiṃda, 31–28 aṃtaradiṃda · relative participles: naḍeda phainal (the final that was held), gedda taṃḍa (the team that won) · concessive: -iddarū (even though) · exact number rule: ‘ōdu-ōdu’ nikharavāgi hēḷi · source conflict: bēre bēre mūlagaḷalli bēre ide'
+  - scene: 'Manju draws three columns on the whiteboard: men''s T20, women''s World Cup, kabaddi.'
+  - who: manju
+    t: 'ವಿಶೇಷ ಕಾರ್ಯಕ್ರಮ ಮೂರು ಭಾಗ ಮಾಡೋಣ: ಪುರುಷರ ಟಿ20, ಮಹಿಳಾ ವಿಶ್ವಕಪ್, ಕಬಡ್ಡಿ. ಯಾಕೆ ಮೂರು ಅಂತ ಗೊತ್ತಾ?'
+    tr: 'Viśēṣa kāryakrama mūru bhāga māḍōṇa: puruṣara ṭi-tventi, mahiḷā viśvakap, kabaḍḍi. Yāke mūru anta gottā?'
+    en: 'Let''s divide the special into three segments: men''s T20, the women''s World Cup, kabaddi. Do you know why three?'
+  - who: chaitra
+    t: ಮಹಿಳಾ ತಂಡ ಮೊದಲ ಬಾರಿ ವಿಶ್ವಕಪ್ ಗೆದ್ದಿದ್ದಕ್ಕೆ ಸರ್. ಕಬಡ್ಡಿ ಯಾಕೆ ಅಂತ ನಂಗೆ ಸರಿಯಾಗಿ ಗೊತ್ತಿಲ್ಲ.
+    tr: Mahiḷā taṃḍa modala bāri viśvakap geddiddakke sar. Kabaḍḍi yāke anta nange sariyāgi gottilla.
+    en: Because the women's team won the World Cup for the first time, sir. I don't really know why kabaddi.
+  - who: manju
+    t: ಕಬಡ್ಡಿ ನಮ್ಮ ಹಳ್ಳಿಗಳ ಆಟ. ಆಡಿ ಬೆಳೆದವರು ಬಹಳ ಜನ ಇದ್ದಾರೆ. ಅವರ ಆಟಕ್ಕೆ ಜಾಗ ಕೊಡೋದು ನಮ್ಮ ಜವಾಬ್ದಾರಿ. ಮಹಿಳಾ ಕ್ರಿಕೆಟ್‌ಗೂ ಅಷ್ಟೇ.
+    tr: Kabaḍḍi namma haḷḷigaḷa āṭa. Āḍi beḷedavaru bahaḷa jana iddāre. Avara āṭakke jāga koḍōdu namma javābdāri. Mahiḷā krikeṭ-gū aṣṭē.
+    en: Kabaddi is a game of our villages. Many people grew up playing it. Giving their game space is our responsibility. The same goes for women's cricket.
+  - scene: BULLETIN. Two sports items, read by Ravindra.
+  - who: ravindra
+    t: 'ಮಹಿಳಾ ವಿಶ್ವಕಪ್: ಭಾರತಕ್ಕೆ ಚೊಚ್ಚಲ ಪ್ರಶಸ್ತಿ. 2025ರ ನವೆಂಬರ್ 2ರಂದು ನವಿ ಮುಂಬೈನ ಡಿ.ವೈ. ಪಾಟೀಲ್ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆದ ಫೈನಲ್‌ನಲ್ಲಿ ಭಾರತ ಮಹಿಳಾ ತಂಡವು ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು 52 ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಮೊದಲ ಬಾರಿಗೆ ವಿಶ್ವಕಪ್ ಗೆದ್ದಿತು.'
+    tr: 'Mahiḷā viśvakap: Bhāratakke chochchala praśasti. 2025ra navembar 2randu Navi Mumbaiya Ḍi.Vai. Pāṭīl krīḍāṅgaṇadalli naḍeda phainal-nalli Bhārata mahiḷā taṃḍavu dakṣiṇa āphrikāvannu 52 ran-gaḷiṃda sōlisi modala bārige viśvakap geddatu.'
+    en: 'Women''s World Cup: India''s maiden title. In the final held on November 2, 2025 at the D.Y. Patil Stadium in Navi Mumbai, the Indian women''s team defeated South Africa by 52 runs and won the World Cup for the first time.'
+  - who: ravindra
+    t: ಭಾರತ ಏಳು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ 298 ರನ್ ಗಳಿಸಿತು. ಶೆಫಾಲಿ ವರ್ಮಾ ಅವರು 87 ರನ್ ಗಳಿಸಿದರು. ತಂಡವನ್ನು ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ ಅವರು ಮುನ್ನಡೆಸಿದರು.
+    tr: Bhārata ēḷu vikeṭ naṣṭakke 298 ran gaḷisitu. Śephāli Varmā avaru 87 ran gaḷisidaru. Taṃḍavannu Harmanprīt Kaur avaru munnaḍesidaru.
+    en: India scored 298 for the loss of seven wickets. Shafali Verma scored 87. The team was led by Harmanpreet Kaur.
+  - who: ravindra
+    t: 'ಪ್ರೊ ಕಬಡ್ಡಿ ಲೀಗ್ ಹನ್ನೆರಡನೇ ಆವೃತ್ತಿ: ದಬಂಗ್ ಡೆಲ್ಲಿ ಚಾಂಪಿಯನ್. 2025ರ ಅಕ್ಟೋಬರ್ 31ರಂದು ದೆಹಲಿಯ ತ್ಯಾಗರಾಜ ಒಳಾಂಗಣ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆದ ಫೈನಲ್‌ನಲ್ಲಿ ದಬಂಗ್ ಡೆಲ್ಲಿ ಕೆ.ಸಿ. ತಂಡವು ಪುಣೇರಿ ಪಲ್ಟನ್ ಅನ್ನು 31–28 ಅಂತರದಿಂದ ಸೋಲಿಸಿತು.'
+    tr: 'Pro kabaḍḍi līg hannereḍanē āvṛtti: Dabaṅg Ḍelli chāṃpiyan. 2025ra akṭōbar 31randu Dehaliya Tyāgarāja oḷāṅgaṇa krīḍāṅgaṇadalli naḍeda phainal-nalli Dabaṅg Ḍelli Ke.Si. taṃḍavu Puṇēri Palṭan annu 31–28 aṃtaradiṃda sōlisitu.'
+    en: 'Pro Kabaddi League, twelfth edition: Dabang Delhi are champions. In the final held on October 31, 2025 at the Thyagaraj Indoor Stadium in Delhi, Dabang Delhi K.C. defeated Puneri Paltan 31–28.'
+  - who: ravindra
+    t: ಡೆಲ್ಲಿ ತಂಡಕ್ಕೆ ಇದು ಎರಡನೇ ಪ್ರಶಸ್ತಿ. ಮೊದಲ ಪ್ರಶಸ್ತಿ ಎಂಟನೇ ಆವೃತ್ತಿಯಲ್ಲಿ ಬಂದಿತ್ತು. ಫಜೆಲ್ ಅತ್ರಾಚಲಿ ಅವರು ಫೈನಲ್‌ನ ಅತ್ಯುತ್ತಮ ಟ್ಯಾಕಲ್ ಪ್ರಶಸ್ತಿ ಪಡೆದರು.
+    tr: Ḍelli taṃḍakke idu eraḍanē praśasti. Modala praśasti eṃṭanē āvṛttiyalli baṃdittu. Phajel Atrāchali avaru phainal-na atyuttama ṭyākal praśasti paḍedaru.
+    en: For the Delhi team this is the second title. The first had come in the eighth edition. Fazel Atrachali received the award for the best tackle of the final.
+  - who: chaitra
+    t: ಸರ್, ಕಬಡ್ಡಿ ಫೈನಲ್ ಫಲಿತಾಂಶ ಮೂವತ್ತೊಂದು–ಇಪ್ಪತ್ತೆಂಟು. ಇದನ್ನ ‘ಮೂರು ಅಂಕದ ಅಂತರ’ ಅಂತ ಬರೀಬಹುದಾ?
+    tr: Sar, kabaḍḍi phainal phalitāṃśa mūvattoṃdu–ippatteṃṭu. Idanna ‘mūru aṅkada aṃtara’ anta barībahudā?
+    en: Sir, the kabaddi final result was thirty-one–twenty-eight. Can I write that as ‘a margin of three points’?
+  - who: manju
+    t: ಹೌದು. ಮೂವತ್ತೊಂದರಿಂದ ಇಪ್ಪತ್ತೆಂಟು ತೆಗೆದ್ರೆ ಮೂರು. ‘ರೋಚಕ’ ಅನ್ನೋ ಪದ ಬಳಸಬಹುದು, ಯಾಕಂದ್ರೆ ಅಂತರ ಚಿಕ್ಕದು. ಆದ್ರೆ ಅಂಥ ಪದ ಸಮರ್ಥನೆ ಇರೋ ಕಡೆ ಮಾತ್ರ.
+    tr: Haudu. Mūvattoṃdariṃda ippatteṃṭu tegedre mūru. ‘Rōchaka’ annō pada baḷasabahudu, yākaṃdre aṃtara chikkadu. Ādre aṃtha pada samarthane irō kaḍe mātra.
+    en: Yes. Take twenty-eight from thirty-one and you get three. You may use the word ‘thrilling’ because the margin is small. But such a word only where it can be justified.
+  - who: chaitra
+    t: ಮಹಿಳಾ ಫೈನಲ್‌ನಲ್ಲಿ ಶೆಫಾಲಿ ಅವರು ಎಂಬತ್ತೇಳು ರನ್ ಗಳಿಸಿದ್ರು. ಅರ್ಧಶತಕ ಅಂತ ಬರೀಬಹುದಾ?
+    tr: Mahiḷā phainal-nalli Śephāli avaru eṃbattēḷu ran gaḷisidru. Ardhaśataka anta barībahudā?
+    en: In the women's final Shafali scored eighty-seven. Can I write ‘half-century’?
+  - who: manju
+    t: ಬರೀಬಹುದು, ಆದ್ರೆ ಎಂಬತ್ತೇಳು ಅಂತ ನಿಖರವಾಗಿ ಹೇಳೋದೇ ಒಳ್ಳೇದು, ಅದು ಶತಕಕ್ಕೆ ಹದಿಮೂರು ರನ್ ಕಡಿಮೆ. ಹರ್ಮನ್‌ಪ್ರೀತ್ ಅವರ ವೈಯಕ್ತಿಕ ಸ್ಕೋರ್ ಬೇರೆ ಬೇರೆ ಮೂಲಗಳಲ್ಲಿ ಬೇರೆ ಇದೆ. ಅದನ್ನ ಬಿಡಿ.
+    tr: Barībahudu, ādre eṃbattēḷu anta nikharavāgi hēḷōdē oḷḷēdu, adu śatakakke hadimūru ran kaḍime. Harmanprīt avara vaiyaktika skōr bēre bēre mūlagaḷalli bēre ide. Adanna biḍi.
+    en: You can, but it's better to say eighty-seven exactly; that is thirteen runs short of a century. Harmanpreet's individual score differs between sources. Leave it out.
+  - who: chaitra
+    t: ಸರಿ ಸರ್. ಸಂಖ್ಯೆ ಖಚಿತ ಇಲ್ಲದಿದ್ರೆ ಬಿಟ್ಟುಬಿಡೋದೇ ಒಳ್ಳೇದು.
+    tr: Sari sar. Saṅkhye khachita illadidre biṭṭubiḍōdē oḷḷēdu.
+    en: Right, sir. If a number isn't certain, it's better to leave it out.
+  - who: manju
+    t: 'ಹಾಗೇ. ಇನ್ನೊಂದು: ‘ಮೊದಲ ವಿಶ್ವಕಪ್’ ಅನ್ನೋದನ್ನ ಬಿಡಬೇಡಿ. ಆದ್ರೂ ‘ಇತಿಹಾಸ ಸೃಷ್ಟಿ’ ಅಂತ ದೊಡ್ಡ ಮಾತು ಬೇಡ. ಸತ್ಯ ತಾನಾಗೇ ದೊಡ್ಡದು.'
+    tr: 'Hāge. Innoṃdu: ‘modala viśvakap’ annōdanna biḍabēḍi. Ādrū ‘itihāsa sṛṣṭi’ anta doḍḍa mātu bēḍa. Satya tānāgē doḍḍadu.'
+    en: 'Exactly. One more thing: don''t drop ‘first World Cup’. But even so, no grand phrase like ‘history created’. The truth is big enough by itself.'
+  - who: chaitra
+    t: ಸರಿ ಸರ್. ಈ ಮೂರೂ ಭಾಗ ಇದ್ದಿದ್ರೆ ಮಾತ್ರ ‘ವರ್ಷದ ಹಿನ್ನೋಟ’ ಪೂರ್ತಿ ಅನ್ನಿಸ್ತದೆ.
+    tr: Sari sar. Ī mūrū bhāga iddidre mātra ‘varṣada hinnōṭa’ pūrti annistade.
+    en: Yes, sir. The ‘Year in Review’ will feel complete only if all three segments are there.
+  - section: 'The sensitive segment: June 4, 2025'
+    learn: 'restraint in copy: duraghaṭane (tragedy), kāltuḷita (stampede), mṛtapaṭṭaru (died), gāyagoṇḍaru (were injured) · reporting a commission: āyōga varadi saṃlisitu (the commission submitted its report), ‘... eṃdu varadi hēḷide’ · the exact number rule: hannoṃdu maṃdi (eleven people) · counterfactual: -iddidre / -iddiddare: vyavasthe iddiddare yārū sāyuttiralilla · facts only: parīśilisida māhiti mātra'
+  - scene: Manju closes the door of the small edit room. On the monitor there is only a page of text. Manju speaks slowly.
+  - who: manju
+    t: ಈಗ ಕಷ್ಟದ ಭಾಗ. 2025ರ ಜೂನ್ 4. ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣದ ಹೊರಗೆ ಆದ ದುರ್ಘಟನೆ. ಇದನ್ನ ‘ವರ್ಷದ ಹಿನ್ನೋಟ’ದಲ್ಲಿ ಬಿಡೋಕಾಗಲ್ಲ. ಆದ್ರೆ ಬರೆಯೋದು ಸುಲಭ ಕೂಡ ಅಲ್ಲ.
+    tr: Īga kaṣṭada bhāga. 2025ra jūn 4. Chinnasvāmi krīḍāṅgaṇada horage āda duraghaṭane. Idanna ‘varṣada hinnōṭa’dalli biḍōkāgalla. Ādre bareyōdu sulabha kūḍa alla.
+    en: Now the difficult part. June 4, 2025. The tragedy that happened outside the Chinnaswamy Stadium. We cannot leave it out of the ‘Year in Review’. But it is not easy to write, either.
+  - who: chaitra
+    t: ಸರ್, ಆ ದಿನ ಮನೇಲಿ ಟಿವಿ ನೋಡ್ತಿದ್ದೆ. ಮೊದಲ ಸುದ್ದಿ ಬಂದಾಗ ಏನು ಅರ್ಥ ಮಾಡ್ಕೋಬೇಕು ಅಂತಾನೇ ಗೊತ್ತಾಗಲಿಲ್ಲ.
+    tr: Sar, ā dina manēli ṭivi nōḍtidde. Modala suddi baṃdāga ēnu artha māḍkōbēku antānē gottāgalilla.
+    en: Sir, I was watching TV at home that day. When the first news came, I didn't even know what to make of it.
+  - scene: BULLETIN. The commission's findings, as a bulletin reads them. Read by Pallavi.
+  - who: pallavi
+    t: 'ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣದ ದುರ್ಘಟನೆ: ತನಿಖಾ ಆಯೋಗದ ವರದಿ ಏನು ಹೇಳಿತು?'
+    tr: 'Chinnasvāmi krīḍāṅgaṇada duraghaṭane: tanikhā āyōgada varadi ēnu hēḷitu?'
+    en: 'The Chinnaswamy Stadium tragedy: what did the commission of inquiry''s report say?'
+  - who: pallavi
+    t: ರಾಯಲ್ ಚಾಲೆಂಜರ್ಸ್ ಬೆಂಗಳೂರು ತಂಡವು 2025ರ ಜೂನ್ 3ರಂದು ಅಹಮದಾಬಾದ್‌ನಲ್ಲಿ ಪಂಜಾಬ್ ಕಿಂಗ್ಸ್ ಅನ್ನು ಸೋಲಿಸಿ ತನ್ನ ಮೊದಲ ಐಪಿಎಲ್ ಪ್ರಶಸ್ತಿ ಗೆದ್ದಿತ್ತು. ಮರುದಿನ, ಜೂನ್ 4ರಂದು, ವಿಜಯೋತ್ಸವದ ವೇಳೆ ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣದ ಹೊರಗೆ ಕಾಲ್ತುಳಿತ ಸಂಭವಿಸಿತು.
+    tr: Rāyal Chālejars Beṅgaḷūru taṃḍavu 2025ra jūn 3randu Ahamadābād-nalli Paṃjāb Kiṅgs annu sōlisi tanna modala aipiel praśasti geddittu. Marudina, jūn 4randu, vijayōtsavada vēḷe Chinnasvāmi krīḍāṅgaṇada horage kāltuḷita saṃbhavisitu.
+    en: The Royal Challengers Bengaluru team had won its first IPL title on June 3, 2025 in Ahmedabad by defeating Punjab Kings. The next day, June 4, during the victory celebration, a stampede occurred outside the Chinnaswamy Stadium.
+  - who: pallavi
+    t: ಈ ದುರ್ಘಟನೆಯಲ್ಲಿ 11 ಮಂದಿ ಮೃತಪಟ್ಟರು. 50ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿ ಗಾಯಗೊಂಡರು.
+    tr: Ī duraghaṭaneyalli 11 maṃdi mṛtapaṭṭaru. 50kkū heccu maṃdi gāyagoṃḍaru.
+    en: Eleven people died in this tragedy. More than fifty were injured.
+  - who: pallavi
+    t: ನಿವೃತ್ತ ನ್ಯಾಯಮೂರ್ತಿ ಜಾನ್ ಮೈಕಲ್ ಡಿಕುನ್ಹಾ ಅವರ ಆಯೋಗವು 2025ರ ಜುಲೈ 11ರಂದು ತನ್ನ ವರದಿಯನ್ನು ಸಲ್ಲಿಸಿತು.
+    tr: Nivṛtta nyāyamūrti Jān Maikal Ḍikunhā avara āyōgavu 2025ra julai 11randu tanna varadiyannu sallisitu.
+    en: The commission of retired Justice John Michael D'Cunha submitted its report on July 11, 2025.
+  - who: pallavi
+    t: ಕ್ರೀಡಾಂಗಣದ ಗೇಟ್‌ಗಳಲ್ಲಿ 515 ಪೊಲೀಸ್ ಸಿಬ್ಬಂದಿ ಬೇಕಿದ್ದ ಕಡೆ ಇದ್ದವರು ಕೇವಲ 79 ಮಂದಿ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ.
+    tr: Krīḍāṅgaṇada gēṭ-gaḷalli 515 polīs sibbaṃdi bēkidda kaḍe iddavaru kēvala 79 maṃdi eṃdu varadi tiḷiside.
+    en: The report states that at the stadium gates, where 515 police personnel were needed, only 79 were present.
+  - who: pallavi
+    t: ಆಯೋಜಕರು ಮಾಡಿದ ‘ಬೇಜವಾಬ್ದಾರಿ ಘೋಷಣೆಗಳು’ ಕೂಡ ಒಂದು ಕಾರಣ ಎಂದು ವರದಿ ಹೇಳಿದೆ. ಕ್ರೀಡಾಂಗಣ ಜನದಟ್ಟಣೆಯ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ‘ಸೂಕ್ತವಲ್ಲ ಮತ್ತು ಅಸುರಕ್ಷಿತ’ ಎಂದೂ ಅದು ಅಭಿಪ್ರಾಯಪಟ್ಟಿದೆ.
+    tr: Āyōjakaru māḍida ‘bējavābdāri ghōṣaṇegaḷu’ kūḍa omdu kāraṇa eṃdu varadi hēḷide. Krīḍāṅgaṇa janadaṭṭaṇeya kāryakramagaḷige ‘sūktavalla mattu asurakṣita’ eṃdū adu abhiprāyapaṭṭide.
+    en: The report says that the ‘irresponsible announcements’ made by the organisers were also one cause. It has also opined that the stadium is ‘unsuitable and unsafe’ for mass-crowd events.
+  - who: manju
+    t: 'ಈಗ ನಮ್ಮ ನಿಯಮಗಳು. ಒಂದು: ಸಂಖ್ಯೆ ಸರಿಯಾಗಿರಬೇಕು. ಹನ್ನೊಂದು ಮಂದಿ, ಹತ್ತಲ್ಲ, ಹನ್ನೆರಡೂ ಅಲ್ಲ. ಎರಡು: ಹೆಸರು ಹೇಳೋದಾದ್ರೆ ಕುಟುಂಬದ ಒಪ್ಪಿಗೆ ಇರಬೇಕು. ಮೂರು: ತೀರ್ಪು ನಾವು ಕೊಡೋದಿಲ್ಲ, ಆಯೋಗ ಹೇಳಿದ್ದನ್ನ ಆಯೋಗದ ಹೆಸರಲ್ಲೇ ಹೇಳ್ತೀವಿ.'
+    tr: 'Īga namma niyamagaḷu. Omdu: saṅkhye sariyāgirabēku. Hannoṃdu maṃdi, hattalla, hanneraḍū alla. Eraḍu: hesaru hēḷōdādre kuṭuṃbada oppige irabēku. Mūru: tīrpu nāvu koḍōdilla, āyōga hēḷiddannu āyōgada hesaralē hēḷtīvi.'
+    en: 'Now our rules. One: the number must be exact. Eleven people, not ten, not twelve either. Two: if we name anyone, the family''s consent is needed. Three: we do not pass judgement; what the commission said, we report in the commission''s name.'
+  - who: chaitra
+    t: ನಾಲ್ಕನೇದು ಸಂಗೀತ ಅಲ್ವಾ ಸರ್? ಫೈನಲ್ ವಿಭಾಗಕ್ಕೆ ಹಾಕಿದ ಡ್ರಮ್ಸ್ ಸಂಗೀತ ಇಲ್ಲಿ ಹಾಕ್ಬಾರದು ಅಂತ.
+    tr: Nālkanēdu saṃgīta alvā sar? Phainal vibhāgakke hākida ḍrams saṃgīta illi hākbāradu anta.
+    en: The fourth is music, isn't it, sir? That the drum music used for the final segment must not be used here.
+  - who: manju
+    t: ಹೌದು. ಸಂಭ್ರಮದ ಸಂಗೀತ, ಪಟಾಕಿ ದೃಶ್ಯ, ಕುಣಿತ, ಯಾವುದೂ ಈ ವಿಭಾಗದಲ್ಲಿ ಬೇಡ. ವಿಜಯೋತ್ಸವ ಮತ್ತು ದುರಂತ ಒಂದೇ ದಿನ ನಡೆದಿದ್ದು ನಿಜ. ಆದ್ರೆ ಎರಡನ್ನೂ ಒಂದೇ ಧ್ವನಿಯಲ್ಲಿ ಹೇಳೋಕಾಗಲ್ಲ.
+    tr: Haudu. Saṃbhramada saṃgīta, paṭāki dṛśya, kuṇita, yāvudū ī vibhāgadalli bēḍa. Vijayōtsava mattu duraṃta omdē dina naḍediddu nija. Ādre eraḍannū omdē dhvaniyalli hēḷōkāgalla.
+    en: Yes. No celebratory music, no firecracker footage, no dancing, none of it in this segment. It's true that the victory parade and the tragedy fell on the same day. But we cannot tell both in the same voice.
+  - who: chaitra
+    t: 'ಮೊದಲ ಕರಡಲ್ಲಿ ನಾನು ಹೀಗೆ ಬರೆದಿದ್ದೆ: ‘ಸಂಭ್ರಮ ಮುಗಿಲು ಮುಟ್ಟಿದ ದಿನ ದುರಂತ ಸಂಭವಿಸಿತು.’'
+    tr: 'Modala karaḍalli nānu hīge baredidde: ‘Saṃbhrama mugilu muṭṭida dina duraṃta saṃbhavisitu.’'
+    en: 'In my first draft I wrote this: ‘On the day the celebration touched the sky, tragedy struck.’'
+  - who: manju
+    t: 'ಆ ವಾಕ್ಯ ಚೆನ್ನಾಗಿದೆ. ಆದ್ರೆ ಅದು ಕಥೆ, ವರದಿ ಅಲ್ಲ. ಹೀಗೆ ಬರೀರಿ: ‘ಜೂನ್ 4ರಂದು ನಡೆದ ವಿಜಯೋತ್ಸವದ ವೇಳೆ ಚಿನ್ನಸ್ವಾಮಿ ಕ್ರೀಡಾಂಗಣದ ಹೊರಗೆ ಕಾಲ್ತುಳಿತ ಸಂಭವಿಸಿ ಹನ್ನೊಂದು ಮಂದಿ ಮೃತಪಟ್ಟರು.’ ಅಷ್ಟೇ.'
+    tr: 'Ā vākya chennāgide. Ādre adu kathe, varadi alla. Hīge barīri: ‘Jūn 4randu naḍeda vijayōtsavada vēḷe Chinnasvāmi krīḍāṅgaṇada horage kāltuḷita saṃbhavisi hannoṃdu maṃdi mṛtapaṭṭaru.’ Aṣṭē.'
+    en: 'That sentence is good. But it is a story, not a report. Write it like this: ‘During the victory celebration held on June 4, a stampede occurred outside the Chinnaswamy Stadium and eleven people died.’ That''s all.'
+  - who: chaitra
+    t: ಅಷ್ಟೇನಾ ಸರ್? ಇದು ತುಂಬಾ ಚಿಕ್ಕದು ಅನ್ನಿಸ್ತದೆ.
+    tr: Aṣṭēnā sar? Idu tuṃbā chikkadu annistade.
+    en: Just that, sir? It feels very short.
+  - who: manju
+    t: ಚಿಕ್ಕದು, ಆದ್ರೆ ಸಂಪೂರ್ಣ. ದಾಖಲೆಗಳು ಸಂಖ್ಯೆಗಳು ಮಾತ್ರ. ಆ ಹನ್ನೊಂದು ಜನ ಸಂಖ್ಯೆಗಳಲ್ಲ. ಇದನ್ನ ನೆನಪಿಟ್ಕೊಳ್ಳಿ.
+    tr: Chikkadu, ādre saṃpūrṇa. Dākhilegaḷu saṅkhyegaḷu mātra. Ā hannoṃdu jana saṅkhyegaḷalla. Idanna nenapiṭkoḷḷi.
+    en: Short, but complete. Records are only numbers. Those eleven people are not numbers. Remember this.
+  - who: chaitra
+    t: ಬರ್ಕೊಂಡೆ ಸರ್. ಆಯೋಗದ ವರದಿ ಬಂದ ಮೇಲೆ ಏನೇನಾಯ್ತು ಅಂತ ನಂಗೆ ಪೂರ್ತಿ ಗೊತ್ತಿಲ್ಲ. ಅದನ್ನ ಬರೀಬಹುದಾ?
+    tr: Barkoṃḍe sar. Āyōgada varadi baṃda mēle ēnēnāytu anta nange pūrti gottilla. Adanna barībahudā?
+    en: I've noted it, sir. I don't fully know what happened after the commission's report came. May I write about that?
+  - who: manju
+    t: 'ಗೊತ್ತಿಲ್ಲದ್ದನ್ನ ಬರೀಬೇಡಿ. ಪರಿಶೀಲಿಸಿದ ಮಾಹಿತಿ ಮಾತ್ರ: ವರದಿ ಸಲ್ಲಿಕೆ ಆಯ್ತು, ಅದು ಏನು ಹೇಳಿತು. ಉಳಿದದ್ದಕ್ಕೆ ಪ್ರತ್ಯೇಕ ತನಿಖೆ ಬೇಕು.'
+    tr: 'Gottilladdanna barībēḍi. Parīśilisida māhiti mātra: varadi sallike āytu, adu ēnu hēḷitu. Uḷidaddakke pratyēka tanikhe bēku.'
+    en: 'Don''t write what you don''t know. Only verified information: the report was submitted, and what it said. For the rest, separate checking is needed.'
+  - who: chaitra
+    t: ಸರಿ ಸರ್. ಪರಿಶೀಲಿಸಿದ್ದು ಮಾತ್ರ. ಇವತ್ತೇ ಹೊಸ ಕರಡು ತೋರಿಸ್ತೀನಿ.
+    tr: Sari sar. Parīśilisiddu mātra. Ivattē hosa karaḍu tōristīni.
+    en: Right, sir. Only what is verified. I'll show you the new draft today.
+  - section: 'At home: the final, retold, and the stadium question'
+    learn: 'spoken retelling with mistakes: sumāru nūru ran (about a hundred) → correction: ‘alla, sariyāgi hēḷabēkeṃdare, tombattāru ran’ · hearsay: hoḍedraṃte, āl-auṭaṃte · argument words: ōpptīni, ādrū, hāge alla · counterfactual: vyavasthe iddiddre yārū sāyuttiralilla · kabaddi in the village: haḷḷili kabaḍḍi āḍtidvi · quoting a colleague: Manjunāth sar hēḷidru, ‘… alla’'
+  - scene: Tuesday, 8:30 in the evening, Nagarbhavi. The television shows the cricket highlights with the sound low. Raghu has his second newspaper, Karthik his phone, Vasantha sits cutting beans, Ajja is in his chair by the window.
+  - who: chaitra
+    t: ಅಜ್ಜ, ಇವತ್ತು ಶೈಲಜಾ ಮೇಡಂಗೆ ತಾಲೂಕು ಮಟ್ಟದ ವಿವರ ಕೇಳಿದೆ. ತಾಲೂಕಿನ ಮಾಹಿತಿಗೆ ಇಲಾಖೆಗೇ ಕೇಳ್ಬೇಕು ಅಂದ್ರು. ನಾನು ಕೇಳ್ತೀನಿ.
+    tr: Ajja, ivattu Shailaja mēḍaṃge tāḷūku maṭṭada vivara kēḷide. Tāḷūkina māhitige ilākhegē kēḷbēku aṃdru. Nānu kēḷtīni.
+    en: Ajja, today I asked Shailaja madam for taluk-level detail. She said for taluk information one has to ask the department itself. I will ask.
+  - who: thimme
+    t: ಒಳ್ಳೇದು ಅವ್ವ. ನಾನು ತಮ್ಮನಿಗೆ ಫೋನ್ ಮಾಡಿದ್ದೆ. ರಾಗಿ ಮೇಲೆ ತಾಡಪಾಲು ಹಾಕಿಸ್ತೀನಿ ಅಂದ. ಹೊಲ ನೋಡ್ಕೋತೀನಿ ಅಣ್ಣ ಅಂತ ಹೇಳಿದ.
+    tr: Oḷḷēdu avva. Nānu tammanige phōn māḍidde. Rāgi mēle tāḍapālu hākistīni anda. Hola nōḍkōtīni aṇṇa anta hēḷida.
+    en: Good, child. I phoned my brother. He said he'll have a tarpaulin put over the ragi. He told me he'll look after the field, elder brother.
+  - who: vasantha
+    t: ನಾನು ತಂಗಿಗೆ ಮಾಡಿದ್ದೆ. ಉಡುಪಿ ಹತ್ರ. ಫೋನ್ ಎತ್ಲಿಲ್ಲ. ರಾತ್ರಿ ಮತ್ತೆ ಮಾಡ್ತೀನಿ.
+    tr: Nānu taṃgige māḍidde. Uḍupi hatra. Phōn etlilla. Rātri matte māḍtīni.
+    en: I called my sister. Near Udupi. She didn't pick up. I'll call again tonight.
+  - who: chaitra
+    t: ಅಪ್ಪ, ಅಣ್ಣ, ಇವತ್ತು ಟಿ20 ವಿಶ್ವಕಪ್ ಫೈನಲ್ ಬಗ್ಗೆ ಬರೆದೆ. ಭಾರತ ನ್ಯೂಜಿಲೆಂಡ್ ಅನ್ನು ತೊಂಬತ್ತಾರು ರನ್ನಿಂದ ಸೋಲಿಸಿತು ಅಂತ ಬರೆದೆ. ಸರಿ ಅಲ್ವಾ?
+    tr: Appa, aṇṇa, ivattu ṭi-tventi viśvakap phainal bagge baredde. Bhārata nyūjilaṃḍ annu tombattāru rannimda sōlisitu anta baredde. Sari alvā?
+    en: Appa, anna, today I wrote about the T20 World Cup final. I wrote that India defeated New Zealand by ninety-six runs. That's right, isn't it?
+  - who: karthik
+    t: 'ಸರಿ ಚೈತ್ರಾ. ಒಂದು ಪ್ರಶ್ನೆ: ಇನ್ನೂರ ಐವತ್ತೈದು ಈವರೆಗಿನ ಅತ್ಯಧಿಕ ಮೊತ್ತ ಅಂತ ಬರೆದಿದೀಯಾ ತಾನೇ?'
+    tr: 'Sari Chaitrā. Omdu praśne: innūra aivattaidu īvarigina atyadhika motta anta baredidīyā tānē?'
+    en: 'Right, Chaitra. One question: you''ve written that 255 is the highest total so far, haven''t you?'
+  - who: chaitra
+    t: ಟಿ20 ವಿಶ್ವಕಪ್ ಫೈನಲ್‌ಗಳಲ್ಲಿ ಅಂತ ಬರೆದೆ. ಎಲ್ಲಾ ಪಂದ್ಯಗಳಲ್ಲಿ ಅಂತ ಅಲ್ಲ, ಅದು ನಂಗೆ ಗೊತ್ತಿಲ್ಲ.
+    tr: Ṭi-tventi viśvakap phainal-gaḷalli anta baredde. Ellā paṃdyagaḷalli anta alla, adu nange gottilla.
+    en: I wrote ‘in T20 World Cup finals’. Not ‘in all matches’; that I don't know.
+  - who: vasantha
+    t: ನಾನೂ ಹೇಳ್ತೀನಿ ಕೇಳು. ನಮ್ಮವ್ರು ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿ ಇನ್ನೂರ ಐವತ್ತು ಚಿಲ್ಲರೆ ರನ್ ಹೊಡೆದ್ರಂತೆ. ಆಮೇಲೆ ನ್ಯೂಜಿಲ್ಯಾಂಡ್ ಎಲ್ಲಾ ಆಲೌಟಂತೆ, ನೂರ ಅರವತ್ತರೊಳಗೇ. ಸುಮಾರು ನೂರು ರನ್ನಿಂದ ಸೋಲಿಸಿದ್ರಂತೆ.
+    tr: Nānū hēḷtīni kēḷu. Nammavru modalu byāṭ māḍi innūra aivattu chillare ran hoḍedraṃte. Āmēle nyūjilyāṃḍ ellā ālauṭaṃte, nūra aravattaroḷagē. Sumāru nūru rannimda sōlisidraṃte.
+    en: Let me tell it too. Our boys batted first and hit a little over two hundred and fifty, they say. Then New Zealand were all out, they say, within a hundred and sixty. They beat them by about a hundred, it seems.
+  - who: karthik
+    t: ಅಮ್ಮ, ಸುಮಾರು ನೂರಲ್ಲ. ಅಲ್ಲ, ಸರಿಯಾಗಿ ಹೇಳಬೇಕೆಂದರೆ ತೊಂಬತ್ತಾರು ರನ್. ಚೈತ್ರಾ ಬರೆದಿದ್ದು ಸರಿ.
+    tr: Amma, sumāru nūralla. Alla, sariyāgi hēḷabēkeṃdare tombattāru ran. Chaitrā baredaddu sari.
+    en: Amma, not about a hundred. No — to put it precisely, ninety-six runs. What Chaitra wrote is correct.
+  - who: vasantha
+    t: ಹೌದಾ? ಸರಿ, ತೊಂಬತ್ತಾರು. ಸಂಜು ಸ್ಯಾಮ್ಸನ್ ನಾಲ್ಕು ವಿಕೆಟ್ ತಗೊಂಡ್ರಲ್ವಾ ಅವತ್ತು?
+    tr: Haudā? Sari, tombattāru. Saṃju Syāmsan nālku vikeṭ tagoṃḍralvā avattu?
+    en: Really? All right, ninety-six. Sanju Samson took four wickets that day, didn't he?
+  - who: raghu
+    t: ಅಲ್ಲ ವಸಂತಾ, ಸರಿಯಾಗಿ ಹೇಳಬೇಕೆಂದರೆ ನಾಲ್ಕು ವಿಕೆಟ್ ಬುಮ್ರಾ ಅವರದು. ಸ್ಯಾಮ್ಸನ್ ಎಂಬತ್ತೊಂಬತ್ತು ರನ್ ಹೊಡೆದ್ರು.
+    tr: Alla Vasaṃtā, sariyāgi hēḷabēkeṃdare nālku vikeṭ Bumrā avaradu. Syāmsan eṃbattombattu ran hoḍedru.
+    en: No, Vasantha, to be precise, the four wickets were Bumrah's. Samson hit eighty-nine runs.
+  - who: raghu
+    t: ಫೈನಲ್ ಗೆದ್ದಿದ್ದು ಸಂತೋಷ. ಆದ್ರೆ ನಂಗೆ ಜೂನ್ ನೆನಪಾಗ್ತದೆ. ಹನ್ನೊಂದು ಜನ ಹೋದ್ರು. ಈ ವರ್ಷ ಮೇ ಕೊನೆಗೆ ಆರ್‌ಸಿಬಿ ಮತ್ತೆ ಕಪ್ ಗೆದ್ದಿದೆ. ಮತ್ತೆ ಜನ ಸೇರಿದ್ರೆ?
+    tr: Phainal geddiddu saṃtōṣa. Ādre nange jūn nenapāgtade. Hannoṃdu jana hōdru. Ī varṣa mē konege ār-si-bi matte kap geddide. Matte jana sēridre?
+    en: Winning the final is a joy. But June comes back to my mind. Eleven people were lost. This year at the end of May RCB won the cup again. If people gather again?
+  - who: karthik
+    t: ಅಪ್ಪ, ತಂಡ ಏನು ಮಾಡ್ತದೆ? ಅವರು ಆಡೋದು ಆಟ. ಐಪಿಎಲ್ ಈ ವರ್ಷ ಚಿನ್ನಸ್ವಾಮಿಯಲ್ಲೇ ಶುರುವಾಯ್ತು, ಮಾರ್ಚ್ 28ಕ್ಕೆ. ಅಭಿಮಾನಿಗಳಿಗೆ ಆಟ ಬೇಕು.
+    tr: Appa, taṃḍa ēnu māḍtade? Avaru āḍōdu āṭa. Aipiel ī varṣa Chinnasvāmiyallē śuruvāytu, mārc 28kke. Abhimānigaḷige āṭa bēku.
+    en: Appa, what can the team do? What they do is play. The IPL this year began at Chinnaswamy itself, on March 28. Fans need the game.
+  - who: raghu
+    t: ಆಟ ಬೇಡ ಅಂದ್ನಾ ನಾನು? ಆಯೋಗ ಹೇಳಿದ್ದು ಪೊಲೀಸರು ಕಡಿಮೆ ಇದ್ದರು, ಘೋಷಣೆಗಳು ಬೇಜವಾಬ್ದಾರಿ ಇದ್ದವು, ಕ್ರೀಡಾಂಗಣ ಅಸುರಕ್ಷಿತ ಅಂತ. ಪಂದ್ಯ ಬೇರೆ, ಜನದಟ್ಟಣೆ ಬೇರೆ.
+    tr: Āṭa bēḍa aṃdnā nānu? Āyōga hēḷiddu polīsaru kaḍime iddaru, ghōṣaṇegaḷu bējavābdāri iddavu, krīḍāṅgaṇa asurakṣita anta. Paṃdya bēre, janadaṭṭaṇe bēre.
+    en: Did I say no game? What the commission said was that police were too few, the announcements were irresponsible, the stadium unsafe. The match is one thing; the crowding is another.
+  - who: karthik
+    t: ಒಪ್ತೀನಿ ಅಪ್ಪ. ಆದ್ರೂ ಅಭಿಮಾನಕ್ಕೆ ಕಡಿವಾಣ ಹಾಕೋಕಾಗಲ್ಲ. ಹಾಕ್ಬೇಕಾದ್ದು ವ್ಯವಸ್ಥೆ.
+    tr: Opptīni appa. Ādrū abhimānakke kaḍivāṇa hākōkāgalla. Hākbēkādda vyavasthe.
+    en: I agree, Appa. Still, you can't put a bridle on fandom. It's the arrangements that must be put in place.
+  - who: raghu
+    t: ಅದೇ ಮಾತು. ಅಭಿಮಾನಕ್ಕೆ ತಪ್ಪಿಲ್ಲ. ವ್ಯವಸ್ಥೆ ಇದ್ದಿದ್ರೆ ಅವತ್ತು ಯಾರೂ ಸಾಯ್ತಿರಲಿಲ್ಲ.
+    tr: Adē mātu. Abhimānakke tappilla. Vyavasthe iddidre avattu yārū sāytiralilla.
+    en: That's exactly the point. Fandom is no fault. If the arrangements had been there, nobody would have died that day.
+  - who: chaitra
+    t: ಇವತ್ತು ಮಂಜುನಾಥ್ ಸರ್ ಇದೇ ಮಾತು ಹೇಳಿದ್ರು. ದಾಖಲೆಗಳು ಸಂಖ್ಯೆಗಳು. ಆ ಹನ್ನೊಂದು ಜನ ಸಂಖ್ಯೆಗಳಲ್ಲ ಅಂತ.
+    tr: Ivattu Maṃjunāth sar idē mātu hēḷidru. Dākhilegaḷu saṅkhyegaḷu. Ā hannoṃdu jana saṅkhyegaḷalla anta.
+    en: Manjunath sir said this very thing today. Records are numbers. Those eleven people are not numbers.
+  - who: vasantha
+    t: ಹೌದು ಮಗಳೇ. ಆ ದಿನ ಸುದ್ದಿ ನೋಡಿ ನಾನು ರಾತ್ರಿ ಊಟ ಮಾಡಲಿಲ್ಲ.
+    tr: Haudu magaḷē. Ā dina suddi nōḍi nānu rātri ūṭa māḍalilla.
+    en: Yes, my girl. That day, after seeing the news, I didn't eat dinner.
+  - who: thimme
+    t: ನೀವೆಲ್ಲ ಕ್ರಿಕೆಟ್ ಕ್ರಿಕೆಟ್ ಅಂತೀರಿ. ನಮ್ ಕಾಲದಲ್ಲಿ ಹಳ್ಳೀಲಿ ಕಬಡ್ಡಿ ಆಡ್ತಿದ್ವಿ. ಹುಣ್ಣಿಮೆ ಬೆಳಕಲ್ಲಿ ಊರೆಲ್ಲ ಸೇರ್ತಿತ್ತು.
+    tr: Nīvella krikeṭ krikeṭ aṃtīri. Nam kāladalli haḷḷīli kabaḍḍi āḍtidvi. Huṇṇime beḷakalli ūrella sērtittu.
+    en: You all keep saying cricket, cricket. In my time we played kabaddi in the village. In the full-moon light the whole village used to gather.
+  - who: chaitra
+    t: ಅಜ್ಜ, ಕಳೆದ ವರ್ಷ ಅಕ್ಟೋಬರ್ ಕೊನೆಗೆ ಕಬಡ್ಡಿ ಲೀಗ್ ಫೈನಲ್ ಆಯ್ತು. ದಬಂಗ್ ಡೆಲ್ಲಿ ಪುಣೇರಿ ಪಲ್ಟನ್‌ನ ಮೂವತ್ತೊಂದು–ಇಪ್ಪತ್ತೆಂಟರಿಂದ ಸೋಲಿಸಿತು.
+    tr: Ajja, kaḷeda varṣa akṭōbar konege kabaḍḍi līg phainal āytu. Dabaṅg Ḍelli Puṇēri Palṭan-na mūvattoṃdu–ippatteṃṭariṃda sōlisitu.
+    en: Ajja, the kabaddi league final was held at the end of October last year. Dabang Delhi beat Puneri Paltan thirty-one–twenty-eight.
+  - who: thimme
+    t: ಮೂವತ್ತೊಂದು ಇಪ್ಪತ್ತೆಂಟು? ಅದು ಹತ್ರದ ಆಟ. ಒಂದು ಟ್ಯಾಕಲ್ ತಪ್ಪಿದ್ದಿದ್ರೆ ಫಲಿತಾಂಶ ಬದಲಾಗ್ತಿತ್ತು. ಕಬಡ್ಡಿಯಲ್ಲಿ ಒಂದು ಕ್ಷಣ ಸಾಕು.
+    tr: Mūvattoṃdu ippatteṃṭu? Adu hatrada āṭa. Omdu ṭyākal tappiddidre phalitāṃśa badalāgtittu. Kabaḍḍiyalli omdu kṣaṇa sāku.
+    en: Thirty-one twenty-eight? That was a close game. If one tackle had been missed, the result would have changed. In kabaddi one moment is enough.
+  - who: karthik
+    t: ಅಜ್ಜ, ಮುಂದಿನ ಸಲ ನಿಮ್ಮ ಜೊತೆ ಕೂತ್ಕೊಂಡು ಕಬಡ್ಡಿ ನೋಡ್ತೀನಿ.
+    tr: Ajja, muṃdina sala nimma jote kūtkoṃḍu kabaḍḍi nōḍtīni.
+    en: Ajja, next time I'll sit with you and watch kabaddi.
+  - who: thimme
+    t: ಬಾ ಮಗ. ಕಬಡ್ಡಿ ಹೇಗೆ ಹಿಡೀಬೇಕು ಅಂತ ನಾನು ಹೇಳ್ಕೊಡ್ತೀನಿ.
+    tr: Bā maga. Kabaḍḍi hēge hiḍībēku anta nānu hēḷkoḍtīni.
+    en: Come, my boy. I'll teach you how to hold in kabaddi.
+  - chapter: Chapter 4 — Science and honours
+  - section: 'Sunanda''s science slot: what is confirmed, what is only reported'
+    learn: 'space words: gaganayāna (human spaceflight programme), mānavarahita (uncrewed) ↔ mānavasahita (crewed), uḍāvaṇe (launch), parīkṣārtha (trial), Vyōmamitra (the robot) · hedged reporting: varadiya prakāra, varadiyāgide, enalāgide, sādhyate illa · confirmed vs reported: khachita ↔ varadiyāgide · percentages and dates with case: 2027ra phebravarigiṃta modalu, 2026ra ḍisembar-ge · negation: innū ... āgilla, sādhyate illa'
+  - scene: Wednesday, 25 November 2026, 10:00 in the morning. Sunanda's desk. On one monitor is the printed text of a report dated 23 November about India's human spaceflight programme. On the other is an old photograph of a rocket on a launch pad.
+  - who: sunanda
+    t: ಚೈತ್ರಾ, ಇವತ್ತು ವಿಜ್ಞಾನ. ಹವಾಮಾನ, ವಿಜ್ಞಾನ ಎರಡೂ ನನ್ನ ವಿಭಾಗ. ಇವತ್ತಿನ ಮುಖ್ಯ ವಿಷಯ ಗಗನಯಾನ. ನವೆಂಬರ್ 23ರ ಒಂದು ವರದಿ ಬಂದಿದೆ. ಇದು ನೋಡಿ.
+    tr: Chaitrā, ivattu vijñāna. Havāmāna, vijñāna eraḍū nanna vibhāga. Ivattina mukhya viṣaya gaganayāna. Navembar 23ra omdu varadi baṃdide. Idu nōḍi.
+    en: Chaitra, today is science. Weather and science are both my desk. Today's main subject is Gaganyaan. A report dated November 23 has come. Look at this.
+  - who: chaitra
+    t: ಮೇಡಂ, ಗಗನಯಾನ ಅಂದ್ರೆ ಭಾರತದ ಮಾನವ ಬಾಹ್ಯಾಕಾಶ ಯೋಜನೆ ಅಲ್ವಾ? ಗಗನಯಾತ್ರಿಗಳನ್ನ ಕಕ್ಷೆಗೆ ಕಳಿಸೋದು?
+    tr: Mēḍaṃ, gaganayāna aṃdre Bhāratada mānava bāhyākāśa yōjane alvā? Gaganayātrigaḷanna kakṣege kaḷisōdu?
+    en: Madam, Gaganyaan means India's human space programme, doesn't it? Sending astronauts into orbit?
+  - who: sunanda
+    t: ಹೌದು. ಆದ್ರೆ ಈ ವರದಿ ಮೊದಲ ಪರೀಕ್ಷಾರ್ಥ ಉಡಾವಣೆ, ಅಂದ್ರೆ ಜಿ1 ಬಗ್ಗೆ. ಅದ್ರಲ್ಲಿ ಮನುಷ್ಯರು ಇರೋದಿಲ್ಲ. ಇದಕ್ಕೆ ‘ಮಾನವರಹಿತ’ ಅಂತೀವಿ. ಮನುಷ್ಯರು ಇರೋದಕ್ಕೆ ‘ಮಾನವಸಹಿತ’.
+    tr: Haudu. Ādre ī varadi modala parīkṣārtha uḍāvaṇe, aṃdre jī1 bagge. Adralli manuṣyaru irōdilla. Idakke ‘mānavarahita’ aṃtīvi. Manuṣyaru irōdakke ‘mānavasahita’.
+    en: Yes. But this report is about the first trial launch, that is, G1. There will be no humans in it. We call this ‘mānavarahita’, uncrewed. With humans, ‘mānavasahita’, crewed.
+  - who: chaitra
+    t: ಮಾನವರಹಿತ ಅಂದ್ರೆ ‘ಮಾನವ’ ಇಲ್ಲದ್ದು. ಮಾನವಸಹಿತ ಅಂದ್ರೆ ‘ಸಹಿತ’, ಜೊತೆ. ಸರಿ ಅಲ್ವಾ?
+    tr: Mānavarahita aṃdre ‘mānava’ illaddu. Mānavasahita aṃdre ‘sahita’, jote. Sari alvā?
+    en: Mānavarahita means ‘without humans’. Mānavasahita means ‘sahita’, with. Is that right?
+  - who: sunanda
+    t: ಸರಿ. ಈ ಉಡಾವಣೆಯಲ್ಲಿ ವ್ಯೋಮಮಿತ್ರ ಅನ್ನೋ ರೋಬೋಟ್ ಇರುತ್ತೆ.
+    tr: Sari. Ī uḍāvaṇeyalli Vyōmamitra annō rōbōṭ irutte.
+    en: Correct. A robot called Vyommitra will be in this launch.
+  - who: chaitra
+    t: ವರದಿ ಏನು ಹೇಳ್ತದೆ ಮೇಡಂ?
+    tr: Varadi ēnu hēḷtade mēḍaṃ?
+    en: What does the report say, madam?
+  - who: sunanda
+    t: ವರದಿಯ ಪ್ರಕಾರ ಜಿ1 ಉಡಾವಣೆ 2027ರ ಫೆಬ್ರವರಿಗಿಂತ ಮೊದಲು ನಡೆಯೋದು ಸಾಧ್ಯವಿಲ್ಲ. ಮೊದಲು 2026ರ ಡಿಸೆಂಬರ್‌ಗೆ ಯೋಜನೆ ಇತ್ತು. ಸುಮಾರು 80 ಶೇಕಡಾ ಕೆಲಸ ಮುಗಿದಿದೆ, ಸುಮಾರು 8,000 ಪರೀಕ್ಷೆ ಆಗಿದೆ ಅಂತ ಇಸ್ರೋ ಅಧ್ಯಕ್ಷರು ಹೇಳಿದ್ದಾರೆ ಅಂತಲೂ ಅದ್ರಲ್ಲಿದೆ.
+    tr: Varadiya prakāra jī1 uḍāvaṇe 2027ra phebravarigiṃta modalu naḍeyōdu sādhyavilla. Modalu 2026ra ḍisembar-ge yōjane ittu. Sumāru 80 śēkaḍā kelasa mugidide, sumāru 8,000 parīkṣe āgide anta isrō adhyakṣaru hēḷiddāre antalū adralide.
+    en: According to the report, the G1 launch cannot take place before February 2027. Earlier it was planned for December 2026. It also says the ISRO chairman has stated that about 80 percent of the work is complete and about 8,000 tests have been done.
+  - who: chaitra
+    t: ಇದನ್ನ ನಾವೇ ಖಚಿತಪಡಿಸಿದ್ದೀವಾ ಮೇಡಂ?
+    tr: Idanna nāvē khachitapaḍisiddīvā mēḍaṃ?
+    en: Have we confirmed this ourselves, madam?
+  - who: sunanda
+    t: ಇಲ್ಲ. ಇದು ಒಂದೇ ವರದಿ. ಇಸ್ರೋದ ಅಧಿಕೃತ ಹೇಳಿಕೆ ನಂಗೆ ಇನ್ನೂ ಸಿಕ್ಕಿಲ್ಲ. ಹಾಗಾಗಿ ನಮ್ಮ ಭಾಷೆ ‘ವರದಿಯಾಗಿದೆ’, ‘ವರದಿಯ ಪ್ರಕಾರ’. ‘ಫೆಬ್ರವರಿಯಲ್ಲಿ ಉಡಾವಣೆ’ ಅಂತ ಬರೆದ್ರೆ ತಪ್ಪು.
+    tr: Illa. Idu omdē varadi. Isrōda adhikṛta hēḷike naṃge innū sikkilla. Hāgāgi namma bhāṣe ‘varadiyāgide’, ‘varadiya prakāra’. ‘Phebravariyalli uḍāvaṇe’ anta baredre tappu.
+    en: No. This is a single report. I haven't yet got an official statement from ISRO. So our language is ‘it has been reported’, ‘according to the report’. If you write ‘launch in February’, that is wrong.
+  - who: chaitra
+    t: ಅಂದ್ರೆ ಇಸ್ರೋದಿಂದ ಖಚಿತ ಮಾಹಿತಿ ಸಿಗೋವರೆಗೆ ಇದು ‘ವರದಿಯಾಗಿದೆ’ ಅಷ್ಟೇ.
+    tr: Aṃdre isrōdiṃda khachita māhiti sigōvarege idu ‘varadiyāgide’ aṣṭē.
+    en: So until we get confirmed information from ISRO, it is only ‘reported’.
+  - who: sunanda
+    t: ಹೌದು. ಓದುಗರಿಗೆ ‘ಖಚಿತ’ ಮತ್ತು ‘ವರದಿ’ ಎರಡರ ವ್ಯತ್ಯಾಸ ಗೊತ್ತಾಗ್ಬೇಕು. ಇಂದು ಮಧ್ಯಾಹ್ನ ಎರಡು ಗಂಟೆಗೆ ಪ್ರೊಫೆಸರ್ ವೆಂಕಟೇಶ ಮೂರ್ತಿ ಅವರ ಸಂದರ್ಶನ.
+    tr: Haudu. Ōdugarige ‘khachita’ mattu ‘varadi’ eraḍara vyatyāsa gottāgbēku. Iṃdu madhyāhna eraḍu gaṇṭege prōphesar Veṃkaṭēśa Mūrti avara saṃdarśana.
+    en: Yes. Readers must know the difference between ‘confirmed’ and ‘reported’. At two this afternoon is the interview with Professor Venkatesh Murthy.
+  - who: chaitra
+    t: ಅವರ ಬಗ್ಗೆ ಹೇಳಿ ಮೇಡಂ.
+    tr: Avara bagge hēḷi mēḍaṃ.
+    en: Tell me about him, madam.
+  - who: sunanda
+    t: ಅವರು ಬಾಹ್ಯಾಕಾಶ ಕ್ಷೇತ್ರದಲ್ಲಿ ಬಹಳ ವರ್ಷ ಕೆಲಸ ಮಾಡಿ ನಿವೃತ್ತರಾದ ವಿಜ್ಞಾನಿ. ಮಾತು ನಿಧಾನ, ಆದ್ರೆ ಅರ್ಥಪೂರ್ಣ. ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು ಸರಳವಾಗಿರಲಿ, ಅವರ ಉತ್ತರ ಪೂರ್ತಿ ಕೇಳಿ.
+    tr: Avaru bāhyākāśa kṣētradalli bahaḷa varṣa kelasa māḍi nivṛttarāda vijñāni. Mātu nidhāna, ādre arthapūrṇa. Nimma praśnegaḷu saraḷavāgirali, avara uttara pūrti kēḷi.
+    en: He is a scientist who worked in the space field for many years and has retired. His speech is slow but meaningful. Keep your questions simple and listen to his answers fully.
+  - section: 'Interview: Prof. Venkatesh Murthy'
+    learn: 'formal explanation voice: -uttade / -alāguttade (present, passive), -ide (perfect), ‘eṃdu tiḷisalāgide’ · why/because: ēkeṃdare, adakkāgi, kāraṇa · concession: ādare, ādarū · nominalisation: vaiphalya (failure), viḷaṃba (delay), parīkṣisuvudu (testing) · years with case: 2026ra janavari 12randu, 2025ra julai 30randu · numbers: 2,393 kilōgrāṃ, 743 kilōmīṭar · quoting science: ‘vaiphalyavū omdu dattāṃśa’ (failure is data too)'
+  - scene: 2:00 in the afternoon. The interview room. Prof. Venkatesh Murthy sits with a small notebook and a cup of tea he does not touch. Santosh adjusts the light. Chaitra holds her question card with both hands.
+  - who: chaitra
+    t: ನಮಸ್ಕಾರ ಸರ್. ನಮ್ಮ ವಾರ್ತೆಗೆ ಸ್ವಾಗತ. ನೀವು ಬಾಹ್ಯಾಕಾಶ ವಿಜ್ಞಾನದಲ್ಲಿ ಹಲವು ದಶಕ ಕೆಲಸ ಮಾಡಿದವರು. ಗಗನಯಾನ ವಿಳಂಬ ಆಗುತ್ತಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಜನ ಇದನ್ನು ಹೇಗೆ ನೋಡಬೇಕು?
+    tr: Namaskāra sar. Namma vārtege svāgata. Nīvu bāhyākāśa vijñānadalli halavu daśaka kelasa māḍidavaru. Gaganayāna viḷaṃba āguttide eṃdu varadiyāgide. Jana idannu hēge nōḍabēku?
+    en: Namaskara, sir. Welcome to our channel. You have worked in space science for several decades. It has been reported that Gaganyaan is being delayed. How should people look at this?
+  - who: venkatesh
+    t: ನಮಸ್ಕಾರ. ವಿಳಂಬ ಎಂದರೆ ಯಾವಾಗಲೂ ಕೆಟ್ಟ ಸುದ್ದಿ ಅಲ್ಲ. ಮನುಷ್ಯರನ್ನು ಬಾಹ್ಯಾಕಾಶಕ್ಕೆ ಕಳುಹಿಸುವ ಕೆಲಸದಲ್ಲಿ ಒಂದು ಚಿಕ್ಕ ತಪ್ಪಿಗೂ ಜೀವ ಹೋಗಬಹುದು. ಅದಕ್ಕಾಗಿ ಪ್ರತಿಯೊಂದು ಭಾಗವನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತದೆ.
+    tr: Namaskāra. Viḷaṃba eṃdare yāvālū keṭṭa suddi alla. Manuṣyarannu bāhyākāśakke kaḷuhisuva kelasadalli omdu chikka tappigū jīva hōgabahudu. Adakkāgi pratiyoṃdu bhāgavannu matte matte parīkṣisalāguttade.
+    en: Namaskara. Delay does not always mean bad news. In the work of sending humans into space, even a small mistake can cost a life. That is why every single part is tested again and again.
+  - who: chaitra
+    t: ವರದಿಯ ಪ್ರಕಾರ ಮೊದಲ ಉಡಾವಣೆಯಲ್ಲಿ ಮಾನವ ದರ್ಜೆಯ ರಾಕೆಟ್, ಸಿಬ್ಬಂದಿ ಕೊಠಡಿ, ಜೀವರಕ್ಷಕ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಭೂಮಿಗೆ ಮರಳಿ ತರುವ ವ್ಯವಸ್ಥೆ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತದೆ. ಮೊದಲು ಮನುಷ್ಯರಿಲ್ಲದೆ ಏಕೆ?
+    tr: Varadiya prakāra modala uḍāvaṇeyalli mānava darjeya rākeṭ, sibbaṃdi koṭhaḍi, jīvarakṣaka vyavasthe mattu bhūmige maraḷi taruva vyavasthe parīkṣisalāguttade. Modalu manuṣyarillade ēke?
+    en: According to the report, the first launch will test the human-rated rocket, the crew module, the life-support system and the system that brings the craft back to Earth. Why first without humans?
+  - who: venkatesh
+    t: ಮನುಷ್ಯರನ್ನು ಕಳುಹಿಸುವ ಮೊದಲು ಯಂತ್ರ ಸಂಪೂರ್ಣವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ಸಾಬೀತು ಮಾಡಬೇಕು. ರಾಕೆಟ್ ಹೊರಡುತ್ತದೆ, ಕಕ್ಷೆಗೆ ಸೇರುತ್ತದೆ, ಗಗನನೌಕೆ ಭೂಮಿಗೆ ಮರಳುತ್ತದೆ, ಹಡಗು ಸಿಬ್ಬಂದಿ ಕೊಠಡಿಯನ್ನು ಪತ್ತೆ ಮಾಡುತ್ತದೆ. ಇದೆಲ್ಲ ಒಮ್ಮೆ ಯಶಸ್ವಿಯಾದ ಮೇಲೆ ಮಾತ್ರ ಮನುಷ್ಯರು.
+    tr: Manuṣyarannu kaḷuhisuva modalu yaṃtra saṃpūrṇavāgi kelasa māḍuttade eṃdu sābītu māḍabēku. Rākeṭ horaḍuttade, kakṣege sēruttade, gaganaunauke bhūmige maraḷuttade, haḍagu sibbaṃdi koṭhaḍiyannu patte māḍuttade. Idella omme yaśasviyāda mēle mātra manuṣyaru.
+    en: Before sending humans, it must be proved that the machine works completely. The rocket lifts off, enters orbit, the spacecraft returns to Earth, and the recovery ship locates the crew module. Only after all this has succeeded once, humans.
+  - who: chaitra
+    t: ಈ ವರ್ಷ ಜನವರಿಯಲ್ಲಿ ಪಿಎಸ್‌ಎಲ್‌ವಿ-ಸಿ62 ವಿಫಲವಾದ ಸುದ್ದಿ ಬಂತು. ಅದರ ಬಗ್ಗೆ ಜನ ಚಿಂತಿತರಾಗಿದ್ದಾರೆ. ಏನಾಯಿತು?
+    tr: Ī varṣa janavariyalli pi-es-el-vi-si62 viphalavāda suddi baṃtu. Adara bagge jana chiṃtitarāgiddāre. Ēnāyitu?
+    en: This year in January the news came that PSLV-C62 had failed. People are worried about it. What happened?
+  - who: venkatesh
+    t: 2026ರ ಜನವರಿ 12ರಂದು ಪಿಎಸ್‌ಎಲ್‌ವಿ-ಸಿ62 ಉಡಾವಣೆಯ ಮೂರನೇ ಹಂತದಲ್ಲಿ ದೋಷ ಕಂಡುಬಂದಿತು. ಅದರಲ್ಲಿದ್ದ ಉಪಗ್ರಹ ಕಕ್ಷೆ ಸೇರಲಿಲ್ಲ. ಇದು 2025ರ ಮೇ ತಿಂಗಳ ಸಿ61 ಉಡಾವಣೆಯ ನಂತರ ಸತತ ಎರಡನೇ ವೈಫಲ್ಯ.
+    tr: 2026ra janavari 12randu pi-es-el-vi-si62 uḍāvaṇeya mūranē haṃdadalli dōṣa kaṃḍubaṃditu. Adaralidda upagraha kakṣe sēralilla. Idu 2025ra mē tiṃgaḷa si61 uḍāvaṇeya naṃtara satata eraḍanē vaiphalya.
+    en: On January 12, 2026, a fault was observed in the third stage of the PSLV-C62 launch. The satellite on board did not reach orbit. This is the second consecutive failure, after the C61 launch of May 2025.
+  - who: chaitra
+    t: ಪಿಎಸ್‌ಎಲ್‌ವಿ ಇಸ್ರೋದ ನಂಬಿಕೆಯ ರಾಕೆಟ್ ಅಲ್ವಾ ಸರ್?
+    tr: Pi-es-el-vi isrōda naṃbikeya rākeṭ alvā sar?
+    en: PSLV is ISRO's trusted rocket, isn't it, sir?
+  - who: venkatesh
+    t: ಹೌದು. ಅದಕ್ಕೇ ಬೇಸರ. ಆದರೆ ಒಂದು ವಿಷಯ ಹೇಳಬೇಕು. ವೈಫಲ್ಯ ವಿಶ್ಲೇಷಣಾ ಸಮಿತಿ ಎಂಬ ಒಂದು ಸಮಿತಿ ಇರುತ್ತದೆ. ಅದು ಯಾರ ತಪ್ಪು ಎಂದು ಹುಡುಕುವುದಿಲ್ಲ. ಯಾವ ಕಾರಣದಿಂದ ಏನಾಯಿತು ಎಂದು ಹುಡುಕುತ್ತದೆ.
+    tr: Haudu. Adakkē bēsara. Ādare omdu viṣaya hēḷabēku. Vaiphalya viślēṣaṇā samiti eṃba omdu samiti iruttade. Adu yāra tappu eṃdu huḍukuvudilla. Yāva kāraṇadiṃda ēnāyitu eṃdu huḍukuttade.
+    en: Yes. That is why it is disheartening. But one thing must be said. There is a body called the failure analysis committee. It does not look for whose fault it was. It looks for what happened and from what cause.
+  - who: chaitra
+    t: ಆ ಸಮಿತಿಯ ವರದಿಗಳನ್ನು ಜನರಿಗೆ ತೋರಿಸಲಾಗುತ್ತದೆಯೇ?
+    tr: Ā samitiya varadigaḷannu janarige tōrisalāguttadeyē?
+    en: Are the reports of that committee shown to the public?
+  - who: venkatesh
+    t: ಎಲ್ಲ ವಿವರ ಸಾರ್ವಜನಿಕವಾಗಿ ಹೋಗುವುದಿಲ್ಲ ಎಂಬುದು ನಿಜ. ಆದರೆ ಕಾರಣ ಸಿಕ್ಕಿ ತಿದ್ದುಪಡಿ ಆದರೆ ಮಾತ್ರ ಮುಂದಿನ ಉಡಾವಣೆಯನ್ನು ನಂಬಬಹುದು. ಆ ನಿರ್ದಿಷ್ಟ ವರದಿಗಳ ಬಗ್ಗೆ ನಾನು ಹೆಚ್ಚು ಹೇಳಲಾರೆ, ಏಕೆಂದರೆ ಅವುಗಳನ್ನು ನಾನು ನೋಡಿಲ್ಲ.
+    tr: Ella vivara sārvajanikavāgi hōguvudilla eṃbudu nija. Ādare kāraṇa sikki tiddupaḍi ādare mātra muṃdina uḍāvaṇeyannu naṃbabahudu. Ā nirdiṣṭa varadigaḷa bagge nānu heccu hēḷalāre, ēkeṃdare avugaḷannu nānu nōḍilla.
+    en: It is true that not all details go public. But only if the cause is found and corrected can the next launch be trusted. About those specific reports I cannot say more, because I have not seen them.
+  - who: chaitra
+    t: ನಿಸಾರ್ ಉಪಗ್ರಹ ಕಳೆದ ವರ್ಷ ಜುಲೈ 30ರಂದು ಉಡಾವಣೆಯಾಯಿತು. ಅದರ ಬಗ್ಗೆ ಹೇಳಿ.
+    tr: Nisār upagraha kaḷeda varṣa julai 30randu uḍāvaṇeyāyitu. Adara bagge hēḷi.
+    en: The NISAR satellite was launched last year on July 30. Please tell us about it.
+  - who: venkatesh
+    t: ನಿಸಾರ್ ನಾಸಾ ಮತ್ತು ಇಸ್ರೋ ಒಟ್ಟಾಗಿ ಮಾಡಿದ ರೇಡಾರ್ ಉಪಗ್ರಹ. ಅದರ ತೂಕ 2,393 ಕಿಲೋಗ್ರಾಂ. ಭೂಮಿಯಿಂದ ಸುಮಾರು 743 ಕಿಲೋಮೀಟರ್ ಎತ್ತರದ ಕಕ್ಷೆಯಲ್ಲಿದೆ. ಅದರ ವೆಚ್ಚ 150 ಕೋಟಿ ಡಾಲರ್‌ಗೂ ಹೆಚ್ಚು ಎಂದು ತಿಳಿಸಲಾಗಿದೆ.
+    tr: Nisār nāsā mattu isrō oṭṭāgi māḍida rēḍār upagraha. Adara tūka 2,393 kilōgrāṃ. Bhūmiyiṃda sumāru 743 kilōmīṭar ettarada kakṣeyallide. Adara veccha 150 kōṭi ḍālar-gū heccu eṃdu tiḷisalāgide.
+    en: NISAR is a radar satellite made jointly by NASA and ISRO. Its weight is 2,393 kilograms. It is in an orbit about 743 kilometres above the Earth. Its cost has been stated as more than 1.5 billion dollars.
+  - who: chaitra
+    t: ಸಾಮಾನ್ಯ ಜನರಿಗೆ ಅದರಿಂದ ಏನು ಉಪಯೋಗ?
+    tr: Sāmānya janarige adariṃda ēnu upayōga?
+    en: What use is it to ordinary people?
+  - who: venkatesh
+    t: 'ಭೂಮಿಯ ಮೇಲ್ಮೈ ಹೇಗೆ ಬದಲಾಗುತ್ತಿದೆ ಎಂದು ಅದು ಗಮನಿಸುತ್ತದೆ: ಹಿಮನದಿ, ಅರಣ್ಯ, ಕೃಷಿ ಭೂಮಿ, ಭೂಕಂಪದ ನಂತರದ ಬದಲಾವಣೆ. ಕನಿಷ್ಠ ಮೂರು ವರ್ಷ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ನಿರೀಕ್ಷೆ.'
+    tr: 'Bhūmiya mēlmai hēge badalāguttide eṃdu adu gamanisuttade: himanadi, araṇya, kṛṣi bhūmi, bhūkaṃpada naṃtarada badalāvaṇe. Kaniṣṭha mūru varṣa kelasa māḍuttade eṃdu nirīkṣe.'
+    en: 'It observes how the Earth''s surface is changing: glaciers, forests, farmland, changes after an earthquake. It is expected to work for at least three years.'
+  - who: chaitra
+    t: ಶುಭಾಂಶು ಶುಕ್ಲಾ ಅವರ ಯಾತ್ರೆ ಬಗ್ಗೆ?
+    tr: Śubhāṃśu Śuklā avara yātre bagge?
+    en: And Shubhanshu Shukla's mission?
+  - who: venkatesh
+    t: ಶುಭಾಂಶು ಶುಕ್ಲಾ ಅವರು ಆಕ್ಸಿಯಂ-4 ಯಾತ್ರೆಯಲ್ಲಿ ಅಂತರರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣ ತಲುಪಿದ ಮೊದಲ ಭಾರತೀಯ. 2025ರ ಜೂನ್ 26ರಂದು ತಲುಪಿ, ಜುಲೈ 15ರಂದು ಕ್ಯಾಲಿಫೋರ್ನಿಯಾ ಬಳಿ ಸಮುದ್ರದಲ್ಲಿ ಇಳಿದರು. ಇಸ್ರೋ ಪ್ರಕಾರ ಅದು ಸುಮಾರು 18 ದಿನಗಳ ನಿಲ್ದಾಣ ಯಾತ್ರೆ.
+    tr: Śubhāṃśu Śuklā avaru Aksiyaṃ-4 yātreyalli aṃtararāṣṭrīya bāhyākāśa nildāṇa talupida modala Bhāratīya. 2025ra jūn 26randu talupi, julai 15randu Kyāliphōrniyā baḷi samudradalli iḷidaru. Isrō prakāra adu sumāru 18 dinagaḷa nildāṇa yātre.
+    en: Shubhanshu Shukla, on the Axiom-4 mission, was the first Indian to reach the International Space Station. He reached it on June 26, 2025, and splashed down in the sea near California on July 15. According to ISRO, it was a station mission of about 18 days.
+  - who: chaitra
+    t: ಅವರ ಅನುಭವ ಗಗನಯಾನಕ್ಕೆ ಸಹಾಯ ಆಗುತ್ತದೆಯೇ?
+    tr: Avara anubhava gaganayānakke sahāya āguttadeyē?
+    en: Will his experience help Gaganyaan?
+  - who: venkatesh
+    t: ಅನುಭವ ಹಂಚಿಕೊಳ್ಳುವುದು ಮುಖ್ಯ. ಆದರೆ ಗಗನಯಾನ ಭಾರತದ ಸ್ವಂತ ರಾಕೆಟ್, ಸ್ವಂತ ಗಗನನೌಕೆಯಲ್ಲಿ ಹೋಗುವ ಯಾತ್ರೆ. ಅದು ಸ್ವಾವಲಂಬನೆಯ ಪ್ರಶ್ನೆ. ಅದಕ್ಕೆ ಬೇರೆಯೇ ಪರೀಕ್ಷೆ ಇದೆ.
+    tr: Anubhava haṃcikoḷḷuvudu mukhya. Ādare gaganayāna Bhāratada svaṃta rākeṭ, svaṃta gaganaunaukeyalli hōguva yātre. Adu svāvalaṃbaneya praśne. Adakke bēreyē parīkṣe ide.
+    en: Sharing experience is important. But Gaganyaan is a mission going in India's own rocket and own spacecraft. That is a question of self-reliance. It has its own separate test.
+  - who: chaitra
+    t: ಪ್ರೊಫೆಸರ್, ವಿಳಂಬದಿಂದ ಜನರ ನಿರೀಕ್ಷೆ ಹುಸಿಯಾಗಬಹುದಲ್ಲವೇ?
+    tr: Prōphesar, viḷaṃbadiṃda janara nirīkṣe husiyāgabahudallavē?
+    en: Professor, could people's hopes be dashed by the delay?
+  - who: venkatesh
+    t: 'ಆಗಬಹುದು. ಆದರೆ ವಿಜ್ಞಾನದಲ್ಲಿ ಒಂದು ಮಾತಿದೆ: ವೈಫಲ್ಯವೂ ಒಂದು ದತ್ತಾಂಶ. ಅದನ್ನು ಮರೆಮಾಚದೆ ವಿಶ್ಲೇಷಿಸಿದರೆ ಮುಂದಿನ ಪ್ರಯತ್ನ ಹೆಚ್ಚು ಸುರಕ್ಷಿತವಾಗುತ್ತದೆ.'
+    tr: 'Āgabahudu. Ādare vijñānadalli omdu mātide: vaiphalyavū omdu dattāṃśa. Adannu maremāchade viślēṣisidare muṃdina prayatna heccu surakṣitavāguttade.'
+    en: 'They could. But there is a saying in science: failure too is data. If we analyse it without hiding it, the next attempt becomes safer.'
+  - who: chaitra
+    t: ಕೊನೆಯದಾಗಿ ಸರ್, ಸಾಮಾನ್ಯ ಜನ ಈ ಸುದ್ದಿಯನ್ನು ಏಕೆ ಗಮನಿಸಬೇಕು?
+    tr: Koneyadāgi sar, sāmānya jana ī suddiyannu ēke gamanisabēku?
+    en: Lastly, sir, why should ordinary people pay attention to this news?
+  - who: venkatesh
+    t: ಏಕೆಂದರೆ ಇದು ಕೇವಲ ರಾಕೆಟ್ ಸುದ್ದಿಯಲ್ಲ. ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ, ಮೊಬೈಲ್ ನಕ್ಷೆ, ಕೃಷಿ ಮಾಹಿತಿ, ಇವೆಲ್ಲ ಉಪಗ್ರಹಗಳಿಂದ ಬರುತ್ತವೆ. ಅಂದರೆ ನಿಮ್ಮ ಅಜ್ಜನ ಮಳೆ ಮುನ್ಸೂಚನೆಯೂ ಬಾಹ್ಯಾಕಾಶದ ಮೂಲಕವೇ ಬರುತ್ತದೆ.
+    tr: Ēkeṃdare idu kēvala rākeṭ suddiyalla. Havāmāna munsūchane, mobail nakṣe, kṛṣi māhiti, ivella upagrahagaḷiṃda baruttave. Aṃdare nimma ajjana maḷe munsūchaneyū bāhyākāśada mūlakavē baruttade.
+    en: Because this is not merely rocket news. Weather forecasts, mobile maps, agricultural information, all come from satellites. That means even your grandfather's rain forecast comes through space.
+  - who: chaitra
+    t: ನನ್ನ ಅಜ್ಜ ರಾಗಿ ಒಣಗಿಸುವಾಗ ಪ್ರತಿದಿನ ಮುನ್ಸೂಚನೆ ಕೇಳ್ತಾರೆ, ಸರ್. ಅವರಿಗೆ ಇದನ್ನ ಹೇಳ್ತೀನಿ.
+    tr: Nanna ajja rāgi oṇagisuvāga pratidina munsūchane kēḷtāre, sar. Avarige idanna hēḷtīni.
+    en: My grandfather listens to the forecast every day while he dries his ragi, sir. I will tell him this.
+  - who: venkatesh
+    t: 'ಹೇಳಿ. ಮತ್ತು ವಿಜ್ಞಾನಿಗಳು ಹೇಳುವುದು ಇದನ್ನೇ: ವಿಫಲವಾದಾಗ ಕಾರಣ ಹುಡುಕಿ. ಯಶಸ್ವಿಯಾದಾಗ ಸಂಖ್ಯೆಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಎರಡೂ ಮುಂದಿನ ಪೀಳಿಗೆಗೆ ಬೇಕು.'
+    tr: 'Hēḷi. Mattu vijñānigaḷu hēḷuvudu idanē: viphalavādāga kāraṇa huḍuki. Yaśasviyādāga saṅkhyegaḷannu uḷisikoḷḷi. Eraḍū muṃdina pīḷigege bēku.'
+    en: 'Do tell him. And this is what scientists say: when you fail, find the cause. When you succeed, keep the figures. Both are needed for the next generation.'
+  - who: chaitra
+    t: ತುಂಬ ಧನ್ಯವಾದ ಸರ್. ಇವತ್ತಿನ ಮಾತು ನಮ್ಮ ವೀಕ್ಷಕರಿಗೆ ಬಹಳ ಉಪಯುಕ್ತ.
+    tr: Tuṃba dhanyavāda sar. Ivattina mātu namma vīkṣakarige bahaḷa upayukta.
+    en: Thank you very much, sir. Today's conversation will be very useful to our viewers.
+  - who: venkatesh
+    t: ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು ಸರಳ ಮತ್ತು ಪ್ರಾಮಾಣಿಕ ಇದ್ದವು. ವಿಜ್ಞಾನಕ್ಕೆ ಅದೇ ಬೇಕು.
+    tr: Nimma praśnegaḷu saraḷa mattu prāmāṇika iddavu. Vijñānakke adē bēku.
+    en: Your questions were simple and honest. That is exactly what science needs.
+  - section: 'Bulletin: Gaganyaan, and ISRO''s year'
+    learn: 'bulletin voice for uncertain news: ... eṃdu varadiyāgide (it has been reported), ... sādhyate illa (not likely) · plans and dates: yōjisalāgittu (was planned), parīkṣisalāguvudu (will be tested), iralide (will be) · recap: hinnōṭa, yaśasviyāyitu, viphalavāyitu · formal ↔ spoken: ‘... eṃdu varadiyāgide’ ↔ ‘... aṃte, ... anta hēḷtiddāre’ · the lead rule: dināṃka baṃdre mātra līḍ'
+  - scene: BULLETIN. Science item, read by Pallavi.
+  - who: pallavi
+    t: 'ಗಗನಯಾನ: ಮಾನವರಹಿತ ಮೊದಲ ಉಡಾವಣೆ ಮುಂದಕ್ಕೆ ಹೋಗುವ ಸಾಧ್ಯತೆ.'
+    tr: 'Gaganayāna: mānavarahita modala uḍāvaṇe muṃdakke hōguva sādhyate.'
+    en: 'Gaganyaan: the first uncrewed launch likely to be pushed back.'
+  - who: pallavi
+    t: ಗಗನಯಾನ ಯೋಜನೆಯ ಮಾನವರಹಿತ ಮೊದಲ ಪರೀಕ್ಷಾರ್ಥ ಉಡಾವಣೆ 2027ರ ಫೆಬ್ರವರಿಗಿಂತ ಮೊದಲು ನಡೆಯುವ ಸಾಧ್ಯತೆ ಇಲ್ಲ ಎಂದು ನವೆಂಬರ್ 23ರಂದು ವರದಿಯಾಗಿದೆ. ಈ ಉಡಾವಣೆಯನ್ನು ಮೊದಲು 2026ರ ಡಿಸೆಂಬರ್‌ಗೆ ಯೋಜಿಸಲಾಗಿತ್ತು.
+    tr: Gaganayāna yōjaneya mānavarahita modala parīkṣārtha uḍāvaṇe 2027ra phebravarigiṃta modalu naḍeyuva sādhyate illa eṃdu navembar 23randu varadiyāgide. Ī uḍāvaṇeyannu modalu 2026ra ḍisembar-ge yōjisalāgittu.
+    en: It was reported on November 23 that the first uncrewed trial launch of the Gaganyaan programme is unlikely to take place before February 2027. This launch had earlier been planned for December 2026.
+  - who: pallavi
+    t: ಇಸ್ರೋ ಅಧ್ಯಕ್ಷ ವಿ. ನಾರಾಯಣನ್ ಅವರು ಸುಮಾರು 80 ಶೇಕಡಾ ಕೆಲಸ ಪೂರ್ಣಗೊಂಡಿದೆ ಮತ್ತು ಸುಮಾರು 8,000 ಪರೀಕ್ಷೆಗಳು ನಡೆದಿವೆ ಎಂದು ತಿಳಿಸಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ.
+    tr: Isrō adhyakṣa Vi. Nārāyaṇan avaru sumāru 80 śēkaḍā kelasa pūrṇagoṃḍide mattu sumāru 8,000 parīkṣegaḷu naḍedive eṃdu tiḷisiddāre eṃdu varadiyāgide.
+    en: It is reported that ISRO chairman V. Narayanan has stated that about 80 percent of the work is complete and about 8,000 tests have been carried out.
+  - who: pallavi
+    t: ಈ ಉಡಾವಣೆಯಲ್ಲಿ ಮಾನವ ದರ್ಜೆಯ ಎಲ್‌ವಿಎಂ3 ರಾಕೆಟ್, ಸಿಬ್ಬಂದಿ ಕೊಠಡಿ, ಜೀವರಕ್ಷಕ ವ್ಯವಸ್ಥೆ ಹಾಗೂ ಭೂಮಿಗೆ ಮರಳಿ ತರುವ ವ್ಯವಸ್ಥೆಗಳನ್ನು ಪರೀಕ್ಷಿಸಲಾಗುವುದು. ವ್ಯೋಮಮಿತ್ರ ಎಂಬ ರೋಬೋಟ್ ಇದರಲ್ಲಿ ಇರಲಿದೆ.
+    tr: Ī uḍāvaṇeyalli mānava darjeya el-vi-em3 rākeṭ, sibbaṃdi koṭhaḍi, jīvarakṣaka vyavasthe hāgū bhūmige maraḷi taruva vyavasthegaḷannu parīkṣisalāguvudu. Vyōmamitra eṃba rōbōṭ idaralli iralide.
+    en: In this launch, the human-rated LVM3 rocket, the crew module, the life-support system and the systems that bring the craft back to Earth will be tested. A robot named Vyommitra will be on board.
+  - who: pallavi
+    t: 'ಮಾನವಸಹಿತ ಯಾತ್ರೆಯ ದಿನಾಂಕ ವರದಿಯಲ್ಲಿ ಇಲ್ಲ. ಈ ವರ್ಷ ಇಸ್ರೋದ ಪ್ರಮುಖ ಘಟನೆಗಳ ಹಿನ್ನೋಟ: ಜನವರಿ 12ರಂದು ಪಿಎಸ್‌ಎಲ್‌ವಿ-ಸಿ62 ವಿಫಲವಾಯಿತು. ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲಿ ಜಿಎಸ್‌ಎಲ್‌ವಿ-ಎಫ್17 ಮೂಲಕ ಇಒಎಸ್-05 ಉಪಗ್ರಹದ ಉಡಾವಣೆ ಯಶಸ್ವಿಯಾಯಿತು ಎಂದು ವರದಿಯಾಗಿದೆ.'
+    tr: 'Mānavasahita yātreya dināṃka varadiyalli illa. Ī varṣa isrōda pramukha ghaṭanegaḷa hinnōṭa: janavari 12randu pi-es-el-vi-si62 viphalavāyitu. Septembar-nalli ji-es-el-vi-eph17 mūlaka i-o-es-05 upagrahada uḍāvaṇe yaśasviyāyitu eṃdu varadiyāgide.'
+    en: 'The date of the crewed mission is not in the report. A look back at ISRO''s main events this year: on January 12, PSLV-C62 failed. It has been reported that in September the launch of the EOS-05 satellite on GSLV-F17 was successful.'
+  - who: pallavi
+    t: ದಿನಾಂಕ ದೃಢಪಟ್ಟಾಗ ನಾವು ತಿಳಿಸುತ್ತೇವೆ. ಇದು ವಿಜ್ಞಾನ ಸುದ್ದಿ.
+    tr: Dināṃka dṛḍhapaṭṭāga nāvu tiḷisuttēve. Idu vijñāna suddi.
+    en: When the date is confirmed, we will let you know. That was the science news.
+  - who: sunanda
+    t: ಚೈತ್ರಾ, ಇದರಲ್ಲಿ ‘ಸಾಧ್ಯತೆ ಇಲ್ಲ’, ‘ವರದಿಯಾಗಿದೆ’ ಅನ್ನೋ ಪದ ಪದೇ ಪದೇ ಬಂದಿದೆ. ಯಾಕೆ ಅಂತ ಹೇಳು.
+    tr: Chaitrā, idaralli ‘sādhyate illa’, ‘varadiyāgide’ annō pada padē padē baṃdide. Yāke anta hēḷu.
+    en: Chaitra, in this, ‘not likely’ and ‘it has been reported’ come again and again. Tell me why.
+  - who: chaitra
+    t: ಯಾಕಂದ್ರೆ ದಿನಾಂಕ ಇನ್ನೂ ಖಚಿತ ಇಲ್ಲ ಮೇಡಂ. ನಾವೇ ಪರಿಶೀಲಿಸಿದ್ದನ್ನ ‘ಆಗಿದೆ’ ಅಂತೀವಿ. ಪರಿಶೀಲಿಸದಿದ್ದನ್ನ ‘ವರದಿಯಾಗಿದೆ’ ಅಂತೀವಿ.
+    tr: Yākaṃdre dināṃka innū khachita illa mēḍaṃ. Nāvē parīśilisiddanna ‘āgide’ aṃtīvi. Parīśilisadiddanna ‘varadiyāgide’ aṃtīvi.
+    en: Because the date is still not certain, madam. What we ourselves have verified we call ‘it has happened’. What we have not verified we call ‘it has been reported’.
+  - who: sunanda
+    t: ಸರಿ. ಗುರುವಾರದ ವಿಜ್ಞಾನ ಸ್ಲಾಟ್‌ನಲ್ಲಿ ಗಗನಯಾನ ಮುಖ್ಯ ಸುದ್ದಿ ಆಗ್ಬೇಕಾದ್ರೆ ದಿನಾಂಕ ಅಧಿಕೃತವಾಗಿ ಬರಬೇಕು. ಇಲ್ಲದಿದ್ರೆ ಬೇರೆ ವಿಷಯ ಹುಡುಕೋಣ.
+    tr: Sari. Guruvārada vijñāna slāṭ-nalli gaganayāna mukhya suddi āgbēkādre dināṃka adhikṛtavāgi barabēku. Illadidre bēre viṣaya huḍukōṇa.
+    en: Right. For Gaganyaan to be the main story in Thursday's science slot, a date must come officially. If not, let's find another subject.
+  - who: chaitra
+    t: ಹಾಗಾದ್ರೆ ದಿನಾಂಕ ಬಂದ್ರೆ ಮಾತ್ರ ಅದು ಲೀಡ್. ಇಲ್ಲದಿದ್ರೆ ನಾನು ನಿಸಾರ್ ಉಪಯೋಗದ ಬಗ್ಗೆ ಒಂದು ವಿವರಣೆ ಬರೀತೀನಿ.
+    tr: Hāgādre dināṃka baṃdre mātra adu līḍ. Illadidre nānu Nisār upayōgada bagge omdu vivaraṇe barītīni.
+    en: So only if a date comes does it become the lead. Otherwise I'll write an explainer on what NISAR is useful for.
+  - section: 'The awards desk: how honours are written'
+    learn: 'award words: praśasti, puraskāra, pradāna (conferral), maraṇōttara (posthumous), sādhakaru (achievers), ghōṣisu (announce) · formal sentence: rāṣṭrapati avaru puraskāragaḷannu pradāna māḍidaru · numbers and ordinals: 71nē rājyōtsava, 71 maṃdi, 2025ra ḍisembar 23randu · what we don''t know: naṃge sikkilla, gottilla, ūhe māḍi barēyōdilla · ‘muṃdina varṣagaḷalli’ instead of a year you cannot confirm'
+  - scene: 4:00 in the afternoon. Sunanda's desk again. The awards lists are on screen. Ravindra comes with his headphones around his neck to record the voice-over.
+  - who: chaitra
+    t: ಮೇಡಂ, ಪ್ರಶಸ್ತಿ ಸುದ್ದಿ ಹೇಗೆ ಬರೀಬೇಕು? ನಾನು ‘ಪ್ರಶಸ್ತಿ ಕೊಡಲಾಯಿತು’ ಅಂತ ಬರೀತಿದ್ದೆ.
+    tr: Mēḍaṃ, praśasti suddi hēge barībēku? Nānu ‘praśasti koḍalāyitu’ anta barītidde.
+    en: Madam, how should an award story be written? I used to write ‘the award was given’.
+  - who: sunanda
+    t: '‘ಪ್ರದಾನ’ ಅನ್ನೋ ಪದ ಬಳಸ್ತೀವಿ: ‘ರಾಷ್ಟ್ರಪತಿ ಅವರು ಪುರಸ್ಕಾರ ಪ್ರದಾನ ಮಾಡಿದರು’. ಪುರಸ್ಕಾರ ಪಡೆದವರು ಈಗ ಬದುಕಿಲ್ಲದಿದ್ರೆ ‘ಮರಣೋತ್ತರ’ ಅಂತ ಹೇಳ್ತೀವಿ. ರವೀಂದ್ರ ಸರ್ ಇಲ್ಲೇ ಇದಾರೆ, ಧ್ವನಿ ಕೇಳಿ.'
+    tr: '‘Pradāna’ annō pada baḷastīvi: ‘rāṣṭrapati avaru puraskāra pradāna māḍidaru’. Puraskāra paḍedavaru īga badukilladidre ‘maraṇōttara’ anta hēḷtīvi. Ravīṃdra sar illē idāre, dhvani kēḷi.'
+    en: 'We use the word ‘pradāna’: ‘the President conferred the honour’. If the recipient is no longer living, we say ‘maraṇōttara’, posthumous. Ravindra sir is right here; listen to his voice.'
+  - scene: BULLETIN. Awards item, read by Ravindra.
+  - who: ravindra
+    t: 'ಕರ್ನಾಟಕ ರಾಜ್ಯೋತ್ಸವ ಪ್ರಶಸ್ತಿ 2026: 71 ಸಾಧಕರಿಗೆ ಗೌರವ. ನವೆಂಬರ್ 1ರ 71ನೇ ರಾಜ್ಯೋತ್ಸವಕ್ಕೆ ಮುನ್ನ, ಅಕ್ಟೋಬರ್ 30ರಂದು ರಾಜ್ಯ ಸರ್ಕಾರವು 71 ಮಂದಿಗೆ ರಾಜ್ಯೋತ್ಸವ ಪ್ರಶಸ್ತಿ ಘೋಷಿಸಿತು.'
+    tr: 'Karnāṭaka rājyōtsava praśasti 2026: 71 sādhakarige gaurava. Navembar 1ra 71nē rājyōtsavakke munna, akṭōbar 30randu rājya sarkāravu 71 maṃdige rājyōtsava praśasti ghōṣisitu.'
+    en: 'Karnataka Rajyotsava Awards 2026: honour for 71 achievers. Ahead of the 71st Rajyotsava on November 1, the state government announced the Rajyotsava awards to 71 people on October 30.'
+  - who: ravindra
+    t: ನ್ಯಾಯಾಂಗ, ಸಿನಿಮಾ ಮತ್ತು ದೂರದರ್ಶನ, ಮಾಧ್ಯಮ, ಸಮಾಜ ಸೇವೆ ಹಾಗೂ ಸಾಹಿತ್ಯ ಕ್ಷೇತ್ರಗಳ ಸಾಧಕರು ಪಟ್ಟಿಯಲ್ಲಿದ್ದಾರೆ. ಬಿ.ವಿ. ಆಚಾರ್ಯ, ಗೋಪಾಲ ಗಾಣಿಗ, ವಿಶ್ವನಾಥ ಸುವರ್ಣ, ಎ.ಸಿ. ಭಂಡಾರಿ ಹಾಗೂ ಡಾ. ಇಂದಿರಾ ಹೆಗ್ಡೆ ಅವರ ಹೆಸರುಗಳು ಇದರಲ್ಲಿವೆ.
+    tr: Nyāyāṃga, sinimā mattu dūradarśana, mādhyama, samāja sēve hāgū sāhitya kṣētragaḷa sādhakaru paṭṭiyalliddāre. Bi.Vi. Āchārya, Gōpāla Gāṇiga, Viśvanātha Suvarṇa, E.Si. Bhaṃḍāri hāgū Ḍā. Iṃdirā Heggaḍe avara hesarugaḷu idaralive.
+    en: Achievers from the fields of the judiciary, cinema and television, media, social service and literature are on the list. The names of B.V. Acharya, Gopala Ganiga, Vishwanath Suvarna, A.C. Bhandary and Dr. Indira Hegde are among them.
+  - who: ravindra
+    t: 'ರಾಷ್ಟ್ರೀಯ ವಿಜ್ಞಾನ ಪುರಸ್ಕಾರ 2025: ಪ್ರೊ. ಜಯಂತ್ ವಿಷ್ಣು ನಾರ್ಳಿಕರ್ ಅವರಿಗೆ ಮರಣೋತ್ತರವಾಗಿ ವಿಜ್ಞಾನ ರತ್ನ ಪುರಸ್ಕಾರ ಘೋಷಿಸಲಾಗಿತ್ತು. ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು ಅವರು 2025ರ ಡಿಸೆಂಬರ್ 23ರಂದು ಪುರಸ್ಕಾರಗಳನ್ನು ಪ್ರದಾನ ಮಾಡಿದರು.'
+    tr: 'Rāṣṭrīya vijñāna puraskāra 2025: Prō. Jayaṃt Viṣṇu Nārḷikar avarige maraṇōttaravāgi vijñāna ratna puraskāra ghōṣisalāgittu. Rāṣṭrapati Draupadi Murmu avaru 2025ra ḍisembar 23randu puraskāragaḷannu pradāna māḍidaru.'
+    en: 'Rashtriya Vigyan Puraskar 2025: the Vigyan Ratna honour had been announced posthumously for Prof. Jayant Vishnu Narlikar. President Droupadi Murmu conferred the honours on December 23, 2025.'
+  - who: chaitra
+    t: ಮೇಡಂ, ಈ ವರ್ಷದ ರಾಜ್ಯೋತ್ಸವ ಪಟ್ಟಿಯಲ್ಲಿ ವಿಜ್ಞಾನಿಗಳು ಯಾರಾದ್ರೂ ಇದಾರಾ?
+    tr: Mēḍaṃ, ī varṣada rājyōtsava paṭṭiyalli vijñānigaḷu yārādrū idārā?
+    en: Madam, are there any scientists in this year's Rajyotsava list?
+  - who: sunanda
+    t: ವಿಜ್ಞಾನ ಕ್ಷೇತ್ರದ ಹೆಸರು ನಂಗೆ ಸಿಕ್ಕಿಲ್ಲ. 2026ರ ರಾಷ್ಟ್ರೀಯ ವಿಜ್ಞಾನ ಪುರಸ್ಕಾರದ ಪಟ್ಟಿಯೂ ಸಿಕ್ಕಿಲ್ಲ. ನಾನು ಊಹೆ ಮಾಡಿ ಬರೆಯೋದಿಲ್ಲ. ಸಿಕ್ಕಿದ್ದನ್ನ ಮಾತ್ರ ಹೇಳ್ತೀವಿ.
+    tr: Vijñāna kṣētrada hesaru naṃge sikkilla. 2026ra rāṣṭrīya vijñāna puraskārada paṭṭiyū sikkilla. Nānu ūhe māḍi barēyōdilla. Sikkiddanna mātra hēḷtīvi.
+    en: I haven't found a name from the science field. I haven't found the 2026 Rashtriya Vigyan Puraskar list either. I don't write by guessing. We only say what we have found.
+  - who: chaitra
+    t: ನಾರ್ಳಿಕರ್ ಅವರ ಬಗ್ಗೆ ಒಂದು ವಾಕ್ಯ ಬರೀಬಹುದಾ?
+    tr: Nārḷikar avara bagge omdu vākya barībahudā?
+    en: May I write one sentence about Narlikar?
+  - who: sunanda
+    t: 'ಬರೀಬಹುದು: ‘ಖಗೋಳ ಭೌತಶಾಸ್ತ್ರಜ್ಞರಾದ ಅವರಿಗೆ ಮರಣೋತ್ತರವಾಗಿ ವಿಜ್ಞಾನ ರತ್ನ ನೀಡಲಾಯಿತು.’ ‘ಅವರು ಹೋಗಿಬಿಟ್ಟರು’ ಅಂತ ಭಾವನಾತ್ಮಕವಾಗಿ ಬೇಡ.'
+    tr: 'Barībahudu: ‘khagōḷa bhautaśāstrajñarāda avarige maraṇōttaravāgi vijñāna ratna nīḍalāyitu.’ ‘Avaru hōgibiṭṭaru’ anta bhāvanātmakavāgi bēḍa.'
+    en: 'You may write: ‘The astrophysicist was posthumously given the Vigyan Ratna.’ Not emotionally, like ‘he has left us’.'
+  - who: chaitra
+    t: ಜನ ‘ಮುಂದಿನ ಚಂದ್ರಯಾನ ಯಾವಾಗ?’ ಅಂತ ಕೇಳ್ತಾರೆ. ಏನು ಹೇಳ್ಬೇಕು?
+    tr: Jana ‘muṃdina chaṃdrayāna yāvāga?’ anta kēḷtāre. Ēnu hēḷbēku?
+    en: People ask, ‘when is the next Chandrayaan?’ What should we say?
+  - who: sunanda
+    t: ‘ಮುಂದಿನ ವರ್ಷಗಳಲ್ಲಿ’ ಅಂತ ಮಾತ್ರ. ಮೂಲಗಳು ಬೇರೆ ಬೇರೆ ವರ್ಷ ಹೇಳ್ತಿವೆ. ಹಾಗಾಗಿ ವರ್ಷ ಹೇಳೋದಿಲ್ಲ.
+    tr: ‘Muṃdina varṣagaḷalli’ anta mātra. Mūlagaḷu bēre bēre varṣa hēḷtive. Hāgāgi varṣa hēḷōdilla.
+    en: Only ‘in the coming years’. Sources are giving different years. So we don't state a year.
+  - who: chaitra
+    t: ಸರಿ ಮೇಡಂ. ವರ್ಷ ಹೇಳದೆ ‘ಮುಂದಿನ ವರ್ಷಗಳಲ್ಲಿ’ ಅಂತ ಬರೀತೀನಿ.
+    tr: Sari mēḍaṃ. Varṣa hēḷade ‘muṃdina varṣagaḷalli’ anta barītīni.
+    en: All right, madam. Without saying a year, I'll write ‘in the coming years’.
+  - section: 'At home: astronauts, the Moon and why rockets fail'
+    learn: 'spoken retelling: gaganayāna innū lēṭaṃte, phebravari āmēlē anta hēḷtiddāre · asking and wondering: ēnu tiṃtāre?, nijanā?, yāke phēl āgtade? · hedging: ōdidīni, gottilla, anta hēḷtāre, ... irabahudu · explaining to a grandfather: Nisār aṃdre ... · pride: hemme āgtade · formal ↔ spoken: ‘vaiphalyavū omdu dattāṃśa’ ↔ ‘phēl āddū omdu māhiti’'
+  - scene: Wednesday, 9:00 at night, Nagarbhavi. The bulletin has just ended. Ajja has his spectacles pushed up on his forehead. Vasantha is folding clothes.
+  - who: thimme
+    t: ಚೈತ್ರಾ, ಇವತ್ತು ಏನು ಸುದ್ದಿ ಬರೆದೆ? ಆಕಾಶದ ವಿಷಯ ಅಂತ ಹೇಳಿದ್ದೆ ಅಲ್ವಾ?
+    tr: Chaitrā, ivattu ēnu suddi baredde? Ākāśada viṣaya anta hēḷidde alvā?
+    en: Chaitra, what news did you write today? You said it was about the sky, didn't you?
+  - who: chaitra
+    t: ಹೌದು ಅಜ್ಜ. ಗಗನಯಾನ ಇನ್ನೂ ಲೇಟಂತೆ. ಫೆಬ್ರವರಿ ಆಮೇಲೇ ಅಂತ ಹೇಳ್ತಿದಾರೆ. ಇದು ವರದಿ ಅಷ್ಟೇ, ಇನ್ನೂ ಖಚಿತ ಅಲ್ಲ.
+    tr: Haudu ajja. Gaganayāna innū lēṭaṃte. Phebravari āmēlē anta hēḷtidāre. Idu varadi aṣṭē, innū khachita alla.
+    en: Yes, Ajja. Gaganyaan is still late, they say. They're saying it will be after February. This is only a report, not yet certain.
+  - who: thimme
+    t: ಗಗನಯಾನ ಅಂದ್ರೆ ಆಕಾಶಕ್ಕೆ ಹೋಗೋ ಮನುಷ್ಯರು, ಅಲ್ವಾ? ಅವ್ರು ಅಲ್ಲಿ ಎಷ್ಟು ದಿನ ಇರ್ತಾರೆ? ಏನು ತಿಂತಾರೆ, ನೀರು ಹೇಗೆ ಕುಡೀತಾರೆ?
+    tr: Gaganayāna aṃdre ākāśakke hōgō manuṣyaru, alvā? Avru alli eṣṭu dina irtāre? Ēnu tiṃtāre, nīru hēge kuḍītāre?
+    en: Gaganyaan means people going to the sky, doesn't it? How many days do they stay there? What do they eat, how do they drink water?
+  - who: chaitra
+    t: ಅಜ್ಜ, ನಂಗೂ ಪೂರ್ತಿ ಗೊತ್ತಿಲ್ಲ. ಶುಭಾಂಶು ಶುಕ್ಲಾ ಸುಮಾರು ಹದಿನೆಂಟು ದಿನ ನಿಲ್ದಾಣದಲ್ಲಿ ಇದ್ರು ಅಂತ ಇಸ್ರೋ ಹೇಳಿದೆ. ಅಣ್ಣ, ನೀನು ಏನಾದ್ರೂ ಓದಿದ್ದೀಯಾ?
+    tr: Ajja, naṃgū pūrti gottilla. Śubhāṃśu Śuklā sumāru hadineṃṭu dina nildāṇadalli idru anta isrō hēḷide. Aṇṇa, nīnu ēnādrū ōdiddīyā?
+    en: Ajja, I don't know fully either. ISRO says Shubhanshu Shukla was at the station for about eighteen days. Anna, have you read anything?
+  - who: karthik
+    t: ಅಜ್ಜ, ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣದಲ್ಲಿ ಊಟ ಪ್ಯಾಕೆಟ್‌ನಲ್ಲಿ ಇರ್ತದೆ ಅಂತ ಓದಿದೀನಿ. ಬಿಸಿ ಮಾಡಿ ತಿಂತಾರಂತೆ. ನೀರೂ ಪ್ಯಾಕ್ ಮಾಡಿ ಇರ್ತದೆ ಅಂತ ಕೇಳಿದೀನಿ. ಆದ್ರೆ ಎಲ್ಲಾ ವಿವರ ನಂಗೂ ಗೊತ್ತಿಲ್ಲ.
+    tr: Ajja, bāhyākāśa nildāṇadalli ūṭa pyākeṭ-nalli irtade anta ōdidīni. Bisi māḍi tiṃtāraṃte. Nīrū pyāk māḍi irtade anta kēḷidīni. Ādre ellā vivara naṃgū gottilla.
+    en: Ajja, I've read that food at the space station comes in packets. They heat it and eat, they say. I've heard the water too comes packed. But I don't know all the details either.
+  - who: thimme
+    t: ಚಂದ್ರನ ಮೇಲೆ ನೀರು ಇದೆ ಅಂತ ಮೊನ್ನೆ ಯಾರೋ ಹೇಳ್ತಿದ್ರು. ನಿಜನಾ?
+    tr: Chaṃdrana mēle nīru ide anta monne yārō hēḷtidru. Nijanā?
+    en: Someone was saying the other day that there is water on the Moon. Is it true?
+  - who: karthik
+    t: ಧ್ರುವ ಪ್ರದೇಶಗಳಲ್ಲಿ ಮಂಜುಗಡ್ಡೆ ರೂಪದಲ್ಲಿ ನೀರು ಇರಬಹುದು ಅಂತ ವಿಜ್ಞಾನಿಗಳು ಹೇಳ್ತಾರೆ. ಆದ್ರೆ ಪೂರ್ತಿ ಖಚಿತ ಅಂತ ನಂಗೆ ಗೊತ್ತಿಲ್ಲ. ಚೈತ್ರಾ, ನಾಳೆ ಸುನಂದಾ ಮೇಡಂ ಹತ್ರ ಕೇಳು.
+    tr: Dhruva pradēśagaḷalli maṃjugaḍḍe rūpadalli nīru irabahudu anta vijñānigaḷu hēḷtāre. Ādre pūrti khachita anta naṃge gottilla. Chaitrā, nāḷe Sunaṃdā mēḍaṃ hatra kēḷu.
+    en: Scientists say there may be water in the form of ice in the polar regions. But I don't know that it's fully certain. Chaitra, ask Sunanda madam tomorrow.
+  - who: vasantha
+    t: ರಾಕೆಟ್ ಅಷ್ಟು ಜಾಗರೂಕತೆಯಿಂದ ಮಾಡ್ತಾರಲ್ಲ, ಆದ್ರೂ ಯಾಕೆ ಫೇಲ್ ಆಗ್ತದೆ ಚೈತ್ರಾ? ಜನವರಿಲಿ ಒಂದು ಫೇಲಾಯ್ತಂತ ಕೇಳಿದ್ದೆ.
+    tr: Rākeṭ aṣṭu jāgarūkateyiṃda māḍtāralla, ādrū yāke phēl āgtade Chaitrā? Janavarili omdu phēlāytanta kēḷidde.
+    en: They build rockets with such care, yet why does one fail, Chaitra? I heard one failed in January.
+  - who: chaitra
+    t: ಅಮ್ಮ, ಜನವರಿಯಲ್ಲಿ ಪಿಎಸ್‌ಎಲ್‌ವಿಯ ಮೂರನೇ ಹಂತದಲ್ಲಿ ದೋಷ ಬಂತು. ರಾಕೆಟ್‌ನಲ್ಲಿ ಬಹಳ ಭಾಗಗಳಿರ್ತವೆ, ಒಂದು ಚಿಕ್ಕ ದೋಷವೂ ಸಾಕು. ಒಂದು ಸಮಿತಿ ಕಾರಣ ಹುಡುಕ್ತದೆ ಅಂತ ಪ್ರೊಫೆಸರ್ ಹೇಳಿದ್ರು.
+    tr: Amma, janavariyalli pi-es-el-vi-ya mūranē haṃdadalli dōṣa baṃtu. Rākeṭ-nalli bahaḷa bhāgagaḷirtave, omdu chikka dōṣavū sāku. Omdu samiti kāraṇa huḍuktade anta prōphesar hēḷidru.
+    en: Amma, in January a fault came in the third stage of the PSLV. A rocket has very many parts; even one small fault is enough. The professor said a committee searches for the cause.
+  - who: vasantha
+    t: ನಮ್ಮ ಪ್ರೆಶರ್ ಕುಕ್ಕರ್ ಒಂದ್ಸಲ ಹಾಳಾದ್ರೆ ನಾವೂ ಯಾಕೆ ಹಾಳಾಯ್ತು ಅಂತ ನೋಡ್ತೀವಲ್ಲ. ಅದೇ ತರ ಅನ್ನು.
+    tr: Namma preśar kukkar ondsala hāḷādre nāvū yāke hāḷāytu anta nōḍtīvalla. Adē tara annu.
+    en: When our pressure cooker breaks once, we too look into why it broke. So it is the same, you're saying.
+  - who: chaitra
+    t: 'ಹೌದಮ್ಮ. ಪ್ರೊಫೆಸರ್ ಒಂದು ಮಾತು ಹೇಳಿದ್ರು: ವೈಫಲ್ಯವೂ ಒಂದು ದತ್ತಾಂಶ. ಅಂದ್ರೆ ಫೇಲ್ ಆದ್ದೂ ಒಂದು ಮಾಹಿತಿ.'
+    tr: 'Haudamma. Prōphesar omdu mātu hēḷidru: vaiphalyavū omdu dattāṃśa. Aṃdre phēl āddū omdu māhiti.'
+    en: 'Yes, Amma. The professor said one thing: failure too is data. That is, even having failed is a piece of information.'
+  - who: raghu
+    t: ಇಸ್ರೋ ಸುದ್ದಿ ಬಂದಾಗ ನಂಗೆ ಹೆಮ್ಮೆ ಆಗ್ತದೆ. ಯಶಸ್ವಿಯಾದಾಗಲೂ, ವಿಫಲವಾದಾಗಲೂ ಅವರು ವಿವರ ಹೇಳೋದು ನಂಗಿಷ್ಟ. ಬ್ಯಾಂಕಲ್ಲೂ ನಾವು ತಪ್ಪಾದಾಗ ಕಾರಣ ಬರೀತಿದ್ವಿ.
+    tr: Isrō suddi baṃdāga naṃge hemme āgtade. Yaśasviyādāgalū, viphalavādāgalū avaru vivara hēḷōdu naṃgiṣṭa. Byāṅkallū nāvu tappādāga kāraṇa barītidvi.
+    en: When ISRO news comes, I feel proud. Whether it succeeds or fails, I like that they give details. In the bank too, when we made an error, we used to write down the cause.
+  - who: karthik
+    t: ಅಜ್ಜ, ನಿಸಾರ್ ಅಂದ್ರೆ ನಾಸಾ ಮತ್ತು ಇಸ್ರೋ ಸೇರಿ ಮಾಡಿದ ರೇಡಾರ್ ಸ್ಯಾಟಲೈಟ್. ಭೂಮಿಯಿಂದ ಸುಮಾರು ಏಳುನೂರ ನಲವತ್ತು ಕಿಲೋಮೀಟರ್ ಮೇಲೆ ಸುತ್ತುತ್ತೆ. ಹೊಲ, ಕಾಡು, ಹಿಮನದಿ ಹೇಗೆ ಬದಲಾಗ್ತಿದೆ ಅಂತ ನೋಡ್ತದೆ. ಅದು ಮೋಡ ನೋಡಲ್ಲ, ನೆಲ ನೋಡ್ತದೆ. ಮಳೆ ಮುನ್ಸೂಚನೆ ಅದರ ಕೆಲಸ ಅಲ್ಲ.
+    tr: Ajja, Nisār aṃdre nāsā mattu isrō sēri māḍida rēḍār syāṭalaiṭ. Bhūmiyiṃda sumāru ēḷunūra nalavattu kilōmīṭar mēle suttutte. Hola, kāḍu, himanadi hēge badalāgtide anta nōḍtade. Adu mōḍa nōḍalla, nela nōḍtade. Maḷe munsūchane adara kelasa alla.
+    en: Ajja, NISAR is a radar satellite built jointly by NASA and ISRO. It goes around about seven hundred and forty kilometres above the Earth. It watches how fields, forests and glaciers are changing. It doesn't look at clouds, it looks at the ground. Rain forecasting is not its job.
+  - who: thimme
+    t: ಹೊಲದ ಬದಲಾವಣೆ ಅಂದ್ಯಲ್ಲ, ಬೆಳೆ ಒಣಗ್ತಿದೆ ಅಂತ ಅದು ಹೇಳ್ತದಾ?
+    tr: Holada badalāvaṇe aṃdyalla, beḷe oṇagtide anta adu hēḷtadā?
+    en: You said changes in the field; will it tell us that the crop is drying?
+  - who: karthik
+    t: ಅದಕ್ಕೆ ನೇರ ಉತ್ತರ ನಂಗೆ ಗೊತ್ತಿಲ್ಲ ಅಜ್ಜ. ಕೃಷಿ ವಿಜ್ಞಾನಕ್ಕೆ ಉಪಯೋಗ ಆಗ್ತದೆ ಅಂತ ಹೇಳ್ತಾರೆ.
+    tr: Adakke nēra uttara naṃge gottilla ajja. Kṛṣi vijñānakke upayōga āgtade anta hēḷtāre.
+    en: I don't know the direct answer to that, Ajja. They say it will be useful for agricultural science.
+  - who: chaitra
+    t: 'ಅಜ್ಜ, ಪ್ರೊಫೆಸರ್ ಇನ್ನೊಂದು ಮಾತು ಹೇಳಿದ್ರು: ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ ಕೂಡ ಉಪಗ್ರಹಗಳಿಂದ ಬರ್ತದೆ ಅಂತ. ಅಂದ್ರೆ ನೀವು ರಾಗಿ ಒಣಗಿಸೋವಾಗ ಕೇಳೋ ಮುನ್ಸೂಚನೆ ಆಕಾಶದ ಮೂಲಕವೇ ಬರ್ತದೆ.'
+    tr: 'Ajja, prōphesar innoṃdu mātu hēḷidru: havāmāna munsūchane kūḍa upagrahagaḷiṃda bartade anta. Aṃdre nīvu rāgi oṇagisōvāga kēḷō munsūchane ākāśada mūlakavē bartade.'
+    en: 'Ajja, the professor said one more thing: that weather forecasts too come from satellites. That means the forecast you listen to while drying ragi comes through the sky itself.'
+  - who: thimme
+    t: 'ಹೌದಾ? ಹಾಗಾದ್ರೆ ನನ್ನ ರಾಗಿಗೂ ಆಕಾಶದ ಯಂತ್ರಕ್ಕೂ ಸಂಬಂಧ ಇದೆ ಅನ್ನು. ಆದ್ರೂ ಒಂದು ಮಾತು: ಆ ರಾಕೆಟ್ ದುಡ್ಡಿನ ಒಂದು ಭಾಗ ಹೊಲಕ್ಕೆ ಬಂದಿದ್ರೆ ಚೆನ್ನಾಗಿತ್ತು.'
+    tr: 'Haudā? Hāgādre nanna rāgigū ākāśada yaṃtrakkū saṃbaṃdha ide annu. Ādrū omdu mātu: ā rākeṭ duḍḍina omdu bhāga holakke baṃdidre chennāgittu.'
+    en: 'Is that so? Then you''re saying my ragi is connected with the machine in the sky. Still, one thing: it would have been good if a part of that rocket money had come to the fields.'
+  - who: raghu
+    t: ಅಪ್ಪಾ, ಉಪಗ್ರಹ ಹೇಳೋದು, ನಿಮ್ಮ ಕಣ್ಣು ಕಾಣೋದು, ಎರಡೂ ಬೇಕು. ಆಕಾಶದ ಮಾಹಿತಿ ನೆಲಕ್ಕೆ ಬಂದಾಗ ಮಾತ್ರ ಅದಕ್ಕೆ ಅರ್ಥ.
+    tr: Appā, upagraha hēḷōdu, nimma kaṇṇu kāṇōdu, eraḍū bēku. Ākāśada māhiti nelakke baṃdāga mātra adakke artha.
+    en: Father, what the satellite says and what your eyes see, both are needed. Information from the sky has meaning only when it reaches the ground.
+  - who: vasantha
+    t: ಚೈತ್ರಾ, ಅಜ್ಜನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರ ಹುಡುಕೋದೇ ನಿನ್ನ ಕೆಲಸ. ಅದನ್ನ ಮರೀಬೇಡ.
+    tr: Chaitrā, ajjana praśnegaḷige uttara huḍukōdē ninna kelasa. Adanna marībēḍa.
+    en: Chaitra, finding answers to Ajja's questions is your job. Don't forget it.
+  - who: chaitra
+    t: 'ಹೌದಮ್ಮ. ನಾಳೆ ಹುಡುಕ್ತೀನಿ: ಗಗನಯಾತ್ರಿಗಳ ಊಟ, ಚಂದ್ರನ ನೀರು. ಸುನಂದಾ ಮೇಡಂ ಹತ್ರ ಕೇಳ್ತೀನಿ.'
+    tr: 'Haudamma. Nāḷe huḍuktīni: gaganayātrigaḷa ūṭa, chaṃdrana nīru. Sunaṃdā mēḍaṃ hatra kēḷtīni.'
+    en: 'Yes, Amma. Tomorrow I''ll find out: the astronauts'' food, the Moon''s water. I''ll ask Sunanda madam.'

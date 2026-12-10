@@ -1,0 +1,27 @@
+lang: kannada
+num: 7
+level: "C1 · ~1 h 30 min · news Kannada"
+title:
+  t: "ಸುದ್ದಿಮನೆಯ ಒಂದು ವಾರ"
+  tr: "Suddimaneya omdu vāra"
+  en: "A week in the newsroom"
+intro: "A 22-year-old intern spends her first week (23-28 November 2026) at a Bengaluru Kannada news channel: the morning meeting, the weather desk, sports, science and awards, IT jobs and layoffs, traffic fines and FASTag, the budget and the city, a live field report, and her first bulletin. Each news item is heard twice: in formal news Kannada, then retold at home in everyday spoken Kannada."
+speakers:
+  chaitra: { name: "Chaitra", voice: kn-IN-SapnaNeural, pitch: "+4Hz", rate: "+2%" }
+  raghu: { name: "Raghunatha (Appa)", voice: kn-IN-GaganNeural, pitch: "-8Hz", rate: "-2%" }
+  vasantha: { name: "Vasantha (Amma)", voice: kn-IN-SapnaNeural, pitch: "-8Hz", rate: "-4%" }
+  thimme: { name: "Thimmegowda (Ajja)", voice: kn-IN-GaganNeural, pitch: "-16Hz", rate: "-10%" }
+  karthik: { name: "Karthik", voice: kn-IN-GaganNeural, pitch: "+4Hz", rate: "+6%" }
+  shailaja: { name: "Shailaja Nayak", voice: kn-IN-SapnaNeural, pitch: "-6Hz", rate: "-2%" }
+  manju: { name: "Manjunath", voice: kn-IN-GaganNeural, pitch: "+2Hz", rate: "+8%" }
+  sunanda: { name: "Sunanda", voice: kn-IN-SapnaNeural, pitch: "+0Hz", rate: "+0%" }
+  farhan: { name: "Farhan", voice: kn-IN-GaganNeural, pitch: "+8Hz", rate: "+4%" }
+  ravindra: { name: "Ravindra", voice: kn-IN-GaganNeural, pitch: "-4Hz", rate: "-4%" }
+  pallavi: { name: "Pallavi", voice: kn-IN-SapnaNeural, pitch: "+6Hz", rate: "+0%" }
+  santosh: { name: "Santosh", voice: kn-IN-GaganNeural, pitch: "-2Hz", rate: "+6%" }
+  geetha: { name: "Dr. Geetha Prasad", voice: kn-IN-SapnaNeural, pitch: "-4Hz", rate: "-4%" }
+  venkatesh: { name: "Prof. Venkatesh Murthy", voice: kn-IN-GaganNeural, pitch: "-12Hz", rate: "-8%" }
+  pooja: { name: "Pooja Nair", voice: kn-IN-SapnaNeural, pitch: "+8Hz", rate: "+4%" }
+  rohit: { name: "Rohit", voice: kn-IN-GaganNeural, pitch: "+0Hz", rate: "+2%" }
+  basavaraj: { name: "Inspector Basavaraj", voice: kn-IN-GaganNeural, pitch: "-16Hz", rate: "-4%" }
+  sam: { name: "Sam", voice: kn-IN-GaganNeural, pitch: "+0Hz", rate: "-5%" }

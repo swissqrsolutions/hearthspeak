@@ -999,3 +999,669 @@ rank	kn	translit	en	pos	spoken	topic	ex_kn	ex_en
 998	ಬೆಂಡೆಕಾಯಿ	bendekaayi	okra, ladies' finger	noun		food	ಬೆಂಡೆಕಾಯಿ ಪಲ್ಯ ಮಾಡಿ.	Make okra curry.
 999	ರಸೀದಿ	raseedi	receipt	noun		money	ರಸೀದಿ ಕೊಡಿ.	Give me a receipt.
 1000	ಹೊಸಬ	hosaba	newcomer, stranger	noun		people	ನಾನು ಈ ಊರಿಗೆ ಹೊಸಬ.	I am new to this town.
+1001	ಕಾಲ	kaala	time, period, season	noun		time	ಬೇಸಿಗೆ ಕಾಲದಲ್ಲಿ ತುಂಬಾ ಬಿಸಿ ಇರುತ್ತದೆ.	It is very hot in the summer season.
+1002	ಪ್ರದೇಶ	pradeesha	area, region	noun		city	ಈ ಪ್ರದೇಶದಲ್ಲಿ ಒಳ್ಳೆಯ ಶಾಲೆಗಳು ಇವೆ.	There are good schools in this area.
+1003	ಪ್ರಮುಖ	pramukha	main, important, leading	adj		describing	ಇದು ಇವತ್ತಿನ ಪ್ರಮುಖ ಸುದ್ದಿ.	This is today's main news.
+1004	ಹಲವಾರು	halavaaru	several, many	adj		describing	ಹಲವಾರು ಜನ ಸಭೆಗೆ ಬಂದಿದ್ದರು.	Many people had come to the meeting.
+1005	ವ್ಯವಸ್ಥೆ	vyavasthe	arrangement, system	noun		work	ಊಟದ ವ್ಯವಸ್ಥೆ ಮಾಡಿದ್ದೇವೆ.	We have made arrangements for food.
+1006	ಎಲ್ಲ	ella	all, every	adj		grammar-words	ಎಲ್ಲ ಮಕ್ಕಳು ಶಾಲೆಗೆ ಹೋದರು.	All the children went to school.
+1007	ಮೂಲ	moola	origin, source, root	noun		describing	ಈ ಹಣ್ಣಿನ ಮೂಲ ಯಾವ ಊರು?	Which town is the source of this fruit?
+1008	ಪಾತ್ರ	paatra	role, character; vessel	noun		work	ಅವನು ಸಿನಿಮಾದಲ್ಲಿ ಒಳ್ಳೆಯ ಪಾತ್ರ ಮಾಡಿದ.	He played a good role in the film.
+1009	ವಿವಿಧ	vividha	various, different kinds of	adj		describing	ಇಲ್ಲಿ ವಿವಿಧ ರೀತಿಯ ತಿಂಡಿ ಸಿಗುತ್ತದೆ.	You get various kinds of snacks here.
+1010	ಪ್ರಮಾಣ	pramaana	amount, quantity; oath	noun		numbers	ಉಪ್ಪಿನ ಪ್ರಮಾಣ ಕಡಿಮೆ ಮಾಡಿ.	Reduce the amount of salt.
+1011	ಕೇಂದ್ರ	kendra	centre, central	noun		city	ಹತ್ತಿರದ ಆರೋಗ್ಯ ಕೇಂದ್ರ ಎಲ್ಲಿದೆ?	Where is the nearest health centre?
+1012	ಸೇವೆ	seve	service	noun		work	ಈ ಬ್ಯಾಂಕಿನ ಸೇವೆ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	This bank's service is very good.
+1013	ಸಾಹಿತ್ಯ	saahitya	literature; lyrics	noun		school	ನನಗೆ ಕನ್ನಡ ಸಾಹಿತ್ಯ ಇಷ್ಟ.	I like Kannada literature.
+1014	ಅತಿ	ati	very, too much, extreme	adj		describing	ಅತಿ ಆಸೆ ಒಳ್ಳೆಯದಲ್ಲ.	Too much greed is not good.
+1015	ಹೆಚ್ಚಾಗು	heccaagu	to increase, to grow in amount	verb		actions	ಈ ವರ್ಷ ಬೆಲೆ ಹೆಚ್ಚಾಗಿದೆ.	Prices have gone up this year.
+1016	ಅವಧಿ	avadhi	period, duration, term	noun		time	ಈ ಕೆಲಸದ ಅವಧಿ ಒಂದು ವರ್ಷ.	The term of this job is one year.
+1017	ಸಣ್ಣ	sanna	small, thin, minor	adj		describing	ನಮ್ಮದು ಸಣ್ಣ ಕುಟುಂಬ.	Ours is a small family.
+1018	ಕ್ಷೇತ್ರ	kshetra	field, area, constituency	noun		work	ಅವರು ಶಿಕ್ಷಣ ಕ್ಷೇತ್ರದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	She works in the field of education.
+1019	ವಿಧಾನ	vidhaana	method, procedure	noun		work	ಇದು ಸುಲಭವಾದ ವಿಧಾನ.	This is an easy method.
+1020	ಕೃತಿ	kruti	literary work, creation	noun		school	ಇದು ಕುವೆಂಪು ಅವರ ಕೃತಿ.	This is a work by Kuvempu.
+1021	ಸೂಚಿಸು	soochisu	to indicate, to suggest	verb		actions	ಡಾಕ್ಟರ್ ಒಂದು ಔಷಧಿ ಸೂಚಿಸಿದರು.	The doctor suggested a medicine.
+1022	ಅಧ್ಯಯನ	adhyayana	study	noun		school	ಅವನು ವಿದೇಶದಲ್ಲಿ ಅಧ್ಯಯನ ಮಾಡುತ್ತಿದ್ದಾನೆ.	He is studying abroad.
+1023	ಚಲನಚಿತ್ರ	calanacitra	film, movie	noun		city	ಈ ಚಲನಚಿತ್ರ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	This film is very good.
+1024	ಸ್ಥಾನ	sthaana	position, place, rank	noun		work	ಅವರು ಪರೀಕ್ಷೆಯಲ್ಲಿ ಮೊದಲ ಸ್ಥಾನ ಪಡೆದರು.	She got first place in the exam.
+1025	ಆರ್ಥಿಕ	aarthika	economic, financial	adj		money	ಅವರಿಗೆ ಆರ್ಥಿಕ ತೊಂದರೆ ಇದೆ.	They have financial trouble.
+1026	ಅಂಶ	amsha	part, aspect, point	noun		describing	ಇದು ತುಂಬಾ ಮುಖ್ಯವಾದ ಅಂಶ.	This is a very important point.
+1027	ಮಟ್ಟ	matta	level, standard	noun		describing	ನೀರಿನ ಮಟ್ಟ ಏರಿದೆ.	The water level has risen.
+1028	ರಾಷ್ಟ್ರ	raashtra	nation, country	noun		news	ಭಾರತ ದೊಡ್ಡ ರಾಷ್ಟ್ರ.	India is a big nation.
+1029	ವಿಶ್ವ	vishva	world, universe	noun		news	ವಿಶ್ವ ಕಪ್ ಪಂದ್ಯ ನಾಳೆ ಇದೆ.	The World Cup match is tomorrow.
+1030	ಆಹಾರ	aahaara	food, diet	noun		food	ಆರೋಗ್ಯಕ್ಕೆ ಒಳ್ಳೆಯ ಆಹಾರ ತಿನ್ನಿ.	Eat food that is good for health.
+1031	ಮಾದರಿ	maadari	model, sample, example	noun		describing	ಇದು ಹೊಸ ಮಾದರಿಯ ಫೋನ್.	This is a new model of phone.
+1032	ವೇಳೆ	vele	time, occasion; if	noun		time	ನೀವು ಬಂದ ವೇಳೆ ನಾನು ಮನೆಯಲ್ಲಿ ಇರಲಿಲ್ಲ.	I was not at home when you came.
+1033	ದೇವಾಲಯ	devaalaya	temple	noun		city	ನಾವು ಭಾನುವಾರ ದೇವಾಲಯಕ್ಕೆ ಹೋಗುತ್ತೇವೆ.	We go to the temple on Sunday.
+1034	ತಯಾರಿಸು	tayaarisu	to prepare, to manufacture	verb		actions	ಅವರು ಮನೆಯಲ್ಲೇ ಉಪ್ಪಿನಕಾಯಿ ತಯಾರಿಸುತ್ತಾರೆ.	She prepares pickle at home herself.
+1035	ರಚನೆ	racane	structure, composition	noun		describing	ಈ ಹಾಡಿನ ರಚನೆ ಯಾರದು?	Who wrote this song?
+1036	ವಿಭಾಗ	vibhaaga	department, section, division	noun		work	ನೀವು ಯಾವ ವಿಭಾಗದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೀರಿ?	Which department do you work in?
+1037	ನಿರ್ವಹಿಸು	nirvahisu	to manage, to carry out	verb		work	ಅವಳು ಈ ಅಂಗಡಿಯನ್ನು ಚೆನ್ನಾಗಿ ನಿರ್ವಹಿಸುತ್ತಾಳೆ.	She manages this shop well.
+1038	ಪ್ರದರ್ಶನ	pradarshana	exhibition, show, performance	noun		city	ನಗರದಲ್ಲಿ ಪುಸ್ತಕ ಪ್ರದರ್ಶನ ನಡೆಯುತ್ತಿದೆ.	A book exhibition is going on in the city.
+1039	ಪರಿಗಣಿಸು	pariganisu	to consider, to take into account	verb		actions	ನನ್ನ ಅರ್ಜಿಯನ್ನು ಪರಿಗಣಿಸಿ.	Please consider my application.
+1040	ಮಾನವ	maanava	human, human being	noun		people	ಮಾನವರೆಲ್ಲರೂ ಸಮಾನರು.	All human beings are equal.
+1041	ಆಡಳಿತ	aadalita	administration, rule	noun		news	ಈ ಊರಿನ ಆಡಳಿತ ಚೆನ್ನಾಗಿದೆ.	The administration of this town is good.
+1042	ನಿರ್ದಿಷ್ಟ	nirdishta	specific, particular	adj		describing	ಒಂದು ನಿರ್ದಿಷ್ಟ ಸಮಯಕ್ಕೆ ಬನ್ನಿ.	Come at a particular time.
+1043	ಸಾರ್ವಜನಿಕ	saarvajanika	public	adj		news	ಇದು ಸಾರ್ವಜನಿಕ ಸ್ಥಳ.	This is a public place.
+1044	ರಾಜಕೀಯ	raajakeeya	politics; political	noun		news	ನನಗೆ ರಾಜಕೀಯದಲ್ಲಿ ಆಸಕ್ತಿ ಇಲ್ಲ.	I have no interest in politics.
+1045	ಆಧುನಿಕ	aadhunika	modern	adj		describing	ಇದು ಆಧುನಿಕ ಅಡುಗೆಮನೆ.	This is a modern kitchen.
+1046	ಸಾಮಾಜಿಕ	saamaajika	social	adj		news	ಅವರು ಸಾಮಾಜಿಕ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	He does social work.
+1047	ಮತ್ತೊಂದು	mattondu	another, one more	adj		grammar-words	ಇನ್ನೂ ಮತ್ತೊಂದು ಲೋಟ ಕೊಡಿ.	Please give me one more glass.
+1048	ಕ್ರಮ	krama	order, method, action	noun		actions	ಸರ್ಕಾರ ಕಠಿಣ ಕ್ರಮ ತೆಗೆದುಕೊಂಡಿತು.	The government took strict action.
+1049	ಶೈಲಿ	shaili	style	noun		describing	ಅವನ ಮಾತನಾಡುವ ಶೈಲಿ ಚೆನ್ನಾಗಿದೆ.	His style of speaking is nice.
+1050	ನಿರ್ಮಾಣ	nirmaana	construction, production	noun		work	ಮನೆಯ ನಿರ್ಮಾಣ ಮುಗಿಯಿತು.	The construction of the house is over.
+1051	ಸಸ್ಯ	sasya	plant	noun		nature	ಈ ಸಸ್ಯಕ್ಕೆ ದಿನಾ ನೀರು ಹಾಕಿ.	Water this plant every day.
+1052	ಸಾಮರ್ಥ್ಯ	saamarthya	ability, capacity	noun		describing	ಅವನಿಗೆ ಕೆಲಸ ಮಾಡುವ ಸಾಮರ್ಥ್ಯ ಇದೆ.	He has the ability to do the work.
+1053	ಎರಡೂ	eradoo	both, either	adj		grammar-words	ಎರಡೂ ಪುಸ್ತಕ ಚೆನ್ನಾಗಿವೆ.	Both books are good.
+1054	ಬಿಡುಗಡೆ	bidugade	release, freedom	noun		news	ಹೊಸ ಸಿನಿಮಾ ಶುಕ್ರವಾರ ಬಿಡುಗಡೆ.	The new film is released on Friday.
+1055	ಪಕ್ಷ	paksha	party; side	noun		news	ನೀವು ಯಾವ ಪಕ್ಷಕ್ಕೆ ಮತ ಹಾಕುತ್ತೀರಿ?	Which party will you vote for?
+1056	ಅತ್ಯುತ್ತಮ	atyuttama	best, excellent	adj		describing	ಇದು ಅತ್ಯುತ್ತಮ ಹೋಟೆಲ್.	This is the best hotel.
+1057	ವಿಶ್ವವಿದ್ಯಾಲಯ	vishvavidyaalaya	university	noun		school	ನಾನು ಬೆಂಗಳೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಓದಿದೆ.	I studied at Bangalore University.
+1058	ಜನಿಸು	janisu	to be born	verb		actions	ಅವರು ಮೈಸೂರಿನಲ್ಲಿ ಜನಿಸಿದರು.	He was born in Mysuru.
+1059	ಆಧಾರ	aadhaara	support, basis, proof	noun		describing	ನಿಮ್ಮ ಮಾತಿಗೆ ಆಧಾರ ಏನು?	What is the basis for your statement?
+1060	ಉತ್ಪನ್ನ	utpanna	product, produce	noun		money	ಇದು ಭಾರತದಲ್ಲಿ ತಯಾರಾದ ಉತ್ಪನ್ನ.	This is a product made in India.
+1061	ಗ್ರಾಮ	graama	village	noun		city	ಅವರ ಗ್ರಾಮ ಇಲ್ಲಿಂದ ಹತ್ತಿರ.	His village is near here.
+1062	ಮಾರ್ಗ	maarga	route, way, path	noun		travel	ಈ ಮಾರ್ಗದಲ್ಲಿ ಬಸ್ ಹೋಗುತ್ತದೆ.	A bus goes along this route.
+1063	ಪ್ರಕ್ರಿಯೆ	prakriye	process	noun		work	ಈ ಪ್ರಕ್ರಿಯೆ ತುಂಬಾ ಸುಲಭ.	This process is very easy.
+1064	ಸಂಶೋಧನೆ	samshodhane	research	noun		school	ಅವರು ಕ್ಯಾನ್ಸರ್ ಬಗ್ಗೆ ಸಂಶೋಧನೆ ಮಾಡುತ್ತಿದ್ದಾರೆ.	She is doing research on cancer.
+1065	ವಿನ್ಯಾಸ	vinyaasa	design, layout	noun		describing	ಈ ಸೀರೆಯ ವಿನ್ಯಾಸ ಚೆನ್ನಾಗಿದೆ.	The design of this saree is nice.
+1066	ಜಾತಿ	jaati	caste; kind, species	noun		people	ಇದು ಯಾವ ಜಾತಿಯ ಮರ?	What kind of tree is this?
+1067	ಪದ್ಧತಿ	paddhati	custom, system, practice	noun		describing	ಇದು ನಮ್ಮ ಊರಿನ ಹಳೆಯ ಪದ್ಧತಿ.	This is an old custom of our town.
+1068	ಬಹುತೇಕ	bahuteeka	mostly, most of	adv		grammar-words	ಬಹುತೇಕ ಎಲ್ಲರೂ ಬಂದಿದ್ದಾರೆ.	Almost everyone has come.
+1069	ಲಕ್ಷಣ	lakshana	symptom, sign, feature	noun		health	ಜ್ವರದ ಲಕ್ಷಣ ಏನು?	What are the symptoms of fever?
+1070	ಸಲ್ಲಿಸು	sallisu	to submit, to offer	verb		actions	ನಾಳೆ ಒಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.	Submit the application by tomorrow.
+1071	ಅಧಿಕಾರ	adhikaara	authority, power, right	noun		work	ಈ ಕೆಲಸ ಮಾಡುವ ಅಧಿಕಾರ ನನಗೆ ಇಲ್ಲ.	I do not have the authority to do this work.
+1072	ಉತ್ಪಾದನೆ	utpaadane	production	noun		work	ಈ ವರ್ಷ ರಾಗಿ ಉತ್ಪಾದನೆ ಜಾಸ್ತಿ.	Ragi production is higher this year.
+1073	ಹಂತ	hanta	stage, step, phase	noun		describing	ಕೆಲಸ ಈಗ ಕೊನೆಯ ಹಂತದಲ್ಲಿ ಇದೆ.	The work is now at the last stage.
+1074	ಪ್ರಧಾನ	pradhaana	chief, main	adj		describing	ಇದು ಪ್ರಧಾನ ಕಚೇರಿ.	This is the head office.
+1075	ಆರಂಭಿಸು	aarambhisu	to begin, to start	verb		actions	ನಾವು ಕೆಲಸವನ್ನು ನಾಳೆ ಆರಂಭಿಸುತ್ತೇವೆ.	We will begin the work tomorrow.
+1076	ಸಾಂಪ್ರದಾಯಿಕ	saampradaayika	traditional	adj		describing	ಅವಳು ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಪು ಧರಿಸಿದ್ದಳು.	She was wearing traditional clothes.
+1077	ಚಿಕಿತ್ಸೆ	cikitse	treatment, therapy	noun		health	ಅವರು ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಪಡೆಯುತ್ತಿದ್ದಾರೆ.	He is getting treatment in hospital.
+1078	ವರ್ಗ	varga	class, category	noun		school	ನೀವು ಯಾವ ವರ್ಗದಲ್ಲಿ ಓದುತ್ತೀರಿ?	Which class do you study in?
+1079	ಆಯ್ಕೆ	aayke	choice, selection	noun		actions	ನಿಮ್ಮ ಆಯ್ಕೆ ಯಾವುದು?	What is your choice?
+1080	ಚಟುವಟಿಕೆ	catuvatike	activity	noun		school	ಶಾಲೆಯಲ್ಲಿ ಹಲವು ಚಟುವಟಿಕೆಗಳು ಇವೆ.	There are many activities at school.
+1081	ದೃಷ್ಟಿ	drushti	sight, vision, view	noun		body	ನನ್ನ ಅಜ್ಜನ ದೃಷ್ಟಿ ಕಡಿಮೆಯಾಗಿದೆ.	My grandfather's eyesight has weakened.
+1082	ಕಾದಂಬರಿ	kaadambari	novel	noun		school	ನಾನು ಒಂದು ಕನ್ನಡ ಕಾದಂಬರಿ ಓದುತ್ತಿದ್ದೇನೆ.	I am reading a Kannada novel.
+1083	ಕೆಲ	kela	some, a few	adj		grammar-words	ಕೆಲ ದಿನಗಳ ಹಿಂದೆ ಮಳೆ ಬಂತು.	It rained a few days ago.
+1084	ವಿಚಾರ	vicaara	matter, thought, idea	noun		describing	ಈ ವಿಚಾರ ನನಗೆ ಗೊತ್ತಿಲ್ಲ.	I do not know about this matter.
+1085	ಆರಂಭ	aarambha	beginning, start	noun		time	ವರ್ಷದ ಆರಂಭದಲ್ಲಿ ಮಳೆ ಇರುತ್ತದೆ.	There is rain at the start of the year.
+1086	ಕೃಷಿ	krushi	agriculture, farming	noun		work	ನಮ್ಮ ತಂದೆ ಕೃಷಿ ಮಾಡುತ್ತಾರೆ.	My father does farming.
+1087	ವ್ಯವಹಾರ	vyavahaara	business, dealings, transaction	noun		money	ಬ್ಯಾಂಕ್ ವ್ಯವಹಾರ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಮಾಡಬಹುದು.	You can do bank transactions online.
+1088	ತರಬೇತಿ	tarabeti	training	noun		work	ಹೊಸ ಕೆಲಸಗಾರರಿಗೆ ತರಬೇತಿ ಕೊಡುತ್ತೇವೆ.	We give training to new workers.
+1089	ಮಾರಾಟ	maaraata	sale, selling	noun		money	ಇಲ್ಲಿ ಹಣ್ಣುಗಳ ಮಾರಾಟ ನಡೆಯುತ್ತದೆ.	Fruits are sold here.
+1090	ದಾಖಲೆ	daakhale	record, document	noun		work	ಈ ದಾಖಲೆಗಳ ನಕಲು ಕೊಡಿ.	Give copies of these documents.
+1091	ಎರಡನೆಯ	eradaneya	second	adj		numbers	ನನ್ನದು ಎರಡನೆಯ ಮಹಡಿಯಲ್ಲಿ ಮನೆ.	My house is on the second floor.
+1092	ಧಾರ್ಮಿಕ	dhaarmika	religious	adj		describing	ಇವತ್ತು ಧಾರ್ಮಿಕ ಕಾರ್ಯಕ್ರಮ ಇದೆ.	There is a religious programme today.
+1093	ವಲಯ	valaya	zone, circle	noun		city	ಈ ವಲಯದಲ್ಲಿ ಕಸ ತೆಗೆಯುವುದಿಲ್ಲ.	Garbage is not collected in this zone.
+1094	ಇಂಥ	imtha	such, like this	adj		grammar-words	ಇಂಥ ಮಳೆ ನಾನು ಎಂದೂ ನೋಡಿಲ್ಲ.	I have never seen rain like this.
+1095	ಗಾತ್ರ	gaatra	size	noun		describing	ನಿಮ್ಮ ಅಂಗಿಯ ಗಾತ್ರ ಎಷ್ಟು?	What is your shirt size?
+1096	ಜನಸಂಖ್ಯೆ	janasamkhye	population	noun		news	ಬೆಂಗಳೂರಿನ ಜನಸಂಖ್ಯೆ ತುಂಬಾ ಹೆಚ್ಚು.	Bengaluru's population is very large.
+1097	ಮಂದಿ	mandi	people, persons	noun		people	ಹತ್ತು ಮಂದಿ ಊಟಕ್ಕೆ ಬರುತ್ತಾರೆ.	Ten people are coming for lunch.
+1098	ಪರಸ್ಪರ	paraspara	mutual, each other	adv		grammar-words	ಅವರು ಪರಸ್ಪರ ಸಹಾಯ ಮಾಡುತ್ತಾರೆ.	They help each other.
+1099	ಸ್ಥಿತಿ	sthiti	condition, state, situation	noun		describing	ರಸ್ತೆಯ ಸ್ಥಿತಿ ಚೆನ್ನಾಗಿಲ್ಲ.	The condition of the road is not good.
+1100	ಹಣಕಾಸು	hanakaasu	finance, funds	noun		money	ಅವರು ಹಣಕಾಸು ವಿಭಾಗದಲ್ಲಿ ಇದ್ದಾರೆ.	He is in the finance department.
+1101	ಸಮುದಾಯ	samudaaya	community	noun		people	ನಮ್ಮ ಸಮುದಾಯ ಭವನದಲ್ಲಿ ಕಾರ್ಯಕ್ರಮ ಇದೆ.	There is an event in our community hall.
+1102	ಮೌಲ್ಯ	moulya	value, worth	noun		money	ಈ ಮನೆಯ ಮೌಲ್ಯ ಎಷ್ಟು?	What is the value of this house?
+1103	ಒತ್ತಡ	ottada	pressure, stress	noun		feelings	ಕೆಲಸದ ಒತ್ತಡ ತುಂಬಾ ಇದೆ.	There is a lot of work pressure.
+1104	ಒಪ್ಪಂದ	oppanda	agreement, contract	noun		work	ನಾವು ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಿದೆವು.	We signed the agreement.
+1105	ಸಾಧಿಸು	saadhisu	to achieve, to accomplish	verb		actions	ಶ್ರಮ ಪಟ್ಟರೆ ಏನೂ ಸಾಧಿಸಬಹುದು.	If you work hard you can achieve anything.
+1106	ಶಬ್ದ	shabda	sound, noise; word	noun		describing	ರಾತ್ರಿ ತುಂಬಾ ಶಬ್ದ ಬರುತ್ತಿತ್ತು.	There was a lot of noise at night.
+1107	ಜನಪ್ರಿಯ	janapriya	popular	adj		describing	ಇದು ಬೆಂಗಳೂರಿನ ಜನಪ್ರಿಯ ತಿಂಡಿ.	This is a popular snack of Bengaluru.
+1108	ನಿಯಂತ್ರಣ	niyantrana	control, regulation	noun		describing	ನಿಮ್ಮ ಕೋಪವನ್ನು ನಿಯಂತ್ರಣದಲ್ಲಿ ಇಡಿ.	Keep your anger under control.
+1109	ಘಟಕ	ghataka	unit, plant	noun		work	ಇದು ನೀರು ಶುದ್ಧೀಕರಣ ಘಟಕ.	This is a water purification unit.
+1110	ವಾಣಿಜ್ಯ	vaanijya	commerce, trade	noun		money	ನನ್ನ ಮಗಳು ವಾಣಿಜ್ಯ ಓದುತ್ತಿದ್ದಾಳೆ.	My daughter is studying commerce.
+1111	ಸಂದರ್ಭ	samdarbha	occasion, situation, context	noun		describing	ಕೆಲವು ಸಂದರ್ಭದಲ್ಲಿ ತಾಳ್ಮೆ ಬೇಕು.	Patience is needed on some occasions.
+1112	ಪಟ್ಟಿ	patti	list; strip, band	noun		describing	ಸಾಮಾನುಗಳ ಪಟ್ಟಿ ಮಾಡಿ.	Make a list of the groceries.
+1113	ಉನ್ನತ	unnata	high, higher	adj		describing	ಅವಳು ಉನ್ನತ ಶಿಕ್ಷಣ ಪಡೆದಳು.	She got higher education.
+1114	ಬಲು	balu	very, greatly	adv		describing	ಇದು ಬಲು ಸುಂದರ ಜಾಗ.	This is a very beautiful place.
+1115	ಗಮನ	gamana	attention, notice	noun		describing	ದಯವಿಟ್ಟು ಗಮನ ಕೊಟ್ಟು ಕೇಳಿ.	Please listen with attention.
+1116	ಇಡೀ	idii	whole, entire	adj		grammar-words	ಇಡೀ ದಿನ ಮಳೆ ಬಂತು.	It rained the whole day.
+1117	ಉದ್ಯಮ	udyama	industry, enterprise, business	noun		work	ಅವರು ಸ್ವಂತ ಉದ್ಯಮ ಶುರು ಮಾಡಿದರು.	He started his own business.
+1118	ನೃತ್ಯ	nrutya	dance	noun		city	ನನ್ನ ಮಗಳಿಗೆ ನೃತ್ಯ ಇಷ್ಟ.	My daughter likes dance.
+1119	ಸ್ವಾತಂತ್ರ್ಯ	svaatantrya	freedom, independence	noun		news	ಸ್ವಾತಂತ್ರ್ಯ ದಿನವನ್ನು ಆಗಸ್ಟ್ ಹದಿನೈದರಂದು ಆಚರಿಸುತ್ತೇವೆ.	We celebrate Independence Day on August fifteenth.
+1120	ಪರಿಸ್ಥಿತಿ	paristhiti	situation, circumstances	noun		describing	ಈಗಿನ ಪರಿಸ್ಥಿತಿ ಕಷ್ಟವಾಗಿದೆ.	The present situation is difficult.
+1121	ಆಸಕ್ತಿ	aasakti	interest	noun		feelings	ನನಗೆ ಸಂಗೀತದಲ್ಲಿ ಆಸಕ್ತಿ ಇದೆ.	I am interested in music.
+1122	ಬಂಡವಾಳ	bandavaala	capital, investment	noun		money	ಅಂಗಡಿ ಶುರು ಮಾಡಲು ಬಂಡವಾಳ ಬೇಕು.	You need capital to start a shop.
+1123	ಘಟನೆ	ghatane	incident, event	noun		news	ನಿನ್ನೆ ಒಂದು ಘಟನೆ ನಡೆಯಿತು.	An incident took place yesterday.
+1124	ದ್ವೀಪ	dveepa	island	noun		nature	ಅವರು ಒಂದು ದ್ವೀಪಕ್ಕೆ ಹೋಗಿದ್ದರು.	They had gone to an island.
+1125	ಪ್ರಸ್ತುತ	prastuta	present, current	adj		time	ಪ್ರಸ್ತುತ ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಇದ್ದೇನೆ.	At present I am in Bengaluru.
+1126	ತೋರು	tooru	to show, to appear	verb		actions	ನನಗೆ ಆ ದಾರಿ ತೋರಿಸಿ.	Show me that way.
+1127	ಕಾವ್ಯ	kaavya	poetry, poem	noun		school	ಅವರು ಕಾವ್ಯ ಬರೆಯುತ್ತಾರೆ.	She writes poetry.
+1128	ದಾಳಿ	daali	attack, raid	noun		news	ಮಳೆಗಾಲದಲ್ಲಿ ಸೊಳ್ಳೆಗಳ ದಾಳಿ ಹೆಚ್ಚು.	Mosquito attacks increase in the rainy season.
+1129	ವೆಚ್ಚ	vecca	expense, cost	noun		money	ಮದುವೆಯ ವೆಚ್ಚ ತುಂಬಾ ಆಯಿತು.	The cost of the wedding came to a lot.
+1130	ಪುಟ	puta	page	noun		school	ಪುಸ್ತಕದ ಹತ್ತನೇ ಪುಟ ತೆರೆಯಿರಿ.	Open page ten of the book.
+1131	ಅಧಿಕೃತ	adhikruta	official, authorised	adj		work	ಇದು ಅಧಿಕೃತ ಪತ್ರ.	This is an official letter.
+1132	ಪ್ರಯೋಗ	prayoga	experiment, use	noun		school	ಮಕ್ಕಳು ವಿಜ್ಞಾನ ಪ್ರಯೋಗ ಮಾಡಿದರು.	The children did a science experiment.
+1133	ಪಟ್ಟಣ	pattana	town	noun		city	ನಮ್ಮ ಪಟ್ಟಣ ಸಣ್ಣದು.	Our town is small.
+1134	ಬಹಳಷ್ಟು	bahalashtu	a lot of, plenty	adj		describing	ಅವನ ಹತ್ತಿರ ಬಹಳಷ್ಟು ಹಣ ಇದೆ.	He has a lot of money.
+1135	ಐತಿಹಾಸಿಕ	aitihaasika	historic, historical	adj		describing	ಹಂಪಿ ಒಂದು ಐತಿಹಾಸಿಕ ಸ್ಥಳ.	Hampi is a historic place.
+1136	ನಟಿಸು	natisu	to act (in a film)	verb		work	ಅವನು ಹತ್ತು ಸಿನಿಮಾಗಳಲ್ಲಿ ನಟಿಸಿದ್ದಾನೆ.	He has acted in ten films.
+1137	ಸುತ್ತು	suttu	to go around, to wrap; round	verb		actions	ನಾವು ಊರೆಲ್ಲ ಸುತ್ತಿದೆವು.	We went around the whole town.
+1138	ಜೀವಿ	jeevi	living being, creature	noun		nature	ಸಮುದ್ರದಲ್ಲಿ ಹಲವಾರು ಜೀವಿಗಳು ಇವೆ.	There are many creatures in the sea.
+1139	ಭಾಗವಹಿಸು	bhaagavahisu	to take part, to participate	verb		actions	ನೀವು ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಭಾಗವಹಿಸುತ್ತೀರಾ?	Will you take part in the competition?
+1140	ಸರಾಸರಿ	saraasari	average	noun		numbers	ಅವನ ಸರಾಸರಿ ಅಂಕ ಎಂಭತ್ತು.	His average mark is eighty.
+1141	ಅಧಿಕ	adhika	more, excess, high	adj		describing	ಇಲ್ಲಿ ಅಧಿಕ ಬಿಸಿಲು ಇರುತ್ತದೆ.	There is intense sun here.
+1142	ಖಾಸಗಿ	khaasagi	private	adj		describing	ಇದು ಖಾಸಗಿ ಶಾಲೆ.	This is a private school.
+1143	ಗುರು	guru	teacher, guru	noun		people	ನನ್ನ ಗುರುಗಳು ಸಂಗೀತ ಹೇಳಿಕೊಟ್ಟರು.	My teacher taught me music.
+1144	ನಿರ್ವಹಣೆ	nirvahane	management, maintenance	noun		work	ಈ ಕಟ್ಟಡದ ನಿರ್ವಹಣೆ ಚೆನ್ನಾಗಿದೆ.	The maintenance of this building is good.
+1145	ಗಮನಿಸು	gamanisu	to notice, to observe	verb		actions	ನೀವು ಈ ಬದಲಾವಣೆ ಗಮನಿಸಿದಿರಾ?	Did you notice this change?
+1146	ಸಂಘ	samgha	association, club, union	noun		people	ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಮಹಿಳಾ ಸಂಘ ಇದೆ.	There is a women's association on our street.
+1147	ಆವೃತ್ತಿ	aavrutti	edition, version	noun		tech	ಈ ಆಪ್‌ನ ಹೊಸ ಆವೃತ್ತಿ ಬಂದಿದೆ.	A new version of this app has come out.
+1148	ನೀತಿ	neeti	policy, ethics, moral	noun		news	ಇದು ಸರ್ಕಾರದ ಹೊಸ ನೀತಿ.	This is the government's new policy.
+1149	ಮಹತ್ವ	mahatva	importance, significance	noun		describing	ಆರೋಗ್ಯದ ಮಹತ್ವ ಎಲ್ಲರಿಗೂ ಗೊತ್ತು.	Everyone knows the importance of health.
+1150	ವೈದ್ಯಕೀಯ	vaidyakeeya	medical	adj		health	ಅವನು ವೈದ್ಯಕೀಯ ಓದುತ್ತಿದ್ದಾನೆ.	He is studying medicine.
+1151	ಸಂಪ್ರದಾಯ	sampradaaya	tradition, custom	noun		people	ಇದು ನಮ್ಮ ಮನೆಯ ಸಂಪ್ರದಾಯ.	This is a tradition of our family.
+1152	ವಿಧ	vidha	type, kind	noun		describing	ಇಲ್ಲಿ ಹಲವು ವಿಧದ ಮಾವಿನಹಣ್ಣು ಸಿಗುತ್ತದೆ.	You get many types of mangoes here.
+1153	ಸ್ವರೂಪ	svaroopa	form, nature	noun		describing	ಈ ಕೆಲಸದ ಸ್ವರೂಪ ಏನು?	What is the nature of this work?
+1154	ಮುಂಚೆ	munce	before, earlier	adv		time	ನಾನು ಮುಂಚೆ ಮೈಸೂರಿನಲ್ಲಿ ಇದ್ದೆ.	I used to live in Mysuru earlier.
+1155	ಸಂಗ್ರಹಿಸು	samgrahisu	to collect, to store up	verb		actions	ಅವನು ಹಳೆಯ ನಾಣ್ಯಗಳನ್ನು ಸಂಗ್ರಹಿಸುತ್ತಾನೆ.	He collects old coins.
+1156	ಸೃಷ್ಟಿಸು	srushtisu	to create	verb		actions	ಅವರು ಹೊಸ ಆಟವನ್ನು ಸೃಷ್ಟಿಸಿದರು.	They created a new game.
+1157	ವಾಹನ	vaahana	vehicle	noun		travel	ಇಲ್ಲಿ ವಾಹನ ನಿಲ್ಲಿಸಬೇಡಿ.	Do not park a vehicle here.
+1158	ವ್ಯತ್ಯಾಸ	vyatyaasa	difference	noun		describing	ಈ ಎರಡರ ವ್ಯತ್ಯಾಸ ಏನು?	What is the difference between these two?
+1159	ಬೆಳೆಸು	belesu	to raise, to grow (something)	verb		actions	ಅವರು ಮನೆಯ ಮುಂದೆ ಹೂವಿನ ಗಿಡ ಬೆಳೆಸಿದ್ದಾರೆ.	They have grown flower plants in front of the house.
+1160	ಹೆಣ್ಣು	hennu	female, girl, woman	noun		people	ಅವರಿಗೆ ಒಂದು ಹೆಣ್ಣು ಮಗು ಹುಟ್ಟಿತು.	They had a baby girl.
+1161	ಸ್ಪರ್ಧೆ	spardhe	competition, contest	noun		school	ನಾಳೆ ಶಾಲೆಯಲ್ಲಿ ಚಿತ್ರಕಲೆ ಸ್ಪರ್ಧೆ ಇದೆ.	There is a drawing competition at school tomorrow.
+1162	ಅಂದು	andu	that day, then	adv		time	ಅಂದು ತುಂಬಾ ಮಳೆ ಬಂದಿತ್ತು.	It had rained a lot that day.
+1163	ಮನುಷ್ಯ	manushya	human being, man	noun		people	ಅವನು ತುಂಬಾ ಒಳ್ಳೆಯ ಮನುಷ್ಯ.	He is a very good person.
+1164	ಮಹಿಳೆ	mahile	woman, lady	noun		people	ಒಬ್ಬ ಮಹಿಳೆ ಬಾಗಿಲ ಹತ್ತಿರ ನಿಂತಿದ್ದಾರೆ.	A lady is standing near the door.
+1165	ಪದಾರ್ಥ	padaartha	item, substance, ingredient	noun		food	ಅಡುಗೆಗೆ ಬೇಕಾದ ಪದಾರ್ಥ ತನ್ನಿ.	Bring the ingredients needed for cooking.
+1166	ಸಂಕೇತ	samketa	sign, symbol, signal	noun		describing	ಬೆಳಕು ಹಸಿರಾದರೆ ಹೋಗಲು ಸಂಕೇತ.	A green light is the signal to go.
+1167	ಬಳಿಕ	balika	after, afterwards	adv		time	ಊಟದ ಬಳಿಕ ಸ್ವಲ್ಪ ನಡೆಯೋಣ.	Let us walk a little after lunch.
+1168	ಮಾಧ್ಯಮ	maadhyama	medium, media	noun		news	ಶಾಲೆಯ ಮಾಧ್ಯಮ ಕನ್ನಡ.	The medium of the school is Kannada.
+1169	ಲೇಖನ	leekhana	article, writing	noun		news	ನಾನು ಈ ಪತ್ರಿಕೆಯಲ್ಲಿ ಒಂದು ಲೇಖನ ಓದಿದೆ.	I read an article in this newspaper.
+1170	ವೃತ್ತಿ	vrutti	profession, occupation	noun		work	ನಿಮ್ಮ ವೃತ್ತಿ ಏನು?	What is your profession?
+1171	ಸರಳ	sarala	simple, easy	adj		describing	ಅವರು ಸರಳ ಜೀವನ ನಡೆಸುತ್ತಾರೆ.	They lead a simple life.
+1172	ಪ್ರಯತ್ನಿಸು	prayatnisu	to try, to attempt	verb		actions	ನಾನು ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ.	I will try once again.
+1173	ಪ್ರವೇಶ	pravesha	entry, admission	noun		school	ಇಲ್ಲಿ ಪ್ರವೇಶ ಉಚಿತ.	Entry is free here.
+1174	ಭಾವಿಸು	bhaavisu	to think, to feel, to consider	verb		feelings	ನಾನು ಅದನ್ನು ಸರಿ ಎಂದು ಭಾವಿಸುತ್ತೇನೆ.	I think that is right.
+1175	ವೈಜ್ಞಾನಿಕ	vaijnaanika	scientific	adj		school	ಇದಕ್ಕೆ ವೈಜ್ಞಾನಿಕ ಕಾರಣ ಇದೆ.	There is a scientific reason for this.
+1176	ಪ್ರತಿಕ್ರಿಯೆ	pratikriye	response, reaction	noun		describing	ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆ ಏನು?	What is your response?
+1177	ಬೀಜ	beeja	seed	noun		nature	ರೈತರು ಬೀಜ ಬಿತ್ತಿದರು.	The farmers sowed seeds.
+1178	ವಾರ್ಷಿಕ	vaarshika	annual, yearly	adj		time	ಶಾಲೆಯ ವಾರ್ಷಿಕ ದಿನ ನಾಳೆ.	The school's annual day is tomorrow.
+1179	ಕೊಡುಗೆ	kodage	gift, contribution, offer	noun		money	ಈ ಅಂಗಡಿಯಲ್ಲಿ ಹಬ್ಬದ ಕೊಡುಗೆ ಇದೆ.	This shop has a festival offer.
+1180	ನಂಬಿಕೆ	nambike	belief, trust, faith	noun		feelings	ನನಗೆ ನಿಮ್ಮ ಮೇಲೆ ನಂಬಿಕೆ ಇದೆ.	I trust you.
+1181	ನೈಸರ್ಗಿಕ	naisargika	natural	adj		nature	ಇದು ನೈಸರ್ಗಿಕ ಬಣ್ಣ.	This is a natural colour.
+1182	ಗುರಿ	guri	aim, goal, target	noun		describing	ನಿಮ್ಮ ಜೀವನದ ಗುರಿ ಏನು?	What is your goal in life?
+1183	ಉಲ್ಲೇಖಿಸು	ullekhisu	to mention, to cite	verb		actions	ಅವರು ನನ್ನ ಹೆಸರನ್ನು ಉಲ್ಲೇಖಿಸಿದರು.	He mentioned my name.
+1184	ಬೇಡಿಕೆ	bedike	demand, request	noun		money	ಈ ಹಣ್ಣಿಗೆ ಈಗ ಬೇಡಿಕೆ ಹೆಚ್ಚು.	There is high demand for this fruit now.
+1185	ಹೋಲಿಸು	holisu	to compare	verb		actions	ನನ್ನನ್ನು ಬೇರೆಯವರಿಗೆ ಹೋಲಿಸಬೇಡಿ.	Do not compare me with others.
+1186	ಕಳೆದ	kaleda	last, past	adj		time	ಕಳೆದ ವಾರ ನಾನು ಊರಿಗೆ ಹೋಗಿದ್ದೆ.	Last week I had gone to my hometown.
+1187	ಪ್ರಸಾರ	prasaara	broadcast, circulation	noun		news	ಈ ಕಾರ್ಯಕ್ರಮ ರಾತ್ರಿ ಎಂಟಕ್ಕೆ ಪ್ರಸಾರ ಆಗುತ್ತದೆ.	This programme is broadcast at eight at night.
+1188	ಗುಣಮಟ್ಟ	gunamatta	quality, standard	noun		describing	ಈ ಬಟ್ಟೆಯ ಗುಣಮಟ್ಟ ಚೆನ್ನಾಗಿದೆ.	The quality of this cloth is good.
+1189	ಸಮಿತಿ	samiti	committee	noun		work	ನಮ್ಮ ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ನಲ್ಲಿ ಒಂದು ಸಮಿತಿ ಇದೆ.	Our apartment has a committee.
+1190	ಸೈನ್ಯ	sainya	army	noun		news	ಅವನ ಅಣ್ಣ ಸೈನ್ಯದಲ್ಲಿ ಇದ್ದಾನೆ.	His elder brother is in the army.
+1191	ಇತ್ತೀಚಿನ	ittheecina	recent, latest	adj		time	ಇತ್ತೀಚಿನ ಸುದ್ದಿ ಏನು?	What is the latest news?
+1192	ನಿರಂತರ	nirantara	continuous, constant	adj		describing	ಎರಡು ದಿನ ನಿರಂತರ ಮಳೆ ಬಂತು.	It rained continuously for two days.
+1193	ಪರ್ವತ	parvata	mountain	noun		nature	ಆ ಪರ್ವತದ ಮೇಲೆ ದೇವಸ್ಥಾನ ಇದೆ.	There is a temple on top of that mountain.
+1194	ಇಲಾಖೆ	ilaakhe	department (government)	noun		work	ನಾನು ಶಿಕ್ಷಣ ಇಲಾಖೆಗೆ ಹೋಗಬೇಕು.	I have to go to the education department.
+1195	ದಿಕ್ಕು	dikku	direction	noun		travel	ಯಾವ ದಿಕ್ಕಿಗೆ ಹೋಗಬೇಕು?	Which direction should we go?
+1196	ಬೆಂಬಲ	bembala	support, backing	noun		people	ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕೆ ಧನ್ಯವಾದ.	Thank you for your support.
+1197	ಪುನಃ	punaha	again	adv		time	ದಯವಿಟ್ಟು ಪುನಃ ಹೇಳಿ.	Please say it again.
+1198	ನೆರವು	neravu	help, aid	noun		people	ನನಗೆ ಸ್ವಲ್ಪ ನೆರವು ಬೇಕು.	I need some help.
+1199	ಬಗೆ	bage	kind, way, manner	noun		describing	ಇಲ್ಲಿ ಹಲವು ಬಗೆಯ ದೋಸೆ ಸಿಗುತ್ತದೆ.	You get many kinds of dosa here.
+1200	ಭಾವನೆ	bhaavane	feeling, emotion, idea	noun		feelings	ನನ್ನ ಭಾವನೆಗಳನ್ನು ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳಿ.	Please understand my feelings.
+1201	ತಳಿ	tali	breed, variety	noun		nature	ಇದು ಒಳ್ಳೆಯ ತಳಿಯ ಹಸು.	This is a cow of a good breed.
+1202	ಮನಸ್ಸು	manassu	mind, heart	noun		feelings	ನನ್ನ ಮನಸ್ಸು ಚೆನ್ನಾಗಿಲ್ಲ.	I am feeling low.
+1203	ಸಂಗ್ರಹ	samgraha	collection, stock	noun		describing	ಅವರ ಬಳಿ ಹಳೆಯ ಪುಸ್ತಕಗಳ ಸಂಗ್ರಹ ಇದೆ.	He has a collection of old books.
+1204	ವೈಯಕ್ತಿಕ	vaiyaktika	personal	adj		describing	ಇದು ನನ್ನ ವೈಯಕ್ತಿಕ ವಿಷಯ.	This is my personal matter.
+1205	ರಕ್ಷಣೆ	rakshane	protection, defence	noun		describing	ಮಕ್ಕಳ ರಕ್ಷಣೆ ನಮ್ಮ ಜವಾಬ್ದಾರಿ.	Protecting children is our responsibility.
+1206	ಅಪಾಯ	apaaya	danger, risk	noun		describing	ಇಲ್ಲಿ ಈಜುವುದು ಅಪಾಯ.	Swimming here is dangerous.
+1207	ಚಲನೆ	calane	movement, motion	noun		describing	ಗಾಡಿಗಳ ಚಲನೆ ನಿಧಾನವಾಗಿದೆ.	The movement of vehicles is slow.
+1208	ಗಂಡು	gandu	male, boy	noun		people	ಅವರಿಗೆ ಒಬ್ಬ ಗಂಡು ಮಗ ಇದ್ದಾನೆ.	They have one son.
+1209	ಹರಡು	haradu	to spread	verb		actions	ಈ ರೋಗ ಬೇಗ ಹರಡುತ್ತದೆ.	This disease spreads quickly.
+1210	ರೋಗಿ	rogi	patient, sick person	noun		health	ರೋಗಿಗೆ ವಿಶ್ರಾಂತಿ ಬೇಕು.	The patient needs rest.
+1211	ಚಲಿಸು	calisu	to move	verb		actions	ರೈಲು ಚಲಿಸುತ್ತಿದೆ.	The train is moving.
+1212	ಮಧ್ಯೆ	madhye	in the middle, between	postp		grammar-words	ರಸ್ತೆಯ ಮಧ್ಯೆ ನಿಲ್ಲಬೇಡಿ.	Do not stand in the middle of the road.
+1213	ಅಂದಾಜು	amdaaju	estimate, approximately	noun		numbers	ಅಂದಾಜು ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಆಗುತ್ತದೆ.	It will cost about ten thousand rupees.
+1214	ಅನಿಲ	anila	gas	noun		home	ಅಡುಗೆ ಅನಿಲ ಮುಗಿಯಿತು.	The cooking gas has run out.
+1215	ಪ್ರತ್ಯೇಕ	pratyeka	separate, individual	adj		describing	ಅವರಿಗೆ ಪ್ರತ್ಯೇಕ ಕೋಣೆ ಕೊಡಿ.	Give them a separate room.
+1216	ಉಂಟು	untu	there is, exists	verb		grammar-words	ನಿಮಗೆ ಬೇರೆ ಏನಾದರೂ ಪ್ರಶ್ನೆ ಉಂಟೆ?	Do you have any other question?
+1217	ಅವಲಂಬಿಸು	avalambisu	to depend on	verb		actions	ಇದು ಹವಾಮಾನವನ್ನು ಅವಲಂಬಿಸಿದೆ.	It depends on the weather.
+1218	ತಂತ್ರ	tantra	technique, trick, strategy	noun		describing	ಅವನಿಗೆ ಗೆಲ್ಲುವ ತಂತ್ರ ಗೊತ್ತು.	He knows how to win.
+1219	ಹೋರಾಟ	hooraata	struggle, fight	noun		news	ರೈತರ ಹೋರಾಟ ಮುಂದುವರಿದಿದೆ.	The farmers' struggle continues.
+1220	ವಿವರ	vivara	detail, description	noun		describing	ದಯವಿಟ್ಟು ವಿವರ ಹೇಳಿ.	Please tell me the details.
+1221	ಲೋಹ	loha	metal	noun		home	ಈ ಪಾತ್ರೆ ಲೋಹದಿಂದ ಮಾಡಿದೆ.	This vessel is made of metal.
+1222	ಕೋಟಿ	kooti	crore, ten million	num		numbers	ಅವನ ಬಳಿ ಒಂದು ಕೋಟಿ ರೂಪಾಯಿ ಇದೆ.	He has one crore rupees.
+1223	ಸಾಧ್ಯತೆ	saadhyate	possibility, chance	noun		describing	ನಾಳೆ ಮಳೆ ಬರುವ ಸಾಧ್ಯತೆ ಇದೆ.	There is a chance of rain tomorrow.
+1224	ಮೊತ್ತ	motta	sum, total amount	noun		money	ಒಟ್ಟು ಮೊತ್ತ ಎಷ್ಟು?	What is the total amount?
+1225	ವಾಸ್ತವ	vaastava	reality, actual	noun		describing	ವಾಸ್ತವ ಬೇರೆಯೇ ಇದೆ.	The reality is different.
+1226	ತಡೆ	tade	to stop, to prevent; obstacle	verb		actions	ಅವರು ನನ್ನನ್ನು ಬಾಗಿಲಲ್ಲಿ ತಡೆದರು.	They stopped me at the door.
+1227	ಆಚರಣೆ	aacarane	celebration, observance	noun		people	ದೀಪಾವಳಿ ಆಚರಣೆ ಜೋರಾಗಿ ನಡೆಯಿತು.	The Deepavali celebration was grand.
+1228	ವಿಜ್ಞಾನಿ	vijnaani	scientist	noun		work	ಅವರ ತಂದೆ ವಿಜ್ಞಾನಿ.	Her father is a scientist.
+1229	ತಾಲ್ಲೂಕು	taalluku	taluk, sub-district	noun		city	ನಮ್ಮ ತಾಲ್ಲೂಕು ಕಚೇರಿ ಪಟ್ಟಣದಲ್ಲಿದೆ.	Our taluk office is in the town.
+1230	ಸ್ವತಃ	svataha	oneself, personally	adv		grammar-words	ನಾನು ಸ್ವತಃ ಹೋಗಿ ನೋಡಿದೆ.	I went and saw it myself.
+1231	ಸಲುವಾಗಿ	saluvaagi	for the sake of, in order to	postp		grammar-words	ಮಕ್ಕಳ ಸಲುವಾಗಿ ಅವರು ಊರು ಬಿಟ್ಟರು.	They left the town for the sake of their children.
+1232	ಘೋಷಿಸು	ghoshisu	to announce, to declare	verb		news	ಸರ್ಕಾರ ರಜೆ ಘೋಷಿಸಿತು.	The government declared a holiday.
+1233	ಉಪಕರಣ	upakarana	tool, equipment	noun		work	ಈ ಉಪಕರಣ ಹೇಗೆ ಬಳಸುವುದು?	How do you use this tool?
+1234	ಚೆಂಡು	cendu	ball	noun		actions	ಮಕ್ಕಳು ಚೆಂಡಿನಿಂದ ಆಡುತ್ತಿದ್ದಾರೆ.	The children are playing with a ball.
+1235	ಫಲಿತಾಂಶ	phalitaamsha	result (of exam, etc.)	noun		school	ಪರೀಕ್ಷೆಯ ಫಲಿತಾಂಶ ಯಾವಾಗ ಬರುತ್ತದೆ?	When will the exam result come?
+1236	ಗೀತೆ	geete	song, anthem	noun		school	ನಾವು ನಾಡಗೀತೆ ಹಾಡಿದೆವು.	We sang the state anthem.
+1237	ಸೋಲಿಸು	solisu	to defeat	verb		actions	ನಮ್ಮ ತಂಡ ಅವರನ್ನು ಸೋಲಿಸಿತು.	Our team defeated them.
+1238	ಕಲ್ಪನೆ	kalpane	imagination, idea, notion	noun		feelings	ನನಗೆ ಆ ಬಗ್ಗೆ ಯಾವ ಕಲ್ಪನೆಯೂ ಇಲ್ಲ.	I have no idea about that.
+1239	ತೀವ್ರ	teevra	severe, intense	adj		describing	ನನಗೆ ತೀವ್ರ ತಲೆನೋವು ಇದೆ.	I have a severe headache.
+1240	ಎದುರಿಸು	edurisu	to face, to confront	verb		actions	ನಾವು ಸಮಸ್ಯೆಯನ್ನು ಧೈರ್ಯದಿಂದ ಎದುರಿಸಬೇಕು.	We must face the problem with courage.
+1241	ಹಾಗಾಗಿ	haagaagi	therefore, so	conj		grammar-words	ತುಂಬಾ ಮಳೆ ಇತ್ತು, ಹಾಗಾಗಿ ಹೋಗಲಿಲ್ಲ.	There was heavy rain, so I did not go.
+1242	ಸ್ವಂತ	svanta	own, personal	adj		describing	ಇದು ನನ್ನ ಸ್ವಂತ ಮನೆ.	This is my own house.
+1243	ಕೊರತೆ	korate	shortage, lack	noun		describing	ಈ ವರ್ಷ ನೀರಿನ ಕೊರತೆ ಇದೆ.	There is a water shortage this year.
+1244	ಪರ್ಯಾಯ	paryaaya	alternative	noun		describing	ಇದಕ್ಕೆ ಬೇರೆ ಪರ್ಯಾಯ ಇಲ್ಲ.	There is no other alternative to this.
+1245	ವಾದ	vaada	argument, debate	noun		describing	ಅವರ ವಾದ ಸರಿಯಾಗಿದೆ.	Their argument is correct.
+1246	ಕೆಲವರು	kelavaru	some people	pron		people	ಕೆಲವರು ಬೆಳಿಗ್ಗೆ ಬಂದರು.	Some people came in the morning.
+1247	ಮಂಡಳಿ	mandali	board, council	noun		work	ಅವರು ಶಾಲಾ ಮಂಡಳಿಯ ಸದಸ್ಯರು.	He is a member of the school board.
+1248	ದೇವತೆ	devate	deity, goddess	noun		people	ಈ ಊರಿನ ದೇವತೆ ಚಾಮುಂಡೇಶ್ವರಿ.	The deity of this town is Chamundeshwari.
+1249	ನಿರ್ದೇಶನ	nirdeshana	direction, instruction	noun		work	ಅವರ ನಿರ್ದೇಶನದಂತೆ ಕೆಲಸ ಮಾಡಿ.	Work as per their instructions.
+1250	ಶತಮಾನ	shatamaana	century	noun		time	ಇದು ಹದಿನೆಂಟನೇ ಶತಮಾನದ ಕಟ್ಟಡ.	This is an eighteenth-century building.
+1251	ಪ್ರಕರಣ	prakarana	case, matter	noun		news	ಈ ಪ್ರಕರಣ ಕೋರ್ಟಿನಲ್ಲಿ ಇದೆ.	This case is in court.
+1252	ಸಾಧಾರಣ	saadhaarana	ordinary, average, common	adj		describing	ಇದು ಸಾಧಾರಣ ಹೋಟೆಲ್.	This is an ordinary hotel.
+1253	ಕಡಿಮೆಯಾಗು	kadimeyaagu	to decrease, to reduce (itself)	verb		actions	ಜ್ವರ ಈಗ ಕಡಿಮೆಯಾಗಿದೆ.	The fever has come down now.
+1254	ವಿಸ್ತರಿಸು	vistarisu	to expand, to extend	verb		actions	ಅವರು ಅಂಗಡಿಯನ್ನು ವಿಸ್ತರಿಸಿದರು.	They expanded the shop.
+1255	ತಾಂತ್ರಿಕ	taantrika	technical	adj		tech	ಇದು ಒಂದು ತಾಂತ್ರಿಕ ಸಮಸ್ಯೆ.	This is a technical problem.
+1256	ಚರ್ಮ	carma	skin, leather	noun		body	ಈ ಕ್ರೀಂ ಚರ್ಮಕ್ಕೆ ಒಳ್ಳೆಯದು.	This cream is good for the skin.
+1257	ಪ್ರಚಾರ	pracaara	publicity, campaign	noun		news	ಚುನಾವಣೆಯ ಪ್ರಚಾರ ಶುರುವಾಗಿದೆ.	The election campaign has started.
+1258	ಕಂಪೆನಿ	kampeni	company	noun		work	ನಾನು ಒಂದು ಸಾಫ್ಟ್‌ವೇರ್ ಕಂಪೆನಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ.	I work in a software company.
+1259	ಮರಣ	marana	death	noun		health	ಅವರ ಮರಣದ ಸುದ್ದಿ ಕೇಳಿ ದುಃಖವಾಯಿತು.	I was sad to hear the news of his death.
+1260	ದೃಶ್ಯ	drushya	scene, sight, view	noun		describing	ಅಲ್ಲಿಂದ ಸುಂದರ ದೃಶ್ಯ ಕಾಣುತ್ತದೆ.	A beautiful view can be seen from there.
+1261	ಅಪಾರ	apaara	immense, vast	adj		describing	ನನಗೆ ಅವರ ಮೇಲೆ ಅಪಾರ ಗೌರವ ಇದೆ.	I have immense respect for them.
+1262	ನಕ್ಷತ್ರ	nakshatra	star; birth star	noun		nature	ರಾತ್ರಿ ಆಕಾಶದಲ್ಲಿ ಬಹಳ ನಕ್ಷತ್ರ ಇದ್ದವು.	There were many stars in the night sky.
+1263	ಆಚರಿಸು	aacarisu	to celebrate, to observe	verb		actions	ನಾವು ಯುಗಾದಿಯನ್ನು ಆಚರಿಸುತ್ತೇವೆ.	We celebrate Ugadi.
+1264	ಒಟ್ಟಾರೆ	ottaare	overall, in total	adv		grammar-words	ಒಟ್ಟಾರೆ ಪ್ರವಾಸ ಚೆನ್ನಾಗಿತ್ತು.	Overall the trip was good.
+1265	ತೈಲ	taila	oil (fuel, mineral)	noun		money	ಪೆಟ್ರೋಲ್ ತೈಲದಿಂದ ಬರುತ್ತದೆ.	Petrol comes from oil.
+1266	ಜಾಗತಿಕ	jaagatika	global	adj		news	ಇದು ಜಾಗತಿಕ ಸಮಸ್ಯೆ.	This is a global problem.
+1267	ಸರ್ಕಾರಿ	sarkaari	government (adj.)	adj		work	ನನ್ನ ತಂದೆ ಸರ್ಕಾರಿ ನೌಕರ.	My father is a government employee.
+1268	ಸಮೂಹ	samooha	group, mass	noun		people	ಜನರ ಸಮೂಹ ಸೇರಿತ್ತು.	A crowd of people had gathered.
+1269	ಸಂಘಟನೆ	samghatane	organisation	noun		work	ಅವರು ಒಂದು ಸಂಘಟನೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	She works in an organisation.
+1270	ಪುರಾಣ	puraana	mythology, epic story	noun		school	ಅಜ್ಜಿ ನಮಗೆ ಪುರಾಣ ಕಥೆ ಹೇಳುತ್ತಾರೆ.	Grandmother tells us stories from mythology.
+1271	ವಿವರಣೆ	vivarane	explanation, description	noun		describing	ದಯವಿಟ್ಟು ಇದರ ವಿವರಣೆ ಕೊಡಿ.	Please give an explanation of this.
+1272	ಆಂತರಿಕ	aantarika	internal, inner	adj		describing	ಇದು ನಮ್ಮ ಆಂತರಿಕ ವಿಷಯ.	This is our internal matter.
+1273	ನಿರ್ದೇಶಕ	nirdeshaka	director	noun		work	ಈ ಸಿನಿಮಾದ ನಿರ್ದೇಶಕ ಯಾರು?	Who is the director of this film?
+1274	ಅಸ್ತಿತ್ವ	astitva	existence	noun		describing	ಆ ಹಳ್ಳಿಯ ಅಸ್ತಿತ್ವ ಈಗ ಇಲ್ಲ.	That village no longer exists.
+1275	ಮಾನಸಿಕ	maanasika	mental	adj		health	ಮಾನಸಿಕ ಆರೋಗ್ಯವೂ ಮುಖ್ಯ.	Mental health is also important.
+1276	ಅರಣ್ಯ	aranya	forest	noun		nature	ಈ ಅರಣ್ಯದಲ್ಲಿ ಹುಲಿಗಳು ಇವೆ.	There are tigers in this forest.
+1277	ಆಸ್ತಿ	aasti	property, wealth	noun		money	ಅವರಿಗೆ ತುಂಬಾ ಆಸ್ತಿ ಇದೆ.	He has a lot of property.
+1278	ಹೇಳಿಕೆ	helike	statement	noun		news	ಮಂತ್ರಿಯ ಹೇಳಿಕೆ ಎಲ್ಲರಿಗೂ ಆಶ್ಚರ್ಯ ತಂದಿತು.	The minister's statement surprised everyone.
+1279	ಸೂಕ್ತ	sookta	suitable, proper	adj		describing	ಇದು ಮಕ್ಕಳಿಗೆ ಸೂಕ್ತವಾದ ಆಟ.	This is a suitable game for children.
+1280	ಕ್ರಮೇಣ	kramena	gradually	adv		time	ಕ್ರಮೇಣ ನೋವು ಕಡಿಮೆಯಾಗುತ್ತದೆ.	The pain will gradually reduce.
+1281	ವಿನಿಮಯ	vinimaya	exchange	noun		money	ವಿದೇಶಿ ಹಣದ ವಿನಿಮಯ ಇಲ್ಲಿ ಆಗುತ್ತದೆ.	Foreign currency exchange is done here.
+1282	ಹಿನ್ನೆಲೆ	hinnele	background	noun		describing	ಅವರ ಕುಟುಂಬದ ಹಿನ್ನೆಲೆ ಏನು?	What is their family background?
+1283	ಅಧ್ಯಕ್ಷ	adhyaksha	president, chairman	noun		work	ಅವರು ನಮ್ಮ ಸಂಘದ ಅಧ್ಯಕ್ಷ.	He is the president of our association.
+1284	ಸಲಹೆ	salahe	advice, suggestion	noun		describing	ನನಗೆ ಒಂದು ಸಲಹೆ ಕೊಡಿ.	Give me a piece of advice.
+1285	ನಾಗರಿಕ	naagarika	citizen	noun		people	ನಾವು ಈ ದೇಶದ ನಾಗರಿಕರು.	We are citizens of this country.
+1286	ಗಡಿ	gadi	border, boundary	noun		travel	ಕರ್ನಾಟಕದ ಗಡಿ ಇಲ್ಲಿಂದ ಹತ್ತಿರ.	The Karnataka border is near here.
+1287	ಸೂಕ್ಷ್ಮ	sookshma	subtle, delicate, sensitive	adj		describing	ಇದು ಬಹಳ ಸೂಕ್ಷ್ಮ ವಿಷಯ.	This is a very sensitive matter.
+1288	ಪ್ರವಾಹ	pravaaha	flood, current	noun		weather	ಮಳೆಯಿಂದ ಊರಿಗೆ ಪ್ರವಾಹ ಬಂತು.	A flood came to the town because of the rain.
+1289	ನೆಲೆ	nele	base, dwelling, footing	noun		home	ಅವರಿಗೆ ಇರಲು ನೆಲೆ ಇಲ್ಲ.	They have no place to stay.
+1290	ಪರಿಚಯಿಸು	paricayisu	to introduce	verb		actions	ನಿಮ್ಮ ಗೆಳೆಯನನ್ನು ನನಗೆ ಪರಿಚಯಿಸಿ.	Introduce your friend to me.
+1291	ಮೂಲಭೂತ	moolabhoota	basic, fundamental	adj		describing	ಇದು ಮೂಲಭೂತ ಹಕ್ಕು.	This is a fundamental right.
+1292	ಮುಕ್ತ	mukta	free, open	adj		describing	ಈ ಕಾರ್ಯಕ್ರಮ ಎಲ್ಲರಿಗೂ ಮುಕ್ತ.	This programme is open to all.
+1293	ಹಡಗು	hadagu	ship	noun		travel	ಹಡಗು ಬಂದರಿಗೆ ಬಂದಿದೆ.	The ship has arrived at the port.
+1294	ದ್ರವ	drava	liquid	noun		describing	ಹಾಲು ಒಂದು ದ್ರವ.	Milk is a liquid.
+1295	ವಿಂಗಡಿಸು	vimgadisu	to sort, to divide	verb		actions	ಬಟ್ಟೆಗಳನ್ನು ಬಣ್ಣದ ಪ್ರಕಾರ ವಿಂಗಡಿಸಿ.	Sort the clothes by colour.
+1296	ವ್ಯಕ್ತಪಡಿಸು	vyaktapadisu	to express	verb		feelings	ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ವ್ಯಕ್ತಪಡಿಸಿ.	Express your opinion.
+1297	ವಿಮರ್ಶೆ	vimarshe	review, criticism	noun		news	ಈ ಸಿನಿಮಾದ ವಿಮರ್ಶೆ ಚೆನ್ನಾಗಿದೆ.	The review of this film is good.
+1298	ತತ್ವ	tatva	principle	noun		describing	ಅವರದು ತತ್ವದ ಜೀವನ.	She lives a life of principles.
+1299	ಶೈಕ್ಷಣಿಕ	shaikshanika	educational, academic	adj		school	ಶೈಕ್ಷಣಿಕ ವರ್ಷ ಜೂನ್‌ನಲ್ಲಿ ಶುರು.	The academic year starts in June.
+1300	ಪುರುಷ	purusha	man, male	noun		people	ಇಲ್ಲಿ ಪುರುಷರಿಗೆ ಬೇರೆ ಸರತಿ ಇದೆ.	There is a separate queue for men here.
+1301	ಬಹುಪಾಲು	bahupaalu	majority, most	noun		numbers	ಬಹುಪಾಲು ಜನ ಒಪ್ಪಿದರು.	Most people agreed.
+1302	ಮೂರನೆಯ	mooraneya	third	adj		numbers	ಇದು ನನ್ನ ಮೂರನೆಯ ಪ್ರಯತ್ನ.	This is my third attempt.
+1303	ಮೊದಲನೆಯ	modalaneya	first	adj		numbers	ಮೊದಲನೆಯ ಮಹಡಿಯಲ್ಲಿ ಅಂಗಡಿ ಇದೆ.	There is a shop on the first floor.
+1304	ರೈಲ್ವೆ	railve	railway	noun		travel	ರೈಲ್ವೆ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?	Where is the railway station?
+1305	ಸುಧಾರಣೆ	sudhaarane	improvement, reform	noun		describing	ನಿಮ್ಮ ಕನ್ನಡದಲ್ಲಿ ಸುಧಾರಣೆ ಕಾಣುತ್ತಿದೆ.	There is an improvement in your Kannada.
+1306	ಕನಿಷ್ಠ	kanishtha	minimum, at least	adj		describing	ಕನಿಷ್ಠ ಹತ್ತು ನಿಮಿಷ ಕಾಯಿರಿ.	Wait at least ten minutes.
+1307	ಪದಕ	padaka	medal	noun		school	ಅವಳಿಗೆ ಚಿನ್ನದ ಪದಕ ಸಿಕ್ಕಿತು.	She won a gold medal.
+1308	ಸಹಜ	sahaja	natural, normal	adj		describing	ಹೆದರುವುದು ಸಹಜ.	It is natural to be afraid.
+1309	ನಿರ್ಧಾರ	nirdhaara	decision	noun		actions	ಅವರು ಊರಿಗೆ ಹೋಗುವ ನಿರ್ಧಾರ ಮಾಡಿದರು.	They decided to go to their town.
+1310	ಸೇವಿಸು	sevisu	to consume, to take (food/medicine)	verb		health	ಔಷಧ ಊಟದ ನಂತರ ಸೇವಿಸಿ.	Take the medicine after meals.
+1311	ದಾಖಲಿಸು	daakhalisu	to record, to register, to admit	verb		work	ಅವರನ್ನು ಆಸ್ಪತ್ರೆಗೆ ದಾಖಲಿಸಿದರು.	They admitted him to hospital.
+1312	ಮೊದಲೇ	modale	already, beforehand	adv		time	ನಾನು ಮೊದಲೇ ಹೇಳಿದ್ದೆ.	I had told you earlier already.
+1313	ಸಾಗರ	saagara	ocean, sea	noun		nature	ಸಾಗರದ ಅಲೆಗಳು ಎತ್ತರವಾಗಿದ್ದವು.	The ocean waves were high.
+1314	ಪಂದ್ಯಾವಳಿ	pandyaavali	tournament	noun		city	ನಮ್ಮ ಊರಿನಲ್ಲಿ ಕ್ರಿಕೆಟ್ ಪಂದ್ಯಾವಳಿ ನಡೆಯುತ್ತಿದೆ.	A cricket tournament is going on in our town.
+1315	ಅಳವಡಿಸು	alavadisu	to fit, to install, to adopt	verb		tech	ನಾವು ಮನೆಗೆ ಸೋಲಾರ್ ಅಳವಡಿಸಿದೆವು.	We installed solar at home.
+1316	ವಿದೇಶಿ	videshi	foreign	adj		travel	ಅವರು ವಿದೇಶಿ ಕಾರು ಕೊಂಡರು.	He bought a foreign car.
+1317	ದೊರಕು	doraku	to be obtained, to be available	verb		actions	ಈ ವಸ್ತು ಎಲ್ಲಿ ದೊರಕುತ್ತದೆ?	Where is this item available?
+1318	ಸನ್ನಿವೇಶ	sannivesha	situation, scene, circumstance	noun		describing	ಅಂಥ ಸನ್ನಿವೇಶ ಮತ್ತೆ ಬಾರದಿರಲಿ.	May such a situation not come again.
+1319	ತೊಡಗು	todagu	to be engaged in, to start	verb		actions	ಅವರು ಸಮಾಜ ಸೇವೆಯಲ್ಲಿ ತೊಡಗಿದ್ದಾರೆ.	He is engaged in social service.
+1320	ಸತತ	satata	constant, continuous	adj		describing	ಸತತ ಪ್ರಯತ್ನದಿಂದ ಯಶಸ್ಸು ಸಿಗುತ್ತದೆ.	Success comes with constant effort.
+1321	ಪರಂಪರೆ	parampare	tradition, heritage	noun		people	ಇದು ನಮ್ಮ ಪರಂಪರೆ.	This is our heritage.
+1322	ಭವಿಷ್ಯ	bhavishya	future; prediction	noun		time	ನಿಮ್ಮ ಭವಿಷ್ಯ ಚೆನ್ನಾಗಿರಲಿ.	May your future be good.
+1323	ಅನುಭವಿಸು	anubhavisu	to experience, to suffer, to enjoy	verb		feelings	ಅವರು ತುಂಬಾ ಕಷ್ಟ ಅನುಭವಿಸಿದರು.	They suffered a lot of hardship.
+1324	ಪತ್ನಿ	patni	wife	noun		family	ಅವರ ಪತ್ನಿ ಶಿಕ್ಷಕಿ.	His wife is a teacher.
+1325	ಮತ್ತಷ್ಟು	mattashtu	some more, even more	adv		grammar-words	ಸ್ವಲ್ಪ ಮತ್ತಷ್ಟು ಅನ್ನ ಬೇಕು.	I want a little more rice.
+1326	ದಶಕ	dashaka	decade	noun		time	ಒಂದು ದಶಕದ ಹಿಂದೆ ಇಲ್ಲಿ ಏನೂ ಇರಲಿಲ್ಲ.	A decade ago there was nothing here.
+1327	ನಿಲ್ಲಿಸು	nillisu	to stop (something), to park	verb		actions	ಇಲ್ಲಿ ಗಾಡಿ ನಿಲ್ಲಿಸಿ.	Stop the vehicle here.
+1328	ಪ್ರಗತಿ	pragati	progress	noun		describing	ನಿಮ್ಮ ಮಗನ ಪ್ರಗತಿ ಚೆನ್ನಾಗಿದೆ.	Your son's progress is good.
+1329	ದೂರದರ್ಶನ	doordarshana	television	noun		home	ನಾವು ದೂರದರ್ಶನದಲ್ಲಿ ಸುದ್ದಿ ನೋಡಿದೆವು.	We watched the news on television.
+1330	ಸೋಂಕು	sonku	infection	noun		health	ಗಾಯಕ್ಕೆ ಸೋಂಕು ಆಗಿದೆ.	The wound has got infected.
+1331	ಮುನ್ನ	munna	before	postp		time	ಊಟಕ್ಕೆ ಮುನ್ನ ಕೈ ತೊಳೆಯಿರಿ.	Wash your hands before eating.
+1332	ಸಂವಹನ	samvahana	communication	noun		work	ತಂಡದಲ್ಲಿ ಸಂವಹನ ಮುಖ್ಯ.	Communication is important in a team.
+1333	ಗುರುತು	gurutu	mark, sign, identification	noun		describing	ನಿಮ್ಮ ಗುರುತಿನ ಚೀಟಿ ತೋರಿಸಿ.	Show your identity card.
+1334	ಮಿಶ್ರಣ	mishrana	mixture, blend	noun		food	ಈ ಹಿಟ್ಟು ಎರಡು ಧಾನ್ಯದ ಮಿಶ್ರಣ.	This flour is a mixture of two grains.
+1335	ಅಂತ್ಯ	antya	end, conclusion	noun		time	ಕತೆಯ ಅಂತ್ಯ ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು.	The end of the story was very good.
+1336	ಪೂರೈಸು	poorisu	to supply, to fulfil, to complete	verb		actions	ಅವರು ಅಂಗಡಿಗೆ ತರಕಾರಿ ಪೂರೈಸುತ್ತಾರೆ.	He supplies vegetables to the shop.
+1337	ವಿವಾಹ	vivaaha	marriage, wedding	noun		family	ಅವರ ವಿವಾಹ ಮುಂದಿನ ತಿಂಗಳು.	Their wedding is next month.
+1338	ಉಪಯೋಗ	upayoga	use, benefit	noun		describing	ಈ ವಸ್ತುವಿನ ಉಪಯೋಗ ಏನು?	What is the use of this thing?
+1339	ಚರ್ಚೆ	carce	discussion, debate	noun		work	ಇದರ ಬಗ್ಗೆ ಸಭೆಯಲ್ಲಿ ಚರ್ಚೆ ಆಯಿತು.	There was a discussion about this in the meeting.
+1340	ರಾಜಧಾನಿ	raajadhaani	capital city	noun		city	ಬೆಂಗಳೂರು ಕರ್ನಾಟಕದ ರಾಜಧಾನಿ.	Bengaluru is the capital of Karnataka.
+1341	ಕರಾವಳಿ	karaavali	coast, coastal region	noun		nature	ಕರಾವಳಿಯಲ್ಲಿ ಮೀನು ಊಟ ಚೆನ್ನಾಗಿರುತ್ತದೆ.	Fish meals are good on the coast.
+1342	ಸಂಗತಿ	samgati	matter, thing, piece of news	noun		news	ಇದು ತುಂಬಾ ಸಂತೋಷದ ಸಂಗತಿ.	This is a very happy thing.
+1343	ನಿರಾಕರಿಸು	niraakarisu	to refuse, to deny	verb		actions	ಅವರು ನನ್ನ ಕೊಡುಗೆಯನ್ನು ನಿರಾಕರಿಸಿದರು.	She refused my offer.
+1344	ಜೋಡಿ	jodi	pair, couple	noun		people	ಅವರು ಒಳ್ಳೆಯ ಜೋಡಿ.	They are a nice couple.
+1345	ತಕ್ಷಣ	takshana	immediately	adv		time	ತಕ್ಷಣ ಬನ್ನಿ.	Come immediately.
+1346	ನೆಲೆಸು	nelesu	to settle, to reside	verb		actions	ಅವರು ಬೆಂಗಳೂರಿನಲ್ಲಿ ನೆಲೆಸಿದ್ದಾರೆ.	They have settled in Bengaluru.
+1347	ಉತ್ಸವ	utsava	festival, celebration	noun		city	ಮೈಸೂರಿನಲ್ಲಿ ದಸರಾ ಉತ್ಸವ ಜೋರು.	The Dasara festival is grand in Mysuru.
+1348	ನೂರಾರು	nooraaru	hundreds of	adj		numbers	ನೂರಾರು ಜನ ಸೇರಿದ್ದರು.	Hundreds of people had gathered.
+1349	ಸಂಪನ್ಮೂಲ	sampanmoola	resource	noun		describing	ನೀರು ಅಮೂಲ್ಯ ಸಂಪನ್ಮೂಲ.	Water is a precious resource.
+1350	ಜೋಡಿಸು	jodisu	to join, to arrange, to attach	verb		actions	ಈ ಎರಡು ತುಂಡುಗಳನ್ನು ಜೋಡಿಸಿ.	Join these two pieces.
+1351	ಮೂರ್ತಿ	moorti	idol, statue	noun		city	ದೇವಾಲಯದಲ್ಲಿ ಸುಂದರ ಮೂರ್ತಿ ಇದೆ.	There is a beautiful idol in the temple.
+1352	ತೆರಳು	teralu	to depart, to leave (formal)	verb		actions	ಅವರು ಊರಿಗೆ ತೆರಳಿದರು.	They left for their town.
+1353	ಪಾಲು	paalu	share, portion	noun		money	ನನ್ನ ಪಾಲು ಕೊಡಿ.	Give me my share.
+1354	ಜಾಲ	jaala	network, net	noun		tech	ಮೊಬೈಲ್ ಜಾಲ ಇಲ್ಲ.	There is no mobile network.
+1355	ಸಮೀಪ	sameepa	near, vicinity	postp		city	ನಮ್ಮ ಮನೆ ಶಾಲೆಯ ಸಮೀಪ ಇದೆ.	Our house is near the school.
+1356	ಶಾಖೆ	shaakhe	branch	noun		work	ಈ ಬ್ಯಾಂಕಿನ ಶಾಖೆ ಎಲ್ಲಿದೆ?	Where is the branch of this bank?
+1357	ಇಂಧನ	imdhana	fuel	noun		travel	ಕಾರಿಗೆ ಇಂಧನ ಹಾಕಿಸಬೇಕು.	I have to fill fuel in the car.
+1358	ಬರಹ	baraha	writing, text	noun		school	ನಿಮ್ಮ ಬರಹ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	Your writing is very good.
+1359	ಶಾಸ್ತ್ರೀಯ	shaastreeya	classical	adj		describing	ಅವಳು ಶಾಸ್ತ್ರೀಯ ಸಂಗೀತ ಕಲಿಯುತ್ತಿದ್ದಾಳೆ.	She is learning classical music.
+1360	ಸತ್ಯ	satya	truth; true	noun		describing	ನೀವು ಹೇಳುವುದು ಸತ್ಯ.	What you say is true.
+1361	ಪ್ರಕೃತಿ	prakruti	nature	noun		nature	ಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯ ನೋಡಿ.	Look at the beauty of nature.
+1362	ಒತ್ತು	ottu	to press; emphasis	verb		actions	ಈ ಗುಂಡಿ ಒತ್ತಿ.	Press this button.
+1363	ಅನುಮತಿ	anumati	permission	noun		work	ಒಳಗೆ ಬರಲು ಅನುಮತಿ ಬೇಕು.	You need permission to come in.
+1364	ಅಭಿನಯ	abhinaya	acting, performance	noun		work	ಅವಳ ಅಭಿನಯ ಅದ್ಭುತ.	Her acting is wonderful.
+1365	ಚರಿತ್ರೆ	caritre	history, biography	noun		school	ಕರ್ನಾಟಕದ ಚರಿತ್ರೆ ಬಹಳ ದೊಡ್ಡದು.	The history of Karnataka is very long.
+1366	ಬೆಂಬಲಿಸು	bembalisu	to support	verb		actions	ನಾನು ನಿಮ್ಮ ನಿರ್ಧಾರವನ್ನು ಬೆಂಬಲಿಸುತ್ತೇನೆ.	I support your decision.
+1367	ಸಿಬ್ಬಂದಿ	sibbandi	staff, employees	noun		work	ಹೋಟೆಲ್ ಸಿಬ್ಬಂದಿ ತುಂಬಾ ಒಳ್ಳೆಯವರು.	The hotel staff are very nice.
+1368	ರಂಗ	ranga	stage, arena, field	noun		work	ಅವರು ಚಿತ್ರರಂಗದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	He works in the film field.
+1369	ಅರಿವು	arivu	awareness, knowledge	noun		feelings	ನನಗೆ ಅದರ ಅರಿವು ಇರಲಿಲ್ಲ.	I was not aware of it.
+1370	ಕವನ	kavana	poem	noun		school	ಅವಳು ಒಂದು ಕವನ ಬರೆದಳು.	She wrote a poem.
+1371	ಅಂಗ	anga	organ, limb, part	noun		body	ಹೃದಯ ಮುಖ್ಯ ಅಂಗ.	The heart is an important organ.
+1372	ಸಹಕಾರ	sahakaara	cooperation	noun		work	ನಿಮ್ಮ ಸಹಕಾರಕ್ಕೆ ಧನ್ಯವಾದ.	Thank you for your cooperation.
+1373	ಸಮಾರಂಭ	samaarambha	ceremony, function	noun		people	ನಾಳೆ ಮದುವೆ ಸಮಾರಂಭ ಇದೆ.	There is a wedding function tomorrow.
+1374	ಪಕ್ಷಿ	pakshi	bird	noun		nature	ಮರದ ಮೇಲೆ ಹಲವು ಪಕ್ಷಿಗಳು ಇವೆ.	There are many birds on the tree.
+1375	ವೇದಿಕೆ	vedike	stage, platform	noun		city	ಅವರು ವೇದಿಕೆಯ ಮೇಲೆ ಹಾಡಿದರು.	He sang on the stage.
+1376	ಮುಗಿಸು	mugisu	to finish, to complete	verb		actions	ನಾನು ಕೆಲಸ ಮುಗಿಸಿದೆ.	I finished the work.
+1377	ಷೇರು	sheru	share, stock	noun		money	ಅವರು ಷೇರು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಹಣ ಹಾಕಿದರು.	He invested money in the share market.
+1378	ಕವಿತೆ	kavite	poem	noun		school	ನನಗೆ ಈ ಕವಿತೆ ಇಷ್ಟ.	I like this poem.
+1379	ಕಣಿವೆ	kanive	valley	noun		nature	ಕಣಿವೆಯಲ್ಲಿ ಮಂಜು ಇತ್ತು.	There was mist in the valley.
+1380	ಸಾವಿರಾರು	saaviraaru	thousands of	adj		numbers	ಸಾವಿರಾರು ಜನ ಬಂದಿದ್ದರು.	Thousands of people had come.
+1381	ಸಂವಿಧಾನ	samvidhaana	constitution	noun		news	ಭಾರತದ ಸಂವಿಧಾನ ಬಹಳ ದೊಡ್ಡದು.	The Indian constitution is very large.
+1382	ತಾಣ	taana	site, spot, place	noun		tech	ಈ ಜಾಲತಾಣ ಉಪಯುಕ್ತವಾಗಿದೆ.	This website is useful.
+1383	ಜಾಹೀರಾತು	jaaheeraatu	advertisement	noun		news	ಪತ್ರಿಕೆಯಲ್ಲಿ ಜಾಹೀರಾತು ಬಂದಿದೆ.	The advertisement has appeared in the paper.
+1384	ಹೂಡಿಕೆ	hoodike	investment	noun		money	ಭೂಮಿಯಲ್ಲಿ ಹೂಡಿಕೆ ಮಾಡುವುದು ಒಳ್ಳೆಯದು.	Investing in land is good.
+1385	ಪಠ್ಯ	pathya	text, syllabus	noun		school	ಈ ವರ್ಷ ಪಠ್ಯ ಬದಲಾಗಿದೆ.	The syllabus has changed this year.
+1386	ಪವಿತ್ರ	pavitra	holy, sacred	adj		describing	ಇದು ಪವಿತ್ರ ಸ್ಥಳ.	This is a holy place.
+1387	ಇಸವಿ	isavi	year (of the era)	noun		time	ನೀವು ಯಾವ ಇಸವಿಯಲ್ಲಿ ಹುಟ್ಟಿದಿರಿ?	In which year were you born?
+1388	ವ್ಯಕ್ತಿತ್ವ	vyaktitva	personality	noun		people	ಅವರ ವ್ಯಕ್ತಿತ್ವ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	His personality is very nice.
+1389	ಉಪಗ್ರಹ	upagraha	satellite	noun		tech	ಉಪಗ್ರಹ ಬಾಹ್ಯಾಕಾಶಕ್ಕೆ ಹೋಯಿತು.	The satellite went into space.
+1390	ಆಯಾ	aayaa	respective, each	adj		grammar-words	ಆಯಾ ಕಾಲಕ್ಕೆ ತಕ್ಕ ಬಟ್ಟೆ ಹಾಕಿ.	Wear clothes suited to each season.
+1391	ವಿದ್ಯಾಭ್ಯಾಸ	vidyaabhyaasa	education, schooling	noun		school	ಅವರ ವಿದ್ಯಾಭ್ಯಾಸ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಆಯಿತು.	He had his education in Bengaluru.
+1392	ಕಾಣಿಸಿಕೊಳ್ಳು	kaanisikollu	to appear, to show up	verb		actions	ಮೈಮೇಲೆ ಕೆಂಪು ಗುಳ್ಳೆಗಳು ಕಾಣಿಸಿಕೊಂಡವು.	Red spots appeared on the body.
+1393	ಪತ್ತೆ	patte	detection, trace, whereabouts	noun		news	ಕಳೆದುಹೋದ ಮಗುವಿನ ಪತ್ತೆ ಸಿಕ್ಕಿತು.	The lost child was found.
+1394	ಇದಲ್ಲದೆ	idallade	besides, apart from this	conj		grammar-words	ಇದಲ್ಲದೆ ನಮಗೆ ಬೇರೆ ದಾರಿ ಇಲ್ಲ.	Apart from this we have no other way.
+1395	ಸೊಸೈಟಿ	sosaiti	society (housing, cooperative)	noun		city	ನಮ್ಮ ಸೊಸೈಟಿಯಲ್ಲಿ ಈಜುಕೊಳ ಇದೆ.	Our society has a swimming pool.
+1396	ದತ್ತಾಂಶ	dattaamsha	data	noun		tech	ಈ ದತ್ತಾಂಶ ಎಲ್ಲಿ ಸಿಕ್ಕಿತು?	Where did you get this data?
+1397	ಗ್ರಹ	graha	planet	noun		nature	ಭೂಮಿ ಒಂದು ಗ್ರಹ.	The Earth is a planet.
+1398	ವಿಶ್ಲೇಷಣೆ	vishleshane	analysis	noun		news	ಈ ಸುದ್ದಿಯ ವಿಶ್ಲೇಷಣೆ ಓದಿದೆ.	I read an analysis of this news.
+1399	ಚಳವಳಿ	calavali	movement, agitation	noun		news	ರೈತರ ಚಳವಳಿ ಬಹಳ ದಿನ ನಡೆಯಿತು.	The farmers' movement went on for many days.
+1400	ಕಾರ್ಖಾನೆ	kaarkhaane	factory	noun		work	ಅವರ ಅಪ್ಪ ಕಾರ್ಖಾನೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	His father works in a factory.
+1401	ಎದುರು	edaru	front, opposite	postp		grammar-words	ಅಂಗಡಿಯ ಎದುರು ಬಸ್ ನಿಲ್ದಾಣ ಇದೆ.	There is a bus stop in front of the shop.
+1402	ಮಾಜಿ	maaji	former, ex-	adj		people	ಅವರು ಮಾಜಿ ಮುಖ್ಯಮಂತ್ರಿ.	He is a former chief minister.
+1403	ಯುವ	yuva	young, youth	adj		people	ಯುವ ಜನರಿಗೆ ಈ ಕೆಲಸ ಇಷ್ಟ.	Young people like this work.
+1404	ಮುಂದುವರಿಸು	munduvarisu	to continue	verb		actions	ನೀವು ಮಾತು ಮುಂದುವರಿಸಿ.	Please continue speaking.
+1405	ಇರಿಸು	irisu	to keep, to place	verb		actions	ಈ ಪೆಟ್ಟಿಗೆಯನ್ನು ಮೇಜಿನ ಮೇಲೆ ಇರಿಸಿ.	Place this box on the table.
+1406	ಸಕ್ರಿಯ	sakriya	active	adj		describing	ಅವಳು ಸಂಘದಲ್ಲಿ ತುಂಬಾ ಸಕ್ರಿಯ.	She is very active in the association.
+1407	ಮುದ್ರಣ	mudrana	printing	noun		work	ಈ ಪುಸ್ತಕದ ಮುದ್ರಣ ಚೆನ್ನಾಗಿದೆ.	The printing of this book is good.
+1408	ಶರೀರ	shareera	body	noun		body	ನನ್ನ ಶರೀರ ಆಯಾಸವಾಗಿದೆ.	My body is tired.
+1409	ವಾದ್ಯ	vaadya	musical instrument	noun		city	ಅವನು ಒಂದು ವಾದ್ಯ ನುಡಿಸುತ್ತಾನೆ.	He plays a musical instrument.
+1410	ಸದ್ಯ	sadya	for now, at present; phew	adv		time	ಸದ್ಯ ನನಗೆ ಏನೂ ಬೇಡ.	For now I do not need anything.
+1411	ಪದ್ಯ	padya	poem, verse	noun		school	ಮಕ್ಕಳು ಪದ್ಯ ಹಾಡಿದರು.	The children sang a poem.
+1412	ನಾಡು	naadu	land, region, state	noun		city	ಕನ್ನಡ ನಾಡು ಬಹಳ ಸುಂದರ.	The Kannada land is very beautiful.
+1413	ಸಮಗ್ರ	samagra	comprehensive, whole	adj		describing	ಇದು ಸಮಗ್ರ ಮಾಹಿತಿ.	This is comprehensive information.
+1414	ಸೂಚನೆ	soocane	instruction, notice, hint	noun		work	ಬೋರ್ಡ್ ಮೇಲೆ ಸೂಚನೆ ಬರೆದಿದೆ.	An instruction is written on the board.
+1415	ಕ್ರಾಂತಿ	kraanti	revolution	noun		news	ಮೊಬೈಲ್ ಕ್ರಾಂತಿ ಎಲ್ಲರ ಜೀವನ ಬದಲಿಸಿತು.	The mobile revolution changed everyone's life.
+1416	ಹಾಸ್ಯ	haasya	humour, comedy	noun		feelings	ಅವರಿಗೆ ಹಾಸ್ಯ ಪ್ರಜ್ಞೆ ಜಾಸ್ತಿ.	He has a good sense of humour.
+1417	ತಾಪಮಾನ	taapamaana	temperature	noun		weather	ಇವತ್ತಿನ ತಾಪಮಾನ ಮೂವತ್ತು ಡಿಗ್ರಿ.	Today's temperature is thirty degrees.
+1418	ಬದಿ	badi	side, edge	noun		city	ರಸ್ತೆಯ ಬದಿಯಲ್ಲಿ ನಡೆಯಿರಿ.	Walk on the side of the road.
+1419	ಸಾಗಿಸು	saagisu	to transport, to carry	verb		actions	ಈ ಸಾಮಾನು ಲಾರಿಯಲ್ಲಿ ಸಾಗಿಸಿದರು.	They transported these goods in a lorry.
+1420	ರೇಖೆ	reekhe	line	noun		describing	ಈ ರೇಖೆಯ ಹಿಂದೆ ನಿಲ್ಲಿ.	Stand behind this line.
+1421	ಕೃತಕ	krutaka	artificial	adj		describing	ಇದು ಕೃತಕ ಹೂವು.	This is an artificial flower.
+1422	ರೇಡಿಯೋ	rediyo	radio	noun		home	ಅಜ್ಜ ರೇಡಿಯೋ ಕೇಳುತ್ತಾರೆ.	Grandfather listens to the radio.
+1423	ಪ್ರವೃತ್ತಿ	pravrutti	tendency, inclination	noun		describing	ಅವನಿಗೆ ಸುಳ್ಳು ಹೇಳುವ ಪ್ರವೃತ್ತಿ ಇದೆ.	He has a tendency to lie.
+1424	ಸ್ಥಾಪನೆ	sthaapane	establishment, founding	noun		work	ಈ ಶಾಲೆಯ ಸ್ಥಾಪನೆ ಎಪ್ಪತ್ತು ವರ್ಷದ ಹಿಂದೆ ಆಯಿತು.	This school was founded seventy years ago.
+1425	ಪ್ರಬಲ	prabala	strong, powerful	adj		describing	ಇದು ಪ್ರಬಲ ಕಾರಣ.	This is a strong reason.
+1426	ಆದೇಶ	aadesha	order, command	noun		work	ಮೇಲಧಿಕಾರಿಯ ಆದೇಶ ಬಂದಿದೆ.	The boss's order has come.
+1427	ಕೀಟ	keeta	insect	noun		nature	ಈ ಗಿಡಕ್ಕೆ ಕೀಟ ಬಂದಿದೆ.	Insects have attacked this plant.
+1428	ಲಿಪಿ	lipi	script (writing system)	noun		school	ಕನ್ನಡ ಲಿಪಿ ಬಹಳ ಸುಂದರ.	The Kannada script is very beautiful.
+1429	ಸರೋವರ	sarovara	lake	noun		nature	ಸರೋವರದ ಬಳಿ ಬಹಳ ಪಕ್ಷಿಗಳು ಇವೆ.	There are many birds near the lake.
+1430	ಖಂಡ	khamda	continent; piece	noun		nature	ಏಷ್ಯಾ ದೊಡ್ಡ ಖಂಡ.	Asia is a big continent.
+1431	ಚಿಹ್ನೆ	cihne	symbol, sign	noun		describing	ಈ ಚಿಹ್ನೆಯ ಅರ್ಥ ಏನು?	What does this symbol mean?
+1432	ಭಾರಿ	bhaari	huge, heavy, big	adj		describing	ನಿನ್ನೆ ಭಾರಿ ಮಳೆ ಬಂತು.	It rained very heavily yesterday.
+1433	ಕಂಡುಹಿಡಿ	kanduhidi	to find out, to discover	verb		actions	ನನ್ನ ಕೀ ಎಲ್ಲಿದೆ ಎಂದು ಕಂಡುಹಿಡಿಯಿರಿ.	Find out where my key is.
+1434	ಇನ್ನಷ್ಟು	innashtu	some more, even more	adv		grammar-words	ಇನ್ನಷ್ಟು ಅನ್ನ ಬೇಕಾ?	Do you want some more rice?
+1435	ಸಹಿ	sahi	signature; to sign	noun		work	ಇಲ್ಲಿ ಸಹಿ ಮಾಡಿ.	Sign here.
+1436	ಆತ್ಮ	aatma	soul, self	noun		feelings	ಅವರ ಆತ್ಮಕ್ಕೆ ಶಾಂತಿ ಸಿಗಲಿ.	May his soul rest in peace.
+1437	ದಂಪತಿ	dampati	couple, husband and wife	noun		family	ಆ ದಂಪತಿಗೆ ಇಬ್ಬರು ಮಕ್ಕಳು.	That couple has two children.
+1438	ವಿವಾದ	vivaada	controversy, dispute	noun		news	ಈ ವಿಷಯದಲ್ಲಿ ದೊಡ್ಡ ವಿವಾದ ಆಯಿತು.	A big controversy arose over this matter.
+1439	ಆಗಾಗ್ಗೆ	aagaagge	often, now and then	adv		time	ನಾನು ಆಗಾಗ್ಗೆ ಅವರನ್ನು ಭೇಟಿಯಾಗುತ್ತೇನೆ.	I meet him often.
+1440	ತಡೆಗಟ್ಟು	tadegattu	to prevent	verb		health	ರೋಗವನ್ನು ತಡೆಗಟ್ಟಲು ಕೈ ತೊಳೆಯಿರಿ.	Wash your hands to prevent disease.
+1441	ವಿಶಾಲ	vishaala	wide, spacious	adj		describing	ಅವರ ಮನೆ ವಿಶಾಲವಾಗಿದೆ.	Their house is spacious.
+1442	ಅಪರಾಧ	aparaadha	crime, offence	noun		news	ಇದು ಗಂಭೀರ ಅಪರಾಧ.	This is a serious crime.
+1443	ಪರಿಶೀಲಿಸು	parishilisu	to check, to examine	verb		work	ದಯವಿಟ್ಟು ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.	Please check the documents.
+1444	ಆಯೋಜಿಸು	aayojisu	to organise	verb		work	ನಾವು ಹಬ್ಬದ ಕಾರ್ಯಕ್ರಮ ಆಯೋಜಿಸಿದ್ದೇವೆ.	We have organised a festival programme.
+1445	ವಿಜಯ	vijaya	victory	noun		news	ನಮ್ಮ ತಂಡಕ್ಕೆ ವಿಜಯ ಸಿಕ್ಕಿತು.	Our team got the victory.
+1446	ಪ್ರತಿನಿಧಿ	pratinidhi	representative	noun		work	ಕಂಪೆನಿಯ ಪ್ರತಿನಿಧಿ ಬಂದರು.	The company's representative came.
+1447	ಗ್ರಾಮೀಣ	graameena	rural	adj		describing	ಅವರು ಗ್ರಾಮೀಣ ಪ್ರದೇಶದಲ್ಲಿ ಬೆಳೆದರು.	He grew up in a rural area.
+1448	ಕಿರಿಯ	kiriya	younger, junior	adj		family	ಅವಳು ನನ್ನ ಕಿರಿಯ ತಂಗಿ.	She is my younger sister.
+1449	ಅನುಕೂಲ	anukoola	convenience, advantage	noun		describing	ಇಲ್ಲಿ ಎಲ್ಲಾ ಅನುಕೂಲ ಇದೆ.	There is every convenience here.
+1450	ಅವಶ್ಯಕತೆ	avashyakate	need, necessity	noun		describing	ಇದರ ಅವಶ್ಯಕತೆ ಇಲ್ಲ.	There is no need for this.
+1451	ಕಾಣಿಸು	kaanisu	to show, to appear, to be visible	verb		actions	ಆ ಬೆಟ್ಟ ಇಲ್ಲಿಂದ ಕಾಣಿಸುತ್ತದೆ.	That hill is visible from here.
+1452	ಉಕ್ಕು	ukku	steel; to overflow	noun		home	ಈ ಪಾತ್ರೆ ಉಕ್ಕಿನದು.	This vessel is made of steel.
+1453	ಹಾನಿ	haani	damage, harm	noun		describing	ಮಳೆಯಿಂದ ಬೆಳೆಗೆ ಹಾನಿ ಆಯಿತು.	The crop was damaged by the rain.
+1454	ತರಹ	taraha	kind, sort, like	noun		describing	ಅದು ಹಾವಿನ ತರಹ ಕಾಣುತ್ತದೆ.	It looks like a snake.
+1455	ಪೂರೈಕೆ	pooraike	supply	noun		money	ನೀರಿನ ಪೂರೈಕೆ ನಿಂತಿದೆ.	The water supply has stopped.
+1456	ಅದ್ಭುತ	adbhuta	wonderful, amazing	adj		describing	ಅದು ಅದ್ಭುತ ಅನುಭವ.	It was an amazing experience.
+1457	ನಿರ್ಣಯ	nirnaya	resolution, decision	noun		work	ಸಭೆಯಲ್ಲಿ ಒಂದು ನಿರ್ಣಯ ಮಾಡಿದರು.	They passed a resolution in the meeting.
+1458	ಶಿಲ್ಪ	shilpa	sculpture	noun		city	ಬೇಲೂರಿನ ಶಿಲ್ಪಗಳು ಪ್ರಸಿದ್ಧ.	The sculptures of Belur are famous.
+1459	ಸ್ವಾಭಾವಿಕ	svaabhaavika	natural, spontaneous	adj		describing	ಅವನ ಮಾತು ಸ್ವಾಭಾವಿಕವಾಗಿತ್ತು.	His speech was natural.
+1460	ಸಮ್ಮೇಳನ	sammelana	conference, convention	noun		work	ಸಾಹಿತ್ಯ ಸಮ್ಮೇಳನ ಮೈಸೂರಿನಲ್ಲಿ ನಡೆಯಿತು.	The literature conference took place in Mysuru.
+1461	ಶುದ್ಧ	shuddha	pure, clean	adj		describing	ಶುದ್ಧ ಕುಡಿಯುವ ನೀರು ಬೇಕು.	We need clean drinking water.
+1462	ವೀಕ್ಷಿಸು	veekshisu	to watch, to view	verb		actions	ನಾವು ಪಂದ್ಯವನ್ನು ವೀಕ್ಷಿಸಿದೆವು.	We watched the match.
+1463	ಬರವಣಿಗೆ	baravanige	writing	noun		school	ಅವನ ಬರವಣಿಗೆ ಸ್ಪಷ್ಟವಾಗಿದೆ.	His handwriting is clear.
+1464	ವಿರೋಧಿ	virodhi	opponent; opposing	noun		news	ಅವರ ವಿರೋಧಿಗಳು ಹೆಚ್ಚು.	He has many opponents.
+1465	ಚಿಂತನೆ	cintane	thinking, thought	noun		feelings	ಇದರ ಬಗ್ಗೆ ಸ್ವಲ್ಪ ಚಿಂತನೆ ಮಾಡಿ.	Give some thought to this.
+1466	ಹೊಸದಾಗಿ	hosadaagi	newly, afresh	adv		time	ನಾವು ಹೊಸದಾಗಿ ಒಂದು ಮನೆ ಕಟ್ಟಿದೆವು.	We built a house newly.
+1467	ಖರೀದಿಸು	kharidisu	to buy, to purchase	verb		money	ನಾನು ಒಂದು ಹೊಸ ಫೋನ್ ಖರೀದಿಸಿದೆ.	I bought a new phone.
+1468	ಮರಿ	mari	young one, baby animal	noun		nature	ಬೆಕ್ಕು ಮೂರು ಮರಿ ಹಾಕಿದೆ.	The cat has had three kittens.
+1469	ಬಿಂದು	bindu	drop, dot, point	noun		describing	ಒಂದು ಬಿಂದು ನೀರೂ ಇಲ್ಲ.	There is not even a drop of water.
+1470	ವಂಶ	vamsha	lineage, dynasty, family line	noun		family	ಅವರದು ದೊಡ್ಡ ವಂಶ.	They come from a big family line.
+1471	ಪ್ರಕಟಣೆ	prakatane	announcement, publication	noun		news	ಶಾಲೆಯ ಪ್ರಕಟಣೆ ಓದಿ.	Read the school's announcement.
+1472	ಪುಟ್ಟ	putta	tiny, little	adj		describing	ಅವಳು ಪುಟ್ಟ ಹುಡುಗಿ.	She is a little girl.
+1473	ಸಾಲು	saalu	row, line, queue	noun		describing	ಅಂಗಡಿಯ ಮುಂದೆ ಸಾಲು ಇತ್ತು.	There was a queue in front of the shop.
+1474	ಸದಾ	sadaa	always	adv		time	ಅವರು ಸದಾ ನಗುತ್ತಿರುತ್ತಾರೆ.	He is always smiling.
+1475	ಬೇರು	beru	root	noun		nature	ಈ ಮರದ ಬೇರು ತುಂಬಾ ಆಳ.	The root of this tree is very deep.
+1476	ದೃಷ್ಟಿಕೋನ	drushtikoona	point of view, perspective	noun		feelings	ನನ್ನ ದೃಷ್ಟಿಕೋನ ಬೇರೆ ಇದೆ.	My point of view is different.
+1477	ಹೋರಾಡು	hooraadu	to fight, to struggle	verb		actions	ಅವರು ಹಕ್ಕಿಗಾಗಿ ಹೋರಾಡಿದರು.	They fought for their rights.
+1478	ಇಲ್ಲವೆ	illave	or else, otherwise	conj		grammar-words	ನೀವು ಬನ್ನಿ ಇಲ್ಲವೆ ಫೋನ್ ಮಾಡಿ.	Either come or phone.
+1479	ಸಹಾಯಕ	sahaayaka	assistant, helper	noun		work	ಅವರ ಸಹಾಯಕ ಬಂದಿದ್ದಾರೆ.	His assistant has come.
+1480	ಸೌಂದರ್ಯ	soundarya	beauty	noun		describing	ಈ ಸ್ಥಳದ ಸೌಂದರ್ಯ ನೋಡಿ.	Look at the beauty of this place.
+1481	ಮಧ್ಯಮ	madhyama	middle, medium	adj		describing	ನನಗೆ ಮಧ್ಯಮ ಗಾತ್ರದ ಅಂಗಿ ಬೇಕು.	I want a medium-size shirt.
+1482	ನಟಿ	nati	actress	noun		work	ಆ ನಟಿ ತುಂಬಾ ಪ್ರಸಿದ್ಧ.	That actress is very famous.
+1483	ಗೋಲು	goolu	goal (sport)	noun		school	ಅವನು ಎರಡು ಗೋಲು ಹೊಡೆದ.	He scored two goals.
+1484	ಉಷ್ಣ	ushna	heat, warm	noun		weather	ಇವತ್ತು ಉಷ್ಣ ಹೆಚ್ಚು.	The heat is high today.
+1485	ಕಂಬ	kamba	pillar, pole	noun		city	ವಿದ್ಯುತ್ ಕಂಬ ಬಿದ್ದಿದೆ.	The electric pole has fallen.
+1486	ಈಗಾಗಲೇ	iigaagale	already, by now	adv		time	ನಾನು ಈಗಾಗಲೇ ಊಟ ಮಾಡಿದೆ.	I have already eaten.
+1487	ಸ್ವಯಂ	svayam	self, on one's own	adj		describing	ಇದು ಸ್ವಯಂ ಸೇವಕರ ಕೆಲಸ.	This is the work of volunteers.
+1488	ಋತು	rutu	season	noun		weather	ಮಳೆಯ ಋತು ಶುರುವಾಗಿದೆ.	The rainy season has begun.
+1489	ಸೃಷ್ಟಿ	srushti	creation	noun		nature	ಇದು ದೇವರ ಸೃಷ್ಟಿ.	This is God's creation.
+1490	ಪರೀಕ್ಷಿಸು	pareekshisu	to test, to examine	verb		health	ಡಾಕ್ಟರ್ ನನ್ನನ್ನು ಪರೀಕ್ಷಿಸಿದರು.	The doctor examined me.
+1491	ವಹಿವಾಟು	vahivaatu	business transactions, turnover	noun		money	ಅಂಗಡಿಯ ವಹಿವಾಟು ಚೆನ್ನಾಗಿದೆ.	The shop's business is good.
+1492	ಜನತೆ	janate	the people, public	noun		news	ಜನತೆಗೆ ಶುಭಾಶಯಗಳು.	Greetings to the people.
+1493	ಹುದ್ದೆ	hudde	post, position, job	noun		work	ಈ ಹುದ್ದೆಗೆ ಅರ್ಜಿ ಹಾಕಿ.	Apply for this post.
+1494	ವರ್ತನೆ	vartane	behaviour	noun		people	ಮಕ್ಕಳ ವರ್ತನೆ ಚೆನ್ನಾಗಿದೆ.	The children's behaviour is good.
+1495	ಹೊಡೆತ	hodeta	blow, hit, stroke	noun		body	ಅವನ ಹೊಡೆತಕ್ಕೆ ಚೆಂಡು ದೂರ ಹೋಯಿತು.	The ball went far with his hit.
+1496	ಸಿಕ್ಕು	sikku	to get, to be found, to meet	verb		actions	ನನಗೆ ಹಳೆಯ ಗೆಳೆಯ ಸಿಕ್ಕಿದ.	I met an old friend.
+1497	ಮುಖಾಂತರ	mukhaantara	through, by means of	postp		grammar-words	ಇಮೇಲ್ ಮುಖಾಂತರ ಕಳಿಸಿ.	Send it by email.
+1498	ಚಿತ್ರರಂಗ	citraranga	film industry	noun		work	ಅವರು ಕನ್ನಡ ಚಿತ್ರರಂಗದ ನಟ.	He is an actor of the Kannada film industry.
+1499	ಲೋಕ	loka	world	noun		describing	ಲೋಕ ತುಂಬಾ ದೊಡ್ಡದು.	The world is very big.
+1500	ರಹಸ್ಯ	rahasya	secret	noun		describing	ಇದು ಯಾರಿಗೂ ಹೇಳಬೇಡಿ, ರಹಸ್ಯ.	Do not tell anyone, it is a secret.
+1501	ದೂರವಾಣಿ	doorvaani	telephone	noun		tech	ನಿಮ್ಮ ದೂರವಾಣಿ ಸಂಖ್ಯೆ ಏನು?	What is your telephone number?
+1502	ಸಹೋದರ	sahodara	brother	noun		family	ಅವರು ನನ್ನ ಸಹೋದರ.	He is my brother.
+1503	ಪ್ರೇಕ್ಷಕ	prekshaka	spectator, audience member	noun		city	ಪ್ರೇಕ್ಷಕರು ಜೋರಾಗಿ ಚಪ್ಪಾಳೆ ತಟ್ಟಿದರು.	The audience clapped loudly.
+1504	ನಿಧಿ	nidhi	fund, treasure	noun		money	ಈ ನಿಧಿ ಬಡವರಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.	This fund helps the poor.
+1505	ಕಲಿಕೆ	kalike	learning	noun		school	ಮಕ್ಕಳ ಕಲಿಕೆ ಚೆನ್ನಾಗಿದೆ.	The children's learning is good.
+1506	ಮಿತಿ	miti	limit	noun		describing	ಇದಕ್ಕೆ ಒಂದು ಮಿತಿ ಇದೆ.	There is a limit to this.
+1507	ತಾನೇ	taane	by itself, on its own (emphatic)	pron		grammar-words	ಬಾಗಿಲು ತಾನೇ ತೆರೆಯಿತು.	The door opened by itself.
+1508	ಗಾಜು	gaaju	glass (material)	noun		home	ಕಿಟಕಿಯ ಗಾಜು ಒಡೆದಿದೆ.	The window glass is broken.
+1509	ಭಾಷಣ	bhaashana	speech, lecture	noun		work	ಮುಖ್ಯಮಂತ್ರಿಯ ಭಾಷಣ ಕೇಳಿದಿರಾ?	Did you hear the chief minister's speech?
+1510	ಅಪರೂಪ	aparoopa	rare, unusual	adj		describing	ಇದು ಅಪರೂಪದ ಹಣ್ಣು.	This is a rare fruit.
+1511	ಪ್ರತಿಮೆ	pratime	statue	noun		city	ವೃತ್ತದಲ್ಲಿ ಗಾಂಧಿಯ ಪ್ರತಿಮೆ ಇದೆ.	There is a statue of Gandhi in the circle.
+1512	ಇಲ್ಲದೆ	illade	without	postp		grammar-words	ಸಕ್ಕರೆ ಇಲ್ಲದೆ ಚಹಾ ಕೊಡಿ.	Give me tea without sugar.
+1513	ಅಭಿಮಾನಿ	abhimaani	fan, admirer	noun		people	ನಾನು ರಾಜ್‌ಕುಮಾರ್ ಅವರ ಅಭಿಮಾನಿ.	I am a fan of Rajkumar.
+1514	ಪರಿವರ್ತಿಸು	parivartisu	to convert, to change	verb		actions	ಈ ಹಣವನ್ನು ಡಾಲರ್‌ಗೆ ಪರಿವರ್ತಿಸಿ.	Convert this money into dollars.
+1515	ಉಚಿತ	ucita	free of cost; proper	adj		money	ಇಲ್ಲಿ ಉಚಿತ ವೈ-ಫೈ ಇದೆ.	There is free Wi-Fi here.
+1516	ತಾತ್ಕಾಲಿಕ	taatkaalika	temporary	adj		describing	ಇದು ತಾತ್ಕಾಲಿಕ ವ್ಯವಸ್ಥೆ.	This is a temporary arrangement.
+1517	ತಪ್ಪಿಸು	tappisu	to avoid, to miss, to dodge	verb		actions	ನಾನು ಬಸ್ ತಪ್ಪಿಸಿಕೊಂಡೆ.	I missed the bus.
+1518	ಪ್ರಬಂಧ	prabandha	essay	noun		school	ನಾನು ಪರಿಸರದ ಬಗ್ಗೆ ಪ್ರಬಂಧ ಬರೆದೆ.	I wrote an essay on the environment.
+1519	ಕಿರಣ	kirana	ray, beam	noun		nature	ಬೆಳಗ್ಗೆ ಸೂರ್ಯನ ಕಿರಣ ಕಿಟಕಿಯಿಂದ ಬಂತು.	The sun's rays came in through the window in the morning.
+1520	ಇಬ್ಬರೂ	ibbaroo	both (people)	pron		grammar-words	ಇಬ್ಬರೂ ಒಟ್ಟಿಗೆ ಬನ್ನಿ.	Both of you come together.
+1521	ಪ್ರತಿಭೆ	pratibhe	talent	noun		people	ಅವಳಿಗೆ ಹಾಡುವ ಪ್ರತಿಭೆ ಇದೆ.	She has the talent of singing.
+1522	ಗರಿಷ್ಠ	garishtha	maximum, highest	adj		numbers	ಗರಿಷ್ಠ ಎಷ್ಟು ಜನ ಬರಬಹುದು?	What is the maximum number of people who can come?
+1523	ಅನುವಾದ	anuvaada	translation	noun		school	ಈ ಪುಸ್ತಕ ಕನ್ನಡಕ್ಕೆ ಅನುವಾದ ಆಗಿದೆ.	This book has been translated into Kannada.
+1524	ಎಚ್ಚರಿಕೆ	eccarike	warning, caution	noun		describing	ರಸ್ತೆ ದಾಟುವಾಗ ಎಚ್ಚರಿಕೆ ಇರಲಿ.	Be careful while crossing the road.
+1525	ತಂತ್ರಾಂಶ	tantraamsha	software	noun		tech	ಈ ತಂತ್ರಾಂಶ ಉಚಿತ.	This software is free.
+1526	ವೈಶಿಷ್ಟ್ಯ	vaishishtya	speciality, feature	noun		describing	ಈ ಊರಿನ ವೈಶಿಷ್ಟ್ಯ ಏನು?	What is the speciality of this town?
+1527	ಪಡೆದುಕೊಳ್ಳು	padedukollu	to get, to obtain (for oneself)	verb		actions	ಅವನು ಕೆಲಸ ಪಡೆದುಕೊಂಡ.	He got a job.
+1528	ಬಯಲು	bayalu	open ground, plain	noun		nature	ಮಕ್ಕಳು ಬಯಲಿನಲ್ಲಿ ಆಡುತ್ತಿದ್ದಾರೆ.	The children are playing in the open field.
+1529	ಹವಾಮಾನ	havaamaana	weather, climate	noun		weather	ಇವತ್ತಿನ ಹವಾಮಾನ ಹೇಗಿದೆ?	How is the weather today?
+1530	ಮಾರ್ಗದರ್ಶನ	maargadarshana	guidance	noun		work	ನಿಮ್ಮ ಮಾರ್ಗದರ್ಶನ ಬೇಕು.	I need your guidance.
+1531	ಉಲ್ಲೇಖ	ullekha	reference, mention	noun		school	ಪುಸ್ತಕದಲ್ಲಿ ಇದರ ಉಲ್ಲೇಖ ಇದೆ.	There is a reference to this in the book.
+1532	ವಿರೋಧಿಸು	virodhisu	to oppose	verb		actions	ಜನ ಈ ಯೋಜನೆಯನ್ನು ವಿರೋಧಿಸಿದರು.	People opposed this scheme.
+1533	ಮಹಾ	mahaa	great, huge	adj		describing	ಇದು ಮಹಾ ಸಾಧನೆ.	This is a great achievement.
+1534	ಮಂಟಪ	mantapa	pavilion, hall (e.g. wedding)	noun		city	ಮದುವೆ ಮಂಟಪ ಅಲಂಕಾರವಾಗಿದೆ.	The wedding hall is decorated.
+1535	ನೋಟ	noota	look, glance, view	noun		describing	ಆ ಕಟ್ಟಡದ ನೋಟ ಸುಂದರವಾಗಿದೆ.	The view of that building is lovely.
+1536	ಸ್ಥಿರ	sthira	stable, fixed	adj		describing	ಈ ಟೇಬಲ್ ಸ್ಥಿರವಾಗಿಲ್ಲ.	This table is not stable.
+1537	ಕಂದು	kandu	brown; baby, little one	adj		describing	ಅವಳು ಕಂದು ಬಣ್ಣದ ಸೀರೆ ಉಟ್ಟಿದ್ದಾಳೆ.	She is wearing a brown saree.
+1538	ಹಿಂದಿರುಗು	hindirugu	to return, to go back	verb		travel	ನಾವು ನಾಳೆ ಹಿಂದಿರುಗುತ್ತೇವೆ.	We will return tomorrow.
+1539	ಸ್ವಭಾವ	svabhaava	nature, temperament	noun		people	ಅವನ ಸ್ವಭಾವ ತುಂಬಾ ಒಳ್ಳೆಯದು.	His nature is very good.
+1540	ಹರಿವು	harivu	flow	noun		nature	ನದಿಯ ಹರಿವು ಜೋರಾಗಿದೆ.	The river's flow is strong.
+1541	ಸರಿಸುಮಾರು	sarisumaaru	approximately, roughly	adv		numbers	ಸರಿಸುಮಾರು ಹತ್ತು ಗಂಟೆಗೆ ಬನ್ನಿ.	Come at roughly ten o'clock.
+1542	ತಕ್ಕಂತೆ	takkamte	accordingly, suitably	adv		grammar-words	ಅವರಿಗೆ ತಕ್ಕಂತೆ ಮಾತಾಡಿ.	Speak appropriately to them.
+1543	ಸ್ಮಾರಕ	smaaraka	monument, memorial	noun		city	ಇದು ಐತಿಹಾಸಿಕ ಸ್ಮಾರಕ.	This is a historic monument.
+1544	ನೇಮಿಸು	nemisu	to appoint, to assign	verb		work	ಅವರನ್ನು ಮ್ಯಾನೇಜರ್ ಆಗಿ ನೇಮಿಸಿದರು.	They appointed him as manager.
+1545	ಸ್ನಾಯು	snaayu	muscle	noun		body	ವ್ಯಾಯಾಮದಿಂದ ಸ್ನಾಯು ಬಲವಾಗುತ್ತದೆ.	Exercise makes muscles strong.
+1546	ಸಾಮಗ್ರಿ	saamagri	materials, supplies	noun		work	ಕಟ್ಟಡದ ಸಾಮಗ್ರಿ ಬಂದಿದೆ.	The building materials have come.
+1547	ಭಾಗಶಃ	bhaagashaha	partly, in part	adv		grammar-words	ಕೆಲಸ ಭಾಗಶಃ ಮುಗಿದಿದೆ.	The work is partly done.
+1548	ಯಶಸ್ವಿ	yashasvi	successful	adj		describing	ಕಾರ್ಯಕ್ರಮ ಯಶಸ್ವಿಯಾಯಿತು.	The programme was a success.
+1549	ಭರವಸೆ	bharavase	assurance, hope, promise	noun		feelings	ನನಗೆ ನಿಮ್ಮ ಮೇಲೆ ಭರವಸೆ ಇದೆ.	I have hope in you.
+1550	ಮೆಚ್ಚುಗೆ	meccuge	appreciation, liking	noun		feelings	ಎಲ್ಲರಿಗೂ ನಿಮ್ಮ ಹಾಡು ಮೆಚ್ಚುಗೆಯಾಯಿತು.	Everyone liked your song.
+1551	ಆರ್ಥಿಕತೆ	aarthikate	economy	noun		money	ದೇಶದ ಆರ್ಥಿಕತೆ ಬೆಳೆಯುತ್ತಿದೆ.	The country's economy is growing.
+1552	ಫಲಕ	phalaka	board, signboard, plaque	noun		city	ರಸ್ತೆ ಫಲಕ ಕನ್ನಡದಲ್ಲಿದೆ.	The road sign is in Kannada.
+1553	ಮುಂಚಿತವಾಗಿ	munciitavaagi	in advance, beforehand	adv		time	ದಯವಿಟ್ಟು ಮುಂಚಿತವಾಗಿ ತಿಳಿಸಿ.	Please tell me in advance.
+1554	ಬಳಕೆದಾರ	balakedaara	user	noun		tech	ಈ ಆಪ್‌ನ ಬಳಕೆದಾರರು ಹೆಚ್ಚು.	This app has many users.
+1555	ವಾಯು	vaayu	air, wind	noun		nature	ಇಲ್ಲಿ ವಾಯು ಶುದ್ಧವಾಗಿದೆ.	The air is clean here.
+1556	ಟೀಕೆ	teeke	criticism, comment	noun		news	ಅವರ ಮೇಲೆ ತುಂಬಾ ಟೀಕೆ ಬಂತು.	There was a lot of criticism of him.
+1557	ಊಹಿಸು	oohisu	to guess, to imagine	verb		actions	ನಾನು ಏನು ತಂದಿದ್ದೇನೆ ಊಹಿಸಿ.	Guess what I have brought.
+1558	ಸಂಪರ್ಕಿಸು	samparkisu	to contact, to connect	verb		work	ನೀವು ನನ್ನನ್ನು ಈ ನಂಬರ್‌ನಲ್ಲಿ ಸಂಪರ್ಕಿಸಿ.	Contact me on this number.
+1559	ದೀರ್ಘ	deergha	long (time/length)	adj		describing	ಇದು ದೀರ್ಘ ಪ್ರಯಾಣ.	This is a long journey.
+1560	ನೋಡಿಕೊಳ್ಳು	noodikollu	to look after, to take care of	verb		actions	ನೀವು ಮಕ್ಕಳನ್ನು ನೋಡಿಕೊಳ್ಳಿ.	Look after the children.
+1561	ತೆಗೆದುಹಾಕು	tegeduhaaku	to remove, to take out	verb		actions	ಈ ಕಸ ತೆಗೆದುಹಾಕಿ.	Remove this rubbish.
+1562	ವಸತಿ	vasati	accommodation, residence	noun		travel	ನಮಗೆ ವಸತಿ ವ್ಯವಸ್ಥೆ ಆಗಿದೆ.	Accommodation has been arranged for us.
+1563	ಪೋಷಕ	poshaka	parent, guardian; nourishing	noun		family	ಪೋಷಕರ ಸಭೆ ನಾಳೆ ಇದೆ.	The parents' meeting is tomorrow.
+1564	ಶಾಶ್ವತ	shaashvata	permanent	adj		describing	ನನಗೆ ಶಾಶ್ವತ ಕೆಲಸ ಸಿಕ್ಕಿತು.	I got a permanent job.
+1565	ಸಾಹಸ	saahasa	adventure, daring act	noun		actions	ಅವನು ಸಾಹಸ ಇಷ್ಟಪಡುತ್ತಾನೆ.	He likes adventure.
+1566	ವರ್ಣ	varna	colour	noun		describing	ಕಾಮನಬಿಲ್ಲಿನಲ್ಲಿ ಏಳು ವರ್ಣ ಇವೆ.	A rainbow has seven colours.
+1567	ಶೀರ್ಷಿಕೆ	sheershike	title, headline	noun		news	ಈ ಲೇಖನದ ಶೀರ್ಷಿಕೆ ಏನು?	What is the title of this article?
+1568	ನೈಜ	naija	real, genuine	adj		describing	ಇದು ನೈಜ ಘಟನೆ.	This is a real incident.
+1569	ಗೆಲುವು	geluvu	win, victory	noun		news	ನಮ್ಮ ತಂಡಕ್ಕೆ ಗೆಲುವು ಸಿಕ್ಕಿತು.	Our team got a win.
+1570	ಪ್ರವಾಸಿ	pravaasi	tourist, traveller	noun		travel	ಇಲ್ಲಿಗೆ ಬಹಳ ಪ್ರವಾಸಿಗಳು ಬರುತ್ತಾರೆ.	Many tourists come here.
+1571	ಪ್ರೋತ್ಸಾಹ	protsaaha	encouragement	noun		feelings	ನಿಮ್ಮ ಪ್ರೋತ್ಸಾಹಕ್ಕೆ ಧನ್ಯವಾದ.	Thank you for your encouragement.
+1572	ಪತಿ	pati	husband	noun		family	ಅವರ ಪತಿ ವೈದ್ಯರು.	Her husband is a doctor.
+1573	ಸಂಸತ್ತು	samsattu	parliament	noun		news	ಸಂಸತ್ತಿನ ಅಧಿವೇಶನ ಶುರುವಾಗಿದೆ.	The parliament session has started.
+1574	ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ	shastracikitse	surgery	noun		health	ಅವರಿಗೆ ನಾಳೆ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಇದೆ.	He has surgery tomorrow.
+1575	ಸಮಾನ	samaana	equal, similar	adj		describing	ಎಲ್ಲರಿಗೂ ಸಮಾನ ಹಕ್ಕು ಇದೆ.	Everyone has equal rights.
+1576	ನಿವಾಸಿ	nivaasi	resident	noun		people	ನಾನು ಈ ಬಡಾವಣೆಯ ನಿವಾಸಿ.	I am a resident of this neighbourhood.
+1577	ಉಡುಪು	udupu	clothes, dress	noun		home	ಅವಳ ಉಡುಪು ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	Her dress is very nice.
+1578	ಪೂರ್ಣಗೊಳಿಸು	poornagolisu	to complete, to finish	verb		actions	ನಾವು ಕೆಲಸ ಪೂರ್ಣಗೊಳಿಸಿದೆವು.	We completed the work.
+1579	ಆದ್ಯತೆ	aadyate	priority, preference	noun		describing	ಆರೋಗ್ಯಕ್ಕೆ ಮೊದಲ ಆದ್ಯತೆ ಕೊಡಿ.	Give first priority to health.
+1580	ಪೂರ್ತಿ	poorti	full, entire, complete	adj		describing	ಪೂರ್ತಿ ಹಣ ಕೊಟ್ಟಿದ್ದೇನೆ.	I have paid the full money.
+1581	ಹೆಚ್ಚಳ	heccala	increase, rise	noun		money	ಪೆಟ್ರೋಲ್ ಬೆಲೆಯಲ್ಲಿ ಹೆಚ್ಚಳ ಆಗಿದೆ.	There has been a rise in the petrol price.
+1582	ನೀರಾವರಿ	neeraavari	irrigation	noun		work	ಈ ಹೊಲಕ್ಕೆ ನೀರಾವರಿ ಇದೆ.	This field has irrigation.
+1583	ಆಶ್ರಯ	aashraya	shelter, refuge	noun		home	ಮಳೆಯಲ್ಲಿ ನಾವು ಅಂಗಡಿಯಲ್ಲಿ ಆಶ್ರಯ ಪಡೆದೆವು.	We took shelter in a shop in the rain.
+1584	ಹೋಲಿಕೆ	holike	comparison, resemblance	noun		describing	ಅವಳಿಗೆ ಅಮ್ಮನ ಹೋಲಿಕೆ ಇದೆ.	She resembles her mother.
+1585	ಶೇಕಡಾ	shekadaa	percent	noun		numbers	ಅವನಿಗೆ ತೊಂಬತ್ತು ಶೇಕಡಾ ಅಂಕ ಬಂದಿದೆ.	He got ninety percent marks.
+1586	ಅಭ್ಯರ್ಥಿ	abhyarthi	candidate	noun		work	ಈ ಹುದ್ದೆಗೆ ನೂರು ಅಭ್ಯರ್ಥಿಗಳು ಬಂದರು.	A hundred candidates came for this post.
+1587	ಲಿಂಗ	limga	gender, sex	noun		people	ಅರ್ಜಿಯಲ್ಲಿ ಲಿಂಗ ಬರೆಯಿರಿ.	Write the gender in the application.
+1588	ರಾಗ	raaga	raga, tune, melody	noun		city	ಈ ಹಾಡು ಯಾವ ರಾಗದಲ್ಲಿದೆ?	In which raga is this song?
+1589	ಪ್ರಖ್ಯಾತ	prakhyaata	famous, well-known	adj		describing	ಅವರು ಪ್ರಖ್ಯಾತ ಗಾಯಕರು.	She is a famous singer.
+1590	ಸ್ತ್ರೀ	stree	woman, female	noun		people	ಇದು ಸ್ತ್ರೀಯರ ಕೋಣೆ.	This is the women's room.
+1591	ಕರಗು	karagu	to melt, to dissolve	verb		actions	ಐಸ್ ಬಿಸಿಲಿನಲ್ಲಿ ಕರಗಿತು.	The ice melted in the sun.
+1592	ಬಾಹ್ಯಾಕಾಶ	baahyaakaasha	outer space	noun		nature	ಬಾಹ್ಯಾಕಾಶಕ್ಕೆ ಹೋಗುವುದು ಅವನ ಕನಸು.	Going to space is his dream.
+1593	ವಿರೋಧ	virodha	opposition, objection	noun		news	ಈ ಯೋಜನೆಗೆ ವಿರೋಧ ಇದೆ.	There is opposition to this scheme.
+1594	ಪ್ರಯಾಣಿಕ	prayaanika	passenger, traveller	noun		travel	ಬಸ್ಸಿನಲ್ಲಿ ಹತ್ತು ಪ್ರಯಾಣಿಕರು ಇದ್ದರು.	There were ten passengers in the bus.
+1595	ಗೌರವಿಸು	gauravisu	to respect, to honour	verb		feelings	ಹಿರಿಯರನ್ನು ಗೌರವಿಸಬೇಕು.	We must respect elders.
+1596	ಗೃಹ	gruha	home, house (formal)	noun		home	ಇದು ಗೃಹ ಬಳಕೆಯ ವಸ್ತು.	This is a household item.
+1597	ದೋಷ	dosha	fault, defect	noun		describing	ಈ ಯಂತ್ರದಲ್ಲಿ ದೋಷ ಇದೆ.	This machine has a fault.
+1598	ಬಂಧಿಸು	bandhisu	to arrest, to tie	verb		news	ಪೊಲೀಸರು ಕಳ್ಳನನ್ನು ಬಂಧಿಸಿದರು.	The police arrested the thief.
+1599	ಬಂಧ	bandha	bond, tie	noun		people	ಅವರ ನಡುವೆ ಒಳ್ಳೆಯ ಬಂಧ ಇದೆ.	They share a good bond.
+1600	ಪರಿಣಾಮಕಾರಿ	parinaamakaari	effective	adj		describing	ಈ ಔಷಧ ಪರಿಣಾಮಕಾರಿಯಾಗಿದೆ.	This medicine is effective.
+1601	ಉದ್ಯಾನ	udyaana	park, garden	noun		city	ನಾವು ಸಂಜೆ ಉದ್ಯಾನಕ್ಕೆ ಹೋಗುತ್ತೇವೆ.	We go to the park in the evening.
+1602	ಸಂಪಾದಿಸು	sampaadisu	to earn, to acquire, to edit	verb		money	ಅವನು ತಿಂಗಳಿಗೆ ಚೆನ್ನಾಗಿ ಸಂಪಾದಿಸುತ್ತಾನೆ.	He earns well every month.
+1603	ತೀರಾ	teeraa	extremely, utterly	adv		describing	ಇದು ತೀರಾ ಕೆಟ್ಟದಾಗಿದೆ.	This is extremely bad.
+1604	ಗೂಡು	goodu	nest, hive, cage	noun		nature	ಮರದಲ್ಲಿ ಹಕ್ಕಿಯ ಗೂಡು ಇದೆ.	There is a bird's nest in the tree.
+1605	ದರ್ಶನ	darshana	darshan, sight, view	noun		people	ನಾವು ದೇವರ ದರ್ಶನ ಮಾಡಿದೆವು.	We had darshan of the deity.
+1606	ಪರಿವರ್ತನೆ	parivartane	change, transformation	noun		describing	ಅವನಲ್ಲಿ ದೊಡ್ಡ ಪರಿವರ್ತನೆ ಆಗಿದೆ.	A big change has come over him.
+1607	ಕೊಬ್ಬು	kobbu	fat; arrogance	noun		health	ಈ ಆಹಾರದಲ್ಲಿ ಕೊಬ್ಬು ಜಾಸ್ತಿ.	This food has a lot of fat.
+1608	ಬಹುಮಾನ	bahumaana	prize, reward	noun		school	ಅವಳಿಗೆ ಮೊದಲ ಬಹುಮಾನ ಬಂತು.	She won the first prize.
+1609	ಸಂಚಾರ	samcaara	traffic, movement, travel	noun		travel	ಇಲ್ಲಿ ಸಂಚಾರ ದಟ್ಟಣೆ ಹೆಚ್ಚು.	There is heavy traffic here.
+1610	ಆಮ್ಲಜನಕ	aamlajanaka	oxygen	noun		health	ರೋಗಿಗೆ ಆಮ್ಲಜನಕ ಕೊಟ್ಟರು.	They gave oxygen to the patient.
+1611	ಶತ್ರು	shatru	enemy	noun		people	ಅವನಿಗೆ ಯಾರೂ ಶತ್ರು ಇಲ್ಲ.	He has no enemy.
+1612	ಸೌಕರ್ಯ	saukarya	facility, comfort	noun		home	ಈ ಮನೆಯಲ್ಲಿ ಎಲ್ಲಾ ಸೌಕರ್ಯ ಇದೆ.	This house has all facilities.
+1613	ನುಡಿಸು	nudisu	to play (an instrument)	verb		actions	ಅವನು ಕೊಳಲು ನುಡಿಸುತ್ತಾನೆ.	He plays the flute.
+1614	ಒಟ್ಟಾಗಿ	ottaagi	together, jointly	adv		grammar-words	ನಾವು ಒಟ್ಟಾಗಿ ಕೆಲಸ ಮಾಡೋಣ.	Let us work together.
+1615	ಶುಲ್ಕ	shulka	fee, charge	noun		money	ಈ ಶಾಲೆಯ ಶುಲ್ಕ ಎಷ್ಟು?	What is the fee of this school?
+1616	ನಾಯಕತ್ವ	naayakatva	leadership	noun		work	ಅವರ ನಾಯಕತ್ವದಲ್ಲಿ ತಂಡ ಗೆದ್ದಿತು.	The team won under his leadership.
+1617	ಕೊಳವೆ	kolave	pipe, tube	noun		home	ನೀರಿನ ಕೊಳವೆ ಒಡೆದಿದೆ.	The water pipe has burst.
+1618	ನೈತಿಕ	naitika	moral, ethical	adj		describing	ಅದು ನೈತಿಕವಾಗಿ ಸರಿಯಲ್ಲ.	That is not morally right.
+1619	ತಂತಿ	tamti	wire, string	noun		home	ವಿದ್ಯುತ್ ತಂತಿ ಮುಟ್ಟಬೇಡಿ.	Do not touch the electric wire.
+1620	ಅಲ್ಪ	alpa	small, a little	adj		describing	ಅಲ್ಪ ಸಮಯದಲ್ಲಿ ಕೆಲಸ ಆಯಿತು.	The work got done in a short time.
+1621	ದಾನ	daana	donation, charity	noun		money	ಅವರು ಶಾಲೆಗೆ ದಾನ ಮಾಡಿದರು.	He made a donation to the school.
+1622	ಯೋಗ	yooga	yoga	noun		health	ನಾನು ಬೆಳಿಗ್ಗೆ ಯೋಗ ಮಾಡುತ್ತೇನೆ.	I do yoga in the morning.
+1623	ಭಕ್ತಿ	bhakti	devotion	noun		feelings	ಅವರಿಗೆ ದೇವರ ಮೇಲೆ ಭಕ್ತಿ ಇದೆ.	He has devotion to God.
+1624	ಚೌಕಟ್ಟು	caukattu	frame	noun		home	ಈ ಚಿತ್ರಕ್ಕೆ ಚೌಕಟ್ಟು ಹಾಕಿಸಿ.	Get this picture framed.
+1625	ಜನ್ಮ	janma	birth, life	noun		time	ಇದು ನನ್ನ ಪುನರ್ಜನ್ಮ.	This is a rebirth for me.
+1626	ಅಲೆ	ale	wave	noun		nature	ಸಮುದ್ರದ ಅಲೆ ಜೋರಾಗಿದೆ.	The sea waves are strong.
+1627	ಸ್ಪಷ್ಟ	spashta	clear, evident	adj		describing	ಅವನ ಮಾತು ಸ್ಪಷ್ಟವಾಗಿದೆ.	His speech is clear.
+1628	ಸ್ಟುಡಿಯೋ	studiyo	studio	noun		city	ಅವರು ಸ್ಟುಡಿಯೋದಲ್ಲಿ ಹಾಡು ಹಾಡಿದರು.	He recorded a song in the studio.
+1629	ಶೀಘ್ರ	sheeghra	quick, soon	adj		time	ಶೀಘ್ರ ಗುಣಮುಖರಾಗಿ.	Get well soon.
+1630	ನಕ್ಷೆ	nakshe	map, plan	noun		travel	ಈ ಊರಿನ ನಕ್ಷೆ ಇದೆಯೇ?	Do you have a map of this town?
+1631	ಆರೋಪ	aaropa	accusation, allegation	noun		news	ಅವನ ಮೇಲೆ ಆರೋಪ ಬಂದಿದೆ.	An allegation has been made against him.
+1632	ನೇಮಕ	nemaka	appointment, recruitment	noun		work	ಶಿಕ್ಷಕರ ನೇಮಕ ನಡೆಯುತ್ತಿದೆ.	Teacher recruitment is going on.
+1633	ಶಿಖರ	shikhara	peak, summit	noun		nature	ಅವರು ಶಿಖರ ಏರಿದರು.	They climbed the peak.
+1634	ಹೆಜ್ಜೆ	hejje	step, footstep	noun		actions	ಒಂದೊಂದೇ ಹೆಜ್ಜೆ ಇಡಿ.	Take one step at a time.
+1635	ಭಾವ	bhaava	feeling; brother-in-law	noun		family	ನಮ್ಮ ಭಾವ ನಾಳೆ ಬರುತ್ತಾರೆ.	Our brother-in-law is coming tomorrow.
+1636	ಜಮೀನು	jameenu	land, farmland	noun		money	ಅವರಿಗೆ ಹತ್ತು ಎಕರೆ ಜಮೀನು ಇದೆ.	He has ten acres of land.
+1637	ಗುಹೆ	guhe	cave	noun		nature	ನಾವು ಗುಹೆಯ ಒಳಗೆ ಹೋದೆವು.	We went inside the cave.
+1638	ತ್ವರಿತ	tvarita	quick, fast	adj		describing	ತ್ವರಿತ ಸೇವೆಗೆ ಧನ್ಯವಾದ.	Thank you for the quick service.
+1639	ನಿಯಮಿತ	niyamita	regular, limited	adj		describing	ನಿಯಮಿತವಾಗಿ ವ್ಯಾಯಾಮ ಮಾಡಿ.	Exercise regularly.
+1640	ಪುತ್ರ	putra	son	noun		family	ಅವರ ಪುತ್ರ ಎಂಜಿನಿಯರ್.	His son is an engineer.
+1641	ತನಿಖೆ	tanikhe	investigation, inquiry	noun		news	ಪೊಲೀಸರು ತನಿಖೆ ನಡೆಸುತ್ತಿದ್ದಾರೆ.	The police are investigating.
+1642	ಕೊಠಡಿ	kothdi	room (formal)	noun		home	ನನ್ನ ಕೊಠಡಿ ಎರಡನೇ ಮಹಡಿಯಲ್ಲಿದೆ.	My room is on the second floor.
+1643	ಶಿಫಾರಸು	shipharasu	recommendation	noun		work	ಅವರು ನನಗೆ ಶಿಫಾರಸು ಪತ್ರ ಕೊಟ್ಟರು.	He gave me a recommendation letter.
+1644	ಮುಂಭಾಗ	mumbhaaga	front part	noun		home	ಮನೆಯ ಮುಂಭಾಗದಲ್ಲಿ ತೋಟ ಇದೆ.	There is a garden at the front of the house.
+1645	ಸೀಮಿತ	seemita	limited	adj		describing	ಸೀಮಿತ ಸ್ಥಳ ಮಾತ್ರ ಇದೆ.	There is only limited space.
+1646	ಅಲಂಕಾರ	alamkaara	decoration, ornament	noun		home	ಮನೆಯ ಅಲಂಕಾರ ಚೆನ್ನಾಗಿದೆ.	The decoration of the house is nice.
+1647	ತಾಮ್ರ	taamra	copper	noun		home	ತಾಮ್ರದ ಚೆಂಬು ತನ್ನಿ.	Bring the copper pot.
+1648	ವಿದೇಶ	videsha	foreign country, abroad	noun		travel	ಅವನು ವಿದೇಶದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾನೆ.	He works abroad.
+1649	ವಿಸ್ತೀರ್ಣ	vistirna	area (size)	noun		numbers	ಈ ನಿವೇಶನದ ವಿಸ್ತೀರ್ಣ ಎಷ್ಟು?	What is the area of this plot?
+1650	ಆಗಮಿಸು	aagamisu	to arrive (formal)	verb		travel	ಅತಿಥಿಗಳು ಆಗಮಿಸಿದರು.	The guests arrived.
+1651	ಆಮದು	aamadu	import	noun		money	ಈ ವಸ್ತುಗಳು ವಿದೇಶದಿಂದ ಆಮದು ಆಗುತ್ತವೆ.	These goods are imported from abroad.
+1652	ರಫ್ತು	raftu	export	noun		money	ಭಾರತ ಸಾಫ್ಟ್‌ವೇರ್ ರಫ್ತು ಮಾಡುತ್ತದೆ.	India exports software.
+1653	ಮೈಲಿ	maili	mile	noun		numbers	ಇದು ಹತ್ತು ಮೈಲಿ ದೂರ.	This is ten miles away.
+1654	ಆಗಾಗ	aagaaga	sometimes, from time to time	adv		time	ಆಗಾಗ ಮಳೆ ಬರುತ್ತದೆ.	It rains from time to time.
+1655	ಹಂಚಿಕೆ	hamcike	distribution, sharing	noun		money	ಆಸ್ತಿ ಹಂಚಿಕೆ ಆಯಿತು.	The property was divided.
+1656	ವಿಚಾರಣೆ	vicaarane	inquiry, hearing, trial	noun		news	ಕೋರ್ಟಿನಲ್ಲಿ ವಿಚಾರಣೆ ನಡೆಯಿತು.	The hearing took place in court.
+1657	ಹಾದಿ	haadi	path, way	noun		travel	ಮನೆಗೆ ಹೋಗುವ ಹಾದಿ ಕಷ್ಟ.	The path home is hard.
+1658	ಬಾಲ	baala	tail; child	noun		body	ನಾಯಿ ಬಾಲ ಅಲ್ಲಾಡಿಸಿತು.	The dog wagged its tail.
+1659	ಆಯೋಗ	aayooga	commission	noun		news	ಚುನಾವಣಾ ಆಯೋಗ ದಿನಾಂಕ ತಿಳಿಸಿತು.	The Election Commission announced the date.
+1660	ಶಿಕ್ಷೆ	shikshe	punishment	noun		news	ಅವನಿಗೆ ಶಿಕ್ಷೆ ಆಯಿತು.	He was punished.
+1661	ಕಠಿಣ	kathina	hard, strict, severe	adj		describing	ಈ ಪ್ರಶ್ನೆ ಕಠಿಣವಾಗಿದೆ.	This question is hard.
+1662	ಹಾಂ	haam	yes, oh (acknowledging)	interj		grammar-words	ಹಾಂ, ಈಗ ನೆನಪಾಯಿತು.	Ah, now I remember.
+1663	ಸಂಕ್ಷಿಪ್ತ	samkshipta	brief, short	adj		describing	ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಹೇಳಿ.	Say it briefly.
+1664	ವ್ಯವಸಾಯ	vyavasaaya	farming, agriculture	noun		work	ನಮ್ಮ ಊರಿನಲ್ಲಿ ವ್ಯವಸಾಯ ಮುಖ್ಯ ಕೆಲಸ.	Farming is the main work in our village.
+1665	ತೀರ್ಪು	teerpu	verdict, judgement	noun		news	ಕೋರ್ಟಿನ ತೀರ್ಪು ಬಂದಿದೆ.	The court's verdict has come.
+1666	ಪೀಳಿಗೆ	peelige	generation	noun		family	ನಮ್ಮ ಪೀಳಿಗೆ ಬೇರೆ.	Our generation is different.

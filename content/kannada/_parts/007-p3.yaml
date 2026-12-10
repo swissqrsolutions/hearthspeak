@@ -1,0 +1,663 @@
+lines:
+  - chapter: "Chapter 5 — IT jobs: the interviews"
+  - section: "Farhan's pitch: fear and fact"
+    learn: "job words: udyōga (job), udyōgi (employee), udyōga kaḍita (job cuts), vajā (dismissal), nēmakāti (recruitment) · fact vs rumour: satyāṃśa ↔ vadaṃti, khachitapaḍisu (confirm), mūla (source) · desk rules: -bēku / -bāradu (must / must not), hesarillada mūla (a nameless source) · formal ↔ spoken: udyōga kaḍita sādhyate ide ↔ lēāph āgbahudu aṃte"
+  - scene: "Thursday, 26 November 2026, 9:40 in the morning. Farhan's desk, a corner with two large monitors; one shows a sheet of company announcements. Shailaja stands behind him with a printout. Chaitra has her notebook open."
+  - who: shailaja
+    t: "ಫರ್ಹಾನ್, ಇಂದಿನ ವಿಶೇಷ ವರದಿಯ ಶೀರ್ಷಿಕೆ ಹೇಳಿ. ಚೈತ್ರಾ ಇಂದು ನಿಮ್ಮ ಜೊತೆ ಇರುತ್ತಾರೆ."
+    tr: "Pharhān, iṃdina viśēṣa varadiya śīrṣike hēḷi. Chaitrā iṃdu nimma jote iruttāre."
+    en: "Farhan, tell me the headline of today's special report. Chaitra will be with you today."
+  - who: farhan
+    t: "ಶೀರ್ಷಿಕೆ: ‘ಐಟಿ ಉದ್ಯೋಗ: ಭಯ ಮತ್ತು ವಾಸ್ತವ’. ಬೆಂಗಳೂರಿನ ಎಷ್ಟೋ ಮನೆಗಳಲ್ಲಿ ಯಾರಾದ್ರೂ ಒಬ್ರು ಐಟಿಯಲ್ಲಿ ಇದಾರೆ. ಆದ್ರೆ ಯಾವುದು ನಿಜ, ಯಾವುದು ವದಂತಿ ಅಂತ ಯಾರಿಗೂ ಗೊತ್ತಿಲ್ಲ."
+    tr: "Śīrṣike: ‘aiṭi udyōga: bhaya mattu vāstava’. Beṃgaḷūrina eṣṭō manegaḷalli yārādrū obru aiṭiyalli idāre. Ādre yāvudu nija, yāvudu vadaṃti aṃta yārigū gottilla."
+    en: "The headline: ‘IT jobs: fear and reality’. In so many Bengaluru homes someone works in IT. But nobody knows what is true and what is rumour."
+  - who: chaitra
+    t: "ಸರ್, ನಾನು ಏನು ಮಾಡಬೇಕು? ಮೊದಲು ಪ್ರಶ್ನೆಗಳನ್ನು ಬರೆಯಬೇಕಾ?"
+    tr: "Sar, nānu ēnu māḍabēku? Modalu praśnegaḷannu bareyabēkā?"
+    en: "Sir, what should I do? Should I write the questions first?"
+  - who: farhan
+    t: "ಮೊದಲು ಒಂದು ಪಟ್ಟಿ ಮಾಡೋಣ. ಎಡಗಡೆ ಖಚಿತ ಸತ್ಯಾಂಶ, ಬಲಗಡೆ ವದಂತಿ. ಖಚಿತ ಅಂದ್ರೆ ಎರಡು ಮೂಲದಿಂದ ಖಚಿತಪಡಿಸಿದ್ದು."
+    tr: "Modalu omdu paṭṭi māḍōṇa. Eḍagaḍe khachita satyāṃśa, balagaḍe vadaṃti. Khachita aṃdre eraḍu mūladiṃda khachitapaḍisiddu."
+    en: "First let's make a list. On the left the confirmed facts, on the right the rumours. ‘Confirmed’ means confirmed from two sources."
+  - who: farhan
+    t: "ಖಚಿತ: ಟಿಸಿಎಸ್ ಕಳೆದ ವರ್ಷ ಜುಲೈನಲ್ಲಿ ತನ್ನ ಜಾಗತಿಕ ಉದ್ಯೋಗಿಗಳಲ್ಲಿ ಶೇಕಡಾ ಎರಡರಷ್ಟು, ಅಂದ್ರೆ ಸುಮಾರು ಹನ್ನೆರಡು ಸಾವಿರ ಹುದ್ದೆ ಕಡಿಮೆ ಮಾಡೋದಾಗಿ ಹೇಳಿತ್ತು. ಅದು ಹಳೆಯ ಸುದ್ದಿ, ಆದ್ರೆ ದಾಖಲೆಯಲ್ಲಿದೆ."
+    tr: "Khachita: ṭi-si-es kaḷeda varṣa julainalli tanna jāgatika udyōgigaḷalli śēkaḍā eraḍaraṣṭu, aṃdre sumāru hanneraḍu sāvira hudde kaḍime māḍōdāgi hēḷittu. Adu haḷeya suddi, ādre dākhaleyallide."
+    en: "Confirmed: last July TCS said it would cut about two per cent of its global workforce, that is, roughly twelve thousand posts. That is old news, but it is on record."
+  - who: farhan
+    t: "ವದಂತಿ: ವಾಟ್ಸ್‌ಆ್ಯಪ್‌ನಲ್ಲಿ ಒಂದು ಪಟ್ಟಿ ಓಡಾಡ್ತಿದೆ. ಯಾವ ಕಂಪನಿ ಅಂತ ಇಲ್ಲ, ಯಾರು ಬರೆದದ್ದು ಅಂತ ಇಲ್ಲ. ಆದ್ರೂ ಎಲ್ರೂ ಫಾರ್ವರ್ಡ್ ಮಾಡ್ತಿದಾರೆ."
+    tr: "Vadaṃti: vāṭs-āyāp-nalli omdu paṭṭi ōḍāḍtide. Yāva kaṃpani aṃta illa, yāru baredaddu aṃta illa. Ādrū elrū phārvarḍ māḍtidāre."
+    en: "Rumour: a list is going around on WhatsApp. No company name, no author. Yet everyone is forwarding it."
+  - who: shailaja
+    t: "ಆ ಪಟ್ಟಿಯನ್ನು ನಾವು ತೋರಿಸಬಾರದು. ಹೆಸರಿಲ್ಲದ ಮೂಲದಿಂದ ಬಂದ ಸಂಖ್ಯೆಯನ್ನು ನಾವು ಎಂದಿಗೂ ಪ್ರಕಟಿಸುವುದಿಲ್ಲ. ಭಯ ಹುಟ್ಟಿಸುವುದು ನಮ್ಮ ಕೆಲಸವಲ್ಲ, ಸತ್ಯ ಹೇಳುವುದು."
+    tr: "Ā paṭṭiyannu nāvu tōrisabāradu. Hesarillada mūladiṃda baṃda saṃkhyeyannu nāvu eṃdigū prakaṭisuvudilla. Bhaya huṭṭisuvudu namma kelasavalla, satya hēḷuvudu."
+    en: "We must not show that list. We never publish a number that comes from a nameless source. Creating fear is not our job; telling the truth is."
+  - who: farhan
+    t: "ಒಪ್ಪಿದೆ ಮೇಡಂ. ಸಂಖ್ಯೆ ಬಳಸಿದ್ರೆ ಮೂಲ ಹೇಳ್ತೀನಿ. ಇಲ್ಲಾಂದ್ರೆ ‘ಅಂದಾಜು’ ಅಂತ ಹಾಕ್ತೀನಿ."
+    tr: "Oppide mēḍaṃ. Saṃkhye baḷasidre mūla hēḷtīni. Illāṃdre ‘aṃdāju’ aṃta hākṭīni."
+    en: "Agreed, madam. If I use a number, I'll name the source. Otherwise I'll mark it ‘estimate’."
+  - who: chaitra
+    t: "ಮೇಡಂ, ತಾಲ್ಲೂಕು ಮಟ್ಟದ ಮಳೆ ವಿವರಕ್ಕಾಗಿ ನಾನು ಹವಾಮಾನ ಇಲಾಖೆಗೆ ಇ-ಮೇಲ್ ಕಳಿಸಿದ್ದೆ. ಇನ್ನೂ ಉತ್ತರ ಬಂದಿಲ್ಲ."
+    tr: "Mēḍaṃ, tāllūku maṭṭada maḷe vivarakkāgi nānu havāmāna ilākhege i-mēl kaḷisidde. Innū uttara baṃdilla."
+    en: "Madam, I had emailed the meteorological department for taluk-level rain details. The reply hasn't come yet."
+  - who: shailaja
+    t: "ಸರಿ. ಸಂಜೆ ಐದರೊಳಗೆ ಬರದಿದ್ದರೆ ಫೋನ್ ಮಾಡಿ. ಆ ಮಾಹಿತಿಯನ್ನು ಅವರೇ ನೀಡಬೇಕು."
+    tr: "Sari. Saṃje aidaroḷage baradiddare phōn māḍi. Ā māhitiyannu avarē nīḍabēku."
+    en: "Fine. If it hasn't come by five in the evening, phone them. That information must come from them."
+  - who: sunanda
+    t: "ಚೈತ್ರಾ, ಒಂದು ನಿಮಿಷ. ಗಗನಯಾನದ ಅಧಿಕೃತ ದಿನಾಂಕ ಇನ್ನೂ ಬಂದಿಲ್ಲ. ಹಾಗಾಗಿ ಇವತ್ತಿನ ವಿಜ್ಞಾನ ಸ್ಲಾಟ್‌ನಲ್ಲಿ ನಿಸಾರ್ ವಿವರಣೆ ಹೋಗುತ್ತೆ."
+    tr: "Chaitrā, omdu nimiṣa. Gaganayānada adhikṛta dināṃka innū baṃdilla. Hāgāgi ivattina vijñāna slāṭ-nalli Nisār vivaraṇe hōgutte."
+    en: "Chaitra, one minute. The official date for Gaganyaan hasn't come yet. So in today's science slot the NISAR explainer goes out."
+  - who: chaitra
+    t: "ಸರಿ ಮೇಡಂ. ನಿನ್ನೆ ಅಜ್ಜ ಎರಡು ಪ್ರಶ್ನೆ ಕೇಳಿದ್ರು: ಗಗನಯಾತ್ರಿಗಳ ಊಟ, ಚಂದ್ರನ ಮೇಲೆ ನೀರು."
+    tr: "Sari mēḍaṃ. Ninne ajja eraḍu praśne kēḷidru: gaganayātrigaḷa ūṭa, chaṃdrana mēle nīru."
+    en: "Fine, madam. Yesterday Ajja asked two questions: the astronauts' food, and water on the Moon."
+  - who: sunanda
+    t: "ಊಟ ಪ್ಯಾಕ್ ಮಾಡಿ ಕೊಂಡೊಯ್ತಾರೆ, ನೀರನ್ನು ಮರುಬಳಕೆ ಮಾಡ್ತಾರೆ. ಚಂದ್ರನ ನೀರಿನ ಬಗ್ಗೆ ವಿಜ್ಞಾನಿಗಳು ಹೇಳೋದು ‘ಧ್ರುವ ಪ್ರದೇಶದಲ್ಲಿ ಮಂಜುಗಡ್ಡೆ ಇರಬಹುದು’ ಅಂತ ಮಾತ್ರ. ಕುಡಿಯೋ ನೀರಾಗಿ ಬಳಸೋದು ಇನ್ನೂ ಭವಿಷ್ಯದ ಮಾತು."
+    tr: "Ūṭa pyāk māḍi koṃḍoytāre, nīrannu marubaḷake māḍtāre. Chaṃdrana nīrina bagge vijñānigaḷu hēḷōdu ‘dhruva pradēśadalli maṃjugaḍḍe irabahudu’ aṃta mātra. Kuḍiyō nīrāgi baḷasōdu innū bhaviṣyada mātu."
+    en: "They carry packed food, and they recycle the water. About water on the Moon, scientists say only that ‘there may be ice in the polar regions’. Using it as drinking water is still a matter for the future."
+  - who: chaitra
+    t: "ಧನ್ಯವಾದ ಮೇಡಂ. ಅಜ್ಜನಿಗೆ ಹೇಳ್ತೀನಿ."
+    tr: "Dhanyavāda mēḍaṃ. Ajjanige hēḷtīni."
+    en: "Thank you, madam. I'll tell Ajja."
+  - who: farhan
+    t: "ಚೈತ್ರಾ, ಇಬ್ಬರ ಸಂದರ್ಶನ ಮಾಡ್ತೀವಿ. ಪೂಜಾ ನಾಯರ್, ಒಂದು ದೊಡ್ಡ ಜಿಸಿಸಿಯ ಎಚ್ಆರ್ ಮುಖ್ಯಸ್ಥೆ. ಇನ್ನೊಬ್ರು ರೋಹಿತ್ ಹೆಗಡೆ, ಇತ್ತೀಚೆಗೆ ಕೆಲಸ ಕಳ್ಕೊಂಡವರು. ನೆನಪಿಡಿ: ಪ್ರಶ್ನೆ ಚಿಕ್ಕದಾಗಿರಬೇಕು, ಒಂದು ಪ್ರಶ್ನೆಗೆ ಒಂದೇ ವಿಷಯ, ಮತ್ತೆ ಉತ್ತರ ಅರ್ಧಕ್ಕೆ ಬಿಡಬಾರದು, ಫಾಲೋ-ಅಪ್ ಕೇಳಿ."
+    tr: "Chaitrā, ibbara saṃdarśana māḍtīvi. Pūjā Nāyar, omdu doḍḍa ji-si-siya eych-ār mukhyasthe. Innobru Rōhit Hegḍe, ittīchege kelasa kaḷkoṃḍavaru. Nenapiḍi: praśne chikkadāgirabēku, omdu praśnege omdē viṣaya, matte uttara ardhakke biḍabāradu, phālō-ap kēḷi."
+    en: "Chaitra, we will interview two people. Pooja Nair, the HR head of a large GCC. And Rohit Hegde, who lost his job recently. Remember: keep a question short, one subject per question, and don't leave an answer half-way; ask a follow-up."
+  - section: "Interview with Pooja Nair: how hiring has changed"
+    learn: "interview questions: yāvāga?, hēge?, yāke?, eṣṭu?, ēnu? · polite request: rekārḍ māḍabahudā?, vivaristīrā? · conditional: ... tegedre, ... sērōdādre · new words: nēmakāti (recruitment), phreśar, kauśalya (skill), marukauśalya (reskilling), nōṭis avadhi (notice period), parihāra pyākēj (severance package) · formal ↔ spoken: nōṭis avadhi nīḍalāgide ↔ nōṭis koṭṭidāre"
+  - scene: "Thursday, 11:00 in the morning. The small interview room: two chairs, a lamp, a camera. Santosh adjusts the lens. Pooja Nair sits with a folder on her knee. Chaitra holds her list of questions; Farhan listens from behind the glass."
+  - who: chaitra
+    t: "ನಮಸ್ಕಾರ ಪೂಜಾ ಅವರೇ. ನಿಮ್ಮ ಮಾತನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಬಹುದಾ?"
+    tr: "Namaskāra Pūjā avarē. Nimma mātannu rekārḍ māḍabahudā?"
+    en: "Greetings, Ms Pooja. May I record what you say?"
+  - who: pooja
+    t: "ಖಂಡಿತ ಚೈತ್ರಾ. ಆದ್ರೆ ನಾನು ನನ್ನ ಕಂಪನಿಯ ಪರವಾಗಿ ಅಲ್ಲ, ನನ್ನ ಅನುಭವದ ಬಗ್ಗೆ ಮಾತಾಡ್ತೀನಿ. ಕಂಪನಿ ಹೆಸರು ಹೇಳೋದು ಬೇಡ."
+    tr: "Khaṃḍita Chaitrā. Ādre nānu nanna kaṃpaniya paravāgi alla, nanna anubhavada bagge mātāḍtīni. Kaṃpani hesaru hēḷōdu bēḍa."
+    en: "Of course, Chaitra. But I'm speaking about my own experience, not on behalf of my company. Please don't mention the company's name."
+  - who: chaitra
+    t: "ಸರಿ. ಮೊದಲ ಪ್ರಶ್ನೆ: ಕಳೆದ ಕೆಲವು ವರ್ಷಗಳಲ್ಲಿ ನೇಮಕಾತಿ ಹೇಗೆ ಬದಲಾಗಿದೆ?"
+    tr: "Sari. Modala praśne: kaḷeda kelavu varṣagaḷalli nēmakāti hēge badalāgide?"
+    en: "Fine. First question: how has recruitment changed in the last few years?"
+  - who: pooja
+    t: "ಮುಂಚೆ ನಾವು ಸಂಖ್ಯೆಗಾಗಿ ನೇಮಕ ಮಾಡ್ತಿದ್ವಿ, ಈಗ ಕೌಶಲ್ಯಕ್ಕಾಗಿ. ಒಂದು ಹುದ್ದೆಗೆ ಏನು ಬೇಕು ಅಂತ ಮೊದಲೇ ಸ್ಪಷ್ಟವಾಗಿ ಬರೀತೀವಿ. ಡಿಗ್ರಿ ಇದ್ರೆ ಸಾಕಾಗಲ್ಲ, ಪ್ರಾಯೋಗಿಕ ಕೆಲಸ ತೋರಿಸಬೇಕು."
+    tr: "Muṃche nāvu saṃkhyegāgi nēmaka māḍtidvi, īga kauśalyakkāgi. Omdu huddege ēnu bēku aṃta mōdalē spaṣṭavāgi barītīvi. Ḍigri idre sākāgalla, prāyōgika kelasa tōrisabēku."
+    en: "Earlier we hired for numbers; now we hire for skills. For each post we write down clearly in advance what is needed. A degree alone isn't enough; you have to show practical work."
+  - who: chaitra
+    t: "ಹೊಸ ಪದವೀಧರರ ಬಗ್ಗೆ ಏನು ಹೇಳ್ತೀರಿ? ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ಫ್ರೆಶರ್‌ಗಳ ಕೆಲಸ ಕಡಿಮೆ ಆಗಬಹುದು ಎಂದು ನ್ಯಾಸ್ಕಾಂ ಅಧ್ಯಕ್ಷರು ಎಚ್ಚರಿಸಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ."
+    tr: "Hosa padavīdhararā bagge ēnu hēḷtīri? Kṛtaka buddhimatteyiṃda phreśargaḷa kelasa kaḍime āgabahudu eṃdu nyāskāṃ adhyakṣaru echcharisiddāre eṃdu varadiyāgide."
+    en: "What do you say about new graduates? It is reported that the Nasscom president has warned that artificial intelligence may reduce work for freshers."
+  - who: pooja
+    t: "ಆ ವರದಿ ನಾನೂ ನೋಡಿದೆ. ಎಲ್ಲ ಕಂಪನಿಗಳಿಗೂ ಒಂದೇ ಉತ್ತರ ಇಲ್ಲ. ನಮ್ಮಲ್ಲಿ ಸರಳ, ಪುನರಾವರ್ತಿತ ಕೆಲಸವನ್ನು ಯಂತ್ರ ಮಾಡ್ತದೆ. ಅದ್ರಿಂದ ಕಿರಿಯರು ಕಲಿಯೋ ಕೆಲಸ ಬದಲಾಗ್ತಿದೆ. ಅದು ನಿಜ."
+    tr: "Ā varadi nānū nōḍide. Ella kaṃpanigaḷigū omdē uttara illa. Nammalli saraḷa, punarāvartita kelasavannu yaṃtra māḍtade. Adriṃda kiriyaru kaliyō kelasa badalāgtide. Adu nija."
+    en: "I saw that report too. There isn't one answer for every company. In our case a machine does the simple, repetitive work. So the work that juniors learn from is changing. That is true."
+  - who: chaitra
+    t: "ಹಾಗಾದ್ರೆ ಕಂಪನಿಗಳು ಏನು ಮಾಡ್ತಿವೆ? ಮರುಕೌಶಲ್ಯ ಅಂದ್ರೆ ಏನು?"
+    tr: "Hāgādre kaṃpanigaḷu ēnu māḍtive? Marukauśalya aṃdre ēnu?"
+    en: "Then what are companies doing? What does ‘reskilling’ mean?"
+  - who: pooja
+    t: "ಮರುಕೌಶಲ್ಯ ಅಂದ್ರೆ ಈಗಿರೋ ಉದ್ಯೋಗಿಗೆ ಹೊಸ ಕೆಲಸ ಕಲಿಸೋದು. ಉದಾಹರಣೆಗೆ ಒಬ್ಬ ಟೆಸ್ಟರ್ ದತ್ತಾಂಶ ವಿಶ್ಲೇಷಣೆ ಕಲೀಬಹುದು. ನಾವು ಅದಕ್ಕೆ ತರಬೇತಿ ಕೊಡ್ತೀವಿ. ಆದ್ರೆ ಕಲಿಯೋ ಇಚ್ಛೆ ಅವರಲ್ಲಿ ಇರಬೇಕು."
+    tr: "Marukauśalya aṃdre īgiro udyōgige hosa kelasa kalisōdu. Udāharaṇege obba ṭesṭar dattāṃśa viślēṣaṇe kalībahudu. Nāvu adakke tarabēti koḍtīvi. Ādre kaliyō ichche avaralli irabēku."
+    en: "Reskilling means teaching a current employee new work. For example, a tester can learn data analysis. We give training for it. But the willingness to learn must be in them."
+  - who: chaitra
+    t: "ಜಾಗತಿಕ ಸಾಮರ್ಥ್ಯ ಕೇಂದ್ರಗಳು ಬೆಂಗಳೂರಲ್ಲಿ ಯಾಕೆ ಇಷ್ಟು ಹೆಚ್ಚು ಇವೆ?"
+    tr: "Jāgatika sāmarthya kēṃdragaḷu Beṃgaḷūralli yāke iṣṭu heychchu ive?"
+    en: "Why are there so many global capability centres in Bengaluru?"
+  - who: pooja
+    t: "ಮೂರು ಕಾರಣ. ಇಲ್ಲಿ ಪ್ರತಿಭಾವಂತರು ಸಿಗ್ತಾರೆ, ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು ಹತ್ರ ಇವೆ, ಮತ್ತೆ ಬೇರೆ ಕಂಪನಿಗಳ ಜೊತೆ ಕೆಲಸ ಮಾಡೋ ವಾತಾವರಣ ಇದೆ. ಜಾಗತಿಕ ಕಂಪನಿಗಳು ತಮ್ಮ ಕೆಲಸ ಇಲ್ಲೇ ಮಾಡಿಸೋದು ವೆಚ್ಚದ ದೃಷ್ಟಿಯಿಂದಲೂ ಸುಲಭ."
+    tr: "Mūru kāraṇa. Illi pratibhāvaṃtaru sigtāre, viśvavidyālayagaḷu hatra ive, matte bēre kaṃpanigaḷa jote kelasa māḍō vātāvaraṇa ide. Jāgatika kaṃpanigaḷu tamma kelasa illē māḍisōdu veychada dṛṣṭiyiṃdalū sulabha."
+    en: "Three reasons. Talented people are available here, universities are nearby, and there is an environment of working alongside other companies. For global companies, having work done here is also easier from the cost point of view."
+  - who: chaitra
+    t: "ಈಗ ಉದ್ಯೋಗಿಗಳ ಕಾಳಜಿಯ ಪ್ರಶ್ನೆ. ನೋಟಿಸ್ ಅವಧಿ ಅಂದ್ರೆ ಏನು? ವೀಕ್ಷಕರಿಗೆ ವಿವರಿಸ್ತೀರಾ?"
+    tr: "Īga udyōgigaḷa kāḷajiya praśne. Nōṭis avadhi aṃdre ēnu? Vīkṣakarige vivaristīrā?"
+    en: "Now a question about employees' concerns. What is a notice period? Will you explain it for our viewers?"
+  - who: pooja
+    t: "ನೋಟಿಸ್ ಅವಧಿ ಅಂದ್ರೆ ಉದ್ಯೋಗ ಒಪ್ಪಂದದಲ್ಲಿ ಬರೆದಿರೋ ಸಮಯ. ಅಷ್ಟು ಕಾಲ ಕಂಪನಿ ಮತ್ತು ಉದ್ಯೋಗಿ ಇಬ್ರೂ ಸಂಬಂಧ ಮುಂದುವರಿಸ್ತಾರೆ. ಸಾಮಾನ್ಯವಾಗಿ ಎರಡರಿಂದ ಮೂರು ತಿಂಗಳು ಇರ್ತದೆ. ಇದು ಅಂಕಿ-ಅಂಶ ಅಲ್ಲ, ಹೆಚ್ಚಿನ ಒಪ್ಪಂದಗಳಲ್ಲಿ ಕಾಣೋ ಮಾತು ಅಷ್ಟೇ."
+    tr: "Nōṭis avadhi aṃdre udyōga oppaṃdadalli bareduro samaya. Aṣṭu kāla kaṃpani mattu udyōgi ibbarū saṃbaṃdha muṃduvaristāre. Sāmānyavāgi eraḍariṃda mūru tiṃgaḷu irtade. Idu aṃki-aṃśa alla, heychchina oppaṃdagaḷalli kāṇō mātu aṣṭē."
+    en: "A notice period is the time written in the employment contract. For that long, the company and the employee both continue the relationship. It is usually two to three months. This is not a statistic, only what one sees in most contracts."
+  - who: chaitra
+    t: "ಅದರಲ್ಲಿ ಮಾತುಕತೆ ಮಾಡಬಹುದಾ?"
+    tr: "Adaralli mātukate māḍabahudā?"
+    en: "Can that be negotiated?"
+  - who: pooja
+    t: "ಕೆಲವು ಸಲ ಹೌದು. ಉದ್ಯೋಗಿ ಬೇಗ ಹೊಸ ಉದ್ಯೋಗ ಸೇರೋದಾದ್ರೆ ಕಂಪನಿ ಒಪ್ಪಬಹುದು. ಕಂಪನಿಯೇ ತೆಗೆದ್ರೆ ನೋಟಿಸ್ ಅವಧಿಯ ಸಂಬಳ ಅಥವಾ ಪರಿಹಾರ ಪ್ಯಾಕೇಜ್ ಕೊಡ್ತಾರೆ. ಆದ್ರೆ ಪ್ರತಿ ಕಂಪನಿಯ ನಿಯಮ ಬೇರೆ, ಒಪ್ಪಂದ ಓದೋದು ಮುಖ್ಯ."
+    tr: "Kelavu sala haudu. Udyōgi bēga hosa udyōga sērōdādre kaṃpani oppabahudu. Kaṃpaniyē tegedre nōṭis avadhiya saṃbaḷa athavā parihāra pyākēj koḍtāre. Ādre prati kaṃpaniya niyama bēre, oppaṃda ōdōdu mukhya."
+    en: "Sometimes, yes. If the employee will join a new job soon, the company may agree. If the company itself lets someone go, they give the notice-period salary or a severance package. But every company's rules differ; reading the contract is what matters."
+  - who: chaitra
+    t: "ಕೊನೆಯ ಪ್ರಶ್ನೆ. ಕೆಲಸ ಕಳೆದುಕೊಂಡವರಿಗೆ ನೀವು ಏನು ಸಲಹೆ ಕೊಡ್ತೀರಿ?"
+    tr: "Koneya praśne. Kelasa kaḷedukoṃḍavarige nīvu ēnu salahe koḍtīri?"
+    en: "Last question. What advice would you give to those who have lost their jobs?"
+  - who: pooja
+    t: "ಮೊದಲು ಒಪ್ಪಂದದ ಪ್ರತಿ ತೆಗೆದಿಟ್ಟುಕೊಳ್ಳಿ. ಆಮೇಲೆ ನಿಮ್ಮ ಕೌಶಲ್ಯಗಳ ಪಟ್ಟಿ ಮಾಡಿ. ಹೆದರಿಕೊಂಡು ಯಾವ ಕೆಲಸಕ್ಕೂ ಸೇರಬೇಡಿ, ಆದ್ರೆ ಕೂತ್ಕೊಂಡೂ ಇರಬೇಡಿ. ಹುಡುಕಾಟ ಶುರು ಮಾಡಿ."
+    tr: "Modalu oppaṃdada prati tegediṭṭukoḷḷi. Āmēle nimma kauśalyagaḷa paṭṭi māḍi. Hedarikoṃḍu yāva kelasakkū sērabēḍi, ādre kūtkoṃḍū irabēḍi. Huḍukāṭa śuru māḍi."
+    en: "First keep a copy of the contract. Then make a list of your skills. Don't join just any job out of fear, but don't sit idle either. Start searching."
+  - section: "Interview with Rohit Hegde: ‘I lost my job’"
+    learn: "past and perfect: kelasa kaḷedukoṃḍe, tegedhākidaru, hēḷidaru, āgide · reflexive -koḷḷu: kaḷedukoḷḷu, hēḷikoḷḷu · causative: kelasadiṃda tegesidaru (they had me removed) · request: hesaru hākabēḍi (please don't put the name) · necessity: bēkāguttade · formal ↔ spoken: parihāra pyākēj nīḍalāgide ↔ pyākēj koṭṭidāre"
+  - scene: "Thursday, 2:30 in the afternoon. The same room, the lamp turned lower. Rohit Hegde, 34, sits with his hands folded. He has asked not to be shown on camera; Santosh frames only his hands and the window behind him."
+  - who: chaitra
+    t: "ರೋಹಿತ್ ಅವರೇ, ನಿಮ್ಮ ಮುಖ ತೋರಿಸೋದಿಲ್ಲ, ಕಂಪನಿ ಹೆಸರು ಹೇಳೋದಿಲ್ಲ ಅಂತ ನಾವು ಮಾತು ಕೊಟ್ಟಿದ್ದೀವಿ. ನಿಮಗೆ ಸಿದ್ಧವಾದಾಗ ಶುರು ಮಾಡೋಣ."
+    tr: "Rōhit avarē, nimma mukha tōrisōdilla, kaṃpani hesaru hēḷōdilla aṃta nāvu mātu koṭṭiddīvi. Nimage siddhavādāga śuru māḍōṇa."
+    en: "Rohit, we have promised that we won't show your face and won't name the company. Let's begin when you are ready."
+  - who: rohit
+    t: "ಸರಿ. ನಾನು ಹೇಳೋದು ನನ್ನ ಒಬ್ಬನ ಕಥೆ. ಎಲ್ರಿಗೂ ಹೀಗೇ ಆಗುತ್ತೆ ಅಂತ ನಾನು ಹೇಳ್ತಿಲ್ಲ."
+    tr: "Sari. Nānu hēḷōdu nanna obbana kathe. Elrigū hīgē āgutte aṃta nānu hēḷtilla."
+    en: "All right. What I'm telling is my own story alone. I'm not saying this happens to everyone."
+  - who: chaitra
+    t: "ಒಳ್ಳೇದು. ನಿಮಗೆ ಈ ವಿಷಯ ಯಾವಾಗ, ಹೇಗೆ ಗೊತ್ತಾಯ್ತು?"
+    tr: "Oḷḷēdu. Nimage ī viṣaya yāvāga, hēge gottāytu?"
+    en: "Good. When and how did you learn about this?"
+  - who: rohit
+    t: "ಮೂರು ವಾರದ ಹಿಂದೆ, ಮಂಗಳವಾರ ಬೆಳಗ್ಗೆ. ಕಂಪನಿ ‘ಪುನರ್ರಚನೆ’ ಮಾಡ್ತಿದೆ ಅಂತ ಹಿಂದಿನ ವಾರ ಸಭೆಯಲ್ಲಿ ಹೇಳಿದ್ರು. ಮಂಗಳವಾರ ಮ್ಯಾನೇಜರ್ ಇಪ್ಪತ್ತು ನಿಮಿಷದ ಮೀಟಿಂಗ್ ಕರೆದ್ರು. ಒಳಗೆ ಎಚ್ಆರ್ ಕೂಡ ಇದ್ರು. ಆಗ್ಲೇ ಗೊತ್ತಾಯ್ತು."
+    tr: "Mūru vārada hiṃde, maṃgaḷavāra beḷagge. Kaṃpani ‘punarrachane’ māḍtide aṃta hiṃdina vāra sabheyalli hēḷidru. Maṃgaḷavāra myānējar ippattu nimiṣada mīṭiṃg karedru. Oḷage eych-ār kūḍa idru. Āglē gottāytu."
+    en: "Three weeks ago, on a Tuesday morning. The week before, in a meeting, they had said the company was ‘restructuring’. On Tuesday my manager called a twenty-minute meeting. HR was in the room too. That's when I knew."
+  - who: chaitra
+    t: "ಅದರ ನಂತರ ಏನಾಯ್ತು?"
+    tr: "Adara naṃtara ēnāytu?"
+    en: "What happened after that?"
+  - who: rohit
+    t: "ಅದೇ ದಿನ ನನ್ನ ಲ್ಯಾಪ್‌ಟಾಪ್ ಆಕ್ಸೆಸ್ ನಿಲ್ಲಿಸಿದ್ರು. ಒಂದು ಪತ್ರ ಕೊಟ್ರು: ಎರಡು ತಿಂಗಳ ನೋಟಿಸ್ ಅವಧಿ, ಜೊತೆಗೆ ಮೂರು ತಿಂಗಳ ವೇತನದ ಪರಿಹಾರ ಪ್ಯಾಕೇಜ್. ಇದು ನನ್ನ ಒಪ್ಪಂದದ ಮಾತು, ಬೇರೆಯವರಿಗೆ ಬೇರೆ ಇರಬಹುದು."
+    tr: "Adē dina nanna lyāptāp āksesṣ nillisidru. Omdu patra koṭṭru: eraḍu tiṃgaḷa nōṭis avadhi, jotege mūru tiṃgaḷa vētanada parihāra pyākēj. Idu nanna oppaṃdada mātu, bēreyavarige bēre irabahudu."
+    en: "The same day they stopped my laptop access. They gave me a letter: a two-month notice period, plus a severance package of three months' pay. This is about my contract; for others it may be different."
+  - who: chaitra
+    t: "ನಿಮ್ಮ ಮನೆಯವರಿಗೆ ಹೇಗೆ ಹೇಳಿದ್ರಿ?"
+    tr: "Nimma maneyavarige hēge hēḷidri?"
+    en: "How did you tell your family?"
+  - who: rohit
+    t: "ಅದೇ ಕಷ್ಟ. ಅಪ್ಪ ಅಮ್ಮ ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಇದಾರೆ. ಫೋನ್ ಮಾಡಿ ‘ಕೆಲಸ ಕಳ್ಕೊಂಡೆ’ ಅಂತ ಹೇಳೋ ಧೈರ್ಯ ಬರಲಿಲ್ಲ. ಮೂರು ದಿನ ಆದ್ಮೇಲೆ ಹೇಳಿದೆ. ಅಪ್ಪ ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತಾಡಲೇ ಇಲ್ಲ. ಆಮೇಲೆ ‘ಊಟ ಮಾಡಿದ್ಯಾ’ ಅಂತ ಕೇಳಿದ್ರು."
+    tr: "Adē kaṣṭa. Appa amma Śivamoggadalli idāre. Phōn māḍi ‘kelasa kaḷkoṃḍe’ aṃta hēḷō dhairya baralilla. Mūru dina ādmēle hēḷide. Appa svalpa hottu mātāḍalē illa. Āmēle ‘ūṭa māḍidyā’ aṃta kēḷidru."
+    en: "That's the hard part. My parents are in Shivamogga. I couldn't find the courage to phone and say ‘I lost my job’. I told them after three days. Father didn't speak for a while. Then he asked, ‘Have you eaten?’"
+  - who: chaitra
+    t: "ಮುಂದಿನ ತಿಂಗಳುಗಳ ಬಗ್ಗೆ ನೀವು ಏನು ಯೋಚನೆ ಮಾಡಿದ್ದೀರಿ?"
+    tr: "Muṃdina tiṃgaḷugaḷa bagge nīvu ēnu yōchane māḍiddīri?"
+    en: "What have you thought about the coming months?"
+  - who: rohit
+    t: "ಒಂದು ಗೃಹ ಸಾಲದ ಕಂತು ಇದೆ. ಪರಿಹಾರದ ದುಡ್ಡಲ್ಲಿ ಕೆಲವು ತಿಂಗಳು ನಡೆಯುತ್ತೆ. ಅದಕ್ಕೇ ಈಗ ದಿನಾ ಬೆಳಗ್ಗೆ ಎದ್ದು ಎರಡು ಗಂಟೆ ಕೆಲಸ ಹುಡುಕ್ತೀನಿ, ಎರಡು ಗಂಟೆ ಹೊಸದು ಕಲೀತೀನಿ."
+    tr: "Omdu gṛha sālada kaṃtu ide. Parihārada duḍḍalli kelavu tiṃgaḷu naḍeyutte. Adakkē īga dinā beḷagge eddu eraḍu gaṃṭe kelasa huḍukītīni, eraḍu gaṃṭe hosadu kalītīni."
+    en: "I have a home-loan instalment. The severance money will carry it for some months. So now every day I get up in the morning and spend two hours looking for work and two hours learning something new."
+  - who: chaitra
+    t: "ನಿಮ್ಮ ಹಾಗೇ ಈಗ ಕೆಲಸ ಹುಡುಕ್ತಿರೋ ಬೇರೆಯವರಿಗೆ ನೀವು ಏನು ಹೇಳ್ತೀರಿ?"
+    tr: "Nimma hāgē īga kelasa huḍuktiro bēreyavarige nīvu ēnu hēḷtīri?"
+    en: "What would you tell others who are looking for work now, as you are?"
+  - who: rohit
+    t: "ಒಬ್ಬರೇ ಇರಬೇಡಿ. ಮೊದಲ ತಿಂಗಳು ನಾನು ಯಾರಿಗೂ ಹೇಳಲೇ ಇಲ್ಲ. ಅದು ತಪ್ಪು. ಹೇಳಿಕೊಂಡ ಮೇಲೆಯೇ ಹಲವು ಜನ ನಂಗೆ ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ತಿಳಿಸಿದ್ರು."
+    tr: "Obbarē irabēḍi. Modala tiṃgaḷu nānu yārigū hēḷalē illa. Adu tappu. Hēḷikoṃḍa mēleyē halavu jana naṃge huddegaḷa bagge tiḷisidru."
+    en: "Don't stay alone. In the first month I told nobody. That was wrong. Only after I talked about it did several people tell me about vacancies."
+  - who: rohit
+    t: "ಒಂದು ವಿನಂತಿ. ನನ್ನ ಹೆಸರಿನ ಜೊತೆ ಕಂಪನಿ ಹೆಸರು ಹಾಕಬೇಡಿ. ಅಲ್ಲಿ ಇನ್ನೂ ಕೆಲಸ ಮಾಡ್ತಿರೋ ನನ್ನ ಸ್ನೇಹಿತರಿಗೆ ತೊಂದರೆ ಆಗಬಾರದು."
+    tr: "Omdu vinaṃti. Nanna hesarina jote kaṃpani hesaru hākabēḍi. Alli innū kelasa māḍtiro nanna snēhitarige toṃdare āgabāradu."
+    en: "One request. Don't put the company's name next to my name. My friends who are still working there shouldn't get into trouble."
+  - who: chaitra
+    t: "ನಾವು ಹಾಕೋದಿಲ್ಲ. ನಿಮ್ಮ ಮಾತಿನಲ್ಲಿ ಒಂದು ವಾಕ್ಯವನ್ನು ಬಳಸಬಹುದಾ? ‘ಊಟ ಮಾಡಿದ್ಯಾ ಅಂತ ಕೇಳಿದ್ರು’ ಅನ್ನೋದು?"
+    tr: "Nāvu hākōdilla. Nimma mātinalli omdu vākyavannu baḷasabahudā? ‘Ūṭa māḍidyā aṃta kēḷidru’ annōdu?"
+    en: "We won't. May I use one sentence from what you said: ‘he asked, have you eaten’?"
+  - who: rohit
+    t: "ಬಳಸಿ. ಅಪ್ಪನ ಹೆಸರು ಮಾತ್ರ ಬೇಡ."
+    tr: "Baḷasi. Appana hesaru mātra bēḍa."
+    en: "Use it. Just not my father's name."
+  - section: "BULLETIN: the numbers behind the worry"
+    learn: "bulletin grammar: -lāgide (has been done), -lāgittu (had been done), eṃdu varadi tiḷiside (the report states) · numbers: lakṣa (lakh), sāvira, śēkaḍā (per cent), bilyan ḍālar · hedging: oṃdu varadiya prakāra, sumāru, aṃdājisalāgide · formal endings: -tiddāre, -lāgide, -lidde, -vudu"
+  - scene: "BULLETIN. IT jobs and capability centres, read by Pallavi."
+  - who: pallavi
+    t: "ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಕ್ಷೇತ್ರದ ಉದ್ಯೋಗ ಸ್ಥಿತಿಯ ಕುರಿತ ವಿಶೇಷ ವರದಿ. ನ್ಯಾಸ್ಕಾಂ ಮತ್ತು ಝಿನ್ನೋವ್ ಸಂಸ್ಥೆಗಳ ಮೇ ತಿಂಗಳ ವರದಿಯ ಪ್ರಕಾರ, 2026ರ ಹಣಕಾಸು ವರ್ಷದ ಅಂದಾಜಿನಲ್ಲಿ ದೇಶದಲ್ಲಿ 2,117 ಜಾಗತಿಕ ಸಾಮರ್ಥ್ಯ ಕೇಂದ್ರಗಳಿವೆ."
+    tr: "Māhiti taṃtrajñāna kṣētrada udyōga sthitiya kuritu viśēṣa varadi. Nyāskāṃ mattu jhinnōv saṃsthegaḷa mē tiṃgaḷa varadiya prakāra, ibbattāraneya haṇakāsu varṣada aṃdājinalli dēśadalli eraḍu sāvirada nūru hadinēḷu jāgatika sāmarthya kēṃdragaḷive."
+    en: "A special report on the employment situation in the information technology sector. According to a May report by Nasscom and Zinnov, India has 2,117 global capability centres, by the estimate for the 2026 financial year."
+  - who: pallavi
+    t: "ಈ ಕೇಂದ್ರಗಳಲ್ಲಿ ಸುಮಾರು 23 ಲಕ್ಷ 60 ಸಾವಿರ ಜನ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ ಎಂದು ವರದಿ ತಿಳಿಸಿದೆ. ಇವುಗಳ ಆದಾಯ ಸುಮಾರು 98.4 ಬಿಲಿಯನ್ ಡಾಲರ್ ಎಂದು ಅಂದಾಜಿಸಲಾಗಿದೆ."
+    tr: "Ī kēṃdragaḷalli sumāru ippattamūru lakṣa aravattu sāvira jana kelasa māḍuttiddāre eṃdu varadi tiḷiside. Ivugaḷa ādāya sumāru tombattentu pāyiṃṭ nālku bilyan ḍālar eṃdu aṃdājisalāgide."
+    en: "The report states that about 23 lakh 60 thousand people work in these centres. Their revenue is estimated at about 98.4 billion dollars."
+  - who: pallavi
+    t: "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಸುಮಾರು 1,080 ಘಟಕಗಳಿದ್ದು, ಇದು ದೇಶದ ಒಟ್ಟು ಘಟಕಗಳ ಸುಮಾರು ಶೇಕಡಾ 29ರಷ್ಟು ಎಂದು ಹೇಳಲಾಗಿದೆ. ಆದರೆ ಬೆಂಗಳೂರು ತಂತ್ರಜ್ಞಾನ ಶೃಂಗಸಭೆಯಲ್ಲಿ ಬಿಡುಗಡೆಯಾದ ಇನ್ನೊಂದು ವರದಿಯ ಪ್ರಕಾರ, ಕರ್ನಾಟಕದಲ್ಲಿ 1,088 ಕೇಂದ್ರಗಳಿದ್ದು ಅವು ದೇಶದ ಶೇಕಡಾ 51ರಷ್ಟಿವೆ."
+    tr: "Beṃgaḷūrinalli sumāru sāvirada eṃbhattu ghaṭakagaḷiddu, idu dēśada oṭṭu ghaṭakagaḷa sumāru śēkaḍā ippattombattaraṣṭu eṃdu hēḷalāgide. Ādare Beṃgaḷūru taṃtrajñāna śṛṃgasabheyalli biḍugaḍeyāda innoṃdu varadiya prakāra, Karnāṭakadalli sāvirada eṃbhattenṭu kēṃdragaḷiddu avu dēśada śēkaḍā aivattomdaraṣṭive."
+    en: "Bengaluru has about 1,080 units, said to be about 29 per cent of the country's total units. But according to another report released at the Bengaluru Tech Summit, Karnataka has 1,088 centres, which are 51 per cent of the country."
+  - who: pallavi
+    t: "ಕೇಂದ್ರಗಳನ್ನು ಮತ್ತು ಘಟಕಗಳನ್ನು ಲೆಕ್ಕ ಹಾಕುವ ವಿಧಾನ ಬೇರೆ ಬೇರೆ ಆಗಿರುವುದರಿಂದ ಈ ಅಂಕಿ-ಅಂಶಗಳಲ್ಲಿ ವ್ಯತ್ಯಾಸವಿದೆ. ಇದೇ ವೇಳೆ, ಈ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ಉದ್ಯಮವು ಸುಮಾರು 1.35 ಲಕ್ಷ ಜನರನ್ನು ಹೊಸದಾಗಿ ನೇಮಿಸಿಕೊಳ್ಳಲಿದೆ ಎಂದು ನ್ಯಾಸ್ಕಾಂ ಫೆಬ್ರವರಿಯಲ್ಲಿ ತಿಳಿಸಿತ್ತು."
+    tr: "Kēṃdragaḷannu mattu ghaṭakagaḷannu lekka hākuva vidhāna bēre bēre āgiruvudariṃda ī aṃki-aṃśagaḷalli vyatyāsavide. Idē vēḷe, ī haṇakāsu varṣadalli udyamavu sumāru omdu point muvattaidu lakṣa janarannu hosadāgi nēmisikoḷḷalide eṃdu nyāskāṃ phebravariyalli tiḷisittu."
+    en: "Because the methods of counting centres and units differ, there is a difference in these figures. Meanwhile, Nasscom had said in February that the industry would newly hire about 1.35 lakh people in this financial year."
+  - who: pallavi
+    t: "ಈ ಸಂಖ್ಯೆಗಳು ಉದ್ಯಮದ ಒಟ್ಟು ಚಿತ್ರವನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತವೆ. ಒಂದು ಹುದ್ದೆ ಸುರಕ್ಷಿತವೇ ಎಂಬುದನ್ನು ಅವು ಹೇಳುವುದಿಲ್ಲ ಎಂದು ತಜ್ಞರು ಎಚ್ಚರಿಸಿದ್ದಾರೆ."
+    tr: "Ī saṃkhyegaḷu udyamada oṭṭu chitravannu mātra tōrisuttave. Omdu hudde surakṣitavē eṃbudannu avu hēḷuvudilla eṃdu tajñaru echcharisiddāre."
+    en: "These numbers show only the overall picture of the industry. Experts have cautioned that they do not tell whether any one post is secure."
+  - scene: "BULLETIN. A look back and a rule change, read by Ravindra."
+  - who: ravindra
+    t: "ಕಳೆದ ವರ್ಷದ ಜುಲೈನಲ್ಲಿ ಟಿಸಿಎಸ್ ಸಂಸ್ಥೆಯು ತನ್ನ ಜಾಗತಿಕ ಉದ್ಯೋಗಿಗಳಲ್ಲಿ ಶೇಕಡಾ 2ರಷ್ಟು, ಅಂದರೆ ಸುಮಾರು ಹನ್ನೆರಡು ಸಾವಿರ ಹುದ್ದೆಗಳನ್ನು ಕಡಿತಗೊಳಿಸುವುದಾಗಿ ಘೋಷಿಸಿತ್ತು."
+    tr: "Kaḷeda varṣada julainalli ṭi-si-es saṃstheyu tanna jāgatika udyōgigaḷalli śēkaḍā eraḍaraṣṭu, aṃdare sumāru hanneraḍu sāvira huddegaḷannu kaḍitagoḷisuvudāgi ghōṣisittu."
+    en: "Last July, TCS had announced that it would cut about 2 per cent of its global workforce, that is, roughly twelve thousand posts."
+  - who: ravindra
+    t: "ಇವರಲ್ಲಿ ಹೆಚ್ಚಿನವರು ಮಧ್ಯಮ ಮತ್ತು ಉನ್ನತ ಹಂತದ ಉದ್ಯೋಗಿಗಳು ಎಂದು ವರದಿಯಾಗಿತ್ತು. ನಿಜವಾದ ಸಂಖ್ಯೆ ಇದಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬಹುದು ಎಂದು ಕೆಲವು ವರದಿಗಳು ಹೇಳಿದ್ದವು, ಆದರೆ ಕಂಪನಿ ಅದನ್ನು ದೃಢಪಡಿಸಿಲ್ಲ."
+    tr: "Ivaralli heychchinavaru madhyama mattu unnata haṃdada udyōgigaḷu eṃdu varadiyāgittu. Nijavāda saṃkhye idakkiṃta heychchirabahudu eṃdu kelavu varadigaḷu hēḷiddavu, ādare kaṃpani adannu dṛḍhapaḍisilla."
+    en: "It was reported that most of them were mid-level and senior employees. Some reports had said that the actual number could be higher, but the company has not confirmed it."
+  - who: ravindra
+    t: "ಈ ನಡುವೆ, 2025ರ ನವೆಂಬರ್ 21ರಿಂದ ಹೊಸ ಕಾರ್ಮಿಕ ಸಂಹಿತೆಗಳು ಜಾರಿಗೆ ಬಂದಿವೆ. ಇದರ ಪ್ರಕಾರ ನಿಗದಿತ ಅವಧಿಯ ಉದ್ಯೋಗಿಗಳು ಒಂದು ವರ್ಷದ ಸೇವೆಯ ನಂತರ ಗ್ರಾಚ್ಯುಟಿಗೆ ಅರ್ಹರಾಗುತ್ತಾರೆ. ಕಾಯಂ ಉದ್ಯೋಗಿಗಳಿಗೆ ಇದು ಈಗಲೂ ಐದು ವರ್ಷ."
+    tr: "Ī naḍuve, ibbattaidra navembar ippattomdariṃda hosa kārmika saṃhitegaḷu jārige baṃdive. Idara prakāra nigadita avadhiya udyōgigaḷu omdu varṣada sēveya naṃtara grāchyuṭige arharāguttāre. Kāyaṃ udyōgigaḷige idu īgalū aidu varṣa."
+    en: "Meanwhile, the new labour codes have come into force from 21 November 2025. Under them, fixed-term employees become eligible for gratuity after one year of service. For permanent employees it is still five years."
+  - who: ravindra
+    t: "ಆದರೆ ಈ ಸಂಹಿತೆಗಳ ನಿಯಮಗಳು ಇನ್ನೂ ಅಂತಿಮವಾಗಿಲ್ಲ ಎಂದು ವರದಿಗಳು ತಿಳಿಸಿವೆ. ಈ ಕುರಿತ ಸಂಪೂರ್ಣ ವರದಿಯನ್ನು ನಮ್ಮ ವರದಿಗಾರ ಫರ್ಹಾನ್ ಶರೀಫ್ ಅವರು ಮುಂದಿನ ಭಾಗದಲ್ಲಿ ನೀಡಲಿದ್ದಾರೆ."
+    tr: "Ādare ī saṃhitegaḷa niyamagaḷu innū aṃtimavāgilla eṃdu varadigaḷu tiḷisive. Ī kuritu saṃpūrṇa varadiyannu namma varadigāra Pharhān Śarīph avaru muṃdina bhāgadalli nīḍaliddāre."
+    en: "But reports say that the rules under these codes are not yet final. Our reporter Farhan Sheriff will give the complete report on this in the next segment."
+  - section: "Chaitra and Farhan edit the feature"
+    learn: "showing uncertainty: aṃdāju, oṃdu varadiya prakāra, sumāru, innū khachitavāgilla · quote vs script: ‘kelasa kaḷkoṃḍe’ (in the quote, his own voice) ↔ avaru kelasa kaḷedukoṃḍiddāre (in the narration) · limits of a number: kēṃdragaḷa saṃkhye heychchāgide ≠ nimma hudde uḷiyuttade · ‘do not mix’: beresabēḍi"
+  - scene: "Thursday, 4:30 in the afternoon. Farhan's desk. The two interviews are on the screen as text. Chaitra has marked lines in yellow and red."
+  - who: farhan
+    t: "ಚೈತ್ರಾ, ಪೂಜಾ ಅವರ ಮಾತಿನಲ್ಲಿ ಯಾವ ಭಾಗ ಉಳಿಸಬೇಕು ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸಿತು?"
+    tr: "Chaitrā, Pūjā avara mātinalli yāva bhāga uḷisabēku aṃta nimage annisitu?"
+    en: "Chaitra, which part of Pooja's words do you think should stay?"
+  - who: chaitra
+    t: "ನೋಟಿಸ್ ಅವಧಿಯ ವಿವರಣೆ ಉಳಿಸಬೇಕು. ಆದ್ರೆ ‘ಎರಡರಿಂದ ಮೂರು ತಿಂಗಳು’ ಅನ್ನೋದನ್ನ ಅವರೇ ‘ಅಂಕಿ-ಅಂಶ ಅಲ್ಲ’ ಅಂದ್ರು. ಅದನ್ನ ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲೂ ಹಾಗೇ ಹೇಳಬೇಕು."
+    tr: "Nōṭis avadhiya vivaraṇe uḷisabēku. Ādre ‘eraḍariṃda mūru tiṃgaḷu’ annōdanna avarē ‘aṃki-aṃśa alla’ aṃdru. Adanna skriptnallū hāgē hēḷabēku."
+    en: "The explanation of the notice period must stay. But ‘two to three months’, they themselves said ‘is not a statistic’. The script must say it the same way."
+  - who: farhan
+    t: "ಸರಿಯಾದ ಮಾತು. ‘ಹೆಚ್ಚಿನ ಒಪ್ಪಂದಗಳಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಎರಡರಿಂದ ಮೂರು ತಿಂಗಳು ಇರುತ್ತದೆ ಎಂದು ಅವರು ಹೇಳಿದ್ದಾರೆ’ ಅಂತ ಬರೆಯೋಣ. ‘ನೋಟಿಸ್ ಅವಧಿ ಮೂರು ತಿಂಗಳು’ ಅಂತ ನೇರವಾಗಿ ಹೇಳೋದಿಲ್ಲ."
+    tr: "Sariyāda mātu. ‘Heychchina oppaṃdagaḷalli sāmānyavāgi eraḍariṃda mūru tiṃgaḷu iruttade eṃdu avaru hēḷiddāre’ aṃta bareyōṇa. ‘Nōṭis avadhi mūru tiṃgaḷu’ aṃta nēravāgi hēḷōdilla."
+    en: "That's right. Let's write: ‘They have said that it is usually two to three months in most contracts.’ We won't say flatly, ‘the notice period is three months’."
+  - who: chaitra
+    t: "ರೋಹಿತ್ ಅವರ ಒಪ್ಪಂದದ ವಿಷಯ? ಎರಡು ತಿಂಗಳ ನೋಟಿಸ್, ಮೂರು ತಿಂಗಳ ಪರಿಹಾರ."
+    tr: "Rōhit avara oppaṃdada viṣaya? Eraḍu tiṃgaḷa nōṭis, mūru tiṃgaḷa parihāra."
+    en: "What about the details of Rohit's contract? Two months' notice, three months' compensation."
+  - who: farhan
+    t: "ಅದು ಅವರ ಒಪ್ಪಂದ ಮಾತ್ರ. ‘ಒಬ್ಬ ಉದ್ಯೋಗಿಗೆ ಹೀಗೆ ನೀಡಲಾಗಿತ್ತು’ ಅಂತ ಬರೀರಿ. ಎಲ್ಲರಿಗೂ ಹೀಗೇ ಅಂತ ವೀಕ್ಷಕರು ತಿಳೀಬಾರದು."
+    tr: "Adu avara oppaṃda mātra. ‘Obba udyōgige hīge nīḍalāgittu’ aṃta barīri. Ellarigū hīgē aṃta vīkṣakaru tiḷībāradu."
+    en: "That is only their contract. Write: ‘One employee had been given this.’ Viewers must not understand that it is the same for everyone."
+  - who: chaitra
+    t: "ಮತ್ತೆ ಅವರ ಮಾತು ‘ಕೆಲಸ ಕಳ್ಕೊಂಡೆ’ ಅಂತ ಇತ್ತು. ಸ್ಕ್ರಿಪ್ಟ್‌ನ ಧ್ವನಿಯಲ್ಲಿ ಹೇಗೆ ಬರೀಲಿ?"
+    tr: "Matte avara mātu ‘kelasa kaḷkoṃḍe’ aṃta ittu. Skriptna dhvaniyalli hēge barīli?"
+    en: "And his words were ‘I lost my job’. How should I write it in the voice of the script?"
+  - who: farhan
+    t: "ಉದ್ಧರಣೆಯಲ್ಲಿ ಅವರ ಮಾತು ಹಾಗೇ ಇರಲಿ, ಅದು ಅವರ ಧ್ವನಿ. ನಿರೂಪಣೆಯಲ್ಲಿ ‘ಅವರು ಕೆಲಸ ಕಳೆದುಕೊಂಡಿದ್ದಾರೆ’ ಅಂತ ಬರೀರಿ."
+    tr: "Uddharaṇeyalli avara mātu hāgē irali, adu avara dhvani. Nirūpaṇeyalli ‘avaru kelasa kaḷedukoṃḍiddāre’ aṃta barīri."
+    en: "In the quotation, let his words stay as they are; that is his voice. In the narration write ‘he has lost his job’."
+  - who: chaitra
+    t: "ಇನ್ನೊಂದು ಪ್ರಶ್ನೆ ಸರ್. ಕರ್ನಾಟಕದಲ್ಲಿ ಇಷ್ಟೊಂದು ಕೇಂದ್ರಗಳಿವೆ ಅಂದ್ರೆ ಉದ್ಯೋಗ ಸುರಕ್ಷಿತ ಅಂತ ಹೇಳಬಹುದಾ?"
+    tr: "Innoṃdu praśne sar. Karnāṭakadalli iṣṭoṃdu kēṃdragaḷive aṃdre udyōga surakṣita aṃta hēḷabahudā?"
+    en: "One more question, sir. Since Karnataka has so many centres, can we say that jobs are safe?"
+  - who: farhan
+    t: "ಇಲ್ಲ. ಕೇಂದ್ರಗಳ ಸಂಖ್ಯೆ ಹೆಚ್ಚಾಗಿದೆ ಅನ್ನೋದು ಒಂದು ವಿಷಯ, ನಿಮ್ಮ ಹುದ್ದೆ ಉಳಿಯುತ್ತೆ ಅನ್ನೋದು ಇನ್ನೊಂದು. ಎರಡನ್ನೂ ಒಂದೇ ವಾಕ್ಯದಲ್ಲಿ ಬೆರೆಸಬೇಡಿ."
+    tr: "Illa. Kēṃdragaḷa saṃkhye heychchāgide annōdu omdu viṣaya, nimma hudde uḷiyutte annōdu innoṃdu. Eraḍannū omdē vākyadalli beresabēḍi."
+    en: "No. That the number of centres has grown is one matter; that your post will survive is another. Don't mix the two in one sentence."
+  - who: chaitra
+    t: "ಸರಿ ಸರ್. ಎಲ್ಲಾ ಸಂಖ್ಯೆಗಳ ಮುಂದೆ ‘ಒಂದು ವರದಿಯ ಪ್ರಕಾರ’ ಅಂತ ಹಾಕ್ತೀನಿ, ಮೂಲದ ಹೆಸರನ್ನೂ ಕೊಡ್ತೀನಿ."
+    tr: "Sari sar. Ellā saṃkhyegaḷa muṃde ‘oṃdu varadiya prakāra’ aṃta hākṭīni, mūlada hesarannū koḍtīni."
+    en: "Understood, sir. Before every number I'll put ‘according to one report’ and I'll give the name of the source too."
+  - who: farhan
+    t: "ಒಳ್ಳೇದು. ಇನ್ನೊಂದು ನೆನಪಿಡಿ ಚೈತ್ರಾ: ನಮ್ಮ ವರದಿ ನೋಡಿ ಯಾರೂ ಭಯಪಡಬಾರದು. ಅವರು ಯೋಚಿಸಬೇಕು, ಮುಂದಿನ ಹೆಜ್ಜೆ ಇಡಬೇಕು. ಸತ್ಯ ಗೊತ್ತಿಲ್ದೆ ಭಯ ಹುಟ್ಟಿಸೋದು ಪತ್ರಿಕೋದ್ಯಮ ಅಲ್ಲ."
+    tr: "Oḷḷēdu. Innoṃdu nenapiḍi Chaitrā: namma varadi nōḍi yārū bhayapaḍabāradu. Avaru yōchisabēku, muṃdina hejje iḍabēku. Satya gottilde bhaya huṭṭisōdu patrikōdyama alla."
+    en: "Good. Remember one more thing, Chaitra: nobody should be frightened by watching our report. They should think and take the next step. Creating fear without knowing the facts is not journalism."
+  - who: chaitra
+    t: "ಆಯ್ತು ಸರ್. ಬೇಗ ಹೊರಡ್ತೀನಿ. ಅಮ್ಮ ಒಂಬತ್ತರ ವಾರ್ತೆಗೆ ಕಾಯ್ತಿರ್ತಾರೆ."
+    tr: "Āytu sar. Bēga horaḍtīni. Amma ombattara vārtege kāytirtāre."
+    en: "All right, sir. I'll leave early. Amma will be waiting for the nine o'clock bulletin."
+  - section: "Home: the same news, retold"
+    learn: "retelling with aṃte: hēḷidāraṃte, koṭṭidāraṃte, bartāraṃte · formal ↔ spoken: udyōgige nōṭis avadhi mattu parihāra pyākēj nīḍalāgittu ↔ nōṭis koṭṭidāre aṃte · polite correction: illa, sariyāgi hēḷabēkeṃdare … · spoken contractions: māḍtāre, āgtade, hēḷtīni, kaḷkoṃḍavaru"
+  - scene: "Thursday, 7:45 in the evening. The Gowda family's flat in Nagarbhavi. Raghu's two newspapers lie folded beside his chair; Vasantha is cutting beans; Ajja sits by the window with his Prajavani. Chaitra has just taken off her ID card."
+  - who: vasantha
+    t: "ಬಂದ್ಯಾ ಚೈತ್ರಾ? ಕೈ ತೊಳ್ಕೊಂಡು ಬಾ, ಟೀ ಇದೆ. ಇವತ್ತು ಏನು ಮಾಡಿದ್ಯೆ?"
+    tr: "Baṃdyā Chaitrā? Kai toḷkoṃḍu bā, ṭī ide. Ivattu ēnu māḍidye?"
+    en: "Have you come, Chaitra? Wash your hands and come, there's tea. What did you do today?"
+  - who: chaitra
+    t: "ಇವತ್ತು ಐಟಿ ಉದ್ಯೋಗದ ಬಗ್ಗೆ ಇಬ್ಬರನ್ನ ಸಂದರ್ಶನ ಮಾಡಿದ್ವಿ ಅಮ್ಮ. ಒಬ್ರು ಜಿಸಿಸಿಯ ಎಚ್ಆರ್ ಮುಖ್ಯಸ್ಥೆ, ಇನ್ನೊಬ್ರು ಇತ್ತೀಚೆಗೆ ಕೆಲಸ ಕಳ್ಕೊಂಡವರು."
+    tr: "Ivattu aiṭi udyōgada bagge ibbaranna saṃdarśana māḍidvi amma. Obru ji-si-siya eych-ār mukhyasthe, innobru ittīchege kelasa kaḷkoṃḍavaru."
+    en: "Today we interviewed two people about IT jobs, Amma. One is the HR head of a GCC, the other someone who recently lost his job."
+  - who: raghu
+    t: "ಟಿಸಿಎಸ್ ಹನ್ನೆರಡು ಸಾವಿರ ಜನನ್ನ ತೆಗೀತದೆ ಅಂತ ಕಳೆದ ವರ್ಷ ಪೇಪರ್‌ನಲ್ಲಿ ಓದಿದ್ದೆ. ಆಗ ನಂಗೂ ಭಯ ಆಗಿತ್ತು, ಕಾರ್ತಿಕ್‌ಗೋಸ್ಕರ."
+    tr: "Ṭi-si-es hanneraḍu sāvira jananna tegītade aṃta kaḷeda varṣa pēpar-nalli ōdidde. Āga naṃgū bhaya āgittu, Kārtik-gōskara."
+    en: "Last year I read in the paper that TCS would remove twelve thousand people. I felt afraid then too, for Karthik."
+  - who: chaitra
+    t: "ನನ್ನ ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿ ‘ಅವರಿಗೆ ನೋಟಿಸ್ ಅವಧಿ ಮತ್ತು ಪರಿಹಾರ ಪ್ಯಾಕೇಜ್ ನೀಡಲಾಗಿತ್ತು’ ಅಂತ ಇದೆ ಅಪ್ಪ. ಅಂದ್ರೆ ‘ಕೊಟ್ಟಿದ್ರು’ ಅಂತ."
+    tr: "Nanna skriptnalli ‘avarige nōṭis avadhi mattu parihāra pyākēj nīḍalāgittu’ aṃta ide appa. Aṃdre ‘koṭṭidru’ aṃta."
+    en: "In my script it says, ‘A notice period and a severance package had been given to him’, Appa. It means, ‘they gave’."
+  - who: raghu
+    t: "ಓಹೋ. ಮೂರು ತಿಂಗಳು ನೋಟಿಸ್ ಕೊಟ್ಟಿದಾರೆ ಅಂತೆ. ಒಳ್ಳೇದೇ ಆಯ್ತು."
+    tr: "Ōhō. Mūru tiṃgaḷu nōṭis koṭṭidāre aṃte. Oḷḷēdē āytu."
+    en: "Oho. They've given three months' notice, apparently. That's good, then."
+  - who: chaitra
+    t: "ಇಲ್ಲಪ್ಪ, ಸರಿಯಾಗಿ ಹೇಳಬೇಕೆಂದರೆ ನೋಟಿಸ್ ಅವಧಿ ಎರಡು ತಿಂಗಳು, ಪರಿಹಾರ ಮೂರು ತಿಂಗಳ ವೇತನ. ಮತ್ತೆ ಅದು ಅವರೊಬ್ಬರ ಒಪ್ಪಂದ ಮಾತ್ರ."
+    tr: "Illappa, sariyāgi hēḷabēkeṃdare nōṭis avadhi eraḍu tiṃgaḷu, parihāra mūru tiṃgaḷa vētana. Matte adu avarobbara oppaṃda mātra."
+    en: "No, Appa. To be precise, the notice period is two months and the compensation is three months' pay. And that is the contract of that one person only."
+  - who: raghu
+    t: "ಸರಿ, ಒಪ್ಪಿದೆ. ಒಬ್ಬರ ಕಥೆಯನ್ನ ಎಲ್ರದ್ದೂ ಅಂತ ತಿಳ್ಕೊಳ್ಳೋದು ತಪ್ಪು. ಬ್ಯಾಂಕಲ್ಲೂ ಹಾಗೇ ಆಗ್ತಿತ್ತು."
+    tr: "Sari, oppide. Obbara katheyanna elraddū aṃta tiḷkoḷḷōdu tappu. Byāṅkallū hāgē āgtittu."
+    en: "Right, I agree. It's wrong to take one person's story as everyone's. It used to happen in the bank too."
+  - who: thimme
+    t: "ಇಂದು ಬೆಳಿಗ್ಗೆ ನನ್ನ ತಮ್ಮ ಫೋನ್ ಮಾಡಿದ್ದ. ರಾಗಿ ಮೇಲೆ ಟಾರ್ಪಾಲು ಹೊದಿಸಿದಾನಂತೆ. ಮಳೆ ಬಂದ್ರೆ ಅಂತ ಮುಂಜಾಗ್ರತೆ."
+    tr: "Iṃdu beḷigge nanna tamma phōn māḍidda. Rāgi mēle ṭārpālu hodisidānaṃte. Maḷe baṃdre aṃta muṃjāgrate."
+    en: "My brother phoned this morning. He has covered the ragi with a tarpaulin, they say. A precaution, in case the rain comes."
+  - who: vasantha
+    t: "ನನ್ನ ತಂಗಿ ಫೋನ್ ಇವತ್ತೂ ಎತ್ತಲಿಲ್ಲ, ಉಡುಪಿ ಕಡೆ. ಬ್ಯುಸಿ ಇರಬಹುದು. ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮತ್ತೆ ಮಾಡ್ತೀನಿ."
+    tr: "Nanna taṃgi phōn ivattū ettalilla, Uḍupi kaḍe. Byusi irabahudu. Nāḷe beḷigge matte māḍtīni."
+    en: "My younger sister didn't pick up the phone today either, over towards Udupi. She may be busy. I'll try again tomorrow morning."
+  - who: chaitra
+    t: "ಅಜ್ಜ, ನಿಮ್ಮ ಎರಡು ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಸಿಕ್ತು. ಗಗನಯಾತ್ರಿಗಳು ಊಟ ಪ್ಯಾಕ್ ಮಾಡಿ ತಗೊಂಡು ಹೋಗ್ತಾರೆ, ನೀರನ್ನ ಮತ್ತೆ ಮತ್ತೆ ಬಳಸ್ತಾರೆ. ಚಂದ್ರನ ಮೇಲೆ ಮಂಜುಗಡ್ಡೆ ಇರಬಹುದು ಅಂತ ವಿಜ್ಞಾನಿಗಳು ಹೇಳ್ತಾರೆ, ಅಷ್ಟೇ."
+    tr: "Ajja, nimma eraḍu praśnege uttara sikku. Gaganayātrigaḷu ūṭa pyāk māḍi tagoṃḍu hōgtāre, nīranna matte matte baḷastāre. Chaṃdrana mēle maṃjugaḍḍe irabahudu aṃta vijñānigaḷu hēḷtāre, aṣṭē."
+    en: "Ajja, your two questions have been answered. Astronauts take packed food with them and use the water again and again. Scientists say there may be ice on the Moon, that is all."
+  - who: thimme
+    t: "ಪ್ಯಾಕ್ ಮಾಡಿದ ಊಟ ಅಂದ್ರೆ ನಮ್ಮ ರಾಗಿ ಮುದ್ದೆನೂ ಪ್ಯಾಕ್ ಮಾಡೋಕೆ ಆಗ್ತದಾ ಅಂತ ಕೇಳು ನಿನ್ನ ಮೇಡಂ ಹತ್ರ."
+    tr: "Pyāk māḍida ūṭa aṃdre namma rāgi muddenū pyāk māḍōke āgtadā aṃta kēḷu ninna mēḍaṃ hatra."
+    en: "If it's packed food, ask your madam whether even our ragi mudde can be packed."
+  - scene: "The door opens. Karthik comes in, later than usual, his bag still on his shoulder. He does not take his shoes off at once."
+  - who: vasantha
+    t: "ಕಾರ್ತಿಕ್, ಇಷ್ಟು ತಡ ಯಾಕೆ? ಊಟಕ್ಕೆ ಕೂತ್ಕೋ."
+    tr: "Kārtik, iṣṭu taḍa yāke? Ūṭakke kūtkō."
+    en: "Karthik, why so late? Sit down to eat."
+  - who: karthik
+    t: "ಮೀಟಿಂಗ್ ಇತ್ತು ಅಮ್ಮ. ಊಟ ಈಗ ಬೇಡ, ಆಮೇಲೆ ತಿಂತೀನಿ."
+    tr: "Mīṭiṃg ittu amma. Ūṭa īga bēḍa, āmēle tiṃtīni."
+    en: "There was a meeting, Amma. I don't want to eat now; I'll eat later."
+  - chapter: "Chapter 6 — Karthik's week"
+  - section: "A word on the screen"
+    learn: "advice and modals: māḍabēku (should), māḍabahudu (can), māḍidare oḷḷeyadu (it would be good if) · polite worry: ēnāytu?, yāke summane?, ēnū illa · ‘also / even’: kūḍa, saha · headline noun phrase: udyōga kaḍita sādhyate (the possibility of job cuts) · soft words, hard meaning: punarrachane (restructuring) for kaḍita"
+  - scene: "Thursday, 26 November 2026, 8:20 at night. The family's living room in Nagarbhavi. Karthik has eaten almost nothing. Chaitra sits at the dining table with her laptop, polishing the feature draft. Karthik stands behind her with a glass of water, reading the screen. Amma and Appa are in the kitchen."
+  - who: karthik
+    t: "ಏನ್ ಬರೀತಿದೀಯ ಚೈತ್ರಾ? ‘ಉದ್ಯೋಗ ಕಡಿತ ಸಾಧ್ಯತೆ’… ಇದು ಶೀರ್ಷಿಕೆನಾ?"
+    tr: "Ēn barītidīya Chaitrā? ‘Udyōga kaḍita sādhyate’… Idu śīrṣikenā?"
+    en: "What are you writing, Chaitra? ‘Possibility of job cuts’… Is this the headline?"
+  - who: chaitra
+    t: "ಇಲ್ಲ ಅಣ್ಣ, ಇದು ಕರಡು ಅಷ್ಟೇ. ಫರ್ಹಾನ್ ಸರ್ ‘ಸಾಧ್ಯತೆ’ ಅಂತ ಇಟ್ಟಿದಾರೆ, ಯಾಕಂದ್ರೆ ಯಾವುದನ್ನೂ ಖಚಿತವಾಗಿ ಹೇಳೋ ಹಾಗಿಲ್ಲ. ಯಾಕೆ ಅಣ್ಣ, ಏನಾಯ್ತು?"
+    tr: "Illa aṇṇa, idu karaḍu aṣṭē. Pharhān sar ‘sādhyate’ aṃta iṭṭidāre, yākaṃdre yāvudannū khachitavāgi hēḷō hāgilla. Yāke aṇṇa, ēnāytu?"
+    en: "No, Anna, it's only a draft. Farhan sir put ‘possibility’ because we can't say anything for certain. Why, Anna, what happened?"
+  - who: karthik
+    t: "ಏನಿಲ್ಲ. ಸುಮ್ಮನೆ ಓದ್ದೆ."
+    tr: "Ēnilla. Summane ōdde."
+    en: "Nothing. I was just reading."
+  - who: chaitra
+    t: "ಇಲ್ಲ, ಏನೋ ಇದೆ. ಬರ್ತಾ ಊಟ ಬೇಡ ಅಂದೆ, ಈಗ ನೀರು ಹಿಡ್ಕೊಂಡು ನಿಂತಿದೀಯ. ಅಣ್ಣ, ಇದು ಸಾಮಾನ್ಯ ಅಲ್ಲ."
+    tr: "Illa, ēnō ide. Bartā ūṭa bēḍa aṃdē, īga nīru hiḍkoṃḍu niṃtidīya. Aṇṇa, idu sāmānya alla."
+    en: "No, there's something. You said you didn't want to eat when you came in, and now you're standing holding a glass of water. Anna, this isn't normal."
+  - who: karthik
+    t: "ಚೈತ್ರಾ, ಒಂಬತ್ತರ ವಾರ್ತೆ ಆದ್ಮೇಲೆ ಎಲ್ರಿಗೂ ಒಟ್ಟಿಗೇ ಹೇಳ್ತೀನಿ. ಎರಡು ಸಲ ಹೇಳೋ ಶಕ್ತಿ ನಂಗಿಲ್ಲ."
+    tr: "Chaitrā, ombattara vārte ādmēle elrigū oṭṭigē hēḷtīni. Eraḍu sala hēḷō śakti naṃgilla."
+    en: "Chaitra, after the nine o'clock bulletin I'll tell everyone together. I don't have the strength to say it twice."
+  - who: chaitra
+    t: "ಸರಿ ಅಣ್ಣ. ನಿಂಗೆ ಬೇಕಾದಾಗ ಹೇಳು. ಆದ್ರೆ ಒಂದು ಮಾತು: ಈ ಲೇಖನ ಯಾರನ್ನೂ ಹೆದರಿಸೋಕೆ ಅಲ್ಲ."
+    tr: "Sari aṇṇa. Niṃge bēkādāga hēḷu. Ādre omdu mātu: ī lēkhana yārannū hedarisōke alla."
+    en: "All right, Anna. Tell us when you need to. But one thing: this article is not meant to frighten anyone."
+  - who: karthik
+    t: "ಗೊತ್ತು. ಹೆದರೋದು ನಿಜವಾದ ವಿಷಯಕ್ಕೇ ತಾನೇ? ನೀನು ಬರೆದದ್ದು ಸರಿ. ಸತ್ಯ ಬರಿ."
+    tr: "Gottu. Hedarōdu nijavāda viṣayakkē tānē? Nīnu baredaddu sari. Satya bari."
+    en: "I know. One is afraid only of real things, isn't it? What you wrote is right. Write the truth."
+  - who: chaitra
+    t: "ಒಂದ್ಸಲ ನೋಡು ಅಣ್ಣ. ತಪ್ಪಿದ್ರೆ ತಿದ್ದು. ಮನೇಲಿ ಒಬ್ರು ಐಟಿಯವರು ಇದ್ದಾರೆ ಅಂತ ಅದಕ್ಕೇ ಧೈರ್ಯ."
+    tr: "Ondsala nōḍu aṇṇa. Tappidre tiddu. Manēli obru aiṭiyavaru iddāre aṃta adakkē dhairya."
+    en: "Have a look, Anna. Correct it if it's wrong. That's why I'm confident: there's someone from IT at home."
+  - who: karthik
+    t: "ತಿದ್ದೋದು ಏನಿಲ್ಲ. ಆದ್ರೆ ಒಂದು ಮಾತು: ಕಂಪನಿಯವರು ‘ಕಡಿತ’ ಅನ್ನೋದಿಲ್ಲ, ‘ಪುನರ್ರಚನೆ’ ಅಂತಾರೆ. ಪದ ಮೃದು, ಅರ್ಥ ಮೃದು ಅಲ್ಲ."
+    tr: "Tiddōdu ēnilla. Ādre omdu mātu: kaṃpaniyavaru ‘kaḍita’ annōdilla, ‘punarrachane’ aṃtāre. Pada mṛdu, artha mṛdu alla."
+    en: "There's nothing to correct. But one thing: companies don't say ‘cut’, they say ‘restructuring’. The word is soft, the meaning isn't."
+  - who: chaitra
+    t: "ಇವತ್ತೇ ರೋಹಿತ್ ಅವರೂ ಅದೇ ಪದ ಹೇಳಿದ್ರು. ಸರಿ, ಒಂಬತ್ತು ಆಗ್ತಿದೆ, ಟಿವಿ ಹಾಕೋಣ. ಅಮ್ಮ ಕಾಯ್ತಿದಾರೆ."
+    tr: "Ivattē Rōhit avarū adē pada hēḷidru. Sari, ombattu āgtide, ṭivi hākōṇa. Amma kāytidāre."
+    en: "Rohit said that very same word today. Fine, it's nearly nine, let's put the TV on. Amma is waiting."
+  - section: "The nine o'clock bulletin"
+    learn: "formal news: -ittu / -isiddaru / -āgittu (had been) · hedging: nirīkṣe ittu (an expectation existed), oṃdu varadiya prakāra, hēḷalāgide · formal ↔ spoken: gaganayāna ... sādhyate illa eṃdu varadiyāgide ↔ gaganayāna innū lēṭaṃte, phebravari āmēlē aṃta hēḷtidāre · the pair ‘varadiyāgide’ ↔ ‘…aṃte’"
+  - scene: "BULLETIN. 9:00 p.m. The family sits in front of the television. Pallavi reads the opening item."
+  - who: pallavi
+    t: "ನಮಸ್ಕಾರ. ನಮ್ಮ ನಾಡು ವಾರ್ತೆಯ ಒಂಬತ್ತು ಗಂಟೆಯ ಮುಖ್ಯಾಂಶಗಳು. ಮೊದಲಿಗೆ, ಬೆಂಗಳೂರು ತಂತ್ರಜ್ಞಾನ ಶೃಂಗಸಭೆಯ ಹಿನ್ನೋಟ."
+    tr: "Namaskāra. Namma nāḍu vārteya ombattu gaṃṭeya mukhyāṃśagaḷu. Modalige, Beṃgaḷūru taṃtrajñāna śṛṃgasabheya hinnōṭa."
+    en: "Greetings. These are the headlines from Namma Nadu Vaarte at nine o'clock. First, a look back at the Bengaluru Tech Summit."
+  - who: pallavi
+    t: "ಈ ತಿಂಗಳ 17ರಂದು ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅವರು ‘ಎಐ ಮತ್ತು ಅದರಾಚೆ’ ಎಂಬ ಧ್ಯೇಯದ ಬೆಂಗಳೂರು ತಂತ್ರಜ್ಞಾನ ಶೃಂಗಸಭೆಯನ್ನು ಉದ್ಘಾಟಿಸಿದ್ದರು. ಮೂರು ದಿನಗಳ ಈ ಸಭೆ ನವೆಂಬರ್ 19ರಂದು ಮುಕ್ತಾಯವಾಯಿತು."
+    tr: "Ī tiṃgaḷa hadinēḷuraṃdu mukhyamaṃtri ḍi. Kē. Śivakumār avaru ‘eai mattu adarāche’ eṃba dhyēyada Beṃgaḷūru taṃtrajñāna śṛṃgasabheyannu udghāṭisiddaru. Mūru dinagaḷa ī sabhe navembar hadinombhattaraṃdu muktāyavāyitu."
+    en: "On the 17th of this month, Chief Minister D.K. Shivakumar had inaugurated the Bengaluru Tech Summit, themed ‘AI and Beyond’. The three-day summit concluded on 19 November."
+  - who: pallavi
+    t: "ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಮೊದಲು ಹೊರಬಿದ್ದ ವರದಿಗಳ ಪ್ರಕಾರ, ಸುಮಾರು 1,800 ಪ್ರದರ್ಶಕರು ಮತ್ತು 25,000 ಪ್ರತಿನಿಧಿಗಳು ಭಾಗವಹಿಸುವ ನಿರೀಕ್ಷೆ ಇತ್ತು."
+    tr: "Kāryakramakke modalu horabidda varadigaḷa prakāra, sumāru sāvirada eṃṭunūru pradarśakaru mattu ippattaidu sāvira pratinidhigaḷu bhāgavahisuva nirīkṣe ittu."
+    en: "According to reports that came out before the event, about 1,800 exhibitors and 25,000 delegates were expected to take part."
+  - who: pallavi
+    t: "ಒಂದು ವರದಿಯ ಪ್ರಕಾರ ರಾಜ್ಯದಲ್ಲಿ ಸುಮಾರು 1.11 ಲಕ್ಷ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ಯಂತ್ರ ಕಲಿಕೆ ವೃತ್ತಿಪರರಿದ್ದಾರೆ ಎಂದು ಹೇಳಲಾಗಿದೆ. ಇದೇ ವೇಳೆ, ರಾಜ್ಯ ಸರ್ಕಾರದ ಜಿಸಿಸಿ ನೀತಿ 2024ರಿಂದ 2029ರ ವರೆಗೆ 500 ಹೊಸ ಕೇಂದ್ರಗಳ ಗುರಿ ಹೊಂದಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ."
+    tr: "Oṃdu varadiya prakāra rājyadalli sumāru omdu point hannomdu lakṣa kṛtaka buddhimatte mattu yaṃtra kalike vṛttiparariddāre eṃdu hēḷalāgide. Idē vēḷe, rājya sarkārada ji-si-si nīti eraḍu sāvirada ippattānālkariṃda eraḍu sāvirada ippattombattara varege aidunūru hosa kēṃdragaḷa guri hoṃdide eṃdu varadiyāgide."
+    en: "According to one report, there are about 1.11 lakh AI and machine-learning professionals in the state, it is said. Meanwhile, the state government's GCC policy is reported to target 500 new centres from 2024 to 2029."
+  - who: vasantha
+    t: "ನೋಡು ಎಷ್ಟು ಚಂದ ಸುದ್ದಿ. ಇಷ್ಟೊಂದು ಕಂಪನಿ ಬರ್ತಿದೆ ಅಂದ್ರೆ ನಮ್ಮ ಹುಡುಗರಿಗೆ ಕೆಲಸ ಇರ್ತದೆ ಅಲ್ವಾ?"
+    tr: "Nōḍu eṣṭu chaṃda suddi. Iṣṭoṃdu kaṃpani bartide aṃdre namma huḍugarige kelasa irtade alvā?"
+    en: "Look, what good news. If so many companies are coming, our youngsters will have work, won't they?"
+  - who: raghu
+    t: "ಅದು ಕೇಂದ್ರಗಳ ಲೆಕ್ಕ. ಒಂದು ಹುದ್ದೆ ಉಳಿಯುತ್ತೆ ಅನ್ನೋದು ಬೇರೆ ವಿಷಯ ಅಂತ ಚೈತ್ರಾ ಹೇಳ್ತಾಳೆ."
+    tr: "Adu kēṃdragaḷa lekka. Omdu hudde uḷiyutte annōdu bēre viṣaya aṃta Chaitrā hēḷtāḷe."
+    en: "That is a count of centres. Chaitra says whether one post survives is a different matter."
+  - who: karthik
+    t: "ಅವಳು ಸರಿ ಹೇಳ್ತಾಳೆ. ಕೇಂದ್ರಗಳು ಹೆಚ್ಚಾಗಿವೆ. ಆದ್ರೆ ನಿನ್ನ ಕೆಲಸ ಉಳಿಯುತ್ತೆ ಅಂತ ಯಾರೂ ಹೇಳಿಲ್ಲ."
+    tr: "Avaḷu sari hēḷtāḷe. Kēṃdragaḷu heychchāgive. Ādre ninna kelasa uḷiyutte aṃta yārū hēḷilla."
+    en: "She's right. The centres have grown. But nobody has said that your job will survive."
+  - scene: "BULLETIN. The science item, read by Ravindra."
+  - who: ravindra
+    t: "ಇನ್ನು ವಿಜ್ಞಾನ ವಿಶೇಷ. ನಾಸಾ ಮತ್ತು ಇಸ್ರೋ ಜಂಟಿಯಾಗಿ ನಿರ್ಮಿಸಿದ ನಿಸಾರ್ ಭೂ ವೀಕ್ಷಣಾ ಉಪಗ್ರಹವನ್ನು 2025ರ ಜುಲೈ 30ರಂದು ಶ್ರೀಹರಿಕೋಟಾದಿಂದ ಜಿಎಸ್‌ಎಲ್‌ವಿ-ಎಫ್16 ರಾಕೆಟ್ ಮೂಲಕ ಉಡಾಯಿಸಲಾಗಿತ್ತು."
+    tr: "Innu vijñāna viśēṣa. Nāsā mattu isrō jaṃṭiyāgi nirmisida Nisār bhū vīkṣaṇā upagrahavannu ibbattaidara julai muvattaraṃdu Śrīharikōṭādiṃda ji-es-el-vi-ef hadināru rākeṭ mūlaka uḍāyisalāgittu."
+    en: "Now a science special. The NISAR earth-observation satellite, built jointly by NASA and ISRO, was launched on 30 July 2025 from Sriharikota on a GSLV-F16 rocket."
+  - who: ravindra
+    t: "ಸುಮಾರು 2,393 ಕಿಲೋಗ್ರಾಂ ತೂಕದ ಈ ಉಪಗ್ರಹ ಭೂಮಿಯಿಂದ ಸುಮಾರು 743 ಕಿಲೋಮೀಟರ್ ಎತ್ತರದ ಕಕ್ಷೆಯಲ್ಲಿ ಸುತ್ತುತ್ತಿದೆ. ಯೋಜನೆಗೆ ಒಂದೂವರೆ ಬಿಲಿಯನ್ ಡಾಲರ್‌ಗಿಂತ ಹೆಚ್ಚು ವೆಚ್ಚವಾಗಿದ್ದು, ಕನಿಷ್ಠ ಮೂರು ವರ್ಷ ಕೆಲಸ ಮಾಡುವ ನಿರೀಕ್ಷೆ ಇದೆ."
+    tr: "Sumāru eraḍu sāvirada mūrunūru toṃbhattamūru kilōgrāṃ tūkada ī upagraha bhūmiyiṃda sumāru ēḷunūra nalavattamūru kilōmīṭar ettarada kakṣeyalli suttuttide. Yōjanege oṃdūvare bilyan ḍālar-giṃta heychchu veychavāgiddu, kaniṣṭha mūru varṣa kelasa māḍuva nirīkṣe ide."
+    en: "This satellite, weighing about 2,393 kilograms, circles in an orbit about 743 kilometres above the Earth. The project cost more than one and a half billion dollars, and it is expected to work for at least three years."
+  - who: ravindra
+    t: "ಈ ನಡುವೆ, ಗಗನಯಾನದ ಮಾನವರಹಿತ ಮೊದಲ ಪರೀಕ್ಷಾರ್ಥ ಉಡಾವಣೆ 2027ರ ಫೆಬ್ರವರಿಗಿಂತ ಮೊದಲು ನಡೆಯುವ ಸಾಧ್ಯತೆ ಇಲ್ಲ ಎಂದು ಒಂದು ವರದಿ ತಿಳಿಸಿದೆ. ಇಸ್ರೋದಿಂದ ಅಧಿಕೃತ ದಿನಾಂಕ ಇನ್ನೂ ಬಂದಿಲ್ಲ."
+    tr: "Ī naḍuve, gaganayānada mānavarahita modala parīkṣārtha uḍāvaṇe eraḍu sāvirada ippattēḷara phebravarigiṃta modalu naḍeyuva sādhyate illa eṃdu omdu varadi tiḷiside. Isrōdiṃda adhikṛta dināṃka innū baṃdilla."
+    en: "Meanwhile, one report says that the first uncrewed trial launch of Gaganyaan is unlikely to take place before February 2027. No official date has yet come from ISRO."
+  - who: vasantha
+    t: "ಗಗನಯಾನ ಇನ್ನೂ ಲೇಟಂತೆ. ಫೆಬ್ರವರಿ ಆಮೇಲೇ ಅಂತ ಹೇಳ್ತಿದಾರೆ."
+    tr: "Gaganayāna innū lēṭaṃte. Phebravari āmēlē aṃta hēḷtidāre."
+    en: "Gaganyaan is still late, apparently. They're saying it will be only after February."
+  - who: raghu
+    t: "ಚೈತ್ರಾ, ಇದು ನಿನ್ನ ಜೋಡಿ ಅಲ್ವಾ? ‘ವರದಿಯಾಗಿದೆ’ ಅಂದ್ರೆ ‘…ಅಂತೆ’."
+    tr: "Chaitrā, idu ninna jōḍi alvā? ‘Varadiyāgide’ aṃdre ‘…aṃte’."
+    en: "Chaitra, this is your pair, isn't it? ‘Has been reported’ means ‘…they say’."
+  - who: chaitra
+    t: "ಹೌದಪ್ಪ. ‘ವರದಿಯಾಗಿದೆ’ ಅಂದ್ರೆ ಯಾರೋ ಹೇಳಿದ್ದು, ಇನ್ನೂ ಖಚಿತ ಅಲ್ಲ. ಅಮ್ಮನ ‘ಲೇಟಂತೆ’ ಕೂಡ ಅದೇ ಅರ್ಥ."
+    tr: "Haudappa. ‘Varadiyāgide’ aṃdre yārō hēḷiddu, innū khachita alla. Ammana ‘lēṭaṃte’ kūḍa adē artha."
+    en: "Yes, Appa. ‘Has been reported’ means someone said it, and it is not yet certain. Amma's ‘it's late, they say’ has the same meaning."
+  - section: "Karthik tells the family"
+    learn: "workplace words: punarrachane (restructuring), lēāph, nōṭis avadhi, parihāra pyākēj, lyāptāp āksesṣ · facts and fear: ī sala nanna hesaru illa ↔ ādre muṃde aṃta artha alla · formal ↔ spoken: udyōgigaḷannu vajāgoḷisalāgide ↔ avarannu tegedhākidāre · comforting formulas: chiṃte māḍabēḍa; ellā sari hōgutte aṃta hēḷōke āgalla, ādre …"
+  - scene: "After the bulletin. The television is muted. Karthik sits down on the sofa, still in his office shirt. The others turn towards him."
+  - who: karthik
+    t: "ಅಪ್ಪ, ಅಮ್ಮ, ಅಜ್ಜ, ಒಂದು ವಿಷಯ ಹೇಳಬೇಕು. ಇವತ್ತು ನಮ್ಮ ಟೀಮ್ ಪುನರ್ರಚನೆ ಆಯ್ತು. ಅಂದ್ರೆ ಲೇಆಫ್."
+    tr: "Appa, amma, ajja, omdu viṣaya hēḷabēku. Ivattu namma ṭīm punarrachane āytu. Aṃdre lēāph."
+    en: "Appa, Amma, Ajja, I have something to tell you. Today our team was restructured. That is, a layoff."
+  - who: vasantha
+    t: "ಅಯ್ಯೋ ದೇವರೇ. ನಿಂಗೆ ಏನಾಯ್ತು ಕಾರ್ತಿಕ್?"
+    tr: "Ayyō dēvarē. Niṃge ēnāytu Kārtik?"
+    en: "Oh God. What happened to you, Karthik?"
+  - who: karthik
+    t: "ನಂಗೆ ಏನೂ ಆಗಿಲ್ಲ ಅಮ್ಮ. ಈ ಸಲ ನನ್ನ ಹೆಸರು ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ. ಆದ್ರೆ ನನ್ನ ಟೀಮ್‌ನ ಇಬ್ರಿಗೆ ಆಗಿದೆ: ಸಂದೀಪ್ ಮತ್ತು ಅನಿತಾ."
+    tr: "Naṃge ēnū āgilla amma. Ī sala nanna hesaru paṭṭiyalli illa. Ādre nanna ṭīmna ibbarige āgide: Saṃdīp mattu Anitā."
+    en: "Nothing has happened to me, Amma. This time my name isn't on the list. But it has happened to two people in my team: Sandeep and Anita."
+  - who: raghu
+    t: "ಹೇಗೆ ಹೇಳಿದ್ರು? ಒಂದು ಮೇಲ್ ಬಂತಾ?"
+    tr: "Hēge hēḷidru? Omdu mēl baṃtā?"
+    en: "How did they tell them? Did an email come?"
+  - who: karthik
+    t: "ಬೆಳಗ್ಗೆ ಮ್ಯಾನೇಜರ್ ಒಬ್ಬೊಬ್ರನ್ನೇ ಒಂದು ರೂಮಿಗೆ ಕರೆದ್ರು, ಎಚ್ಆರ್ ಜೊತೆ ಇದ್ರು. ಹತ್ತು ನಿಮಿಷದಲ್ಲಿ ಮುಗೀತು. ಅವರು ಹೊರಗೆ ಬರೋದ್ರೊಳಗೆ ಲ್ಯಾಪ್‌ಟಾಪ್ ಆಕ್ಸೆಸ್ ನಿಲ್ಲಿಸಿದ್ರು."
+    tr: "Beḷagge myānējar obbobbrannē omdu rūmige karedru, eych-ār jote idru. Hattu nimiṣadalli mugītu. Avaru horage barōdroḷage lyāptāp āksesṣ nillisidru."
+    en: "In the morning the manager called them into a room one by one, with HR present. It was over in ten minutes. Before they came out, their laptop access had been cut off."
+  - who: chaitra
+    t: "ನೋಟಿಸ್ ಅವಧಿ ಕೊಟ್ಟಿದಾರಾ?"
+    tr: "Nōṭis avadhi koṭṭidārā?"
+    en: "Have they been given a notice period?"
+  - who: karthik
+    t: "ಹೌದು. ಸೋಮವಾರದಿಂದ ನೋಟಿಸ್ ಅವಧಿ ಶುರು ಅಂತ ಹೇಳಿದಾರೆ. ಪರಿಹಾರ ಪ್ಯಾಕೇಜ್ ವಿವರ ಇ-ಮೇಲ್‌ನಲ್ಲಿ ಬರುತ್ತೆ ಅಂತ."
+    tr: "Haudu. Sōmavāradiṃda nōṭis avadhi śuru aṃta hēḷidāre. Parihāra pyākēj vivara i-mēlnalli barutte aṃta."
+    en: "Yes. They've said the notice period starts from Monday. The details of the severance package will come by email, they said."
+  - who: raghu
+    t: "ನಿನ್ನ ಹೆಸರು ಇಲ್ಲ ಅಂತ ನಿಂಗೆ ಹೇಗೆ ಗೊತ್ತಾಯ್ತು?"
+    tr: "Ninna hesaru illa aṃta niṃge hēge gottāytu?"
+    en: "How did you know your name wasn't there?"
+  - who: karthik
+    t: "ನನ್ನನ್ನೂ ಕರೆದ್ರು. ‘ನೀವು ಹೊಸ ಟೀಮ್‌ನಲ್ಲಿ ಮುಂದುವರಿತೀರಿ’ ಅಂದ್ರು. ಆದ್ರೆ ‘ಈಗ’ ಅನ್ನೋದು ಅವರ ಮುಖದಲ್ಲೇ ಇತ್ತು. ಯಾವ ಭರವಸೆನೂ ಕೊಡಲಿಲ್ಲ."
+    tr: "Nannannū karedru. ‘Nīvu hosa ṭīmnalli muṃduvaritīri’ aṃdru. Ādre ‘īga’ annōdu avara mukhadallē ittu. Yāva bharavasenū koḍalilla."
+    en: "They called me in too. They said, ‘You will continue in the new team.’ But the word ‘now’ was written on their faces. They gave no assurance."
+  - who: vasantha
+    t: "ಮುಂದುವರಿತೀರಿ ಅಂದ್ರಲ್ಲ, ಹಾಗಾದ್ರೆ ಭಯ ಬೇಡ ಅಲ್ವಾ?"
+    tr: "Muṃduvaritīri aṃdralla, hāgādre bhaya bēḍa alvā?"
+    en: "They said you'll continue, so there's no need to be afraid, is there?"
+  - who: karthik
+    t: "ಅಮ್ಮ, ‘ಈಗ’ ಉಳಿದಿದ್ದೀವಿ ಅಂದ್ರೆ ‘ಮುಂದೆ’ ಉಳೀತೀವಿ ಅಂತ ಅರ್ಥ ಅಲ್ಲ. ಸಂದೀಪ್ ಮತ್ತು ಅನಿತಾ ಕೆಟ್ಟ ಕೆಲಸ ಮಾಡಿದವರಲ್ಲ. ಇದು ಕಂಪನಿಯ ವೆಚ್ಚದ ಲೆಕ್ಕ, ಕಾರ್ಯಕ್ಷಮತೆಯ ಲೆಕ್ಕ ಅಲ್ಲ."
+    tr: "Amma, ‘īga’ uḷididdīvi aṃdre ‘muṃde’ uḷītīvi aṃta artha alla. Saṃdīp mattu Anitā keṭṭa kelasa māḍidavaralla. Idu kaṃpaniya veychada lekka, kāryakṣamateya lekka alla."
+    en: "Amma, if we have survived ‘now’, it doesn't mean we will survive ‘later’. Sandeep and Anita are not people who did bad work. This is a calculation of the company's costs, not a calculation of performance."
+  - who: chaitra
+    t: "ಇದನ್ನೇ ರೋಹಿತ್ ಅವರೂ ಹೇಳಿದ್ರು. ‘ನಾನು ಕೆಟ್ಟ ಕೆಲಸ ಮಾಡಿರಲಿಲ್ಲ’ ಅಂತ. ಆದ್ರೂ ಎಲ್ರೂ ತಮ್ಮನ್ನೇ ದೂರ್ಕೊಳ್ತಾರಂತೆ."
+    tr: "Idannē Rōhit avarū hēḷidru. ‘Nānu keṭṭa kelasa māḍiralilla’ aṃta. Ādrū elrū tammannē dūrkoḷtāraṃte."
+    en: "Rohit said just this too: ‘I hadn't done bad work.’ Even so, everyone ends up blaming themselves, they say."
+  - who: karthik
+    t: "ಹೌದು. ನಾನು ಇವತ್ತು ಇಡೀ ದಿನ ಅವರ ಜೊತೆ ಕೂತಿದ್ದೆ. ಅನಿತಾ ಅಳಲಿಲ್ಲ, ಸಂದೀಪ್ ಮೌನ. ಕೆಲಸ ಹಸ್ತಾಂತರ ಮಾಡೋಕೆ ಅವರಿಗೆ ಇನ್ನೂ ಒಂದು ವಾರ ಇದೆ."
+    tr: "Haudu. Nānu ivattu iḍī dina avara jote kūtidde. Anitā aḷalilla, Saṃdīp mauna. Kelasa hastāṃtara māḍōke avarige innū omdu vāra ide."
+    en: "Yes. I sat with them the whole day today. Anita didn't cry; Sandeep was silent. They still have another week to hand over their work."
+  - who: raghu
+    t: "ನಿನ್ನ ಮನಸ್ಸಿನಲ್ಲಿ ಏನಿದೆ ಕಾರ್ತಿಕ್? ಸತ್ಯ ಹೇಳು."
+    tr: "Ninna manassinalli ēnide Kārtik? Satya hēḷu."
+    en: "What is in your mind, Karthik? Tell the truth."
+  - who: karthik
+    t: "ಭಯ ಇದೆ ಅಪ್ಪ. ಮುಂದಿನ ಸಲ ನನ್ನ ಹೆಸರು ಬಂದ್ರೆ ಅಂತ. ಇಲ್ಲಿವರೆಗೆ ಮನೆಗೆ ನಾನೇ ಹೆಚ್ಚು ಕೊಡ್ತಿದ್ದೆ, ಅದು ನಿಮಗೂ ಗೊತ್ತು."
+    tr: "Bhaya ide appa. Muṃdina sala nanna hesaru baṃdre aṃta. Illivarege manege nānē heychchu koḍtidde, adu nimagū gottu."
+    en: "I'm afraid, Appa. What if my name comes next time. Until now I was the one contributing most to the house; you know that."
+  - who: vasantha
+    t: "ಕಾರ್ತಿಕ್, ಮೊದಲು ಊಟ ಮಾಡು. ಖಾಲಿ ಹೊಟ್ಟೆಯಲ್ಲಿ ಯೋಚನೆ ದೊಡ್ಡದಾಗಿ ಕಾಣ್ತದೆ."
+    tr: "Kārtik, modalu ūṭa māḍu. Khāli hoṭṭeyalli yōchane doḍḍadāgi kāṇtade."
+    en: "Karthik, eat first. On an empty stomach a worry looks bigger."
+  - who: karthik
+    t: "ಸರಿ ಅಮ್ಮ."
+    tr: "Sari amma."
+    en: "All right, Amma."
+  - section: "Dinner: savings, insurance and an old drought"
+    learn: "advice: māḍabēku (should), māḍabahudu (may), māḍidare oḷḷeyadu (it would be good if) · wishes: āgiddare cheṃnāgittu (it would have been good if it had been) · past habitual: āga nāvu … māḍtidvi (we used to) · concession: iddarū saha (even though it is) · money words: uḷitāya, kaṃtu, bhaviṣya nidhi, ārōgya vime, kharchu"
+  - scene: "Dinner. Vasantha has served ragi mudde, saaru and curd, but nobody eats much. Ajja sits at the head of the mat, quietly turning a spoon."
+  - who: raghu
+    t: "ನೋಡು ಕಾರ್ತಿಕ್, ನಾನು ಬ್ಯಾಂಕಿನಲ್ಲಿ ಬಹಳ ವರ್ಷ ಇದ್ದೆ. ಇಂಥ ಸ್ಥಿತಿ ಬೇರೆ ಬೇರೆ ರೂಪದಲ್ಲಿ ನೋಡಿದ್ದೀನಿ. ಮೊದಲು ಲೆಕ್ಕ ಮಾಡೋಣ. ನಿನ್ನ ಉಳಿತಾಯ ಎಷ್ಟು ತಿಂಗಳ ಖರ್ಚಿಗೆ ಸಾಕಾಗ್ತದೆ?"
+    tr: "Nōḍu Kārtik, nānu byāṅkinalli bahaḷa varṣa idde. Iṃtha sthiti bēre bēre rūpadalli nōḍiddīni. Modalu lekka māḍōṇa. Ninna uḷitāya eṣṭu tiṃgaḷa kharchige sākāgtade?"
+    en: "Look, Karthik, I was in the bank for many years. I have seen this situation in different forms. First let's do the sums. Your savings will cover how many months of expenses?"
+  - who: karthik
+    t: "ಆರು ತಿಂಗಳ ಖರ್ಚಿಗೆ ಆಗಬಹುದು ಅಪ್ಪ. ಆದ್ರೆ ಮನೆ ಸಾಲದ ಕಂತಿನಲ್ಲಿ ನನ್ನ ಪಾಲು ಇದೆ, ಅದು ನೆನಪಿಡಿ."
+    tr: "Āru tiṃgaḷa kharchige āgabahudu appa. Ādre mane sālada kaṃtinalli nanna pālu ide, adu nenapiḍi."
+    en: "It may cover six months of expenses, Appa. But remember that I have a share in the home-loan instalment."
+  - who: raghu
+    t: "ಹೌದು, ಅದಕ್ಕೇ ಹೇಳ್ತೀನಿ. ಈ ತಿಂಗಳೇ ಆರೋಗ್ಯ ವಿಮೆ ಪತ್ರ ತೆಗೆದು ನೋಡಬೇಕು. ಕಂಪನಿಯ ವಿಮೆ ಕೆಲಸ ಇರೋವರೆಗೆ ಮಾತ್ರ. ನಿನ್ನದೇ ಒಂದು ವಿಮೆ ಇರಬೇಕು."
+    tr: "Haudu, adakkē hēḷtīni. Ī tiṃgaḷē ārōgya vime patra tegedu nōḍabēku. Kaṃpaniya vime kelasa irōvarege mātra. Ninnadē omdu vime irabēku."
+    en: "Yes, that's why I say it. This very month take out the health insurance papers and look at them. The company's insurance lasts only as long as the job does. You should have one of your own."
+  - who: karthik
+    t: "ಹೌದು ಅಪ್ಪ. ಅದನ್ನ ನಾನು ಯೋಚಿಸಿರಲಿಲ್ಲ."
+    tr: "Haudu appa. Adanna nānu yōchisiralilla."
+    en: "Yes, Appa. I hadn't thought of that."
+  - who: raghu
+    t: "ಮತ್ತೆ ಭವಿಷ್ಯ ನಿಧಿಯನ್ನ ಮುಟ್ಟಬೇಡ. ಅದು ಕೊನೆಯ ಆಸರೆ. ಒಂದು ಖರ್ಚಿನ ಪಟ್ಟಿ ಮಾಡು: ಯಾವುದು ಅನಿವಾರ್ಯ, ಯಾವುದನ್ನ ಬಿಡಬಹುದು."
+    tr: "Matte bhaviṣya nidhiyanna muṭṭabēḍa. Adu koneya āsare. Omdu kharchina paṭṭi māḍu: yāvudu anivārya, yāvudanna biḍabahudu."
+    en: "And don't touch the provident fund. That is the last support. Make a list of expenses: which are unavoidable and which can be dropped."
+  - who: vasantha
+    t: "ನಂಗೆ ಲೆಕ್ಕ ಗೊತ್ತಿಲ್ಲ. ಆದ್ರೆ ಕಳೆದ ಕೆಲವು ವಾರದಿಂದ ನೀನು ಸರಿಯಾಗಿ ಊಟ ಮಾಡ್ತಿಲ್ಲ, ರಾತ್ರಿ ನಿದ್ದೆ ಬರ್ತಿಲ್ಲ ಅಂತ ನಂಗೆ ಗೊತ್ತು. ಮನಸ್ಸು ಕುಗ್ಗಿದ್ರೆ ಕೆಲಸ ಹುಡುಕೋದೂ ಕಷ್ಟ."
+    tr: "Naṃge lekka gottilla. Ādre kaḷeda kelavu vāradiṃda nīnu sariyāgi ūṭa māḍtilla, rātri nidde bartilla aṃta naṃge gottu. Manassu kuggidre kelasa huḍukōdū kaṣṭa."
+    en: "I don't know the sums. But I know that for the last few weeks you haven't been eating properly and sleep isn't coming at night. If the mind sinks, even looking for a job is hard."
+  - who: thimme
+    t: "ನಾನೊಂದು ಮಾತು ಹೇಳ್ತೀನಿ ಕಾರ್ತಿಕ. ನಾನು ಚಿಕ್ಕವನಿದ್ದಾಗ ಒಂದ್ಸಲ ಮಳೆ ಕೈ ಕೊಟ್ಟು ಕಬ್ಬು ಒಣಗಿ ಹೋಯ್ತು."
+    tr: "Nānoṃdu mātu hēḷtīni Kārtika. Nānu chikkavaniddāga ondsala maḷe kai koṭṭu kabbu oṇagi hōytu."
+    en: "I'll tell you one thing, Karthika. When I was young, once the rain failed us and the sugarcane dried up."
+  - who: thimme
+    t: "ಆಗ ನಾವು ಮನೇಲಿ ಇದ್ದ ರಾಗಿ ಲೆಕ್ಕ ಮಾಡ್ತಿದ್ವಿ. ದಿನಕ್ಕೆ ಒಂದೇ ಹೊತ್ತು ಮುದ್ದೆ. ಹಸು ಮಾರಲಿಲ್ಲ. ಅಕ್ಕ ತಮ್ಮ ಎಲ್ಲಾ ಸೇರಿ ಒಂದೇ ಮನೆಯಲ್ಲಿ ಇದ್ವಿ."
+    tr: "Āga nāvu manēli idda rāgi lekka māḍtidvi. Dinakke omdē hottu mudde. Hasu māralilla. Akka tamma ellā sēri omdē maneyalli idvi."
+    en: "Then we used to count the ragi we had in the house. One meal of mudde a day. We didn't sell the cow. Sisters and brothers, all together, we lived in one house."
+  - who: thimme
+    t: "ಬೆಳೆ ಹೋಯ್ತು, ಆದ್ರೆ ಮನೆ ಹೋಗಲಿಲ್ಲ. ಯಾಕೆ ಗೊತ್ತಾ? ಒಬ್ಬರ ಕಷ್ಟ ಇನ್ನೊಬ್ಬರು ಹೊತ್ಕೊಂಡ್ವಿ. ಇದೂ ಒಂದು ಬರ ಕಾರ್ತಿಕ. ಬರ ಹೋಗ್ತದೆ."
+    tr: "Beḷe hōytu, ādre mane hōgalilla. Yāke gottā? Obbara kaṣṭa innobbaru hotkoṃḍvi. Idū omdu bara Kārtika. Bara hōgtade."
+    en: "The crop went, but the home didn't. Do you know why? One person's trouble was carried by another. This too is a drought, Karthika. Drought passes."
+  - who: karthik
+    t: "ಅಜ್ಜ, ಬರ ಮಳೆಗೆ ಕಾಯ್ತದೆ. ನಂದು ಕಂಪನಿಯ ನಿರ್ಧಾರಕ್ಕೆ ಕಾಯೋದು. ಅದು ನನ್ನ ಕೈಯಲ್ಲಿ ಇಲ್ಲ."
+    tr: "Ajja, bara maḷege kāytade. Naṃdu kaṃpaniya nirdhārakke kāyōdu. Adu nanna kaiyalli illa."
+    en: "Ajja, a drought waits for rain. Mine is waiting for the company's decision. That is not in my hands."
+  - who: thimme
+    t: "ಮಳೆನೂ ನನ್ನ ಕೈಯಲ್ಲಿ ಇರಲಿಲ್ಲ. ಆದ್ರೂ ನಾನು ಬೀಜ ಬಿತ್ತಿದೆ. ನಿನ್ನ ಕೈಯಲ್ಲಿ ಏನಿದೆ, ಅದನ್ನ ಮಾಡು."
+    tr: "Maḷenū nanna kaiyalli iralilla. Ādrū nānu bīja bittide. Ninna kaiyalli ēnide, adanna māḍu."
+    en: "The rain wasn't in my hands either. Still, I sowed the seed. Do what is in your hands."
+  - who: chaitra
+    t: "ಅಣ್ಣ, ಇವತ್ತು ರೋಹಿತ್ ಅವರ ಸಂದರ್ಶನದಲ್ಲಿ ಒಂದು ವಿಷಯ ಕಲಿತೆ. ಅವರು ತುಂಬ ಶಾಂತವಾಗಿದ್ರು. ಆದ್ರೆ ‘ಮೊದಲ ತಿಂಗಳು ಯಾರಿಗೂ ಹೇಳಲಿಲ್ಲ, ಅದು ತಪ್ಪು’ ಅಂದ್ರು."
+    tr: "Aṇṇa, ivattu Rōhit avara saṃdarśanadalli omdu viṣaya kalite. Avaru tuṃba śāṃtavāgidru. Ādre ‘modala tiṃgaḷu yārigū hēḷalilla, adu tappu’ aṃdru."
+    en: "Anna, I learned one thing in Rohit's interview today. He was very calm. But he said, ‘In the first month I told nobody; that was wrong.’"
+  - who: karthik
+    t: "ಅಂದ್ರೆ ನಾನು ಇವತ್ತು ಹೇಳಿದ್ದು ಸರಿ ಅಂತ ನಿಂಗೆ ಅನ್ನಿಸ್ತಾ?"
+    tr: "Aṃdre nānu ivattu hēḷiddu sari aṃta niṃge annistā?"
+    en: "So you feel that what I did today, telling you, was right?"
+  - who: chaitra
+    t: "ಹೌದು. ಅವರು ಇನ್ನೊಂದು ಮಾತು ಹೇಳಿದ್ರು: ದಿನದಲ್ಲಿ ಒಂದು ಸಮಯ ಹುಡುಕಾಟಕ್ಕೆ, ಇನ್ನೊಂದು ಸಮಯ ಹೊಸದು ಕಲಿಯೋಕೆ ಇಡೋದು."
+    tr: "Haudu. Avaru innoṃdu mātu hēḷidru: dinadalli omdu samaya huḍukāṭakke, innoṃdu samaya hosadu kaliyōke iḍōdu."
+    en: "Yes. He said something else: in the day, to keep one time for searching and another time for learning something new."
+  - who: raghu
+    t: "ಕಾರ್ತಿಕ್, ಎಲ್ಲಾ ಸರಿ ಹೋಗುತ್ತೆ ಅಂತ ಹೇಳೋಕೆ ನನಗೆ ಆಗಲ್ಲ. ನಾನು ಸುಳ್ಳು ಹೇಳಲ್ಲ. ಆದ್ರೆ ನಿನ್ನ ಜೊತೆ ನಾವು ನಾಲ್ಕು ಜನ ಇದ್ದೀವಿ. ಅದು ನಿಜ."
+    tr: "Kārtik, ellā sari hōgutte aṃta hēḷōke nanage āgalla. Nānu suḷḷu hēḷalla. Ādre ninna jote nāvu nālku jana iddīvi. Adu nija."
+    en: "Karthik, I can't tell you that everything will be fine. I won't lie. But four of us are with you. That is true."
+  - who: vasantha
+    t: "ನಮ್ಮ ತವರಲ್ಲಿ ಅಪ್ಪನಿಗೆ ವ್ಯಾಪಾರದಲ್ಲಿ ನಷ್ಟ ಆದಾಗ ಅಮ್ಮ ಹೀಗೇ ಹೇಳ್ತಿದ್ರು: ‘ಚಿಂತೆ ಮಾಡಬೇಡ, ಒಂದೊಂದು ಹೆಜ್ಜೆ ಇಡೋಣ’."
+    tr: "Namma tavaralli appanige vyāpāradalli naṣṭa ādāga amma hīgē hēḷtidru: ‘chiṃte māḍabēḍa, oṃdoṃdu hejje iḍōṇa’."
+    en: "At my parents' home, when Father had a loss in business, Mother used to say exactly this: ‘Don't worry, let's take one step at a time.’"
+  - who: karthik
+    t: "ಗೊತ್ತು ಅಮ್ಮ. ಹೆದರಿದ್ದೀನಿ ಅಂತ ಒಪ್ಪಿಕೊಳ್ತೀನಿ. ಆದ್ರೆ ಹೆದರಿ ಕೂತ್ಕೊಳ್ಳೋದಿಲ್ಲ."
+    tr: "Gottu amma. Hedariddīni aṃta oppikoḷtīni. Ādre hedari kūtkoḷḷōdilla."
+    en: "I know, Amma. I admit that I'm afraid. But I won't sit and stay afraid."
+  - who: raghu
+    t: "ಸಂದೀಪ್ ಮತ್ತು ಅನಿತಾ ಅವರ ಮನೆಯಲ್ಲಿ ಹೇಗಿದೆ? ಅವರ ಜೊತೆ ಮಾತಾಡ್ತೀಯಾ?"
+    tr: "Saṃdīp mattu Anitā avara maneyalli hēgide? Avara jote mātāḍtīyā?"
+    en: "How are things in Sandeep's and Anita's homes? Will you talk to them?"
+  - who: karthik
+    t: "ಸಂದೀಪ್‌ಗೆ ಚಿಕ್ಕ ಮಗು ಇದೆ. ಅನಿತಾಳ ಗಂಡ ಕೂಡ ಐಟಿಯಲ್ಲೇ ಇದಾರೆ. ಇಬ್ರಿಗೂ ನನ್ನ ಕೈಲಾದ ಸಹಾಯ ಮಾಡ್ತೀನಿ: ರೆಫರೆನ್ಸ್, ಹುದ್ದೆಗಳ ಮಾಹಿತಿ."
+    tr: "Saṃdīpge chikka magu ide. Anitāḷa gaṃḍa kūḍa aiṭiyallē idāre. Ibbarigū nanna kailāda sahāya māḍtīni: reperens, huddegaḷa māhiti."
+    en: "Sandeep has a small child. Anita's husband too is in IT. I'll help both of them as much as I can: references, information about vacancies."
+  - who: karthik
+    t: "ನಾನು ಇನ್ನೂ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಉಳಿಸಿದ್ದರೆ ಚೆನ್ನಾಗಿತ್ತು ಅಂತ ಅನ್ನಿಸ್ತಿದೆ. ಆಗ ನಾವು ಪ್ರತಿ ತಿಂಗಳು ಹೊರಗೆ ಊಟಕ್ಕೆ ಹೋಗ್ತಿದ್ವಿ, ಟ್ರಿಪ್ ಹೋಗ್ತಿದ್ವಿ."
+    tr: "Nānu innū svalpa heychchu uḷisiddare cheṃnāgittu aṃta annistide. Āga nāvu prati tiṃgaḷu horage ūṭakke hōgtidvi, ṭrip hōgtidvi."
+    en: "I feel it would have been good if I had saved a little more. Back then we used to go out to eat every month and go on trips."
+  - who: raghu
+    t: "ಆಗಿ ಹೋದದ್ದಕ್ಕೆ ಹಳಿಯಬೇಡ. ಇನ್ನು ಮುಂದೆ ಏನು ಮಾಡಬೇಕು ಅಂತ ನೋಡು. ಇವತ್ತಿಂದ ಖರ್ಚು ಕಡಿಮೆ ಮಾಡಿದ್ರೆ ಒಳ್ಳೇದು."
+    tr: "Āgi hōdaddakke haḷibēḍa. Innu muṃde ēnu māḍabēku aṃta nōḍu. Ivattiṃda kharchu kaḍime māḍidre oḷḷēdu."
+    en: "Don't blame yourself for what is past. Look at what must be done from now. It would be good if you reduce expenses starting today."
+  - who: thimme
+    t: "ನಮ್ಮ ಕಾಲದಲ್ಲಿ ಉದ್ಯೋಗ ಅಂದ್ರೆ ಹೊಲ. ಹೊಲಕ್ಕೆ ನೋಟಿಸ್ ಇರಲಿಲ್ಲ, ಸಂಬಳನೂ ಇರಲಿಲ್ಲ. ಆದ್ರೆ ಭಯ ಇತ್ತು, ಇವತ್ತಿನ ಹಾಗೇ."
+    tr: "Namma kāladalli udyōga aṃdre hola. Holakke nōṭis iralilla, saṃbaḷanū iralilla. Ādre bhaya ittu, ivattina hāgē."
+    en: "In our time a job meant the field. The field had no notice and no salary either. But there was fear, just like today."
+  - who: chaitra
+    t: "ಅಜ್ಜ, ಅದನ್ನೇ ನಾನು ನನ್ನ ಲೇಖನದಲ್ಲಿ ಬರೀಬೇಕು. ಭಯ ಇದ್ದರೂ ಸಹ ಮುಂದೆ ಹೋಗೋದು."
+    tr: "Ajja, adannē nānu nanna lēkhanadalli barībēku. Bhaya iddarū saha muṃde hōgōdu."
+    en: "Ajja, that is what I should write in my article. Going forward even though there is fear."
+  - section: "A steady plan, not a happy ending"
+    learn: "plans: māḍtīni, māḍabēku, āgali · polite offers: tōristīni, bēkādre hēḷu · ‘also’: kūḍa, saha · the evening ritual: formal ↔ spoken pairs (tiḷisiddāre ↔ hēḷidāraṃte; sōlisitu ↔ hoḍedru; varadiyāgide ↔ …aṃte) · the Saturday plan: nalavattu sekeṃḍ, skript sariyādre mātra (only if the script is clean)"
+  - scene: "10:45 at night. The dishes are washed. Karthik sits at the dining table with his laptop. Chaitra brings him tea."
+  - who: karthik
+    t: "ನಾಳೆ ಬೆಳಗ್ಗೆ ಮೊದಲ ಕೆಲಸ: ರೆಸ್ಯೂಮೆ ನವೀಕರಿಸೋದು. ಎರಡು ವರ್ಷದಿಂದ ಮುಟ್ಟಿಲ್ಲ."
+    tr: "Nāḷe beḷagge modala kelasa: resyūme navīkarisōdu. Eraḍu varṣadiṃda muṭṭilla."
+    en: "First job tomorrow morning: updating my résumé. I haven't touched it for two years."
+  - who: chaitra
+    t: "ಭಾಷೆ ನಾನು ನೋಡ್ತೀನಿ ಅಣ್ಣ. ಬರವಣಿಗೆ ನನ್ನ ಕೆಲಸ, ಕೋಡ್ ನಿನ್ನ ಕೆಲಸ."
+    tr: "Bhāṣe nānu nōḍtīni aṇṇa. Baravaṇige nanna kelasa, kōḍ ninna kelasa."
+    en: "I'll look at the language, Anna. Writing is my job, code is yours."
+  - who: karthik
+    t: "ಆಯ್ತು. ಮತ್ತೆ ನನ್ನ ಹಳೆ ಮಾರ್ಗದರ್ಶಕ ಶ್ರೀನಿವಾಸ್ ಸರ್ ಇದಾರಲ್ಲ, ಅವರಿಗೆ ನಾಳೆ ಫೋನ್ ಮಾಡ್ತೀನಿ. ದತ್ತಾಂಶ ವಿಜ್ಞಾನ ಒಳ್ಳೇದಾ, ಸೈಬರ್ ಭದ್ರತೆ ಒಳ್ಳೇದಾ ಅಂತ ಕೇಳ್ತೀನಿ."
+    tr: "Āytu. Matte nanna haḷe mārgadarśaka Śrīnivās sar idaralla, avarige nāḷe phōn māḍtīni. Dattāṃśa vijñāna oḷḷēdā, saibar bhadrate oḷḷēdā aṃta kēḷtīni."
+    en: "Fine. And my old mentor, Srinivas sir, I'll phone him tomorrow. I'll ask whether data science is better or cyber security is better."
+  - who: chaitra
+    t: "ಸಂದೀಪ್ ಮತ್ತು ಅನಿತಾ ಅವರಿಗೂ ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ಕಳಿಸ್ತೀಯಾ?"
+    tr: "Saṃdīp mattu Anitā avarigū huddegaḷa bagge kaḷistīyā?"
+    en: "Will you send details of vacancies to Sandeep and Anita too?"
+  - who: karthik
+    t: "ಹೌದು. ಸೋಮವಾರಕ್ಕೆ ಮುಂಚೆ ಇಬ್ಬರ ರೆಸ್ಯೂಮೆಯನ್ನೂ ನೋಡಿ ಕೊಡ್ತೀನಿ. ಎರಡು ಕಂಪನಿಯಲ್ಲಿ ನನ್ನ ಪರಿಚಯ ಇದೆ."
+    tr: "Haudu. Sōmavārakke muṃche ibbara resyūmeyannū nōḍi koḍtīni. Eraḍu kaṃpaniyalli nanna parichaya ide."
+    en: "Yes. Before Monday I'll go through both their résumés and hand them back. I know people in two companies."
+  - who: chaitra
+    t: "ನಾಳೆ ನಾನು ಬರೆಯೋ ವಿವರಣೆ ಸ್ಕ್ರಿಪ್ಟ್ ನಿಂಗೆ ತೋರಿಸ್ತೀನಿ. ಅದರಲ್ಲಿ ಎಲ್ಲಾ ಸಂಖ್ಯೆಗಳು ಮೂಲ ಸಮೇತ ಇರ್ತವೆ. ತಪ್ಪಿದ್ರೆ ತಿದ್ದು."
+    tr: "Nāḷe nānu bareyō vivaraṇe skript niṃge tōristīni. Adaralli ellā saṃkhyegaḷu mūla samēta irtave. Tappidre tiddu."
+    en: "Tomorrow I'll show you the explainer script I write. All the numbers in it will come with their sources. Correct it if it's wrong."
+  - who: karthik
+    t: "ತೋರಿಸು. ನಂಗೂ ತಿಳ್ಕೊಳ್ಳೋಕೆ ಇದೆ. ಆತಂಕಕ್ಕಿಂತ ಲೆಕ್ಕ ಸುಲಭ ಚೈತ್ರಾ. ಎಷ್ಟೇ ಕಷ್ಟ ಆದ್ರೂ ಸತ್ಯ ಗೊತ್ತಿದ್ರೆ ಒಂದು ನೆಲೆ ಸಿಗ್ತದೆ."
+    tr: "Tōrisu. Naṃgū tiḷkoḷḷōke ide. Ātaṃkakkiṃta lekka sulabha Chaitrā. Eṣṭē kaṣṭa ādrū satya gottidre omdu nele sigtade."
+    en: "Show me. I have things to understand too. Counting is easier than anxiety, Chaitra. However hard it is, if you know the truth you get a footing."
+  - who: vasantha
+    t: "ಶನಿವಾರ ನಲವತ್ತು ಸೆಕೆಂಡ್ ಓದ್ತೀಯಲ್ಲ ಚೈತ್ರಾ, ತಯಾರಿ ಹೇಗಿದೆ?"
+    tr: "Śanivāra nalavattu sekeṃḍ ōdtīyalla Chaitrā, tayāri hēgide?"
+    en: "You'll read your forty seconds on Saturday, Chaitra; how is the preparation?"
+  - who: chaitra
+    t: "ಶುಕ್ರವಾರದ ಸ್ಕ್ರಿಪ್ಟ್ ಸರಿಯಾದ್ರೆ ಮಾತ್ರ ಅಮ್ಮ. ಶೈಲಜಾ ಮೇಡಂ ಹಾಗೇ ಹೇಳಿದಾರೆ."
+    tr: "Śukravārada skript sariyādre mātra amma. Śailajā mēḍaṃ hāgē hēḷidāre."
+    en: "Only if Friday's script is right, Amma. Shailaja madam has said so."
+  - who: raghu
+    t: "ಇವತ್ತಿನ ಜೋಡಿ ಯಾವುದು? ‘ತಿಳಿಸಿದ್ದಾರೆ’ ಅಂದ್ರೆ?"
+    tr: "Ivattina jōḍi yāvudu? ‘Tiḷisiddāre’ aṃdre?"
+    en: "Which is today's pair? What does ‘tiḷisiddāre’ mean?"
+  - who: chaitra
+    t: "‘ತಿಳಿಸಿದ್ದಾರೆ’ ಅಂದ್ರೆ ‘ಹೇಳಿದಾರಂತೆ’. ಒಂದು ಟಿವಿ ಭಾಷೆ, ಇನ್ನೊಂದು ಮನೆ ಭಾಷೆ. ಇದನ್ನೇ ನಾನು ಈ ವಾರ ಕಲೀತಿದೀನಿ."
+    tr: "‘Tiḷisiddāre’ aṃdre ‘hēḷidāraṃte’. Omdu ṭivi bhāṣe, innoṃdu mane bhāṣe. Idannē nānu ī vāra kalītidīni."
+    en: "‘Tiḷisiddāre’ means ‘hēḷidāraṃte’, ‘they say he said’. One is television language, the other is home language. This is exactly what I'm learning this week."
+  - who: vasantha
+    t: "ಹೋಗಿ ಮಲಗಿ ಇಬ್ರೂ. ನಾಳೆ ಚೈತ್ರಾ ಬೇಗ ಹೊರಡಬೇಕು, ಕಾರ್ತಿಕ್ ಕೂಡ ಬೇಗ ಏಳಬೇಕಂತೆ."
+    tr: "Hōgi malagi ibbarū. Nāḷe Chaitrā bēga horaḍabēku, Kārtik kūḍa bēga ēḷabēkaṃte."
+    en: "Both of you go and sleep. Chaitra has to leave early tomorrow, and Karthik wants to get up early too, he says."
+  - who: karthik
+    t: "ಹೌದು ಅಮ್ಮ. ನಾಳೆಯಿಂದ ಒಂದು ಗಂಟೆ ಕೆಲಸ ಹುಡುಕ್ತೀನಿ, ಒಂದು ಗಂಟೆ ಹೊಸದು ಕಲೀತೀನಿ. ರೋಹಿತ್ ಅವರ ಹಾಗೇ. ನೀನು ಜೊತೆ ಇದ್ದೆ ಅಂತ ಸ್ವಲ್ಪ ಸಮಾಧಾನ ಆಯ್ತು ಚೈತ್ರಾ. ಗುಡ್ ನೈಟ್."
+    tr: "Haudu amma. Nāḷeyiṃda omdu gaṃṭe kelasa huḍuktīni, omdu gaṃṭe hosadu kalītīni. Rōhit avara hāgē. Nīnu jote idde aṃta svalpa samādhāna āytu Chaitrā. Guḍ naiṭ."
+    en: "Yes, Amma. From tomorrow I'll look for work for one hour and learn something new for one hour, like Rohit. I felt a little at ease because you were with me, Chaitra. Good night."
