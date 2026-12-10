@@ -1640,7 +1640,7 @@ rank	kn	translit	en	pos	spoken	topic	ex_kn	ex_en
 1639	ನಿಯಮಿತ	niyamita	regular, limited	adj		describing	ನಿಯಮಿತವಾಗಿ ವ್ಯಾಯಾಮ ಮಾಡಿ.	Exercise regularly.
 1640	ಪುತ್ರ	putra	son	noun		family	ಅವರ ಪುತ್ರ ಎಂಜಿನಿಯರ್.	His son is an engineer.
 1641	ತನಿಖೆ	tanikhe	investigation, inquiry	noun		news	ಪೊಲೀಸರು ತನಿಖೆ ನಡೆಸುತ್ತಿದ್ದಾರೆ.	The police are investigating.
-1642	ಕೊಠಡಿ	kothdi	room (formal)	noun		home	ನನ್ನ ಕೊಠಡಿ ಎರಡನೇ ಮಹಡಿಯಲ್ಲಿದೆ.	My room is on the second floor.
+1642	ಕೊಠಡಿ	kothadi	room (formal)	noun		home	ನನ್ನ ಕೊಠಡಿ ಎರಡನೇ ಮಹಡಿಯಲ್ಲಿದೆ.	My room is on the second floor.
 1643	ಶಿಫಾರಸು	shipharasu	recommendation	noun		work	ಅವರು ನನಗೆ ಶಿಫಾರಸು ಪತ್ರ ಕೊಟ್ಟರು.	He gave me a recommendation letter.
 1644	ಮುಂಭಾಗ	mumbhaaga	front part	noun		home	ಮನೆಯ ಮುಂಭಾಗದಲ್ಲಿ ತೋಟ ಇದೆ.	There is a garden at the front of the house.
 1645	ಸೀಮಿತ	seemita	limited	adj		describing	ಸೀಮಿತ ಸ್ಥಳ ಮಾತ್ರ ಇದೆ.	There is only limited space.
@@ -1665,3 +1665,337 @@ rank	kn	translit	en	pos	spoken	topic	ex_kn	ex_en
 1664	ವ್ಯವಸಾಯ	vyavasaaya	farming, agriculture	noun		work	ನಮ್ಮ ಊರಿನಲ್ಲಿ ವ್ಯವಸಾಯ ಮುಖ್ಯ ಕೆಲಸ.	Farming is the main work in our village.
 1665	ತೀರ್ಪು	teerpu	verdict, judgement	noun		news	ಕೋರ್ಟಿನ ತೀರ್ಪು ಬಂದಿದೆ.	The court's verdict has come.
 1666	ಪೀಳಿಗೆ	peelige	generation	noun		family	ನಮ್ಮ ಪೀಳಿಗೆ ಬೇರೆ.	Our generation is different.
+1667	ಓಹ್	oh	oh!, wow	interj		grammar-words	ಓಹ್, ಹೌದಾ?	Oh, is that so?
+1668	ಥ್ಯಾಂಕ್ಸ್	thaanks	thanks	interj		grammar-words	ಸಹಾಯಕ್ಕೆ ಥ್ಯಾಂಕ್ಸ್.	Thanks for the help.
+1669	ಶುಭೋದಯ	shubhoodaya	good morning	interj		grammar-words	ಎಲ್ಲರಿಗೂ ಶುಭೋದಯ.	Good morning to everyone.
+1670	ಶುಭರಾತ್ರಿ	shubharaatri	good night	interj		grammar-words	ಮಕ್ಕಳೇ, ಶುಭರಾತ್ರಿ.	Good night, children.
+1671	ಕೂಡಲೇ	koodale	immediately, right away	adv		time	ಕೂಡಲೇ ಇಲ್ಲಿಗೆ ಬನ್ನಿ.	Come here right away.
+1672	ಮೂವರು	moovaru	three people	num		numbers	ನಾವು ಮೂವರು ಗೆಳೆಯರು.	We are three friends.
+1673	ವಿಧಿ	vidhi	fate; rule, rite	noun		describing	ಇದು ವಿಧಿಯ ಆಟ.	This is fate's game.
+1674	ಕಂತು	kantu	instalment	noun		money	ನಾನು ಮನೆ ಸಾಲದ ಕಂತು ಕಟ್ಟಿದೆ.	I paid the home loan instalment.
+1675	ಶಿಬಿರ	shibira	camp	noun		school	ಬೇಸಿಗೆ ಶಿಬಿರಕ್ಕೆ ಮಕ್ಕಳು ಹೋದರು.	The children went to the summer camp.
+1676	ಒಲವು	olavu	inclination, love, liking	noun		feelings	ಅವನಿಗೆ ಸಂಗೀತದ ಕಡೆ ಒಲವು ಇದೆ.	He has a liking for music.
+1677	ದೋಣಿ	dooni	boat	noun		travel	ನಾವು ದೋಣಿಯಲ್ಲಿ ನದಿ ದಾಟಿದೆವು.	We crossed the river by boat.
+1678	ಕಾಯಿದೆ	kaayide	law, act	noun		news	ಹೊಸ ಕಾಯಿದೆ ಜಾರಿಗೆ ಬಂದಿದೆ.	A new law has come into force.
+1679	ನಿರೀಕ್ಷಿಸು	nireekshisu	to expect, to wait for	verb		feelings	ನಾನು ನಿಮ್ಮ ಫೋನ್ ನಿರೀಕ್ಷಿಸುತ್ತಿದ್ದೆ.	I was expecting your call.
+1680	ಏರ್ಪಡಿಸು	erpadisu	to arrange, to organise	verb		actions	ಅವರು ಔತಣ ಏರ್ಪಡಿಸಿದರು.	They arranged a feast.
+1681	ನೂತನ	nootana	new (formal)	adj		describing	ನೂತನ ವರ್ಷದ ಶುಭಾಶಯಗಳು.	Happy new year.
+1682	ಕರ್ತವ್ಯ	kartavya	duty	noun		work	ನಮ್ಮ ಕರ್ತವ್ಯ ಮಾಡೋಣ.	Let us do our duty.
+1683	ಬೇಟೆ	bete	hunt, hunting	noun		actions	ಹುಲಿ ಬೇಟೆಗೆ ಹೊರಟಿತು.	The tiger set out to hunt.
+1684	ಹೊಸವರ್ಷ	hosavarsha	new year	noun		time	ಹೊಸವರ್ಷಕ್ಕೆ ನಾವು ಊರಿಗೆ ಹೋಗುತ್ತೇವೆ.	We go home for the new year.
+1685	ಬಂಡೆ	bande	rock, boulder	noun		nature	ಅವನು ದೊಡ್ಡ ಬಂಡೆ ಮೇಲೆ ಕುಳಿತಿದ್ದ.	He was sitting on a big rock.
+1686	ಸಂಬಂಧಿ	sambandhi	relative, relation	noun		family	ಅವರು ನನ್ನ ದೂರದ ಸಂಬಂಧಿ.	He is a distant relative of mine.
+1687	ರಂಗೋಲಿ	rangooli	rangoli, floor pattern	noun		home	ಅಮ್ಮ ಬಾಗಿಲಲ್ಲಿ ರಂಗೋಲಿ ಹಾಕಿದರು.	Mother drew a rangoli at the door.
+1688	ನಿಷೇಧಿಸು	nishedhisu	to ban, to prohibit	verb		news	ಇಲ್ಲಿ ಪ್ಲಾಸ್ಟಿಕ್ ನಿಷೇಧಿಸಿದ್ದಾರೆ.	Plastic is banned here.
+1689	ಅರ್ಜಿ	arji	application, petition	noun		work	ಈ ಅರ್ಜಿ ತುಂಬಿ.	Fill in this application form.
+1690	ವಿತರಣೆ	vitarane	distribution, delivery	noun		work	ಹಾಲಿನ ವಿತರಣೆ ಬೆಳಿಗ್ಗೆ ಆಗುತ್ತದೆ.	Milk delivery happens in the morning.
+1691	ಆಕರ್ಷಣೆ	aakarshane	attraction	noun		travel	ಈ ಊರಿನ ಮುಖ್ಯ ಆಕರ್ಷಣೆ ಕೋಟೆ.	The main attraction of this town is the fort.
+1692	ಧಾನ್ಯ	dhaanya	grain, cereal	noun		food	ರಾಗಿ ಒಂದು ಆರೋಗ್ಯಕರ ಧಾನ್ಯ.	Ragi is a healthy grain.
+1693	ಹೂಮಾಲೆ	hoomaale	flower garland	noun		home	ದೇವರಿಗೆ ಹೂಮಾಲೆ ಹಾಕಿ.	Put a flower garland on the deity.
+1694	ಚರ್ಚಿಸು	carcisu	to discuss	verb		work	ನಾವು ಈ ವಿಷಯ ಚರ್ಚಿಸೋಣ.	Let us discuss this matter.
+1695	ಕಲ್ಲಿದ್ದಲು	kalliddalu	coal	noun		nature	ಕಲ್ಲಿದ್ದಲಿನಿಂದ ವಿದ್ಯುತ್ ತಯಾರಾಗುತ್ತದೆ.	Electricity is made from coal.
+1696	ಜಾತ್ರೆ	jaatre	fair, festival procession	noun		city	ನಮ್ಮ ಊರಲ್ಲಿ ಜಾತ್ರೆ ನಡೆಯುತ್ತದೆ.	A fair is held in our village.
+1697	ಬರಹಗಾರ	barahagaara	writer	noun		work	ಅವರು ಪ್ರಸಿದ್ಧ ಬರಹಗಾರರು.	He is a famous writer.
+1698	ಪರದೆ	parade	curtain, screen	noun		home	ಕಿಟಕಿಯ ಪರದೆ ಹಾಕಿ.	Draw the window curtain.
+1699	ಪ್ರಯೋಜನ	prayoojana	benefit, use	noun		describing	ಇದರಿಂದ ಏನು ಪ್ರಯೋಜನ?	What is the use of this?
+1700	ಕೌಶಲ್ಯ	kaushalya	skill	noun		work	ಇಲ್ಲಿ ಹೊಸ ಕೌಶಲ್ಯ ಕಲಿಯಬಹುದು.	You can learn new skills here.
+1701	ಬಿಡಿಸು	bidisu	to solve, to separate, to draw	verb		actions	ಈ ಲೆಕ್ಕ ಬಿಡಿಸಿ.	Solve this sum.
+1702	ಸವಾಲು	savaalu	challenge	noun		describing	ಇದು ದೊಡ್ಡ ಸವಾಲು.	This is a big challenge.
+1703	ಮೊಮ್ಮಗಳು	mommagalu	granddaughter	noun		family	ನನ್ನ ಮೊಮ್ಮಗಳು ಶಾಲೆಗೆ ಹೋಗುತ್ತಾಳೆ.	My granddaughter goes to school.
+1704	ಇಳಿಸು	ilisu	to lower, to unload, to drop	verb		actions	ನನ್ನನ್ನು ಇಲ್ಲಿ ಇಳಿಸಿ.	Drop me off here.
+1705	ಪರವಾನಗಿ	paravaanagi	licence, permit	noun		work	ಅವರಿಗೆ ಅಂಗಡಿ ಪರವಾನಗಿ ಸಿಕ್ಕಿತು.	He got the shop licence.
+1706	ನಾದಿನಿ	naadini	sister-in-law (wife's sister, husband's sister)	noun		family	ನನ್ನ ನಾದಿನಿ ಮೈಸೂರಲ್ಲಿ ಇದ್ದಾಳೆ.	My sister-in-law lives in Mysuru.
+1707	ನಮೂನೆ	namoone	form, sample, type	noun		work	ಈ ನಮೂನೆ ತುಂಬಿ ಕೊಡಿ.	Fill in this form and give it.
+1708	ಕಲ್ಯಾಣ	kalyaana	wedding; welfare	noun		family	ನಾಳೆ ಕಲ್ಯಾಣ ಮಂಟಪದಲ್ಲಿ ಮದುವೆ.	The wedding is at the wedding hall tomorrow.
+1709	ಹೊಂದಾಣಿಕೆ	hondaanike	adjustment, compatibility	noun		people	ನಮ್ಮ ಇಬ್ಬರ ನಡುವೆ ಒಳ್ಳೆಯ ಹೊಂದಾಣಿಕೆ ಇದೆ.	There is good understanding between the two of us.
+1710	ಕುಸಿತ	kusita	fall, collapse, decline	noun		money	ಷೇರು ಬೆಲೆಯಲ್ಲಿ ಕುಸಿತ ಆಗಿದೆ.	There has been a fall in share prices.
+1711	ಸಮೀಕ್ಷೆ	sameekshe	survey	noun		news	ಸಮೀಕ್ಷೆಯ ಫಲಿತಾಂಶ ಬಂದಿದೆ.	The survey result has come.
+1712	ಬಂಧುಬಳಗ	bandhubalaga	relatives, kith and kin	noun		family	ಮದುವೆಗೆ ಬಂಧುಬಳಗ ಎಲ್ಲಾ ಬಂದಿದ್ದರು.	All the relatives had come for the wedding.
+1713	ರಂಧ್ರ	randhra	hole, opening	noun		home	ಬಕೆಟ್‌ನಲ್ಲಿ ರಂಧ್ರ ಇದೆ.	There is a hole in the bucket.
+1714	ಮಹಾನಗರ	mahaanagara	metropolis, big city	noun		city	ಬೆಂಗಳೂರು ಒಂದು ಮಹಾನಗರ.	Bengaluru is a metropolis.
+1715	ಕುಣಿತ	kunita	dancing, dance	noun		city	ಮದುವೆಯಲ್ಲಿ ಕುಣಿತ ಜೋರಾಗಿತ್ತು.	The dancing at the wedding was lively.
+1716	ಮನೆಯವರು	maneyavaru	family members; husband (spoken)	noun		family	ಮನೆಯವರೆಲ್ಲ ಊರಿಗೆ ಹೋಗಿದ್ದಾರೆ.	All the family members have gone to the village.
+1717	ಶ್ರಮ	shrama	effort, hard work	noun		work	ಶ್ರಮ ಪಟ್ಟರೆ ಫಲ ಸಿಗುತ್ತದೆ.	Hard work brings results.
+1718	ಬಿಕ್ಕಟ್ಟು	bikkattu	crisis, difficulty	noun		news	ದೇಶ ಆರ್ಥಿಕ ಬಿಕ್ಕಟ್ಟಿನಲ್ಲಿದೆ.	The country is in an economic crisis.
+1719	ಭದ್ರತೆ	bhadrate	security, safety	noun		work	ಇಲ್ಲಿ ಭದ್ರತೆ ಚೆನ್ನಾಗಿದೆ.	Security is good here.
+1720	ಸಲಕರಣೆ	salakarane	equipment, tools	noun		work	ಕೆಲಸಕ್ಕೆ ಬೇಕಾದ ಸಲಕರಣೆ ತನ್ನಿ.	Bring the equipment needed for the work.
+1721	ಪರಿಚಯಸ್ಥ	paricayastha	acquaintance	noun		people	ಅವರು ನನ್ನ ಪರಿಚಯಸ್ಥರು.	He is an acquaintance of mine.
+1722	ಪೈಪೋಟಿ	paipooti	competition, rivalry	noun		money	ಅಂಗಡಿಗಳ ನಡುವೆ ಪೈಪೋಟಿ ಇದೆ.	There is competition between the shops.
+1723	ಕೊಲೆ	kole	murder	noun		news	ಊರಿನಲ್ಲಿ ಕೊಲೆ ನಡೆಯಿತು.	A murder took place in the town.
+1724	ಗ್ರಹಿಸು	grahisu	to grasp, to perceive	verb		actions	ಅವನು ವಿಷಯ ಬೇಗ ಗ್ರಹಿಸುತ್ತಾನೆ.	He grasps things quickly.
+1725	ಹಿರಿಯರು	hiriyaru	elders	noun		people	ಹಿರಿಯರಿಗೆ ನಮಸ್ಕಾರ ಮಾಡಿ.	Greet the elders respectfully.
+1726	ಸಚಿವ	sachiva	minister (government)	noun		news	ಸಚಿವರು ಇಂದು ಬರುತ್ತಾರೆ.	The minister is coming today.
+1727	ತಜ್ಞ	tajna	expert, specialist	noun		work	ಇವರು ಮಕ್ಕಳ ತಜ್ಞರು.	He is a child specialist.
+1728	ಕಾಪಾಡು	kaapaadu	to protect, to save	verb		actions	ದೇವರು ನಿಮ್ಮನ್ನು ಕಾಪಾಡಲಿ.	May God protect you.
+1729	ಛಾಯಾಚಿತ್ರ	chaayaacitra	photograph	noun		tech	ಈ ಛಾಯಾಚಿತ್ರ ಬಹಳ ಹಳೆಯದು.	This photograph is very old.
+1730	ಆಕರ್ಷಿಸು	aakarshisu	to attract	verb		actions	ಈ ಅಂಗಡಿ ಗ್ರಾಹಕರನ್ನು ಆಕರ್ಷಿಸುತ್ತದೆ.	This shop attracts customers.
+1731	ಜೀವಿಸು	jeevisu	to live, to survive	verb		actions	ಅವರು ಸರಳವಾಗಿ ಜೀವಿಸುತ್ತಾರೆ.	They live simply.
+1732	ಚದರ	cadara	square	adj		numbers	ಇದು ಸಾವಿರ ಚದರ ಅಡಿಯ ಮನೆ.	This is a house of a thousand square feet.
+1733	ತ್ಯಾಜ್ಯ	tyaajya	waste, garbage	noun		home	ಒದ್ದೆ ತ್ಯಾಜ್ಯ ಬೇರೆ ಹಾಕಿ.	Put wet waste separately.
+1734	ಹುಡುಗರು	hudugaru	boys, lads	noun		people	ಹುಡುಗರು ಮೈದಾನದಲ್ಲಿ ಆಡುತ್ತಿದ್ದಾರೆ.	The boys are playing in the field.
+1735	ತುಂಡು	tundu	piece, bit	noun		describing	ನನಗೆ ಒಂದು ತುಂಡು ಕೇಕ್ ಕೊಡಿ.	Give me a piece of cake.
+1736	ಆವರಣ	aavarana	premises, compound	noun		city	ಶಾಲೆಯ ಆವರಣ ದೊಡ್ಡದು.	The school compound is large.
+1737	ಪತ್ತೆಹಚ್ಚು	pattehaccu	to trace, to find out	verb		actions	ಪೊಲೀಸರು ಕಳ್ಳನನ್ನು ಪತ್ತೆಹಚ್ಚಿದರು.	The police traced the thief.
+1738	ಪೂಜಿಸು	poojisu	to worship	verb		actions	ನಾವು ದೇವರನ್ನು ಪೂಜಿಸುತ್ತೇವೆ.	We worship God.
+1739	ವಿಮಾನಯಾನ	vimaanayaana	air travel, flying	noun		travel	ವಿಮಾನಯಾನ ದರ ಹೆಚ್ಚಿದೆ.	Air travel fares have gone up.
+1740	ಖರೀದಿ	kharidi	purchase, shopping	noun		money	ಹಬ್ಬದ ಖರೀದಿ ಜೋರಾಗಿದೆ.	Festival shopping is in full swing.
+1741	ಗುಲಾಬಿ	gulaabi	rose; pink	noun		nature	ಅವಳು ಗುಲಾಬಿ ಹೂವು ಮುಡಿದಿದ್ದಾಳೆ.	She is wearing a rose in her hair.
+1742	ಉಣ್ಣೆ	unne	wool	noun		home	ಚಳಿಗೆ ಉಣ್ಣೆಯ ಸ್ವೆಟರ್ ಹಾಕಿ.	Wear a woollen sweater for the cold.
+1743	ಏರಿಕೆ	erike	rise, increase	noun		money	ಬೆಲೆ ಏರಿಕೆಯಿಂದ ತೊಂದರೆ ಆಗಿದೆ.	The price rise has caused trouble.
+1744	ಕಟ್ಟಿಸು	kattisu	to have built, to have tied	verb		work	ಅವರು ಹೊಸ ಮನೆ ಕಟ್ಟಿಸಿದರು.	They had a new house built.
+1745	ಕುಟುಂಬದವರು	kutumbadavaru	family members	noun		family	ಕುಟುಂಬದವರೆಲ್ಲ ಹಬ್ಬಕ್ಕೆ ಸೇರಿದರು.	All the family members gathered for the festival.
+1746	ಧಾರಾವಾಹಿ	dhaaraavaahi	TV serial	noun		city	ಅಜ್ಜಿ ರಾತ್ರಿ ಧಾರಾವಾಹಿ ನೋಡುತ್ತಾರೆ.	Grandmother watches the TV serial at night.
+1747	ವರ್ತಿಸು	vartisu	to behave	verb		actions	ಮಕ್ಕಳು ಚೆನ್ನಾಗಿ ವರ್ತಿಸಿದರು.	The children behaved well.
+1748	ಹಲ್ಲುಜ್ಜು	halluzzu	to brush teeth	verb		body	ದಿನಾ ಎರಡು ಸಲ ಹಲ್ಲುಜ್ಜಿ.	Brush your teeth twice a day.
+1749	ಹೆಸರಾಂತ	hesaraanta	renowned, well-known	adj		describing	ಅವರು ಹೆಸರಾಂತ ವೈದ್ಯರು.	He is a renowned doctor.
+1750	ಕಾರ್ಯದರ್ಶಿ	kaaryadarshi	secretary	noun		work	ಸಂಘದ ಕಾರ್ಯದರ್ಶಿ ಬಂದಿದ್ದಾರೆ.	The secretary of the association has come.
+1751	ಜಲಪಾತ	jalapaata	waterfall	noun		nature	ನಾವು ಜೋಗ್ ಜಲಪಾತ ನೋಡಿದೆವು.	We saw Jog Falls.
+1752	ಹೊರಬರು	horabaru	to come out	verb		actions	ಮನೆಯಿಂದ ಹೊರಬನ್ನಿ.	Come out of the house.
+1753	ಬಾಚು	baacu	to comb	verb		body	ತಲೆ ಬಾಚಿಕೊಳ್ಳಿ.	Comb your hair.
+1754	ಸ್ಪರ್ಧಿಸು	spardhisu	to compete	verb		actions	ಅವರು ಚುನಾವಣೆಯಲ್ಲಿ ಸ್ಪರ್ಧಿಸುತ್ತಿದ್ದಾರೆ.	He is contesting in the election.
+1755	ಅಡ್ಡ	adda	across, crosswise; obstacle	adv		travel	ರಸ್ತೆಗೆ ಅಡ್ಡ ಯಾರೂ ನಿಲ್ಲಬೇಡಿ.	Nobody should stand across the road.
+1756	ವ್ಯವಸ್ಥಿತ	vyavasthita	organised, systematic	adj		describing	ಅವರ ಅಂಗಡಿ ವ್ಯವಸ್ಥಿತವಾಗಿದೆ.	Their shop is well organised.
+1757	ಅರ್ಹತೆ	arhate	qualification, eligibility	noun		work	ಈ ಕೆಲಸಕ್ಕೆ ಯಾವ ಅರ್ಹತೆ ಬೇಕು?	What qualification is needed for this job?
+1758	ಉಡು	udu	to wear (saree, dhoti)	verb		home	ಅವಳು ರೇಷ್ಮೆ ಸೀರೆ ಉಟ್ಟಿದ್ದಾಳೆ.	She is wearing a silk saree.
+1759	ಮನವಿ	manavi	request, appeal, petition	noun		work	ನಾವು ಮನವಿ ಸಲ್ಲಿಸಿದ್ದೇವೆ.	We have submitted a request.
+1760	ಸಾಕ್ಷಿ	saakshi	witness, evidence	noun		news	ಅವನು ಕೋರ್ಟಿನಲ್ಲಿ ಸಾಕ್ಷಿ ಹೇಳಿದ.	He gave evidence in court.
+1761	ನಿತ್ಯ	nitya	daily, always	adj		time	ನಾನು ನಿತ್ಯ ವ್ಯಾಯಾಮ ಮಾಡುತ್ತೇನೆ.	I exercise every day.
+1762	ಹಾಸು	haasu	to spread, to lay out	verb		home	ಹಾಸಿಗೆ ಹಾಸಿ.	Spread the bed.
+1763	ವಿಪರೀತ	vipareeta	excessive, extreme	adj		describing	ಇಲ್ಲಿ ವಿಪರೀತ ಚಳಿ ಇದೆ.	It is extremely cold here.
+1764	ವ್ಯಾಸಂಗ	vyaasanga	studies, education	noun		school	ಅವರು ಹೊರ ದೇಶದಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡಿದರು.	He studied abroad.
+1765	ಮಡಿಸು	madisu	to fold	verb		home	ಬಟ್ಟೆ ಮಡಿಸಿ ಇಡಿ.	Fold the clothes and keep them.
+1766	ಮೆದುಳು	medulu	brain	noun		body	ಮೆದುಳಿಗೆ ವಿಶ್ರಾಂತಿ ಬೇಕು.	The brain needs rest.
+1767	ಶ್ವಾಸಕೋಶ	shvaasakosha	lung	noun		body	ಹೊಗೆ ಶ್ವಾಸಕೋಶಕ್ಕೆ ಹಾನಿ.	Smoke harms the lungs.
+1768	ಕಂಡುಕೊಳ್ಳು	kandukollu	to find out, to discover for oneself	verb		actions	ನಿಮ್ಮ ದಾರಿ ನೀವೇ ಕಂಡುಕೊಳ್ಳಿ.	Find your own way.
+1769	ಹಿಮ	hima	snow, ice	noun		weather	ಕಾಶ್ಮೀರದಲ್ಲಿ ಹಿಮ ಬೀಳುತ್ತದೆ.	Snow falls in Kashmir.
+1770	ಮತದಾನ	matadaana	voting	noun		news	ಇವತ್ತು ಮತದಾನ ನಡೆಯುತ್ತಿದೆ.	Voting is going on today.
+1771	ಘೋಷಣೆ	ghooshane	slogan, announcement	noun		news	ಜನ ಘೋಷಣೆ ಕೂಗಿದರು.	The people shouted slogans.
+1772	ಬಾಣಲೆ	baanale	frying pan, wok	noun		home	ಬಾಣಲೆಗೆ ಎಣ್ಣೆ ಹಾಕಿ.	Put oil in the pan.
+1773	ಪ್ರಜಾಪ್ರಭುತ್ವ	prajaaprabhutva	democracy	noun		news	ಭಾರತ ಪ್ರಜಾಪ್ರಭುತ್ವ ದೇಶ.	India is a democratic country.
+1774	ಕಡತ	kadata	file (papers)	noun		work	ಕಡತ ಮೇಜಿನ ಮೇಲಿದೆ.	The file is on the table.
+1775	ಕ್ರೀಡಾಂಗಣ	kreedaangana	stadium	noun		city	ನಾವು ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ಪಂದ್ಯ ನೋಡಿದೆವು.	We watched the match at the stadium.
+1776	ನಟನೆ	natane	acting	noun		work	ಅವಳ ನಟನೆ ಚೆನ್ನಾಗಿತ್ತು.	Her acting was good.
+1777	ಓದುಗ	oduga	reader	noun		people	ಈ ಪತ್ರಿಕೆಗೆ ಬಹಳ ಓದುಗರಿದ್ದಾರೆ.	This paper has many readers.
+1778	ಕುಕ್ಕರ್	kukkar	pressure cooker	noun		home	ಕುಕ್ಕರ್ ಮೂರು ಸೀಟಿ ಹೊಡೆಯಿತು.	The cooker whistled three times.
+1779	ಸಂಚಿಕೆ	samcike	issue, episode	noun		news	ಈ ವಾರದ ಸಂಚಿಕೆ ಚೆನ್ನಾಗಿತ್ತು.	This week's episode was good.
+1780	ತಪ್ಪಾಗು	tappaagu	to go wrong, to be a mistake	verb		actions	ಲೆಕ್ಕ ತಪ್ಪಾಯಿತು.	The calculation went wrong.
+1781	ಸುರಕ್ಷಿತ	surakshita	safe, secure	adj		describing	ಈ ಜಾಗ ಸುರಕ್ಷಿತ.	This place is safe.
+1782	ಶಿಶು	shishu	infant, baby	noun		family	ಶಿಶು ಮಲಗಿದೆ.	The baby is asleep.
+1783	ಸೌಟು	sautu	ladle	noun		home	ಸಾರು ಸೌಟಿನಿಂದ ಹಾಕಿ.	Serve the sambar with the ladle.
+1784	ಎಕರೆ	ekare	acre	noun		numbers	ಅವರ ಹತ್ತಿರ ಎರಡು ಎಕರೆ ಜಮೀನಿದೆ.	He has two acres of land.
+1785	ಕಾಳಜಿ	kaalaji	care, concern	noun		feelings	ಅವರಿಗೆ ಮಕ್ಕಳ ಬಗ್ಗೆ ತುಂಬಾ ಕಾಳಜಿ.	She is very caring about the children.
+1786	ರಾಶಿ	raashi	heap, pile; zodiac sign	noun		describing	ಅಲ್ಲಿ ಬಟ್ಟೆಯ ರಾಶಿ ಇದೆ.	There is a pile of clothes there.
+1787	ದ್ವಾರ	dvaara	gate, doorway	noun		city	ಮುಖ್ಯ ದ್ವಾರ ಇಲ್ಲಿದೆ.	The main gate is here.
+1788	ಮಾತುಕತೆ	maatukate	conversation, talks	noun		people	ನಮ್ಮ ಮಾತುಕತೆ ಚೆನ್ನಾಗಿ ನಡೆಯಿತು.	Our talks went well.
+1789	ಗಣಿ	gani	mine	noun		work	ಅವರು ಚಿನ್ನದ ಗಣಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.	He works in a gold mine.
+1790	ಬದಲಿಸು	badalisu	to change, to replace	verb		actions	ನಾನು ಬಟ್ಟೆ ಬದಲಿಸಿದೆ.	I changed my clothes.
+1791	ಮೊರ	mora	winnowing tray	noun		home	ಅಕ್ಕಿಯನ್ನು ಮೊರದಲ್ಲಿ ಸೋಸಿ.	Winnow the rice in the tray.
+1792	ನಗದು	nagadu	cash	noun		money	ನಗದು ಕೊಡುತ್ತೀರಾ ಕಾರ್ಡ್ ಕೊಡುತ್ತೀರಾ?	Will you pay cash or card?
+1793	ಬಡ್ಡಿ	baddi	interest (on money)	noun		money	ಈ ಸಾಲಕ್ಕೆ ಬಡ್ಡಿ ಎಷ್ಟು?	What is the interest on this loan?
+1794	ಪ್ರಯೋಗಾಲಯ	prayoogaalaya	laboratory	noun		school	ಮಕ್ಕಳು ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಹೋದರು.	The children went to the laboratory.
+1795	ಪಾವತಿಸು	paavatisu	to pay	verb		money	ಬಿಲ್ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ.	Pay the bill online.
+1796	ಒರಳು	oralu	grinding stone	noun		home	ಅಜ್ಜಿ ಒರಳಿನಲ್ಲಿ ಚಟ್ನಿ ಅರೆದರು.	Grandmother ground the chutney in the grinding stone.
+1797	ಹಂಡೆ	hande	large water pot	noun		home	ಹಂಡೆಯಲ್ಲಿ ಸ್ನಾನಕ್ಕೆ ನೀರು ಕಾಯಿಸಿದರು.	They heated bath water in the big pot.
+1798	ನಡವಳಿಕೆ	nadavalike	behaviour, conduct	noun		people	ಅವನ ನಡವಳಿಕೆ ಚೆನ್ನಾಗಿದೆ.	His conduct is good.
+1799	ಕರ್ಮ	karma	karma, deed, fate	noun		feelings	ಇದು ನನ್ನ ಕರ್ಮ.	This is my fate.
+1800	ಅಪಾಯಕಾರಿ	apaayakaari	dangerous	adj		describing	ಈ ರಸ್ತೆ ಅಪಾಯಕಾರಿ.	This road is dangerous.
+1801	ಯಕ್ಷಗಾನ	yakshagaana	Yakshagana (folk theatre)	noun		city	ಕರಾವಳಿಯಲ್ಲಿ ಯಕ್ಷಗಾನ ಪ್ರಸಿದ್ಧ.	Yakshagana is famous on the coast.
+1802	ತಂಬಿಗೆ	tambige	small water pot, lota	noun		home	ತಂಬಿಗೆ ತುಂಬ ನೀರು ತನ್ನಿ.	Bring a lota full of water.
+1803	ಆಭರಣ	aabharana	jewellery, ornament	noun		money	ಅವಳು ಆಭರಣ ಕೊಂಡಳು.	She bought jewellery.
+1804	ಕೊಳಾಯಿ	kolaayi	tap, water pipe	noun		home	ಕೊಳಾಯಿಯಲ್ಲಿ ನೀರು ಬರುತ್ತಿಲ್ಲ.	No water is coming from the tap.
+1805	ಕೊಂಚ	konca	a little, slightly	adv		describing	ಕೊಂಚ ನೀರು ಕೊಡಿ.	Give me a little water.
+1806	ತಿದ್ದುಪಡಿ	tiddupadi	correction, amendment	noun		school	ಉತ್ತರದಲ್ಲಿ ತಿದ್ದುಪಡಿ ಮಾಡಿ.	Make a correction in the answer.
+1807	ಕಪ್	kap	cup	noun		home	ಒಂದು ಕಪ್ ಕಾಫಿ ಕೊಡಿ.	Give me a cup of coffee.
+1808	ಉಪನ್ಯಾಸ	upanyaasa	lecture	noun		school	ಇವತ್ತು ವಿಶೇಷ ಉಪನ್ಯಾಸ ಇದೆ.	There is a special lecture today.
+1809	ನಷ್ಟ	nashta	loss	noun		money	ಅಂಗಡಿಗೆ ದೊಡ್ಡ ನಷ್ಟ ಆಯಿತು.	The shop suffered a big loss.
+1810	ಬಡತನ	badatana	poverty	noun		money	ಬಡತನ ದೂರ ಆಗಲಿ.	May poverty go away.
+1811	ನಾಶ	naasha	destruction, ruin	noun		describing	ಮಳೆಯಿಂದ ಬೆಳೆ ನಾಶವಾಯಿತು.	The crop was destroyed by rain.
+1812	ಗ್ಲಾಸ್	glaas	glass (tumbler)	noun		home	ಒಂದು ಗ್ಲಾಸ್ ನೀರು ಕೊಡಿ.	Give me a glass of water.
+1813	ಬೇಸಾಯ	beesaaya	farming, cultivation	noun		work	ಅವರು ಬೇಸಾಯ ಮಾಡುತ್ತಾರೆ.	They do farming.
+1814	ಜೋಳ	joola	jowar, sorghum; corn	noun		food	ಉತ್ತರ ಕರ್ನಾಟಕದಲ್ಲಿ ಜೋಳದ ರೊಟ್ಟಿ ಫೇಮಸ್.	Jowar roti is famous in North Karnataka.
+1815	ಸಿದ್ಧಪಡಿಸು	siddhapadisu	to prepare, to make ready	verb		actions	ನಾವು ಊಟ ಸಿದ್ಧಪಡಿಸಿದ್ದೇವೆ.	We have got the meal ready.
+1816	ಫ್ಲಾಸ್ಕ್	phlaask	flask	noun		home	ಫ್ಲಾಸ್ಕ್‌ನಲ್ಲಿ ಬಿಸಿ ಹಾಲು ಇದೆ.	There is hot milk in the flask.
+1817	ದೈನಂದಿನ	dainamdina	daily, everyday	adj		time	ದೈನಂದಿನ ಕೆಲಸ ಮುಗಿಸಿದೆ.	I finished my daily work.
+1818	ವೃತ್ತ	vrutta	circle, traffic circle	noun		city	ವೃತ್ತದಲ್ಲಿ ಎಡಕ್ಕೆ ತಿರುಗಿ.	Turn left at the circle.
+1819	ನಿರ್ಬಂಧ	nirbandha	restriction	noun		news	ಇಲ್ಲಿ ವಾಹನಗಳಿಗೆ ನಿರ್ಬಂಧ ಇದೆ.	There is a restriction on vehicles here.
+1820	ಚೆಂಬು	cembu	small metal pot, lota	noun		home	ಚೆಂಬಿನಲ್ಲಿ ನೀರು ತನ್ನಿ.	Bring water in the pot.
+1821	ನಿರ್ಮಾಪಕ	nirmaapaka	producer	noun		work	ಅವರು ಸಿನಿಮಾ ನಿರ್ಮಾಪಕ.	He is a film producer.
+1822	ಪ್ರೇರಣೆ	prerane	inspiration, motivation	noun		feelings	ನಿಮ್ಮಿಂದ ನನಗೆ ಪ್ರೇರಣೆ ಸಿಕ್ಕಿತು.	I got inspiration from you.
+1823	ಹುಳು	hulu	worm, insect	noun		nature	ಅಕ್ಕಿಯಲ್ಲಿ ಹುಳು ಇದೆ.	There are worms in the rice.
+1824	ಬಿಂದಿಗೆ	bindige	brass water pot	noun		home	ಅವರು ಬಿಂದಿಗೆಯಲ್ಲಿ ನೀರು ತಂದರು.	She brought water in a pot.
+1825	ಹೊಣೆಗಾರಿಕೆ	honegaarike	responsibility	noun		work	ಇದು ನನ್ನ ಹೊಣೆಗಾರಿಕೆ.	This is my responsibility.
+1826	ಪಾಲಿಸು	paalisu	to follow, to obey, to look after	verb		actions	ನಿಯಮಗಳನ್ನು ಪಾಲಿಸಿ.	Follow the rules.
+1827	ಪ್ರಜೆ	praje	citizen, subject	noun		people	ನಾವು ಭಾರತದ ಪ್ರಜೆಗಳು.	We are citizens of India.
+1828	ಬೀಸು	beesu	to blow; to swing, to grind (flour)	verb		actions	ಗಾಳಿ ಜೋರಾಗಿ ಬೀಸುತ್ತಿದೆ.	The wind is blowing hard.
+1829	ವಿಷ	visha	poison	noun		health	ಈ ಗಿಡ ವಿಷ.	This plant is poisonous.
+1830	ಹೂಜಿ	hooji	jug, pitcher	noun		home	ಹೂಜಿಯಲ್ಲಿ ನೀರು ಇದೆ.	There is water in the jug.
+1831	ಬಳಲು	balalu	to suffer, to be exhausted	verb		health	ಅವರು ಜ್ವರದಿಂದ ಬಳಲುತ್ತಿದ್ದಾರೆ.	He is suffering from fever.
+1832	ವೇತನ	vetana	salary, wages	noun		money	ವೇತನ ಈ ತಿಂಗಳು ತಡವಾಗಿ ಬಂತು.	The salary came late this month.
+1833	ಗುಡಿ	gudi	small temple, shrine	noun		city	ಕೆರೆ ಹತ್ತಿರ ಒಂದು ಗುಡಿ ಇದೆ.	There is a small temple near the lake.
+1834	ಪೇಪರ್	pepar	paper; newspaper	noun		home	ಇವತ್ತಿನ ಪೇಪರ್ ಎಲ್ಲಿ?	Where is today's paper?
+1835	ಬ್ಯಾಟರಿ	byatari	battery	noun		tech	ಫೋನಿನ ಬ್ಯಾಟರಿ ಖಾಲಿ ಆಗಿದೆ.	The phone battery has run out.
+1836	ತಲಾ	talaa	each, per head	adv		numbers	ಎಲ್ಲರಿಗೂ ತಲಾ ಒಂದು ಲಡ್ಡು ಕೊಟ್ಟರು.	They gave each person one laddu.
+1837	ಉಪ್ಪಿಟ್ಟು	uppittu	upma (semolina dish)	noun		food	ಬೆಳಗ್ಗೆ ಉಪ್ಪಿಟ್ಟು ಮಾಡಿದೆ.	I made upma in the morning.
+1838	ಯಾವುದಾದರೂ	yaavudaadaroo	any, some (thing)	pron		grammar-words	ಯಾವುದಾದರೂ ಒಂದು ತೆಗೆದುಕೊಳ್ಳಿ.	Take any one.
+1839	ಚಾಲನೆ	caalane	driving, starting, launch	noun		travel	ವಾಹನ ಚಾಲನೆ ಮಾಡುವಾಗ ಎಚ್ಚರಿಕೆ.	Be careful while driving a vehicle.
+1840	ಎದುರಾಳಿ	edurlaali	opponent, rival	noun		people	ನಮ್ಮ ಎದುರಾಳಿ ತಂಡ ಬಲಿಷ್ಠ.	Our opponent team is strong.
+1841	ನಿಲುವು	niluvu	stand, stance, position	noun		describing	ಈ ವಿಷಯದಲ್ಲಿ ನನ್ನ ನಿಲುವು ಸ್ಪಷ್ಟ.	My stand on this matter is clear.
+1842	ಪೂರಿ	poori	poori (fried bread)	noun		food	ಇವತ್ತು ತಿಂಡಿಗೆ ಪೂರಿ ಇದೆ.	There is poori for breakfast today.
+1843	ಹಿಂಭಾಗ	himbhaaga	back part, rear	noun		home	ಮನೆಯ ಹಿಂಭಾಗದಲ್ಲಿ ತೋಟ ಇದೆ.	There is a garden at the back of the house.
+1844	ಪ್ರತಿಕ್ರಿಯಿಸು	pratikriyisu	to respond, to react	verb		actions	ಅವರು ಇನ್ನೂ ಪ್ರತಿಕ್ರಿಯಿಸಿಲ್ಲ.	He has not responded yet.
+1845	ಸಮರ್ಥ	samartha	capable, competent	adj		describing	ಅವಳು ತುಂಬಾ ಸಮರ್ಥ ಮ್ಯಾನೇಜರ್.	She is a very capable manager.
+1846	ವಡೆ	vade	vada (fried snack)	noun		food	ಬಿಸಿ ವಡೆ ಬೇಕಾ?	Do you want a hot vada?
+1847	ಸಂಭಾಷಣೆ	sambhaashane	conversation, dialogue	noun		people	ನಮ್ಮ ಸಂಭಾಷಣೆ ಕನ್ನಡದಲ್ಲಿ ನಡೆಯಿತು.	Our conversation was in Kannada.
+1848	ಯೋಜಿಸು	yoojisu	to plan	verb		actions	ನಾವು ಪ್ರವಾಸ ಯೋಜಿಸಿದ್ದೇವೆ.	We have planned a trip.
+1849	ಹೇರು	heru	to load, to impose	verb		actions	ಸಾಮಾನು ಗಾಡಿಗೆ ಹೇರಿ.	Load the goods on the cart.
+1850	ಬಜ್ಜಿ	bajji	bajji (fritter)	noun		food	ಮಳೆಯಲ್ಲಿ ಮೆಣಸಿನಕಾಯಿ ಬಜ್ಜಿ ಚೆನ್ನಾಗಿರುತ್ತದೆ.	Chilli bajji is nice in the rain.
+1851	ಮದ್ಯ	madya	liquor, alcohol	noun		food	ಇಲ್ಲಿ ಮದ್ಯ ಮಾರುವುದಿಲ್ಲ.	Liquor is not sold here.
+1852	ಕಲಾಕೃತಿ	kalaakruti	artwork	noun		city	ಈ ಕಲಾಕೃತಿ ತುಂಬಾ ಸುಂದರ.	This artwork is very beautiful.
+1853	ಬೋಂಡಾ	bondaa	bonda (fried snack)	noun		food	ಆಲೂ ಬೋಂಡಾ ಕೊಡಿ.	Give me an aloo bonda.
+1854	ಪಾರ್ಟಿ	paarti	party (celebration)	noun		people	ನಾಳೆ ಮನೆಯಲ್ಲಿ ಪಾರ್ಟಿ ಇದೆ.	There is a party at home tomorrow.
+1855	ಉಸಿರಾಟ	usiraata	breathing	noun		health	ಅವನಿಗೆ ಉಸಿರಾಟದ ತೊಂದರೆ ಇದೆ.	He has trouble breathing.
+1856	ತ್ಯಜಿಸು	tyajisu	to give up, to abandon	verb		actions	ಅವರು ಕೆಟ್ಟ ಅಭ್ಯಾಸ ತ್ಯಜಿಸಿದರು.	He gave up a bad habit.
+1857	ಕರಾರು	karaaru	contract, agreement, condition	noun		money	ಮನೆ ಬಾಡಿಗೆ ಕರಾರು ಸಹಿ ಮಾಡಿದೆವು.	We signed the house rent agreement.
+1858	ಮುದ್ದೆ	mudde	ragi ball, lump	noun		food	ಮುದ್ದೆ ಸಾರು ನನ್ನ ಇಷ್ಟದ ಊಟ.	Ragi ball with sambar is my favourite meal.
+1859	ಪ್ರಸ್ತಾಪ	prastaapa	proposal, mention	noun		work	ನಿಮ್ಮ ಪ್ರಸ್ತಾಪ ಒಪ್ಪಿಕೊಂಡೆವು.	We accepted your proposal.
+1860	ಅಗಾಧ	agaadha	vast, immense, deep	adj		describing	ಸಮುದ್ರ ಅಗಾಧವಾಗಿದೆ.	The sea is vast.
+1861	ಇನ್ನೊಬ್ಬ	innobba	another person	pron		people	ಇನ್ನೊಬ್ಬರನ್ನು ಕರೆಯಿರಿ.	Call another person.
+1862	ಕೂಟ	koota	gathering, meet	noun		people	ನಾಳೆ ಹಳೆಯ ವಿದ್ಯಾರ್ಥಿಗಳ ಕೂಟ ಇದೆ.	There is a get-together of old students tomorrow.
+1863	ಹೋಳಿಗೆ	hoolige	holige (sweet flatbread)	noun		food	ಯುಗಾದಿಗೆ ಹೋಳಿಗೆ ಮಾಡುತ್ತೇವೆ.	We make holige for Ugadi.
+1864	ಲಡ್ಡು	laddu	laddu	noun		food	ತಿರುಪತಿ ಲಡ್ಡು ಪ್ರಸಿದ್ಧ.	Tirupati laddu is famous.
+1865	ಗಾಯಕ	gaayaka	singer	noun		work	ಅವರು ಒಳ್ಳೆಯ ಗಾಯಕರು.	He is a good singer.
+1866	ವೈವಿಧ್ಯ	vaividhya	variety, diversity	noun		describing	ಇಲ್ಲಿ ತಿಂಡಿಗಳ ವೈವಿಧ್ಯ ಇದೆ.	There is a variety of snacks here.
+1867	ಜಿಲೇಬಿ	jilebi	jalebi	noun		food	ಬಿಸಿ ಜಿಲೇಬಿ ಇಷ್ಟ.	I like hot jalebi.
+1868	ನಿಶ್ಚಿತ	nishcita	certain, fixed	adj		describing	ಮದುವೆಯ ದಿನ ನಿಶ್ಚಿತವಾಗಿದೆ.	The wedding date has been fixed.
+1869	ಪ್ರಾರ್ಥನೆ	praarthane	prayer	noun		feelings	ನಾವು ಬೆಳಿಗ್ಗೆ ಪ್ರಾರ್ಥನೆ ಮಾಡುತ್ತೇವೆ.	We pray in the morning.
+1870	ಗೊಬ್ಬರ	gobbara	manure, fertiliser	noun		work	ಗಿಡಕ್ಕೆ ಗೊಬ್ಬರ ಹಾಕಿ.	Put manure on the plant.
+1871	ಪಾನಕ	paanaka	panaka (jaggery drink)	noun		food	ರಾಮನವಮಿಗೆ ಪಾನಕ ಕೊಡುತ್ತಾರೆ.	They give panaka on Ramanavami.
+1872	ಅಂತರ್ಜಾಲ	antarjaala	internet	noun		tech	ಅಂತರ್ಜಾಲ ಸಂಪರ್ಕ ಇಲ್ಲ.	There is no internet connection.
+1873	ದಿವಸ	divasa	day	noun		time	ಇಂದು ಒಳ್ಳೆಯ ದಿವಸ.	Today is a good day.
+1874	ಕೋಸಂಬರಿ	kosambari	kosambari (lentil salad)	noun		food	ಹಬ್ಬಕ್ಕೆ ಕೋಸಂಬರಿ ಮಾಡಿದೆ.	I made kosambari for the festival.
+1875	ಹಿಡಿತ	hidita	grip, control	noun		body	ಅವನ ಹಿಡಿತ ಬಲವಾಗಿದೆ.	His grip is strong.
+1876	ಪ್ರಯಾಣಿಸು	prayaanisu	to travel	verb		travel	ನಾವು ರೈಲಿನಲ್ಲಿ ಪ್ರಯಾಣಿಸಿದೆವು.	We travelled by train.
+1877	ಕಚ್ಚಾ	kaccaa	raw, crude	adj		food	ಕಚ್ಚಾ ತರಕಾರಿ ತಿನ್ನಬೇಡಿ.	Do not eat raw vegetables.
+1878	ಹಪ್ಪಳ	happala	papad, appalam	noun		food	ಊಟಕ್ಕೆ ಹಪ್ಪಳ ಕರಿಯಿರಿ.	Fry a papad for the meal.
+1879	ಆದರ್ಶ	aadarsha	ideal, role model	noun		feelings	ಅವರು ನನಗೆ ಆದರ್ಶ.	He is a role model for me.
+1880	ಭಕ್ತ	bhakta	devotee	noun		people	ಭಕ್ತರು ದೇವಸ್ಥಾನದಲ್ಲಿ ಸಾಲಾಗಿ ನಿಂತರು.	Devotees stood in a line at the temple.
+1881	ಶಿಷ್ಯ	shishya	disciple, student	noun		school	ಅವನು ನನ್ನ ಶಿಷ್ಯ.	He is my student.
+1882	ಬೋಧನೆ	boodhane	teaching	noun		school	ಅವರ ಬೋಧನೆ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	His teaching is very good.
+1883	ಸಂಡಿಗೆ	samdige	sandige (dried fritters)	noun		food	ಬೇಸಿಗೆಯಲ್ಲಿ ಸಂಡಿಗೆ ಒಣಗಿಸುತ್ತೇವೆ.	We dry sandige in summer.
+1884	ಸಾವಯವ	saavayava	organic	adj		food	ನಾವು ಸಾವಯವ ತರಕಾರಿ ತರುತ್ತೇವೆ.	We buy organic vegetables.
+1885	ಪ್ರತಿಷ್ಠಿತ	pratishthita	prestigious	adj		describing	ಅದು ಪ್ರತಿಷ್ಠಿತ ಕಾಲೇಜು.	That is a prestigious college.
+1886	ನಿವೃತ್ತಿ	nivrutti	retirement	noun		work	ನನ್ನ ತಂದೆ ನಿವೃತ್ತಿ ಆದರು.	My father has retired.
+1887	ಪ್ರವಾಸೋದ್ಯಮ	pravaasoodyama	tourism	noun		travel	ಕೊಡಗಿನಲ್ಲಿ ಪ್ರವಾಸೋದ್ಯಮ ಬೆಳೆಯುತ್ತಿದೆ.	Tourism is growing in Kodagu.
+1888	ಪುಡಿ	pudi	powder	noun		food	ಮೆಣಸಿನ ಪುಡಿ ತನ್ನಿ.	Bring chilli powder.
+1889	ಮಂತ್ರ	mantra	mantra, chant	noun		feelings	ಅವರು ಮಂತ್ರ ಹೇಳಿದರು.	He chanted a mantra.
+1890	ಗುಡ್ಡ	gudda	hillock, small hill	noun		nature	ಗುಡ್ಡದ ಮೇಲೆ ಹೋಗೋಣ.	Let us go up the hillock.
+1891	ಮೆರವಣಿಗೆ	meravanige	procession	noun		city	ಹಬ್ಬದಲ್ಲಿ ದೊಡ್ಡ ಮೆರವಣಿಗೆ ಇರುತ್ತದೆ.	There is a big procession at the festival.
+1892	ಚಿತ್ರಕಲೆ	citrakale	painting, art	noun		school	ನನ್ನ ಮಗಳಿಗೆ ಚಿತ್ರಕಲೆ ಇಷ್ಟ.	My daughter likes painting.
+1893	ತೊಗರಿಬೇಳೆ	togaribele	toor dal	noun		food	ಸಾರಿಗೆ ತೊಗರಿಬೇಳೆ ಬೇಯಿಸಿ.	Cook toor dal for the sambar.
+1894	ಹೆಸರುಬೇಳೆ	hesarubele	moong dal	noun		food	ಕೋಸಂಬರಿಗೆ ಹೆಸರುಬೇಳೆ ನೆನೆಸಿ.	Soak moong dal for kosambari.
+1895	ಶೇಂಗಾ	shemgaa	groundnut, peanut	noun		food	ಶೇಂಗಾ ಚಟ್ನಿ ಚೆನ್ನಾಗಿರುತ್ತದೆ.	Groundnut chutney is tasty.
+1896	ಅಣೆಕಟ್ಟು	anekattu	dam	noun		nature	ಕೆಆರ್‌ಎಸ್ ಅಣೆಕಟ್ಟು ತುಂಬಿದೆ.	The KRS dam is full.
+1897	ಮನೋಭಾವ	manoobhaava	attitude, mindset	noun		feelings	ಅವರದು ಸಹಾಯ ಮಾಡುವ ಮನೋಭಾವ.	He has a helping attitude.
+1898	ಜೀರಿಗೆ	jeerige	cumin	noun		food	ಅಡುಗೆಗೆ ಸ್ವಲ್ಪ ಜೀರಿಗೆ ಹಾಕಿ.	Add a little cumin to the cooking.
+1899	ಆಲೋಚನೆ	aaloocane	thought, thinking, idea	noun		feelings	ನನಗೆ ಒಂದು ಒಳ್ಳೆಯ ಆಲೋಚನೆ ಬಂತು.	A good idea came to me.
+1900	ಶ್ರಮಿಸು	shramisu	to strive, to work hard	verb		actions	ಅವನು ಪರೀಕ್ಷೆಗೆ ಶ್ರಮಿಸುತ್ತಿದ್ದಾನೆ.	He is working hard for the exam.
+1901	ಆಕರ್ಷಕ	aakarshaka	attractive	adj		describing	ಈ ಮನೆಯ ವಿನ್ಯಾಸ ಆಕರ್ಷಕವಾಗಿದೆ.	The design of this house is attractive.
+1902	ಸಾಸಿವೆ	saasive	mustard seed	noun		food	ಒಗ್ಗರಣೆಗೆ ಸಾಸಿವೆ ಹಾಕಿ.	Put mustard seeds in the tempering.
+1903	ವ್ಯಾಕರಣ	vyaakarana	grammar	noun		school	ಕನ್ನಡ ವ್ಯಾಕರಣ ಸುಲಭ ಅಲ್ಲ.	Kannada grammar is not easy.
+1904	ಮೆಂತ್ಯ	mentya	fenugreek	noun		food	ಮೆಂತ್ಯ ಸೊಪ್ಪಿನ ಪಲ್ಯ ಮಾಡಿ.	Make fenugreek leaf curry.
+1905	ಉಂಗುರ	umgura	ring (finger)	noun		body	ಅವಳು ಚಿನ್ನದ ಉಂಗುರ ಹಾಕಿದ್ದಾಳೆ.	She is wearing a gold ring.
+1906	ಪಾನೀಯ	paaneeya	drink, beverage	noun		food	ತಂಪು ಪಾನೀಯ ಬೇಕಾ?	Do you want a cold drink?
+1907	ಲವಂಗ	lavanga	clove	noun		food	ಪಲಾವ್‌ಗೆ ಲವಂಗ ಹಾಕಿ.	Add cloves to the pulao.
+1908	ರೂಢಿ	roodhi	habit, custom	noun		describing	ಬೇಗ ಏಳುವುದು ನನಗೆ ರೂಢಿ.	Waking up early is my habit.
+1909	ಆಶ್ರಮ	aashrama	ashram	noun		city	ಅವರು ಆಶ್ರಮದಲ್ಲಿ ಇದ್ದಾರೆ.	He is staying in the ashram.
+1910	ಕರಿಬೇವು	karibevu	curry leaves	noun		food	ಒಗ್ಗರಣೆಗೆ ಕರಿಬೇವು ಹಾಕಿ.	Put curry leaves in the tempering.
+1911	ಪ್ರಧಾನಿ	pradhaani	prime minister	noun		news	ಪ್ರಧಾನಿ ಇಂದು ಬೆಂಗಳೂರಿಗೆ ಬರುತ್ತಾರೆ.	The prime minister is coming to Bengaluru today.
+1912	ಪುದೀನ	pudeena	mint	noun		food	ಪುದೀನ ಚಟ್ನಿ ಮಾಡಿ.	Make mint chutney.
+1913	ಹುಣಸೆಹಣ್ಣು	hunasehannu	tamarind	noun		food	ಸಾರಿಗೆ ಸ್ವಲ್ಪ ಹುಣಸೆಹಣ್ಣು ಹಾಕಿ.	Add a little tamarind to the rasam.
+1914	ಹೀರೆಕಾಯಿ	heerekaayi	ridge gourd	noun		food	ಹೀರೆಕಾಯಿ ಪಲ್ಯ ಇಷ್ಟ.	I like ridge gourd curry.
+1915	ಹೊಣೆ	hone	responsibility, liability	noun		work	ಈ ಕೆಲಸದ ಹೊಣೆ ನನ್ನದು.	I am responsible for this work.
+1916	ಬೆದರಿಕೆ	bedarike	threat	noun		news	ಅವನಿಗೆ ಬೆದರಿಕೆ ಕರೆ ಬಂತು.	He got a threatening call.
+1917	ಸುರಕ್ಷತೆ	surakshate	safety	noun		describing	ಮಕ್ಕಳ ಸುರಕ್ಷತೆ ಮುಖ್ಯ.	Children's safety is important.
+1918	ಗಳಿಕೆ	galike	earnings, income	noun		money	ಈ ತಿಂಗಳ ಗಳಿಕೆ ಚೆನ್ನಾಗಿದೆ.	This month's earnings are good.
+1919	ಹಾಗಲಕಾಯಿ	haagalakaayi	bitter gourd	noun		food	ಹಾಗಲಕಾಯಿ ಕಹಿ ಆದರೆ ಆರೋಗ್ಯಕ್ಕೆ ಒಳ್ಳೆಯದು.	Bitter gourd is bitter but good for health.
+1920	ರಾಜೀನಾಮೆ	raajeenaame	resignation	noun		work	ಅವರು ಕೆಲಸಕ್ಕೆ ರಾಜೀನಾಮೆ ಕೊಟ್ಟರು.	He resigned from his job.
+1921	ಅವಳಿ	avali	twin	adj		family	ಅವರಿಗೆ ಅವಳಿ ಮಕ್ಕಳು.	They have twin children.
+1922	ಸೋರೆಕಾಯಿ	sorekaayi	bottle gourd	noun		food	ಸೋರೆಕಾಯಿ ಸಾಂಬಾರ್ ಮಾಡಿದೆ.	I made bottle gourd sambar.
+1923	ನಿರುದ್ಯೋಗ	nirudyooga	unemployment	noun		news	ನಿರುದ್ಯೋಗ ದೊಡ್ಡ ಸಮಸ್ಯೆ.	Unemployment is a big problem.
+1924	ಕೋಸು	koosu	cabbage	noun		food	ಕೋಸಿನ ಪಲ್ಯ ಮಾಡಿ.	Make cabbage curry.
+1925	ಹೂಕೋಸು	hookoosu	cauliflower	noun		food	ಹೂಕೋಸು ಗೋಬಿ ಇಷ್ಟ.	I like cauliflower gobi.
+1926	ಬೀನ್ಸ್	beens	beans (green beans)	noun		food	ಒಂದು ಕೆಜಿ ಬೀನ್ಸ್ ಕೊಡಿ.	Give me one kilo of beans.
+1927	ಲಸಿಕೆ	lasike	vaccine	noun		health	ಮಕ್ಕಳಿಗೆ ಲಸಿಕೆ ಹಾಕಿಸಿ.	Get the children vaccinated.
+1928	ನಿವಾರಿಸು	nivaarisu	to remove, to relieve, to resolve	verb		actions	ಈ ಮಾತ್ರೆ ನೋವು ನಿವಾರಿಸುತ್ತದೆ.	This tablet relieves pain.
+1929	ಖಿನ್ನತೆ	khinnate	depression, low mood	noun		health	ಅವರು ಖಿನ್ನತೆಯಿಂದ ಬಳಲುತ್ತಿದ್ದಾರೆ.	He is suffering from depression.
+1930	ಬಟಾಣಿ	bataani	green peas	noun		food	ಪಲಾವ್‌ಗೆ ಬಟಾಣಿ ಹಾಕಿ.	Add peas to the pulao.
+1931	ಅಲಂಕರಿಸು	alamkarisu	to decorate	verb		actions	ನಾವು ಮನೆಯನ್ನು ಹೂವಿನಿಂದ ಅಲಂಕರಿಸಿದೆವು.	We decorated the house with flowers.
+1932	ಮೂಲಂಗಿ	moolamgi	radish	noun		food	ಮೂಲಂಗಿ ಪರೋಟಾ ಮಾಡಿದೆ.	I made radish paratha.
+1933	ಡಿಗ್ರಿ	digri	degree	noun		school	ಅವನು ಡಿಗ್ರಿ ಮುಗಿಸಿದ.	He completed his degree.
+1934	ಹಗಲು	hagalu	daytime	noun		time	ಹಗಲು ಹೊತ್ತು ತುಂಬಾ ಬಿಸಿ.	It is very hot in the daytime.
+1935	ಮುತ್ತು	muttu	pearl; kiss	noun		money	ಇದು ನಿಜವಾದ ಮುತ್ತಿನ ಹಾರ.	This is a real pearl necklace.
+1936	ರೇಷ್ಮೆ	reshme	silk	noun		home	ಮೈಸೂರು ರೇಷ್ಮೆ ಸೀರೆ ಪ್ರಸಿದ್ಧ.	Mysore silk sarees are famous.
+1937	ಸಿಹಿಗೆಣಸು	sihigenasu	sweet potato	noun		food	ಸಿಹಿಗೆಣಸು ಬೇಯಿಸಿ ತಿಂದೆವು.	We ate boiled sweet potato.
+1938	ಸಹೋದರಿ	sahodari	sister	noun		family	ಅವಳು ನನ್ನ ಸಹೋದರಿ.	She is my sister.
+1939	ಸುರಂಗ	suranga	tunnel	noun		travel	ರೈಲು ಸುರಂಗದ ಒಳಗೆ ಹೋಯಿತು.	The train went inside the tunnel.
+1940	ಹಲಸಿನಹಣ್ಣು	halasinahannu	jackfruit (ripe)	noun		food	ಹಲಸಿನಹಣ್ಣು ತುಂಬಾ ಸಿಹಿ.	Jackfruit is very sweet.
+1941	ಟಿಪ್ಪಣಿ	tippani	note, comment	noun		school	ಪಾಠದ ಟಿಪ್ಪಣಿ ಬರೆದುಕೊಳ್ಳಿ.	Write down notes of the lesson.
+1942	ಪಪ್ಪಾಯ	pappaaya	papaya	noun		food	ಬೆಳಿಗ್ಗೆ ಪಪ್ಪಾಯ ತಿನ್ನಿ.	Eat papaya in the morning.
+1943	ಮೂಲೆ	moole	corner	noun		home	ಅದನ್ನು ಆ ಮೂಲೆಯಲ್ಲಿ ಇಡಿ.	Put it in that corner.
+1944	ಒಪ್ಪಿಕೊಳ್ಳು	oppikollu	to accept, to agree	verb		actions	ಅವರು ನನ್ನ ಮಾತು ಒಪ್ಪಿಕೊಂಡರು.	He accepted my words.
+1945	ಕಳಪೆ	kalape	poor in quality, shoddy	adj		describing	ಈ ಬಟ್ಟೆ ಕಳಪೆಯಾಗಿದೆ.	This cloth is of poor quality.
+1946	ದಾಳಿಂಬೆ	daalimbe	pomegranate	noun		food	ದಾಳಿಂಬೆ ಜ್ಯೂಸ್ ಕೊಡಿ.	Give me pomegranate juice.
+1947	ಕುಸ್ತಿ	kusti	wrestling	noun		actions	ಮೈಸೂರಿನಲ್ಲಿ ಕುಸ್ತಿ ಪಂದ್ಯ ನಡೆಯುತ್ತದೆ.	Wrestling matches are held in Mysuru.
+1948	ತಾರೆ	taare	star (celebrity)	noun		people	ಆ ಸಿನಿಮಾ ತಾರೆ ನಮ್ಮ ಊರಿಗೆ ಬಂದರು.	That film star came to our town.
+1949	ಪೇರಲೆ	peerale	guava	noun		food	ಪೇರಲೆ ಹಣ್ಣು ತಾಜಾ ಇದೆ.	The guavas are fresh.
+1950	ತಿರುವು	tiruvu	turn, bend	noun		travel	ಮುಂದಿನ ತಿರುವಿನಲ್ಲಿ ಬಲಕ್ಕೆ ಹೋಗಿ.	Turn right at the next bend.
+1951	ಪ್ರಜ್ಞೆ	prajne	consciousness, awareness	noun		health	ಅವನಿಗೆ ಪ್ರಜ್ಞೆ ತಪ್ಪಿತು.	He lost consciousness.
+1952	ಅನಾನಸ್	anaanas	pineapple	noun		food	ಅನಾನಸ್ ಹುಳಿ ಸಿಹಿ ಇರುತ್ತದೆ.	Pineapple is sweet and sour.
+1953	ಅನಾರೋಗ್ಯ	anaarogya	illness, ill health	noun		health	ಅವರು ಅನಾರೋಗ್ಯದಿಂದ ರಜೆ ತೆಗೆದರು.	He took leave because of illness.
+1954	ಕಲ್ಲಂಗಡಿ	kallamgadi	watermelon	noun		food	ಬೇಸಿಗೆಯಲ್ಲಿ ಕಲ್ಲಂಗಡಿ ತಿನ್ನಿ.	Eat watermelon in summer.
+1955	ಒಣಗಿಸು	onagisu	to dry (something)	verb		actions	ಬಟ್ಟೆ ಬಿಸಿಲಲ್ಲಿ ಒಣಗಿಸಿ.	Dry the clothes in the sun.
+1956	ಲಘು	laghu	light, small, minor	adj		describing	ಇದು ಲಘು ಉಪಾಹಾರ.	This is a light snack.
+1957	ಖರ್ಜೂರ	kharjoora	dates (fruit)	noun		food	ಉಪವಾಸದಲ್ಲಿ ಖರ್ಜೂರ ತಿಂದರು.	They ate dates during the fast.
+1958	ಇಳುವರಿ	iluvari	yield (of crop)	noun		work	ಈ ವರ್ಷ ಇಳುವರಿ ಚೆನ್ನಾಗಿದೆ.	The yield is good this year.
+1959	ವಾಸನೆ	vaasane	smell	noun		body	ಅಡುಗೆಮನೆಯಿಂದ ಒಳ್ಳೆಯ ವಾಸನೆ ಬರುತ್ತಿದೆ.	A nice smell is coming from the kitchen.
+1960	ಕೆಲಸಗಾರ	kelasagaara	worker, workman	noun		work	ನಮ್ಮ ಕೆಲಸಗಾರ ಇಂದು ಬಂದಿಲ್ಲ.	Our worker has not come today.
+1961	ಬಾದಾಮಿ	baadaami	almond	noun		food	ರಾತ್ರಿ ಬಾದಾಮಿ ನೆನೆಸಿ.	Soak almonds at night.
+1962	ಕೋರು	kooru	to request, to wish for	verb		actions	ನಾನು ನಿಮ್ಮ ಸಹಾಯ ಕೋರುತ್ತೇನೆ.	I request your help.
+1963	ಕಿರು	kiru	small, short	adj		describing	ಅವರು ಒಂದು ಕಿರು ಭಾಷಣ ಮಾಡಿದರು.	He gave a short speech.
+1964	ಅಜೀರ್ಣ	ajeerna	indigestion	noun		health	ಹೆಚ್ಚು ತಿಂದು ಅಜೀರ್ಣ ಆಯಿತು.	I got indigestion from overeating.
+1965	ವೀರ	veera	brave, hero	noun		people	ಅವನು ಧೈರ್ಯಶಾಲಿ ವೀರ.	He is a courageous hero.
+1966	ಅಂಟು	antu	glue; to stick	noun		home	ಈ ಕಾಗದಕ್ಕೆ ಅಂಟು ಹಚ್ಚಿ.	Apply glue to this paper.
+1967	ವಿರಾಮ	viraama	break, pause, leisure	noun		time	ಊಟದ ವಿರಾಮ ಒಂದು ಗಂಟೆ.	The lunch break is one hour.
+1968	ಉದ್ಯೋಗಿ	udyoogi	employee, worker	noun		work	ಅವಳು ಬ್ಯಾಂಕ್ ಉದ್ಯೋಗಿ.	She is a bank employee.
+1969	ರುಚಿಕರ	rucikara	tasty, delicious	adj		food	ಅಮ್ಮನ ಅಡುಗೆ ತುಂಬಾ ರುಚಿಕರ.	Mother's cooking is very tasty.
+1970	ದೂರು	dooru	complaint	noun		work	ನಾನು ಅಂಗಡಿಯ ವಿರುದ್ಧ ದೂರು ಕೊಟ್ಟೆ.	I made a complaint against the shop.
+1971	ಜೇನು	jenu	honey	noun		food	ಬಿಸಿ ನೀರಿಗೆ ಜೇನು ಬೆರೆಸಿ ಕುಡಿಯಿರಿ.	Mix honey in hot water and drink it.
+1972	ಮಾಲಿನ್ಯ	maalinya	pollution	noun		nature	ನಗರದಲ್ಲಿ ವಾಯು ಮಾಲಿನ್ಯ ಹೆಚ್ಚಾಗಿದೆ.	Air pollution has increased in the city.
+1973	ಬೆವರು	bevaru	sweat; to sweat	noun		body	ಬಿಸಿಲಿಗೆ ನನಗೆ ತುಂಬಾ ಬೆವರು ಬಂತು.	I sweated a lot in the sun.
+1974	ಶಿಸ್ತು	shistu	discipline	noun		people	ಈ ಶಾಲೆಯಲ್ಲಿ ಶಿಸ್ತು ಜಾಸ್ತಿ.	There is a lot of discipline in this school.
+1975	ಹಲ್ಲುನೋವು	hallunoovu	toothache	noun		health	ನನಗೆ ತುಂಬಾ ಹಲ್ಲುನೋವು.	I have a bad toothache.
+1976	ಹೊಟ್ಟೆನೋವು	hottenoovu	stomachache	noun		health	ಮಗುವಿಗೆ ಹೊಟ್ಟೆನೋವು ಬಂದಿದೆ.	The child has a stomachache.
+1977	ಉಳಿತಾಯ	ulitaaya	savings	noun		money	ಪ್ರತಿ ತಿಂಗಳು ಸ್ವಲ್ಪ ಉಳಿತಾಯ ಮಾಡಿ.	Save a little every month.
+1978	ಠೇವಣಿ	thevani	deposit	noun		money	ಬ್ಯಾಂಕಿನಲ್ಲಿ ಠೇವಣಿ ಇಟ್ಟಿದ್ದೇನೆ.	I have kept a deposit in the bank.
+1979	ಯಾತ್ರೆ	yaatre	pilgrimage, journey, tour	noun		travel	ನಾವು ಕಾಶಿ ಯಾತ್ರೆಗೆ ಹೋಗುತ್ತಿದ್ದೇವೆ.	We are going on a pilgrimage to Kashi.
+1980	ಚುಚ್ಚುಮದ್ದು	cuccumaddu	injection	noun		health	ಡಾಕ್ಟರ್ ಚುಚ್ಚುಮದ್ದು ಕೊಟ್ಟರು.	The doctor gave an injection.
+1981	ಮುಲಾಮು	mulaamu	ointment, balm	noun		health	ಗಾಯಕ್ಕೆ ಮುಲಾಮು ಹಚ್ಚಿ.	Apply ointment on the wound.
+1982	ಕನ್ನಡಿಗ	kannadiga	Kannadiga (Kannada person)	noun		people	ನಾನು ಹೆಮ್ಮೆಯ ಕನ್ನಡಿಗ.	I am a proud Kannadiga.
+1983	ದಾದಿ	daadi	nurse	noun		work	ದಾದಿ ರೋಗಿಯನ್ನು ನೋಡಿಕೊಂಡರು.	The nurse looked after the patient.
+1984	ಸವಾರಿ	savaari	ride, riding	noun		travel	ನಾವು ಕುದುರೆ ಸವಾರಿ ಮಾಡಿದೆವು.	We went horse riding.
+1985	ಕಬ್ಬು	kabbu	sugarcane	noun		food	ಕಬ್ಬಿನ ಹಾಲು ಕೊಡಿ.	Give me sugarcane juice.
+1986	ಜೈಲು	jailu	jail, prison	noun		news	ಅವನಿಗೆ ಮೂರು ವರ್ಷ ಜೈಲು ಆಯಿತು.	He got three years in jail.
+1987	ಔಷಧಾಲಯ	aushadhaalaya	pharmacy	noun		health	ಹತ್ತಿರದ ಔಷಧಾಲಯ ಎಲ್ಲಿದೆ?	Where is the nearest pharmacy?
+1988	ಇಲಿ	ili	rat, mouse	noun		nature	ಅಡುಗೆಮನೆಯಲ್ಲಿ ಇಲಿ ಇದೆ.	There is a rat in the kitchen.
+1989	ಹಂದಿ	handi	pig	noun		nature	ಹಂದಿ ಕೆಸರಿನಲ್ಲಿ ಹೊರಳುತ್ತಿದೆ.	The pig is rolling in the mud.
+1990	ನೊಣ	nona	fly (insect)	noun		nature	ಸಿಹಿಯ ಮೇಲೆ ನೊಣ ಕುಳಿತಿದೆ.	A fly is sitting on the sweet.
+1991	ಸೀನು	seenu	to sneeze	verb		health	ಧೂಳಿಗೆ ಅವನು ಸೀನಿದ.	He sneezed because of the dust.
+1992	ಆಕಳಿಸು	aakalisu	to yawn	verb		body	ಮಗು ನಿದ್ದೆಗೆ ಆಕಳಿಸುತ್ತಿದೆ.	The child is yawning with sleep.
+1993	ಗೊರಕೆ	gorake	snoring	noun		body	ಅಪ್ಪನ ಗೊರಕೆ ಜೋರು.	Dad's snoring is loud.
+1994	ಬೇಜಾರು	bejaaru	boredom, sadness, upset	noun		feelings	ನನಗೆ ತುಂಬಾ ಬೇಜಾರು ಆಗಿದೆ.	I am feeling very bored and low.
+1995	ತಾಜಾ	taajaa	fresh	adj		food	ಇವತ್ತು ತಾಜಾ ತರಕಾರಿ ಬಂದಿದೆ.	Fresh vegetables have come today.
+1996	ಸ್ನೇಹಿತೆ	snehite	female friend	noun		people	ಅವಳು ನನ್ನ ಸ್ನೇಹಿತೆ.	She is my friend.
+1997	ತೋಳು	toolu	arm, sleeve	noun		body	ಅಂಗಿಯ ತೋಳು ಉದ್ದ ಆಗಿದೆ.	The shirt sleeve is too long.
+1998	ಚಂಡಮಾರುತ	candamaaruta	cyclone, storm	noun		weather	ಕರಾವಳಿಯಲ್ಲಿ ಚಂಡಮಾರುತದ ಎಚ್ಚರಿಕೆ ಇದೆ.	There is a cyclone warning on the coast.
+1999	ಹುಬ್ಬು	hubbu	eyebrow	noun		body	ಅವನು ಹುಬ್ಬು ಏರಿಸಿದ.	He raised his eyebrow.
+2000	ಗಲ್ಲ	galla	cheek, chin	noun		body	ಮಗುವಿನ ಗಲ್ಲ ಮುದ್ದಾಗಿದೆ.	The baby's cheeks are cute.

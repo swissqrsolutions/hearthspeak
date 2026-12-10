@@ -11,3 +11,12 @@ Checked against alar.ink (V. Krishna, open licence) where in doubt; most basic w
 - Colloquial spoken forms in the "spoken" column (ತಗೊಳ್ಳು, ಹೆಂಗೆ, ಯಾಕೆ, ಕೂತ್ಕೊಳ್ಳು, ಕಳ್ಕೊಳ್ಳು, ಕಳಿಸು, ಅಲ್ವಾ, ದಿನಾ ...) are from general knowledge of Bengaluru speech, not from a dictionary.
 - Meanings of English loans (ಫ್ರಿಜ್, ಗ್ಯಾಸ್, ಟ್ರಾಫಿಕ್ ...) and rarer food/kitchen words (ಪಲ್ಯ, ಪಾಯಸ, ಮಜ್ಜಿಗೆ, ಸಾರು) not dictionary-checked.
 - All example sentences were written by the model and have NOT been checked by a native speaker.
+
+# Ranks 1001-2000 (not dictionary-checked, written from model knowledge; worth a native check)
+
+- ಜೋಳ: jowar/sorghum in North Karnataka; "corn" sense (ಮೆಕ್ಕೆಜೋಳ) is a different word.
+- ಮನೆಯವರು: "family members"; "husband" sense is spoken usage only.
+- ಬೇಜಾರು, ಹಾಂ, ತಾನೇ, ಆಯಾ, ಅಡ್ಡ, ಭಾವ (brother-in-law), ನಾದಿನಿ: spoken-register meanings and the exact kin relation vary by region and family.
+- ಉಡು (to wear a saree/dhoti), ಬೀಸು, ಒತ್ತು, ಬಾಚು, ಕಳೆ, ಹೇರು: sense chosen is the most everyday one; alar.ink lists other primary senses.
+- Food words (ಮುದ್ದೆ, ಹೋಳಿಗೆ, ಪಾನಕ, ಕೋಸಂಬರಿ, ಸಂಡಿಗೆ, ಬಜ್ಜಿ, ಬೋಂಡಾ) and kitchen vessels (ಹಂಡೆ, ತಂಬಿಗೆ, ಚೆಂಬು, ಬಿಂದಿಗೆ, ಹೂಜಿ, ಮೊರ, ಒರಳು): names and shapes vary regionally.
+- Formal/Sanskritised words (ಸಲುವಾಗಿ, ಮುಖಾಂತರ, ತಕ್ಕಂತೆ, ಪ್ರತಿಷ್ಠಿತ, ಅಂತರ್ಜಾಲ, ದತ್ತಾಂಶ, ತಂತ್ರಾಂಶ): written/news register; spoken Bengaluru often uses English (internet, data, software).

@@ -91,9 +91,7 @@ candidate	reason
 ಈಗು	technical/formal/literary or too rare for everyday use
 ಕರೆಯಲ್ಪಡು	technical/formal/literary or too rare for everyday use
 ಇಂದಿಗೂ	technical/formal/literary or too rare for everyday use
-ಎದುರಿಸು	duplicate of an existing word
 ಜೀವಕೋಶ	technical/formal/literary or too rare for everyday use
-ಹಾಗಾಗಿ	duplicate of an existing word
 ಕೈಗಾರಿಕಾ	technical/formal/literary or too rare for everyday use
 ಗಮನಾರ್ಹ	technical/formal/literary or too rare for everyday use
 ಮೇಲು	technical/formal/literary or too rare for everyday use
@@ -197,72 +195,29 @@ candidate	reason
 ವಿಗ್ರಹ	technical/formal/literary or too rare for everyday use
 ಅಂತರಾಷ್ಟ್ರೀಯ	technical/formal/literary or too rare for everyday use
 ಸಮಾಧಿ	technical/formal/literary or too rare for everyday use
-ನಿರ್ಣಯ	duplicate of an existing word
 ವರ್ಣಿಸು	technical/formal/literary or too rare for everyday use
-ಶಿಲ್ಪ	duplicate of an existing word
 ಸಂಯೋಜಿಸು	technical/formal/literary or too rare for everyday use
 ಭೌತಿಕ	technical/formal/literary or too rare for everyday use
-ಸ್ವಾಭಾವಿಕ	duplicate of an existing word
-ಸಮ್ಮೇಳನ	duplicate of an existing word
 ನೆಯ	technical/formal/literary or too rare for everyday use
 ಇನ್ನಿತರ	technical/formal/literary or too rare for everyday use
-ಶುದ್ಧ	duplicate of an existing word
-ವೀಕ್ಷಿಸು	duplicate of an existing word
-ಬರವಣಿಗೆ	duplicate of an existing word
 ಅನುಕ್ರಮ	technical/formal/literary or too rare for everyday use
 ಪ್ರಾಮುಖ್ಯತೆ	technical/formal/literary or too rare for everyday use
 ಬಿಡುಗಡೆಯಾದ	technical/formal/literary or too rare for everyday use
 ಪಾಶ್ಚಾತ್ಯ	technical/formal/literary or too rare for everyday use
 ಆಳು	technical/formal/literary or too rare for everyday use
 ಉತ್ಪತ್ತಿ	technical/formal/literary or too rare for everyday use
-ವಿರೋಧಿ	duplicate of an existing word
-ಚಿಂತನೆ	duplicate of an existing word
-ಹೊಸದಾಗಿ	duplicate of an existing word
-ಖರೀದಿಸು	duplicate of an existing word
 ಉತ್ಪಾದನಾ	technical/formal/literary or too rare for everyday use
-ಮರಿ	duplicate of an existing word
-ಬಿಂದು	duplicate of an existing word
 ಆಧಾರಿತ	technical/formal/literary or too rare for everyday use
-ವಂಶ	duplicate of an existing word
 ಅಧ್ಯಕ್ಷರಾಗು	technical/formal/literary or too rare for everyday use
-ಪ್ರಕಟಣೆ	duplicate of an existing word
 ಶಾಲಾ	technical/formal/literary or too rare for everyday use
-ಪುಟ್ಟ	duplicate of an existing word
-ಸಾಲು	duplicate of an existing word
 ಬೆಳೆವಣಿಗೆ	technical/formal/literary or too rare for everyday use
-ಸದಾ	duplicate of an existing word
-ಬೇರು	duplicate of an existing word
-ದೃಷ್ಟಿಕೋನ	duplicate of an existing word
-ಹೋರಾಡು	duplicate of an existing word
-ಇಲ್ಲವೆ	duplicate of an existing word
-ಸಹಾಯಕ	duplicate of an existing word
-ಸೌಂದರ್ಯ	duplicate of an existing word
 ವ್ಯಾಖ್ಯಾನ	technical/formal/literary or too rare for everyday use
 ಆನಂತರ	technical/formal/literary or too rare for everyday use
-ಮಧ್ಯಮ	duplicate of an existing word
-ನಟಿ	duplicate of an existing word
-ಗೋಲು	duplicate of an existing word
-ಉಷ್ಣ	duplicate of an existing word
 ಹೆಸರಾಗು	technical/formal/literary or too rare for everyday use
-ಕಂಬ	duplicate of an existing word
 ಮೂಡಿಸು	technical/formal/literary or too rare for everyday use
-ಈಗಾಗಲೇ	duplicate of an existing word
 ಸೇನಾ	technical/formal/literary or too rare for everyday use
-ಸ್ವಯಂ	duplicate of an existing word
-ಋತು	duplicate of an existing word
 ಅತಿದೊಡ್ಡ	technical/formal/literary or too rare for everyday use
-ಸೃಷ್ಟಿ	duplicate of an existing word
 ಕಾಂಡ	technical/formal/literary or too rare for everyday use
-ಪರೀಕ್ಷಿಸು	duplicate of an existing word
-ವಹಿವಾಟು	duplicate of an existing word
-ಜನತೆ	duplicate of an existing word
-ಹುದ್ದೆ	duplicate of an existing word
-ವರ್ತನೆ	duplicate of an existing word
-ಹೊಡೆತ	duplicate of an existing word
-ಸಿಕ್ಕು	duplicate of an existing word
-ಮುಖಾಂತರ	duplicate of an existing word
-ಚಿತ್ರರಂಗ	duplicate of an existing word
-ಲೋಕ	duplicate of an existing word
 ಪ್ರತಿಪಾದಿಸು	technical/formal/literary or too rare for everyday use
 ಸಾರ್ವತ್ರಿಕ	technical/formal/literary or too rare for everyday use
 ವಸಾಹತು	technical/formal/literary or too rare for everyday use
@@ -384,3 +339,565 @@ candidate	reason
 ಯಾವಾಗಲಾದರೂ	wrong lemma shape from the stemmer / not a headword
 ಸ್ನಾತಕೋತ್ತರ	technical/formal/literary or too rare for everyday use
 ಅರ್ಥಶಾಸ್ತ್ರ	technical/formal/literary or too rare for everyday use
+ಜಂಟಿ	technical/formal/literary or too rare for everyday use
+ಕಾಲುವೆ	technical/formal/literary or too rare for everyday use
+ಪ್ರತಿಭಟನೆ	technical/formal/literary or too rare for everyday use
+ತಗ್ಗಿಸು	technical/formal/literary or too rare for everyday use
+ಪಂಗಡ	name or historical/religious term
+ದೇಶೀಯ	technical/formal/literary or too rare for everyday use
+ವರ್ಗಾವಣೆ	technical/formal/literary or too rare for everyday use
+ಅಂಕಣ	technical/formal/literary or too rare for everyday use
+ದೈವ	technical/formal/literary or too rare for everyday use
+ಪ್ರಸಿದ್ಧಿ	technical/formal/literary or too rare for everyday use
+ಮಸೂರ	technical/formal/literary or too rare for everyday use
+ಹೊರಹೊಮ್ಮು	technical/formal/literary or too rare for everyday use
+ವಾಸ್ತುಶಿಲ್ಪ	technical/formal/literary or too rare for everyday use
+ವಂಶವಾಹಿ	technical/formal/literary or too rare for everyday use
+ಟೀಕಿಸು	technical/formal/literary or too rare for everyday use
+ವರ್ಗೀಕರಿಸು	technical/formal/literary or too rare for everyday use
+ಅತ್ಯಧಿಕ	technical/formal/literary or too rare for everyday use
+ತಿಳಿದುಬರು	wrong lemma shape from the stemmer / not a headword
+ವಾಹಕ	technical/formal/literary or too rare for everyday use
+ಗಣೇಶ	name or historical/religious term
+ಕಾಲಾವಧಿ	technical/formal/literary or too rare for everyday use
+ಉದ್ದಿಮೆ	technical/formal/literary or too rare for everyday use
+ಪ್ರಾಂತ	wrong lemma shape from the stemmer / not a headword
+ಅಗತ್ಯವಾದ	wrong lemma shape from the stemmer / not a headword
+ವಿಸ್ತಾರ	technical/formal/literary or too rare for everyday use
+ಸುಧಾರಿಸು	technical/formal/literary or too rare for everyday use
+ಗ್ರಂಥಿ	technical/formal/literary or too rare for everyday use
+ತರಂಗ	technical/formal/literary or too rare for everyday use
+ಎನಿಸು	technical/formal/literary or too rare for everyday use
+ಸ್ವತ್ತು	technical/formal/literary or too rare for everyday use
+ಉಷ್ಣವಲಯ	technical/formal/literary or too rare for everyday use
+ಪ್ರಸ್ತಾಪಿಸು	technical/formal/literary or too rare for everyday use
+ದೀಪಾರಾಧನೆ	technical/formal/literary or too rare for everyday use
+ಪ್ರೋತ್ಸಾಹಿಸು	technical/formal/literary or too rare for everyday use
+ನಡುವಣ	technical/formal/literary or too rare for everyday use
+ಸೇವನೆ	technical/formal/literary or too rare for everyday use
+ಮಾಮ	name or historical/religious term
+ನಾಲ್ಕನೆಯ	technical/formal/literary or too rare for everyday use
+ಈಶಾನ್ಯ	technical/formal/literary or too rare for everyday use
+ಮಹಾರಾಜ	name or historical/religious term
+ಪ್ರತ್ಯೇಕಿಸು	technical/formal/literary or too rare for everyday use
+ಒಪ್ಪಿ	wrong lemma shape from the stemmer / not a headword
+ಸುರುಳಿ	technical/formal/literary or too rare for everyday use
+ಮುಂದುವರಿಯು	wrong lemma shape from the stemmer / not a headword
+ಕಿಣ್ವ	technical/formal/literary or too rare for everyday use
+ಸುಂದರವಾದ	wrong lemma shape from the stemmer / not a headword
+ಕೆತ್ತು	technical/formal/literary or too rare for everyday use
+ಮಾನ್ಯತೆ	technical/formal/literary or too rare for everyday use
+ಮೀಸು	wrong lemma shape from the stemmer / not a headword
+ಆವರಿಸು	technical/formal/literary or too rare for everyday use
+ಮಸೀದಿ	name or historical/religious term
+ಪರಿಮಾಣ	technical/formal/literary or too rare for everyday use
+ಮಂಡಿಸು	technical/formal/literary or too rare for everyday use
+ಪಾಶ್ಚಿಮಾತ್ಯ	technical/formal/literary or too rare for everyday use
+ತೀವ್ರತೆ	technical/formal/literary or too rare for everyday use
+ಮಗುವಿನ	wrong lemma shape from the stemmer / not a headword
+ಬಿಟ್ಟರೆ	wrong lemma shape from the stemmer / not a headword
+ಸಂಬಂಧಪಟ್ಟ	wrong lemma shape from the stemmer / not a headword
+ಬಿರುದು	technical/formal/literary or too rare for everyday use
+ನಿಗಮ	technical/formal/literary or too rare for everyday use
+ಕೇಂದ್ರೀಯ	technical/formal/literary or too rare for everyday use
+ವಿಶ್ವದಾದ್ಯಂತ	wrong lemma shape from the stemmer / not a headword
+ಗಂಡಂದಿರು	wrong lemma shape from the stemmer / not a headword
+ಮನ್ನಣೆ	technical/formal/literary or too rare for everyday use
+ಅಂದಾಜಿಸು	technical/formal/literary or too rare for everyday use
+ಆವರ್ತ	technical/formal/literary or too rare for everyday use
+ದಂಡ	technical/formal/literary or too rare for everyday use
+ನಿರೋಧಕ	technical/formal/literary or too rare for everyday use
+ಚಿತ್ರೀಕರಣ	technical/formal/literary or too rare for everyday use
+ತೆರೆಯು	wrong lemma shape from the stemmer / not a headword
+ಉಳಿಸಿಕೊಳ್ಳು	wrong lemma shape from the stemmer / not a headword
+ಸೆಳೆಯು	wrong lemma shape from the stemmer / not a headword
+ಸಂಶೋಧಕರು	technical/formal/literary or too rare for everyday use
+ಪ್ರಕಾಶ	technical/formal/literary or too rare for everyday use
+ಮಹಾಯುದ್ಧ	name or Wikipedia-only technical/history term
+ಕೆಳಭಾಗ	technical/formal/literary or too rare for everyday use
+ಸ್ಥಾನಮಾನ	technical/formal/literary or too rare for everyday use
+ನಿದರ್ಶನ	technical/formal/literary or too rare for everyday use
+ಶಸ್ತ್ರಾಸ್ತ್ರ	name or Wikipedia-only technical/history term
+ನಿಗದಿತ	technical/formal/literary or too rare for everyday use
+ನಿಕಟ	technical/formal/literary or too rare for everyday use
+ಆದಿ	technical/formal/literary or too rare for everyday use
+ಹೊತ್ತಿಸು	technical/formal/literary or too rare for everyday use
+ನಿರ್ದೇಶಕರಾಗು	wrong lemma shape from the stemmer / not a headword
+ವಿದ್ವಾಂಸ	technical/formal/literary or too rare for everyday use
+ಜನಗಣತಿ	technical/formal/literary or too rare for everyday use
+ಉತ್ಪತ್ತಿಯಾಗು	wrong lemma shape from the stemmer / not a headword
+ಹರಿಸು	technical/formal/literary or too rare for everyday use
+ವಾಸ್ತವಿಕ	technical/formal/literary or too rare for everyday use
+ಕಡಿಮೆಗೊಳಿಸು	wrong lemma shape from the stemmer / not a headword
+ಮಾಪನ	name or Wikipedia-only technical/history term
+ಶತಕೋಟಿ	technical/formal/literary or too rare for everyday use
+ಜರಡಿ	name or Wikipedia-only technical/history term
+ಪ್ರೇಮ	technical/formal/literary or too rare for everyday use
+ಬಿಂಬಿಸು	technical/formal/literary or too rare for everyday use
+ಅಂಕಿಅಂಶ	name or Wikipedia-only technical/history term
+ವರ್ಗಾಯಿಸು	technical/formal/literary or too rare for everyday use
+ವಿಶಿಷ್ಟವಾದ	wrong lemma shape from the stemmer / not a headword
+ಕಾಣಬರು	wrong lemma shape from the stemmer / not a headword
+ನಾಳ	name or Wikipedia-only technical/history term
+ಕಾಲದಿಂದಲೂ	wrong lemma shape from the stemmer / not a headword
+ಜನಾಂಗೀಯ	name or Wikipedia-only technical/history term
+ಸಾಗಣೆ	technical/formal/literary or too rare for everyday use
+ದಂಗೆ	name or Wikipedia-only technical/history term
+ಮಾತ್ರವಲ್ಲ	wrong lemma shape from the stemmer / not a headword
+ಮೇಲ್ವಿಚಾರಣೆ	technical/formal/literary or too rare for everyday use
+ಧ್ವನಿಮುದ್ರಣ	name or Wikipedia-only technical/history term
+ಮಿದುಳು	technical/formal/literary or too rare for everyday use
+ಪೊರೆ	name or Wikipedia-only technical/history term
+ಸಂತಾನೋತ್ಪತ್ತಿ	name or Wikipedia-only technical/history term
+ಕೇಂದ್ರೀಕರಿಸು	technical/formal/literary or too rare for everyday use
+ಪ್ರೌಢ	technical/formal/literary or too rare for everyday use
+ಉತ್ಪಾದಕ	technical/formal/literary or too rare for everyday use
+ಕುಲ	technical/formal/literary or too rare for everyday use
+ಅನುವು	technical/formal/literary or too rare for everyday use
+ಅತ್ಯುನ್ನತ	technical/formal/literary or too rare for everyday use
+ರೇಡಿಯೊ	technical/formal/literary or too rare for everyday use
+ಸಿನೆಮಾ	technical/formal/literary or too rare for everyday use
+ದೊಡ್ಡದಾಗು	wrong lemma shape from the stemmer / not a headword
+ಸುತ್ತಲು	wrong lemma shape from the stemmer / not a headword
+ಒಡ್ಡು	technical/formal/literary or too rare for everyday use
+ಆದುದರಿಂದ	wrong lemma shape from the stemmer / not a headword
+ಒಡೆತನ	technical/formal/literary or too rare for everyday use
+ಸ್ವಾಮ್ಯ	technical/formal/literary or too rare for everyday use
+ಶೇಕಡ	technical/formal/literary or too rare for everyday use
+ನಾಗರಿಕತೆ	technical/formal/literary or too rare for everyday use
+ಸಂಗ್ರಹಣೆ	technical/formal/literary or too rare for everyday use
+ವೀಕ್ಷಣೆ	technical/formal/literary or too rare for everyday use
+ಅಸ್ವಸ್ಥತೆ	technical/formal/literary or too rare for everyday use
+ಕಳೆಯು	technical/formal/literary or too rare for everyday use
+ಬಿಡುಗಡೆಯಾಗು	wrong lemma shape from the stemmer / not a headword
+ಸಂಭಾವ್ಯ	technical/formal/literary or too rare for everyday use
+ಸ್ಥೂಲ	technical/formal/literary or too rare for everyday use
+ವಿಶ್ವಾದ್ಯಂತ	technical/formal/literary or too rare for everyday use
+ಜೊತೆಗೂಡು	wrong lemma shape from the stemmer / not a headword
+ವಿರುದ್ದ	wrong lemma shape from the stemmer / not a headword
+ಗಣನೆ	technical/formal/literary or too rare for everyday use
+ಪೀಠ	technical/formal/literary or too rare for everyday use
+ಲಭಿಸು	technical/formal/literary or too rare for everyday use
+ವಿಮರ್ಶಾತ್ಮಕ	technical/formal/literary or too rare for everyday use
+ಉತ್ತೇಜಿಸು	technical/formal/literary or too rare for everyday use
+ವರ್ಗೀಕರಣ	name or Wikipedia-only technical/history term
+ನೆಲೆಯಾಗು	technical/formal/literary or too rare for everyday use
+ರೋಗಲಕ್ಷಣ	technical/formal/literary or too rare for everyday use
+ಕೌಶಲ	technical/formal/literary or too rare for everyday use
+ತೀವ್ರವಾದ	wrong lemma shape from the stemmer / not a headword
+ಉತ್ತೇಜನ	technical/formal/literary or too rare for everyday use
+ವ್ಯಾಪಿಸು	technical/formal/literary or too rare for everyday use
+ಯತ್ನಿಸು	technical/formal/literary or too rare for everyday use
+ಪೌರಾಣಿಕ	technical/formal/literary or too rare for everyday use
+ಸಹಿತ	technical/formal/literary or too rare for everyday use
+ಚೋಳ	name or Wikipedia-only technical/history term
+ಗೋಚರಿಸು	technical/formal/literary or too rare for everyday use
+ಅಗ್ರ	technical/formal/literary or too rare for everyday use
+ಹಾದು	technical/formal/literary or too rare for everyday use
+ಬೇಳೆಕಾಳು	technical/formal/literary or too rare for everyday use
+ಜೋಡಣೆ	technical/formal/literary or too rare for everyday use
+ಪರಿಷತ್ತು	technical/formal/literary or too rare for everyday use
+ಕುಳಿ	name or Wikipedia-only technical/history term
+ಕಾರ್ಯವಿಧಾನ	technical/formal/literary or too rare for everyday use
+ಕಾಳುಗಳು	technical/formal/literary or too rare for everyday use
+ಪ್ರಪ್ರಥಮ	technical/formal/literary or too rare for everyday use
+ಮುಖ್ಯಸ್ಥ	technical/formal/literary or too rare for everyday use
+ಧ್ರುವ	name or Wikipedia-only technical/history term
+ಮೊಕದ್ದಮೆ	name or Wikipedia-only technical/history term
+ಘರ್ಷಣೆ	name or Wikipedia-only technical/history term
+ಪಾತ್ರವಹಿಸು	technical/formal/literary or too rare for everyday use
+ಸಂಚರಿಸು	technical/formal/literary or too rare for everyday use
+ಇನ್ನುಳಿದ	wrong lemma shape from the stemmer / not a headword
+ತುರ್ತು	technical/formal/literary or too rare for everyday use
+ಔಷಧೀಯ	technical/formal/literary or too rare for everyday use
+ಒಳಭಾಗ	technical/formal/literary or too rare for everyday use
+ಮಂಡಲ	technical/formal/literary or too rare for everyday use
+ಮದುವೆಯಾಗು	wrong lemma shape from the stemmer / not a headword
+ಕಾಣಸಿಗು	wrong lemma shape from the stemmer / not a headword
+ನಿಕ್ಷೇಪ	name or Wikipedia-only technical/history term
+ಉದ್ಯಮಿ	technical/formal/literary or too rare for everyday use
+ದ್ರವ್ಯರಾಶಿ	technical/formal/literary or too rare for everyday use
+ಜರುಗು	technical/formal/literary or too rare for everyday use
+ದ್ವಿತೀಯ	technical/formal/literary or too rare for everyday use
+ಅನ್ವಯ	technical/formal/literary or too rare for everyday use
+ಅನುಯಾಯಿ	technical/formal/literary or too rare for everyday use
+ದೀರ್ಘಾವಧಿ	technical/formal/literary or too rare for everyday use
+ಹಾದುಹೋಗು	wrong lemma shape from the stemmer / not a headword
+ಆಕೃತಿ	technical/formal/literary or too rare for everyday use
+ಬಾಗು	technical/formal/literary or too rare for everyday use
+ಇಳಿಯು	technical/formal/literary or too rare for everyday use
+ತೀರ್ಮಾನಿಸು	wrong lemma shape from the stemmer / not a headword
+ಅರ್ಪಿಸು	technical/formal/literary or too rare for everyday use
+ಮುಂದಕ್ಕೆ	wrong lemma shape from the stemmer / not a headword
+ಸಾಮಾನ್ಯವಾದ	wrong lemma shape from the stemmer / not a headword
+ಸೌರ	name or Wikipedia-only technical/history term
+ಕಡಲ	technical/formal/literary or too rare for everyday use
+ಉಪನಗರ	technical/formal/literary or too rare for everyday use
+ಬ್ಯಾಕ್ಟೀರಿಯಾ	name or Wikipedia-only technical/history term
+ಅಲ್ಪಾವಧಿ	technical/formal/literary or too rare for everyday use
+ಪುರಸ್ಕಾರ	technical/formal/literary or too rare for everyday use
+ಇವೆರಡು	technical/formal/literary or too rare for everyday use
+ಪರಿಣಮಿಸು	technical/formal/literary or too rare for everyday use
+ಮುಂದುವರೆಯು	technical/formal/literary or too rare for everyday use
+ಪ್ರೌಢಶಾಲೆ	name or Wikipedia-only technical/history term
+ತಿರಸ್ಕರಿಸು	technical/formal/literary or too rare for everyday use
+ವಿಸ್ತಾರವಾದ	wrong lemma shape from the stemmer / not a headword
+ವ್ಯಾಪಕವಾದ	wrong lemma shape from the stemmer / not a headword
+ವಿದ್ಯುನ್ಮಾನ	technical/formal/literary or too rare for everyday use
+ಕಲಾತ್ಮಕ	technical/formal/literary or too rare for everyday use
+ನೆರೆ	technical/formal/literary or too rare for everyday use
+ತುಲನಾತ್ಮಕ	technical/formal/literary or too rare for everyday use
+ಗಣಿಗಾರಿಕೆ	technical/formal/literary or too rare for everyday use
+ಪರಿಶೀಲನೆ	technical/formal/literary or too rare for everyday use
+ಆಚೆ	technical/formal/literary or too rare for everyday use
+ಪ್ರಭುತ್ವ	name or Wikipedia-only technical/history term
+ಬೆಂಡೆ	technical/formal/literary or too rare for everyday use
+ಕವಚ	name or Wikipedia-only technical/history term
+ಬಾಳು	technical/formal/literary or too rare for everyday use
+ನಿರ್ಧಿಷ್ಟ	technical/formal/literary or too rare for everyday use
+ನಾಮಕರಣ	name or Wikipedia-only technical/history term
+ಔಪಚಾರಿಕ	name or Wikipedia-only technical/history term
+ಗದ್ಯ	name or Wikipedia-only technical/history term
+ಆಕಸ್ಮಿಕ	technical/formal/literary or too rare for everyday use
+ವಿಮರ್ಶಕ	technical/formal/literary or too rare for everyday use
+ಸಹಯೋಗ	technical/formal/literary or too rare for everyday use
+ರಚನೆಯಾಗು	technical/formal/literary or too rare for everyday use
+ನಿಭಾಯಿಸು	technical/formal/literary or too rare for everyday use
+ವೈದಿಕ	name or Wikipedia-only technical/history term
+ಸ್ವಯಂಚಾಲಿತ	technical/formal/literary or too rare for everyday use
+ಸಂರಕ್ಷಣೆ	technical/formal/literary or too rare for everyday use
+ವರ್ಣಚಿತ್ರ	technical/formal/literary or too rare for everyday use
+ಪರೋಕ್ಷ	technical/formal/literary or too rare for everyday use
+ತುಣುಕು	technical/formal/literary or too rare for everyday use
+ಪ್ರತಿಫಲ	technical/formal/literary or too rare for everyday use
+ಅಂಗೀಕರಿಸು	technical/formal/literary or too rare for everyday use
+ಒಂದಕ್ಕೊಂದು	wrong lemma shape from the stemmer / not a headword
+ಸಮಾಜವಾದಿ	name or Wikipedia-only technical/history term
+ಅಂಕಿ	technical/formal/literary or too rare for everyday use
+ತಪ್ಪಿಸಿಕೊಳ್ಳು	technical/formal/literary or too rare for everyday use
+ಅಭಿವ್ಯಕ್ತಿ	technical/formal/literary or too rare for everyday use
+ಆಕ್ರಮಿಸು	technical/formal/literary or too rare for everyday use
+ಅಂತೆಯೇ	technical/formal/literary or too rare for everyday use
+ನಿಖರವಾದ	technical/formal/literary or too rare for everyday use
+ಸುಧಾರಿತ	technical/formal/literary or too rare for everyday use
+ಧನಾತ್ಮಕ	technical/formal/literary or too rare for everyday use
+ಶತಕ	technical/formal/literary or too rare for everyday use
+ವಿರಳ	technical/formal/literary or too rare for everyday use
+ಸಂಖ್ಯೆಯು	technical/formal/literary or too rare for everyday use
+ಬೀಟ್ರೂಟ್	technical/formal/literary or too rare for everyday use
+ಸುದೀರ್ಘ	technical/formal/literary or too rare for everyday use
+ಆಂದೋಲನ	technical/formal/literary or too rare for everyday use
+ಒಳಪಡಿಸು	technical/formal/literary or too rare for everyday use
+ಹೊರಹಾಕು	technical/formal/literary or too rare for everyday use
+ಕನಿಷ್ಟ	wrong lemma shape from the stemmer / not a headword
+ಕಾಯ್ದೆ	wrong lemma shape from the stemmer / not a headword
+ಅಂತರಜಾಲ	wrong lemma shape from the stemmer / not a headword
+ರತ್ನ	technical/formal/literary or too rare for everyday use
+ಭೂಪ್ರದೇಶ	name or Wikipedia-only technical/history term
+ವಿಭಜಿಸು	name or Wikipedia-only technical/history term
+ಬೋಧಿಸು	technical/formal/literary or too rare for everyday use
+ಗುರಿಯಾಗು	wrong lemma shape from the stemmer / not a headword
+ಹೊರಸೂಸು	technical/formal/literary or too rare for everyday use
+ಪ್ರಾರಂಭವಾದ	technical/formal/literary or too rare for everyday use
+ಸಮನಾಗು	technical/formal/literary or too rare for everyday use
+ಪ್ರಾಧಿಕಾರ	technical/formal/literary or too rare for everyday use
+ವ್ಯಾಸ	technical/formal/literary or too rare for everyday use
+ಆಯ್ಕೆಯಾಗು	technical/formal/literary or too rare for everyday use
+ಪ್ರಕಟವಾದ	technical/formal/literary or too rare for everyday use
+ನಿಸರ್ಗ	technical/formal/literary or too rare for everyday use
+ಸದಸ್ಯತ್ವ	technical/formal/literary or too rare for everyday use
+ಊಹೆ	technical/formal/literary or too rare for everyday use
+ಸ್ವಾಧೀನ	technical/formal/literary or too rare for everyday use
+ಸಂಘರ್ಷ	technical/formal/literary or too rare for everyday use
+ಗತಿ	technical/formal/literary or too rare for everyday use
+ಧಾತು	name or Wikipedia-only technical/history term
+ವಿದ್ಯಮಾನ	name or Wikipedia-only technical/history term
+ಉದ್ದೇಶಕ್ಕಾಗಿ	wrong lemma shape from the stemmer / not a headword
+ಪ್ರತ್ಯಕ್ಷ	technical/formal/literary or too rare for everyday use
+ಉತ್ತರಾರ್ಧ	name or Wikipedia-only technical/history term
+ಕೈಗೊಂಡು	technical/formal/literary or too rare for everyday use
+ವಾಸ	technical/formal/literary or too rare for everyday use
+ಅನುಪಾತ	name or Wikipedia-only technical/history term
+ಕಾರ್ಯಚಟುವಟಿಕೆ	technical/formal/literary or too rare for everyday use
+ಅದೂ	wrong lemma shape from the stemmer / not a headword
+ಸೀಬೆಹಣ್ಣು	wrong lemma shape from the stemmer / not a headword
+ನಿರ್ಣಾಯಕ	technical/formal/literary or too rare for everyday use
+ಚಾರಿತ್ರಿಕ	technical/formal/literary or too rare for everyday use
+ಕರ್ಜೂರ	technical/formal/literary or too rare for everyday use
+ಉಷ್ಣಾಂಶ	technical/formal/literary or too rare for everyday use
+ನೆಲೆಗೊಂಡು	wrong lemma shape from the stemmer / not a headword
+ಆಸ್ಥಾನ	name or Wikipedia-only technical/history term
+ಸಂತತಿ	technical/formal/literary or too rare for everyday use
+ಆಯಾಮ	name or Wikipedia-only technical/history term
+ನಿಯತಕಾಲಿಕ	name or Wikipedia-only technical/history term
+ಕ್ರಿಯಾಶೀಲ	technical/formal/literary or too rare for everyday use
+ಪತ್ರಿಕಾ	technical/formal/literary or too rare for everyday use
+ಅವಿಭಾಜ್ಯ	technical/formal/literary or too rare for everyday use
+ಬಿಸಿಬಿಸಿ	technical/formal/literary or too rare for everyday use
+ರಾಜಕಾರಣಿ	technical/formal/literary or too rare for everyday use
+ಒಳಪಟ್ಟು	wrong lemma shape from the stemmer / not a headword
+ಭೇಟಿಯಾಗು	technical/formal/literary or too rare for everyday use
+ಮುದ್ರಿಸು	technical/formal/literary or too rare for everyday use
+ಚುನಾವಣಾ	wrong lemma shape from the stemmer / not a headword
+ವತಿಯಿಂದ	wrong lemma shape from the stemmer / not a headword
+ಸಕಾರಾತ್ಮಕ	technical/formal/literary or too rare for everyday use
+ಜಾರು	technical/formal/literary or too rare for everyday use
+ಕ್ರೀಡಾಕೂಟ	technical/formal/literary or too rare for everyday use
+ಬೇಟೆಯಾಡು	technical/formal/literary or too rare for everyday use
+ವಿಶ್ಲೇಷಿಸು	technical/formal/literary or too rare for everyday use
+ಸ್ವಾದಿಷ್ಟ	name or Wikipedia-only technical/history term
+ಉದ್ದವಾದ	wrong lemma shape from the stemmer / not a headword
+ಮಿಶ್ರಿತ	technical/formal/literary or too rare for everyday use
+ಕಾರ್ಯನಿರ್ವಾಹಕ	technical/formal/literary or too rare for everyday use
+ಭಾವನಾತ್ಮಕ	technical/formal/literary or too rare for everyday use
+ಒಗರು	technical/formal/literary or too rare for everyday use
+ತದನಂತರ	wrong lemma shape from the stemmer / not a headword
+ಮಧ್ಯಯುಗದ	name or Wikipedia-only technical/history term
+ಸೋದರ	technical/formal/literary or too rare for everyday use
+ಮಧ್ಯಂತರ	technical/formal/literary or too rare for everyday use
+ಹಾರಾಟ	technical/formal/literary or too rare for everyday use
+ಅಯಾನು	name or Wikipedia-only technical/history term
+ಅಂಗಾಲು	technical/formal/literary or too rare for everyday use
+ಹುಟ್ಟುಹಾಕು	wrong lemma shape from the stemmer / not a headword
+ಎಂದರ್ಥ	wrong lemma shape from the stemmer / not a headword
+ಮೊಟ್ಟ	technical/formal/literary or too rare for everyday use
+ಸಾಂಸ್ಥಿಕ	technical/formal/literary or too rare for everyday use
+ಅಪೂರ್ವ	technical/formal/literary or too rare for everyday use
+ಭವ್ಯ	technical/formal/literary or too rare for everyday use
+ದಟ್ಟ	technical/formal/literary or too rare for everyday use
+ವಿಕಸನ	technical/formal/literary or too rare for everyday use
+ವೈಭವ	technical/formal/literary or too rare for everyday use
+ತಿಳಿದುಕೊಳ್ಳು	technical/formal/literary or too rare for everyday use
+ಕ್ಕಿಂತ	wrong lemma shape from the stemmer / not a headword
+ಕಡ್ಡಾಯ	technical/formal/literary or too rare for everyday use
+ನೌಕರರು	technical/formal/literary or too rare for everyday use
+ಭೂತ	technical/formal/literary or too rare for everyday use
+ಹೊಕ್ಕುಳ	technical/formal/literary or too rare for everyday use
+ಅಚ್ಚು	technical/formal/literary or too rare for everyday use
+ಮೇಳ	technical/formal/literary or too rare for everyday use
+ಕರಿ	technical/formal/literary or too rare for everyday use
+ಕತ್ತಿ	technical/formal/literary or too rare for everyday use
+ಸೆಂ	technical/formal/literary or too rare for everyday use
+ಶ್ವಾಸ	technical/formal/literary or too rare for everyday use
+ಪ್ರಾರಂಭಿಕ	technical/formal/literary or too rare for everyday use
+ತಿರುಳು	technical/formal/literary or too rare for everyday use
+ವರ್ಣನೆ	technical/formal/literary or too rare for everyday use
+ನರ	technical/formal/literary or too rare for everyday use
+ಇಳಿಜಾರು	technical/formal/literary or too rare for everyday use
+ಮಾಸ	technical/formal/literary or too rare for everyday use
+ಸರಿಪಡಿಸು	technical/formal/literary or too rare for everyday use
+ಹಂಚಿಕೊಳ್ಳು	technical/formal/literary or too rare for everyday use
+ಮಾರ್ಪಡಿಸು	technical/formal/literary or too rare for everyday use
+ವಿಸ್ತೃತ	technical/formal/literary or too rare for everyday use
+ಮಾಂಸಖಂಡ	technical/formal/literary or too rare for everyday use
+ವಿಚ್ಛೇದನ	technical/formal/literary or too rare for everyday use
+ಸಾಂಕೇತಿಕ	technical/formal/literary or too rare for everyday use
+ಏಕೀಕರಣ	name or Wikipedia-only technical/history term
+ನಿರೀಕ್ಷೆ	technical/formal/literary or too rare for everyday use
+ಕಟ್ಟೆ	technical/formal/literary or too rare for everyday use
+ಹಬ್ಬು	technical/formal/literary or too rare for everyday use
+ಉದ್ಭವಿಸು	technical/formal/literary or too rare for everyday use
+ಬಣ್ಣಿಸು	technical/formal/literary or too rare for everyday use
+ಉತ್ತಮವಾದ	wrong lemma shape from the stemmer / not a headword
+ಸುಪ್ರಸಿದ್ಧ	technical/formal/literary or too rare for everyday use
+ಕಣ್ಣುಗುಡ್ಡೆ	technical/formal/literary or too rare for everyday use
+ಪ್ರದಾನ	technical/formal/literary or too rare for everyday use
+ಒಣಗು	technical/formal/literary or too rare for everyday use
+ಯಾಗು	wrong lemma shape from the stemmer / not a headword
+ಮಹಾಕಾವ್ಯ	name or Wikipedia-only technical/history term
+ಜಲಾಶಯ	technical/formal/literary or too rare for everyday use
+ಪುರಾವೆ	technical/formal/literary or too rare for everyday use
+ಶ್ರೇಯಾಂಕ	technical/formal/literary or too rare for everyday use
+ಒಪ್ಪಿಸು	technical/formal/literary or too rare for everyday use
+ಸಹಕಾರಿ	technical/formal/literary or too rare for everyday use
+ವಿದೇಶೀ	technical/formal/literary or too rare for everyday use
+ಪ್ರಾಬಲ್ಯ	technical/formal/literary or too rare for everyday use
+ಆಕಾಶವಾಣಿ	technical/formal/literary or too rare for everyday use
+ಅನುಮತಿಸು	technical/formal/literary or too rare for everyday use
+ಮುದ್ರೆ	technical/formal/literary or too rare for everyday use
+ಉದ್ದೇಶಿಸು	technical/formal/literary or too rare for everyday use
+ಮಲಬದ್ಧತೆ	technical/formal/literary or too rare for everyday use
+ಹೊಂದಿಕೊಳ್ಳು	technical/formal/literary or too rare for everyday use
+ಯತ್ನ	technical/formal/literary or too rare for everyday use
+ಆವಿಷ್ಕಾರ	technical/formal/literary or too rare for everyday use
+ನವೀನ	technical/formal/literary or too rare for everyday use
+ತಕ್ಕ	technical/formal/literary or too rare for everyday use
+ಲಿಖಿತ	technical/formal/literary or too rare for everyday use
+ಇಂಜೆಕ್ಷನ್	technical/formal/literary or too rare for everyday use
+ಪ್ರತಿಶತ	technical/formal/literary or too rare for everyday use
+ಕ್ರಾಂತಿಕಾರಿ	technical/formal/literary or too rare for everyday use
+ಒಳಾಂಗಣ	technical/formal/literary or too rare for everyday use
+ಪ್ರಾಧ್ಯಾಪಕರಾಗು	wrong lemma shape from the stemmer / not a headword
+ಮರುಬಳಕೆ	technical/formal/literary or too rare for everyday use
+ಪರಿಣತಿ	technical/formal/literary or too rare for everyday use
+ದಾಖು	wrong lemma shape from the stemmer / not a headword
+ವಸ್ತ್ರ	technical/formal/literary or too rare for everyday use
+ಅದಿರು	name or Wikipedia-only technical/history term
+ಮಳಿ	wrong lemma shape from the stemmer / not a headword
+ತಿರುಗಿಸು	technical/formal/literary or too rare for everyday use
+ಸಂಘಟಿತ	technical/formal/literary or too rare for everyday use
+ವಾಡಿಕೆ	technical/formal/literary or too rare for everyday use
+ಪರಿಹರಿಸು	technical/formal/literary or too rare for everyday use
+ಪಂಡಿತ	technical/formal/literary or too rare for everyday use
+ವೀಕ್ಷಕರು	technical/formal/literary or too rare for everyday use
+ಹತೋಟಿ	technical/formal/literary or too rare for everyday use
+ಹೊರಭಾಗ	technical/formal/literary or too rare for everyday use
+ಬ್ಯಾಂಡೇಜ್	technical/formal/literary or too rare for everyday use
+ಸಾಕ್ಷ್ಯ	technical/formal/literary or too rare for everyday use
+ಪ್ರತಿಬಿಂಬಿಸು	technical/formal/literary or too rare for everyday use
+ತಂತು	technical/formal/literary or too rare for everyday use
+ತೆಳುವಾದ	wrong lemma shape from the stemmer / not a headword
+ಹವ್ಯಾಸಿ	technical/formal/literary or too rare for everyday use
+ಅದರಂತೆ	wrong lemma shape from the stemmer / not a headword
+ಥರ್ಮಾಮೀಟರ್	technical/formal/literary or too rare for everyday use
+ಗುರುತ್ವ	name or Wikipedia-only technical/history term
+ವಿಜೇತ	technical/formal/literary or too rare for everyday use
+ಜಲಜನಕ	name or Wikipedia-only technical/history term
+ವರಮಾನ	technical/formal/literary or too rare for everyday use
+ಒಡೆಯ	technical/formal/literary or too rare for everyday use
+ಆಂಬ್ಯುಲೆನ್ಸ್	technical/formal/literary or too rare for everyday use
+ಸಮರ್ಥಿಸು	technical/formal/literary or too rare for everyday use
+ಚೊಚ್ಚಲ	technical/formal/literary or too rare for everyday use
+ಸ್ವಲ್ಪಮಟ್ಟಿಗೆ	technical/formal/literary or too rare for everyday use
+ಋಣಾತ್ಮಕ	technical/formal/literary or too rare for everyday use
+ಪೂರಕ	technical/formal/literary or too rare for everyday use
+ನಕಲು	technical/formal/literary or too rare for everyday use
+ತಯಾರಕರು	technical/formal/literary or too rare for everyday use
+ನಾಮ	technical/formal/literary or too rare for everyday use
+ಹತ್ಯೆ	technical/formal/literary or too rare for everyday use
+ಶಸ್ತ್ರಚಿಕಿತ್ಸಕ	technical/formal/literary or too rare for everyday use
+ಅಡಿಪಾಯ	technical/formal/literary or too rare for everyday use
+ಮುಖ್ಯಸ್ಥರಾಗು	wrong lemma shape from the stemmer / not a headword
+ಕಮಾನು	technical/formal/literary or too rare for everyday use
+ಚಿತ್ರೀಕರಿಸು	technical/formal/literary or too rare for everyday use
+ಸೇರಿಕೊಳ್ಳು	technical/formal/literary or too rare for everyday use
+ಬೇಗನೆ	technical/formal/literary or too rare for everyday use
+ಮೊದಲನೆಯದು	technical/formal/literary or too rare for everyday use
+ಪರಿಪೂರ್ಣ	technical/formal/literary or too rare for everyday use
+ಅಗ್ನಿ	technical/formal/literary or too rare for everyday use
+ದುರಂತ	technical/formal/literary or too rare for everyday use
+ಕ್ಲಿನಿಕ್	technical/formal/literary or too rare for everyday use
+ಗಣಕ	technical/formal/literary or too rare for everyday use
+ಧೋರಣೆ	technical/formal/literary or too rare for everyday use
+ಜಠರ	technical/formal/literary or too rare for everyday use
+ಭಂಗಿ	technical/formal/literary or too rare for everyday use
+ಗೆರೆ	technical/formal/literary or too rare for everyday use
+ಭಿನ್ನತೆ	technical/formal/literary or too rare for everyday use
+ಹಿತಾಸಕ್ತಿ	technical/formal/literary or too rare for everyday use
+ಕಾಯಿ	technical/formal/literary or too rare for everyday use
+ದಂತವೈದ್ಯ	technical/formal/literary or too rare for everyday use
+ಬಾರಿಸು	technical/formal/literary or too rare for everyday use
+ಹೊರಡಿಸು	technical/formal/literary or too rare for everyday use
+ಬಹಿರಂಗಪಡಿಸು	technical/formal/literary or too rare for everyday use
+ಅಸ್ವಸ್ಥ	technical/formal/literary or too rare for everyday use
+ಆತ್ಮಹತ್ಯೆ	technical/formal/literary or too rare for everyday use
+ಅಧ್ಯಾಪಕ	technical/formal/literary or too rare for everyday use
+ಪ್ರಶಂಸೆ	technical/formal/literary or too rare for everyday use
+ಭವನ	technical/formal/literary or too rare for everyday use
+ಗೊಂದಲ	technical/formal/literary or too rare for everyday use
+ಗುಣಮುಖ	technical/formal/literary or too rare for everyday use
+ಆಹ್ವಾನಿಸು	technical/formal/literary or too rare for everyday use
+ಎಸೆತ	technical/formal/literary or too rare for everyday use
+ಆಯ್ದ	technical/formal/literary or too rare for everyday use
+ಗಳಷ್ಟು	wrong lemma shape from the stemmer / not a headword
+ಚೇತರಿಸು	technical/formal/literary or too rare for everyday use
+ತಯಾರಿಕಾ	technical/formal/literary or too rare for everyday use
+ಪ್ರಾಣ	technical/formal/literary or too rare for everyday use
+ಬೇರೆಯಾಗು	technical/formal/literary or too rare for everyday use
+ಸಂಗೀತಗಾರ	technical/formal/literary or too rare for everyday use
+ಸ್ಪರ್ಧಿ	technical/formal/literary or too rare for everyday use
+ಆಟವಾಡು	technical/formal/literary or too rare for everyday use
+ಅಷ್ಟಾಗಿ	technical/formal/literary or too rare for everyday use
+ಇವೆರಡೂ	wrong lemma shape from the stemmer / not a headword
+ನಿರ್ದಿಷ್ಟವಾದ	wrong lemma shape from the stemmer / not a headword
+ಪ್ರಪಂಚದಾದ್ಯಂತ	technical/formal/literary or too rare for everyday use
+ವ್ಯವಸ್ಥಾಪಕ	technical/formal/literary or too rare for everyday use
+ಸಂಪಾದಕ	technical/formal/literary or too rare for everyday use
+ತಂಬಾಕು	technical/formal/literary or too rare for everyday use
+ತೊಗಟೆ	technical/formal/literary or too rare for everyday use
+ಬಹಿರಂಗ	technical/formal/literary or too rare for everyday use
+ವಿದ್ಯುತ್ತು	technical/formal/literary or too rare for everyday use
+ವ್ಯಕ್ತಿಯಾಗು	wrong lemma shape from the stemmer / not a headword
+ನಿವಾರಣೆ	technical/formal/literary or too rare for everyday use
+ಮಾರ್ಪಾಡು	technical/formal/literary or too rare for everyday use
+ನಡುಗು	technical/formal/literary or too rare for everyday use
+ಪಾಪ	technical/formal/literary or too rare for everyday use
+ಚಿಪ್ಪು	technical/formal/literary or too rare for everyday use
+ಆಗಮ	technical/formal/literary or too rare for everyday use
+ಆಗಲೇ	technical/formal/literary or too rare for everyday use
+ಚಿಕಿತ್ಸಾ	technical/formal/literary or too rare for everyday use
+ಜಗಿ	technical/formal/literary or too rare for everyday use
+ಅವಶ್ಯಕ	technical/formal/literary or too rare for everyday use
+ಬೌದ್ಧಿಕ	technical/formal/literary or too rare for everyday use
+ಸೈದ್ಧಾಂತಿಕ	technical/formal/literary or too rare for everyday use
+ನೈಋತ್ಯ	name or Wikipedia-only technical/history term
+ಮೌಲ್ಯಮಾಪನ	technical/formal/literary or too rare for everyday use
+ಮುದ್ರಣಾಲಯ	technical/formal/literary or too rare for everyday use
+ನೆಕ್ಕು	technical/formal/literary or too rare for everyday use
+ನಿಷೇಧ	technical/formal/literary or too rare for everyday use
+ಸ್ಟುಡಿಯೊ	technical/formal/literary or too rare for everyday use
+ಅಧ್ಯಕ್ಷತೆ	technical/formal/literary or too rare for everyday use
+ಅನುಷ್ಠಾನ	technical/formal/literary or too rare for everyday use
+ಬಳಸಲ್ಪಡು	wrong lemma shape from the stemmer / not a headword
+ಭೌತಶಾಸ್ತ್ರ	name or Wikipedia-only technical/history term
+ಬಹುಮತ	technical/formal/literary or too rare for everyday use
+ಅಪಧಮನಿ	name or Wikipedia-only technical/history term
+ಉಗುಳು	technical/formal/literary or too rare for everyday use
+ಗರಿ	technical/formal/literary or too rare for everyday use
+ಅನುವಾದಿಸು	technical/formal/literary or too rare for everyday use
+ರವಾನಿಸು	technical/formal/literary or too rare for everyday use
+ನಿವಾಸ	technical/formal/literary or too rare for everyday use
+ಒಯ್ಯು	technical/formal/literary or too rare for everyday use
+ಪ್ರಾಂತೀಯ	technical/formal/literary or too rare for everyday use
+ಹಿಂದುಳಿದ	technical/formal/literary or too rare for everyday use
+ಮೋಟಾರು	technical/formal/literary or too rare for everyday use
+ಅತಿಹೆಚ್ಚು	technical/formal/literary or too rare for everyday use
+ನಾಚು	technical/formal/literary or too rare for everyday use
+ಹೊರೆ	technical/formal/literary or too rare for everyday use
+ಪ್ರಚೋದನೆ	technical/formal/literary or too rare for everyday use
+ವೈವಿಧ್ಯತೆ	technical/formal/literary or too rare for everyday use
+ಬಾಣ	technical/formal/literary or too rare for everyday use
+ಹೊಟ್ಟೆಕಿಚ್ಚು	technical/formal/literary or too rare for everyday use
+ಅನಿವಾರ್ಯ	technical/formal/literary or too rare for everyday use
+ಮನರಂಜನೆ	technical/formal/literary or too rare for everyday use
+ಕ್ಷಿಪ್ರ	technical/formal/literary or too rare for everyday use
+ಬುಡ	technical/formal/literary or too rare for everyday use
+ಅರಿಯು	technical/formal/literary or too rare for everyday use
+ಉತ್ಖನನ	name or Wikipedia-only technical/history term
+ಪ್ರೀತಿಪಾತ್ರ	technical/formal/literary or too rare for everyday use
+ಸಂಗ್ರಹಾಲಯ	technical/formal/literary or too rare for everyday use
+ಒದಗು	technical/formal/literary or too rare for everyday use
+ತಯಾರಾಗು	technical/formal/literary or too rare for everyday use
+ದಕ್ಷತೆ	technical/formal/literary or too rare for everyday use
+ಹರಳು	technical/formal/literary or too rare for everyday use
+ನಮೂದಿಸು	technical/formal/literary or too rare for everyday use
+ಒಂಟಿತನ	technical/formal/literary or too rare for everyday use
+ಯೋಜನಾ	technical/formal/literary or too rare for everyday use
+ವಿಹಾರ	technical/formal/literary or too rare for everyday use
+ಅನುಮಾನ	technical/formal/literary or too rare for everyday use
+ಪ್ರಸರಣ	technical/formal/literary or too rare for everyday use
+ದಂಡೆ	technical/formal/literary or too rare for everyday use
+ನಿರಾಳ	technical/formal/literary or too rare for everyday use
+ಮುನ್ನಡೆ	technical/formal/literary or too rare for everyday use
+ವಜ್ರ	technical/formal/literary or too rare for everyday use
+ಸ್ಥಳಾಂತರಿಸು	technical/formal/literary or too rare for everyday use
+ಇದುವರೆಗೆ	technical/formal/literary or too rare for everyday use
+ಕಾರಣವಾದ	wrong lemma shape from the stemmer / not a headword
+ಬಲಿ	technical/formal/literary or too rare for everyday use
+ಬೈಗುಳ	technical/formal/literary or too rare for everyday use
+ಬಹುಭಾಗ	technical/formal/literary or too rare for everyday use
+ಪಳೆಯುಳಿಕೆ	name or Wikipedia-only technical/history term
+ಸಂವೇದನೆ	technical/formal/literary or too rare for everyday use
+ಭ್ರೂಣ	name or Wikipedia-only technical/history term
+ವರುಷ	technical/formal/literary or too rare for everyday use
+ವಸ್ತುಸಂಗ್ರಹಾಲಯ	technical/formal/literary or too rare for everyday use
+ಹೀರಿಕೊಳ್ಳು	technical/formal/literary or too rare for everyday use
+ಉಬ್ಬು	technical/formal/literary or too rare for everyday use
+ಸೇರಿಸಿಕೊಳ್ಳು	technical/formal/literary or too rare for everyday use
+ಉಪಭಾಷೆ	name or Wikipedia-only technical/history term
+ಅಖಿಲ	technical/formal/literary or too rare for everyday use
+ಮದುಮಗ	technical/formal/literary or too rare for everyday use
+ನಿಖರ	technical/formal/literary or too rare for everyday use
+ಅಸಾಧಾರಣ	technical/formal/literary or too rare for everyday use
+ಅರ್ಧದಷ್ಟು	wrong lemma shape from the stemmer / not a headword
+ವಾಯವ್ಯ	technical/formal/literary or too rare for everyday use
