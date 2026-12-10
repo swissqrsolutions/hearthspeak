@@ -313,3 +313,5 @@ body.sheet-open{overflow:hidden}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .line[data-who="mahesh"]{background:var(--tint)}
 .who.c-mahesh{color:#2e7d32}
+
+.wf .wt{display:block;font-family:inherit;font-size:13px;font-weight:400;color:var(--muted);margin-top:1px}

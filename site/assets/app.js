@@ -117,6 +117,35 @@
   let tip = null, tipFor = null;
   const hideTip = () => { if (tip) { tip.remove(); tip = null; tipFor = null; } };
   HS.hideTip = hideTip;
+// Kannada script -> Latin, same style as the lesson `tr` lines (ā ē ō ṭ ḍ ṇ ḷ ś ṣ, ch for ಚ, anusvara by the next consonant)
+  const KV = { 'ಅ':'a','ಆ':'ā','ಇ':'i','ಈ':'ī','ಉ':'u','ಊ':'ū','ಋ':'r̥','ಎ':'e','ಏ':'ē','ಐ':'ai','ಒ':'o','ಓ':'ō','ಔ':'au' };
+  const KC = { 'ಕ':'k','ಖ':'kh','ಗ':'g','ಘ':'gh','ಙ':'ṅ','ಚ':'ch','ಛ':'chh','ಜ':'j','ಝ':'jh','ಞ':'ñ','ಟ':'ṭ','ಠ':'ṭh','ಡ':'ḍ','ಢ':'ḍh','ಣ':'ṇ','ತ':'t','ಥ':'th','ದ':'d','ಧ':'dh','ನ':'n','ಪ':'p','ಫ':'ph','ಬ':'b','ಭ':'bh','ಮ':'m','ಯ':'y','ರ':'r','ಱ':'ṟ','ಲ':'l','ಳ':'ḷ','ವ':'v','ಶ':'ś','ಷ':'ṣ','ಸ':'s','ಹ':'h','ೞ':'ḻ' };
+  const KM = { 'ಾ':'ā','ಿ':'i','ೀ':'ī','ು':'u','ೂ':'ū','ೃ':'r̥','ೆ':'e','ೇ':'ē','ೈ':'ai','ೊ':'o','ೋ':'ō','ೌ':'au' };
+  const KD = '೦೧೨೩೪೫೬೭೮೯';
+  function anus(next) {
+    const c = KC[next] || '';
+    if (/^(k|g)/.test(c)) return 'ṅ'; if (/^(ch|j)/.test(c)) return 'ñ'; if (/^(ṭ|ḍ)/.test(c)) return 'ṇ';
+    if (/^(t|d|n)/.test(c)) return 'n'; if (/^(p|b|m)/.test(c)) return 'm'; return 'ṃ';
+  }
+  HS.translit = function translitKn(text) {
+    const a = [...String(text || '').replace(/\u200c|\u200d/g, '')]; let out = '';
+    for (let i = 0; i < a.length; i++) {
+      const ch = a[i];
+      if (KC[ch]) {
+        let base = KC[ch];
+        if (a[i + 1] === '಼') { base = ch === 'ಫ' ? 'f' : ch === 'ಜ' ? 'z' : base; i++; }
+        const n = a[i + 1];
+        if (n === '್') { out += base; i++; }
+        else if (KM[n]) { out += base + KM[n]; i++; }
+        else out += base + 'a';
+      } else if (KV[ch]) out += KV[ch];
+      else if (ch === 'ಂ') out += anus(a[i + 1]);
+      else if (ch === 'ಃ') out += 'ḥ';
+      else if (KD.includes(ch)) out += KD.indexOf(ch);
+      else out += ch;
+    }
+    return out.replace(/(^|[.!?…]\s+)(\p{Ll})/gu, (m, p, c) => p + c.toUpperCase());
+  }
   HS.showTip = (anchor, text, onPlay) => {
     const same = tipFor === anchor;
     hideTip();
@@ -310,7 +339,7 @@
   $$('.w[data-g]').forEach(w => w.addEventListener('click', e => {
     e.stopPropagation();
     const i = +w.closest('.line').dataset.i, k = +w.dataset.k;
-    HS.showTip(w, w.dataset.g, b => playWord(b, i, k));
+    HS.showTip(w, HS.translit(wordKey(w)) + ' · ' + w.dataset.g, b => playWord(b, i, k));
   }));
 
   // ---------- pages: one scene at a time, at most 10 lines per page ----------
@@ -365,7 +394,7 @@
     for (const w of spans) { const f = wordKey(w); if (f && w.dataset.g && !seen.has(f)) seen.set(f, { f, g: w.dataset.g, i: +w.closest('.line').dataset.i, k: +w.dataset.k }); }
     return [...seen.values()];
   };
-  const rowHtml = r => `<li class="wrow"><span class="wf script" dir="ltr">${esc(r.f)}</span><span class="wg">${esc(r.g)}</span><button class="wplay" type="button" data-i="${r.i}" data-k="${r.k}" aria-label="Play ${esc(r.f)}">${'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>'}</button></li>`;
+  const rowHtml = r => `<li class="wrow"><span class="wf script" dir="ltr">${esc(r.f)}<small class="wt">${esc(HS.translit(r.f))}</small></span><span class="wg">${esc(r.g)}</span><button class="wplay" type="button" data-i="${r.i}" data-k="${r.k}" aria-label="Play ${esc(r.f)}">${'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>'}</button></li>`;
   const wordClick = e => { const b = e.target.closest('.wplay'); if (b) playWord(b, +b.dataset.i, +b.dataset.k); };
   $('#wlist').addEventListener('click', wordClick);
   $('#lexpage').addEventListener('click', wordClick);

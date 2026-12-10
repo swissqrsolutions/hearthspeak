@@ -9,7 +9,7 @@
   let yt = null, ready = false, vtoken = 0, seg = null, selfPause = false, hiTimer = 0, lastHi = -1;
 
   // tap a word = its meaning (no audio for single words here)
-  $$('.vline .w[data-g]').forEach(w => w.addEventListener('click', e => { e.stopPropagation(); HS.showTip(w, w.dataset.g); }));
+  $$('.vline .w[data-g]').forEach(w => w.addEventListener('click', e => { e.stopPropagation(); HS.showTip(w, HS.translit(w.textContent.replace(/[.,!?…:;"'()]/g, '')) + ' · ' + w.dataset.g); }));
 
   const offline = why => {
     box.hidden = true; net.hidden = false;
