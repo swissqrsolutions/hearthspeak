@@ -1,0 +1,672 @@
+lines:
+  - chapter: "Chapter 3 — The doctor asks about your day"
+  - section: "The waiting room and the first questions"
+    learn: "asking and answering about a day: beḷigge edda takṣaṇa… āmēle… madhyāhnada hottige… rātri āgtā āgtā… (as soon as I get up… then… by noon… as night comes on) · hiṃde nānu… īga mātra… (earlier I used to… now, though…) · hāgēnilla, ādre… (it isn't so, but…) · tell ↔ ask: nimma dina hēge hōgutte? (how does your day go?) · tappu tiḷiyabēḍi (don't misunderstand)"
+  - scene: "Wednesday, 16 December 2026, ten in the morning. A family clinic in Jayanagar. Prakash and Keshava sit in the waiting room; Keshava's right arm, in plaster up to the elbow, rests in a sling. Prakash has brought the hospital papers in a cover. A nurse calls the name, and they go into Dr. Revathi's room."
+  - who: prakash
+    t: "ಅಪ್ಪ, ನಮ್ಮ ಸರದಿ ಇನ್ನೇನು ಬರುತ್ತೆ. ಡಾಕ್ಟರ್ ಏನು ಕೇಳಿದ್ರೂ ಮುಚ್ಚಿಡಬೇಡಿ, ಇದ್ದದ್ದನ್ನ ಇದ್ದ ಹಾಗೆ ಹೇಳಿ."
+    tr: "Appa, namma saradi innēnu barutte. Ḍākṭar ēnu kēḷidrū muchchiḍabēḍi, iddaddanna idda hāge hēḷi."
+    en: "Appa, our turn is about to come. Whatever the doctor asks, don't hide it; say things just as they are."
+  - who: keshava
+    t: "ನಾನು ಯಾವತ್ತು ಮುಚ್ಚಿಟ್ಟಿದ್ದೀನಿ ಪ್ರಕಾಶ? ಕೇಳಿದ್ದಕ್ಕೆ ಉತ್ತರ ಹೇಳ್ತೀನಿ, ಅಷ್ಟೇ."
+    tr: "Nānu yāvattu muchchiṭṭiddīni Prakāśa? Kēḷiddakke uttara hēḷtīni, aṣṭē."
+    en: "When have I ever hidden anything, Prakash? I'll answer what I'm asked, that's all."
+  - who: prakash
+    t: "ಹಾಗಲ್ಲ ಅಪ್ಪ. ಸಾಗರದಲ್ಲಿ ಹೇಳದೆ ಇದ್ದದ್ದು ಒಂದು ಸಲ ಸಾಕು ಅಂತ ಹೇಳಿದೆ, ಅಷ್ಟೇ. ತಪ್ಪು ತಿಳಿಯಬೇಡಿ."
+    tr: "Hāgalla appa. Sāgaradalli hēḷade iddaddu oṃdu sala sāku aṃta hēḷide, aṣṭē. Tappu tiḷiyabēḍi."
+    en: "It's not like that, Appa. I only meant that not telling us once in Sagara is enough. Please don't misunderstand."
+  - who: keshava
+    t: "ಇಲ್ಲ, ತಿಳಿದಿಲ್ಲ. ಬಾ, ಕರೀತಿದ್ದಾರೆ."
+    tr: "Illa, tiḷidilla. Bā, karītiddāre."
+    en: "No, I haven't. Come, they are calling us."
+  - who: revathi
+    t: "ನಮಸ್ಕಾರ ಕೇಶವ ಅವರೇ, ಒಳಗೆ ಬನ್ನಿ, ಕೂತ್ಕೊಳ್ಳಿ. ನಿಧಾನವಾಗಿ, ಕೈಗೆ ಆಧಾರ ಇರಲಿ. ಈಗ ಹೇಳಿ, ಕೈಗೆ ಏನಾಯ್ತು?"
+    tr: "Namaskāra Kēśava avarē, oḷage banni, kūtkoḷḷi. Nidhānavāgi, kaige ādhāra irali. Īga hēḷi, kaige ēnāytu?"
+    en: "Namaskara, Keshava-avare, come in and sit down. Slowly, keep the hand supported. Now tell me, what happened to the hand?"
+  - who: prakash
+    t: "ಡಾಕ್ಟರ್, ಶುಕ್ರವಾರ ರಾತ್ರಿ ಸಾಗರದ ಮನೆಯಲ್ಲಿ ಸ್ನಾನದ ಮನೆಯಲ್ಲಿ ಕಾಲು ಜಾರಿ ಬಿದ್ದರು. ತಾಲ್ಲೂಕು ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಎಕ್ಸ್ರೇ ತೆಗೆದು, ಬಲಗೈ ಮಣಿಕಟ್ಟಿನಲ್ಲಿ ಬಿರುಕು ಇದೆ ಅಂತ ಮೊಣಕೈ ತನಕ ಪ್ಲಾಸ್ಟರ್ ಹಾಕಿದ್ದಾರೆ. ಕಾಗದ ಪತ್ರ ಎಲ್ಲಾ ಇಲ್ಲಿದೆ."
+    tr: "Ḍākṭar, śukravāra rātri Sāgarada maneyalli snānada maneyalli kālu jāri biddaru. Tāllūku āspatreyalli eksrē tegedu, balagai maṇikaṭṭinalli biruku ide aṃta moṇakai tanaka plāsṭar hākiddāre. Kāgada patra ellā illide."
+    en: "Doctor, on Friday night at the house in Sagara he slipped in the bathroom and fell. At the taluk hospital they took an X-ray, said there is a crack in the right wrist, and put a plaster up to the elbow. All the papers are here."
+  - who: revathi
+    t: "ನೋಡಿದೆ, ಪ್ಲಾಸ್ಟರ್ ಚೆನ್ನಾಗಿ ಹಾಕಿದ್ದಾರೆ. ಆದ್ರೆ ಕೇಶವ ಅವರೇ, ನಾನು ಕೈಗಿಂತ ಹೆಚ್ಚಾಗಿ ನಿಮ್ಮ ಬಗ್ಗೆ ತಿಳ್ಕೊಬೇಕು. ಬಿದ್ದ ದಿನ ಮಾತ್ರ ಅಲ್ಲ, ಸಾಮಾನ್ಯ ದಿನಗಳಲ್ಲಿ ನಿಮ್ಮ ದಿನ ಹೇಗೆ ಹೋಗುತ್ತೆ ಅಂತ ಹೇಳ್ತೀರಾ?"
+    tr: "Nōḍide, plāsṭar chennāgi hākiddāre. Ādre Kēśava avarē, nānu kaigiṃta hechchāgi nimma bagge tiḷkobēku. Bidda dina mātra alla, sāmānya dinagaḷalli nimma dina hēge hōgutte aṃta hēḷtīrā?"
+    en: "I have looked; the plaster has been put on well. But Keshava-avare, I need to know about you more than about the hand. Not only the day you fell, but on ordinary days, could you tell me how your day goes?"
+  - who: prakash
+    t: "ಡಾಕ್ಟರ್, ಅಪ್ಪ ಫೋನಲ್ಲಿ ಯಾವಾಗಲೂ ‘ಚೆನ್ನಾಗಿದ್ದೀನಿ’ ಅಂತಲೇ ಹೇಳ್ತಿದ್ರು. ಅದಕ್ಕೇ ನನಗೆ ಏನೂ ಗೊತ್ತಾಗಲಿಲ್ಲ."
+    tr: "Ḍākṭar, appa phōnalli yāvāgalū ‘Chennāgiddīni’ aṃtalē hēḷtidru. Adakkē nanage ēnū gottāgalilla."
+    en: "Doctor, on the phone Appa always used to say only ‘I'm fine’. That is why I never knew anything."
+  - who: revathi
+    t: "ತುಂಬಾ ಜನ ಹಾಗೇ ಹೇಳ್ತಾರೆ ಪ್ರಕಾಶ್ ಅವರೇ. ಅದಕ್ಕೇ ನಾನು ಇಡೀ ದಿನವನ್ನ ಅವರ ಮಾತಲ್ಲೇ ಕೇಳೋದು."
+    tr: "Tuṃbā jana hāgē hēḷtāre Prakāś avarē. Adakkē nānu iḍī dinavanna avara mātallē kēḷōdu."
+    en: "Very many people say just that, Prakash-avare. That is why I ask for the whole day in their own words."
+  - who: keshava
+    t: "ನನ್ನ ದಿನವಾ? ಅದರಲ್ಲೇನಿದೆ ಡಾಕ್ಟರ್, ಎಲ್ಲಾ ದಿನಗಳೂ ಒಂದೇ ತರ."
+    tr: "Nanna dinavā? Adarallēnide ḍākṭar, ellā dinagaḷū oṃdē tara."
+    en: "My day? What is there in it, Doctor? All the days are the same."
+  - who: revathi
+    t: "ಹಾಗೇನಿಲ್ಲ, ಕೇಶವ ಅವರೇ. ಎಲ್ಲಾ ದಿನ ಒಂದೇ ತರ ಇದ್ರೂ ಅದರಲ್ಲೇ ಆರೋಗ್ಯದ ಕಥೆ ಇರುತ್ತೆ. ಬೆಳಿಗ್ಗೆ ಎದ್ದ ತಕ್ಷಣದಿಂದ ರಾತ್ರಿ ಮಲಗೋ ತನಕ ಹೇಳಿ. ನಿಮ್ಮ ಮಾತಲ್ಲೇ ಕೇಳ್ತೀನಿ."
+    tr: "Hāgēnilla, Kēśava avarē. Ellā dina oṃdē tara idrū adarallē ārōgyada kathe irutte. Beḷigge edda takṣaṇadiṃda rātri malagō tanaka hēḷi. Nimma mātallē kēḷtīni."
+    en: "It isn't so, Keshava-avare. Even if all days are alike, the story of one's health lies in just that. Tell me from the moment you get up in the morning till you go to bed at night. I'd like to hear it in your own words."
+  - who: keshava
+    t: "ಹಾಗಾದ್ರೆ ಕ್ರಮವಾಗಿ ಹೇಳ್ತೀನಿ, ಮೇಷ್ಟ್ರ ಅಭ್ಯಾಸ. ಹಿಂದೆ ಹೇಗಿತ್ತು, ಈಗ ಹೇಗಿದೆ ಅಂತ ಎರಡೂ ಹೇಳ್ತೀನಿ, ಯಾಕಂದ್ರೆ ಈಗಿನ ದಿನ ಹಿಂದಿನ ದಿನಕ್ಕಿಂತ ತುಂಬಾ ಬೇರೆ."
+    tr: "Hāgādre kramavāgi hēḷtīni, mēṣṭra abhyāsa. Hiṃde hēgittu, īga hēgide aṃta eraḍū hēḷtīni, yākaṃdre īgina dina hiṃdina dinakkiṃta tuṃbā bēre."
+    en: "Then I'll tell it in order; it's a teacher's habit. I'll tell both how it used to be and how it is now, because my days now are very different from my days before."
+  - section: "Keshava's day, hour by hour"
+    learn: "habitual past and present: eddēḷtidde (I used to get up) vs echchara āgutte (I wake) · frequency: yāvāgalū (always) · ommomme (sometimes) · aparūpakke (rarely) · ittīchege (lately) · since/for: mūru tiṃgaḷāytu (it has been three months) · dative sensation: nanage tale suttutte (I feel dizzy) · hēge hēḷōdu, oṃtharā… (how to say it, it's sort of…)"
+  - scene: "Keshava sits upright, his left hand on his knee. For the next few minutes he speaks like a man giving a report to an inspector. Dr. Revathi listens, making short notes, and asks only when he pauses. Prakash sits beside him, hearing much of this for the first time."
+  - who: keshava
+    t: "ಹಿಂದೆ ನಾನು ಐದು ಗಂಟೆಗೆ ಎದ್ದೇಳ್ತಿದ್ದೆ. ಶಾರದಾ ಒಲೆ ಹಚ್ಚೋ ಹೊತ್ತಿಗೆ ನಾನು ಅಂಗಳದಲ್ಲಿ ಇರ್ತಿದ್ದೆ. ಈಗ ಮಾತ್ರ ನಾಲ್ಕು ಗಂಟೆಗೇ ಎಚ್ಚರ ಆಗುತ್ತೆ, ಆಮೇಲೆ ನಿದ್ದೆ ಬರದು, ಕತ್ತಲೆಯಲ್ಲೇ ಹಾಸಿಗೆ ಮೇಲೆ ಕೂತು ಗಡಿಯಾರದ ಸದ್ದು ಕೇಳ್ತಾ ಇರ್ತೀನಿ. ಬೆಳಿಗ್ಗೆ ಎದ್ದ ತಕ್ಷಣ ಮುಖ ತೊಳೆದು ಸ್ವಲ್ಪ ಪ್ರಾಣಾಯಾಮ ಮಾಡ್ತೀನಿ, ಆಮೇಲೆ ದೇವರ ಕೋಣೆಯಲ್ಲಿ ದೀಪ ಹಚ್ಚಿ ಪೂಜೆ ಮಾಡ್ತೀನಿ. ಅದಾದ ಮೇಲೆ ಪತ್ರಿಕೆ ಬರೋ ತನಕ ಜಗುಲಿಯಲ್ಲಿ ಕೂತಿರ್ತೀನಿ, ಬಂದ ಮೇಲೆ ಬೆಳಗಿನ ಚಹಾ ಕುಡೀತಾ ಅದನ್ನ ಓದ್ತೀನಿ. ಆದ್ರೂ ದಿನದಲ್ಲಿ ಅದೇ ನನಗೆ ಅತ್ಯಂತ ಒಳ್ಳೆಯ ಹೊತ್ತು, ಯಾಕಂದ್ರೆ ಆಗ ಹೊರಗೆ ಹಕ್ಕಿಗಳ ಚಿಲಿಪಿಲಿ ಇರುತ್ತೆ."
+    tr: "Hiṃde nānu aidu gaṃṭege eddēḷtidde. Śāradā ole hachchō hottige nānu aṃgaḷadalli irtidde. Īga mātra nālku gaṃṭegē echchara āgutte, āmēle nidde baradu, kattaleyallē hāsige mēle kūtu gaḍiyārada saddu kēḷtā irtīni. Beḷigge edda takṣaṇa mukha toḷedu svalpa prāṇāyāma māḍtīni, āmēle dēvara kōṇeyalli dīpa hachchi pūje māḍtīni. Adāda mēle patrike barō tanaka jaguliyalli kūtirtīni, baṃda mēle beḷagina chahā kuḍītā adanna ōdtīni. Ādrū dinadalli adē nanage atyaṃta oḷḷeya hottu, yākaṃdre āga horage hakkigaḷa chilipili irutte."
+    en: "In the past I used to get up at five. By the time Sharada lit the hearth I would be out in the courtyard. These days, though, I wake at four itself, and after that sleep won't come; I just sit on the bed in the dark listening to the clock. As soon as I get up I wash my face and do a little pranayama, and then I light the lamp in the prayer room and do my pooja. After that I sit on the veranda until the newspaper comes, and when it comes I read it over my morning tea. Even so, that is the best time of the day for me, because then there is the chirping of birds outside."
+  - who: revathi
+    t: "ಹೂಂ. ಆಮೇಲೆ ತಿಂಡಿ?"
+    tr: "Hūṃ. Āmēle tiṃḍi?"
+    en: "Hmm. Then breakfast?"
+  - who: keshava
+    t: "ತಿಂಡಿ ನಾನೇ ಮಾಡಿಕೊಳ್ತೀನಿ. ಆದ್ರೆ ಇತ್ತೀಚೆಗೆ ಒಮ್ಮೊಮ್ಮೆ ಬರೀ ಚಹಾ ಕುಡಿದು ತಿಂಡಿ ಬಿಟ್ಟು ಬಿಡ್ತೀನಿ. ಒಬ್ಬನೇ ಊಟ ಮಾಡೋಕೆ ಹಸಿವಾಗದು, ಮಾಡಿದ್ರೂ ರುಚಿ ಇಲ್ಲ ಅನ್ನಿಸುತ್ತೆ. ಹಿಂದೆ ನಾನು ಬೆಳಿಗ್ಗೆ ಹತ್ತು ಗಂಟೆಗೆ ದೇವಸ್ಥಾನಕ್ಕೆ ನಡೆದು ಹೋಗ್ತಿದ್ದೆ, ಬರೋವಾಗ ಅಂಗಡಿ ಬೀದಿಯಲ್ಲಿ ಸುಬ್ಬಣ್ಣನ ಜೊತೆ ಅರ್ಧ ಗಂಟೆ ಮಾತಾಡ್ತಿದ್ದೆ. ಈಗ ಮೊಣಕಾಲು ನೋವು, ಮೆಟ್ಟಿಲು ಹತ್ತಲಾಗದು ಅಂತ ಅಲ್ಲಿಗೆ ಹೋಗೋದನ್ನೇ ಬಿಟ್ಟಿದ್ದೀನಿ. ಹೆಚ್ಚು ಕಡಿಮೆ ಮೂರು ತಿಂಗಳಾಯ್ತು. ಕೆಲವು ದಿನ ಮನೆ ಬಾಗಿಲಿಂದ ಹೊರಗೇ ಹೋಗಲ್ಲ, ಹಾಲಿನ ಅಂಗಡಿ ತನಕ ಮಾತ್ರ ಹೋಗಿ ಬರ್ತೀನಿ. ಇದರಲ್ಲಿ ಹೆಮ್ಮೆ ಪಡೋ ವಿಷಯ ಏನೂ ಇಲ್ಲ ಡಾಕ್ಟರ್, ಆದ್ರೆ ನೀವು ಕೇಳಿದ್ದರಿಂದ ಹೇಳ್ತಿದ್ದೀನಿ."
+    tr: "Tiṃḍi nānē māḍikoḷtīni. Ādre ittīchege ommomme barī chahā kuḍidu tiṃḍi biṭṭu biḍtīni. Obbanē ūṭa māḍōke hasivāgadu, māḍidrū ruchi illa annisutte. Hiṃde nānu beḷigge hattu gaṃṭege dēvasthānakke naḍedu hōgtidde, barōvāga aṃgaḍi bīdiyalli Subbaṇṇana jote ardha gaṃṭe mātāḍtidde. Īga moṇakālu nōvu, meṭṭilu hattalāgadu aṃta allige hōgōdannē biṭṭiddīni. Hechchu kaḍime mūru tiṃgaḷāytu. Kelavu dina mane bāgiliṃda horagē hōgalla, hālina aṃgaḍi tanaka mātra hōgi bartīni. Idaralli hemme paḍō viṣaya ēnū illa ḍākṭar, ādre nīvu kēḷiddariṃda hēḷtiddīni."
+    en: "I make my own breakfast. But lately, sometimes I just drink tea and skip it. Eating alone, I feel no appetite, and even when I eat, it seems to have no taste. Earlier I used to walk to the temple at ten in the morning, and on the way back I would talk with Subbanna in the shop street for half an hour. Now, because of my knee pain and because I can't climb the steps, I have stopped going there altogether. It has been about three months. Some days I don't go out of the door at all, only as far as the milk shop and back. There is nothing to be proud of in this, Doctor, but I'm telling it because you asked."
+  - who: prakash
+    t: "ದೇವಸ್ಥಾನಕ್ಕೆ ಹೋಗೋದನ್ನ ಬಿಟ್ಟಿದ್ದೀರಾ? ಇದನ್ನ ನೀವು ಫೋನಲ್ಲಿ ಯಾವತ್ತೂ ಹೇಳಲಿಲ್ಲ ಅಪ್ಪ."
+    tr: "Dēvasthānakke hōgōdanna biṭṭiddīrā? Idanna nīvu phōnalli yāvattū hēḷalilla appa."
+    en: "You have stopped going to the temple? You never told this on the phone, Appa."
+  - who: keshava
+    t: "ಕೇಳಿದ್ರೆ ತಾನೇ ಹೇಳೋದು? ನೀನು ಯಾವಾಗಲೂ ‘ಹೇಗಿದ್ದೀರಿ, ಊಟ ಆಯ್ತಾ’ ಅಂತ ಕೇಳ್ತಿದ್ದೆ, ನಾನು ‘ಚೆನ್ನಾಗಿದ್ದೀನಿ, ಆಯ್ತು’ ಅಂತ ಹೇಳ್ತಿದ್ದೆ. ಅಷ್ಟೇ ನಮ್ಮ ಮಾತು. ತಪ್ಪು ನಿನ್ನದೊಂದೇ ಅಲ್ಲ, ನನ್ನದೂ ಇದೆ. ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡೋದು ನನಗೂ ಕಷ್ಟ."
+    tr: "Kēḷidre tānē hēḷōdu? Nīnu yāvāgalū ‘Hēgiddīri, ūṭa āytā’ aṃta kēḷtidde, nānu ‘Chennāgiddīni, āytu’ aṃta hēḷtidde. Aṣṭē namma mātu. Tappu ninnadoṃdē alla, nannadū ide. Manassu bichchi mātāḍōdu nanagū kaṣṭa."
+    en: "One tells only if asked, doesn't one? You always used to ask ‘How are you, have you eaten?’, and I used to say ‘I'm fine, I have.’ That was all our talk. The fault is not yours alone; mine is in it too. Opening up is hard for me as well."
+  - who: revathi
+    t: "ಇದು ತಪ್ಪು ಹುಡುಕೋಕೆ ಅಲ್ಲ ಕೇಶವ ಅವರೇ, ಯಾರೂ ಎಲ್ಲಾ ಹೇಳಲ್ಲ. ತಿಂಡಿ ಬಿಟ್ಟು ಬಿಟ್ಟಾಗ ತಲೆ ಸುತ್ತೋದು ಜಾಸ್ತಿ ಆಗುತ್ತಾ?"
+    tr: "Idu tappu huḍukōke alla Kēśava avarē, yārū ellā hēḷalla. Tiṃḍi biṭṭu biṭṭāga tale suttōdu jāsti āguttā?"
+    en: "This is not to find fault, Keshava-avare; nobody tells everything. When you skip breakfast, does the dizziness get worse?"
+  - who: keshava
+    t: "ಹೌದು, ಹೊಟ್ಟೆ ಖಾಲಿ ಇದ್ದಾಗ ಜಾಸ್ತಿ. ಒಂದು ಸಲ ಅಡುಗೆ ಮನೆಯಲ್ಲಿ ನಿಂತಿದ್ದಾಗ ತಲೆ ಸುತ್ತಿ ಗೋಡೆ ಹಿಡ್ಕೊಂಡೆ."
+    tr: "Haudu, hoṭṭe khāli iddāga jāsti. Oṃdu sala aḍuge maneyalli niṃtiddāga tale sutti gōḍe hiḍkoṃḍe."
+    en: "Yes, more when the stomach is empty. Once, while standing in the kitchen, I felt dizzy and held on to the wall."
+  - who: revathi
+    t: "ಮಧ್ಯಾಹ್ನದ ಊಟದ ಬಗ್ಗೆ ಹೇಳಿ. ಏನು ಮಾಡ್ಕೊಳ್ತೀರಿ?"
+    tr: "Madhyāhnada ūṭada bagge hēḷi. Ēnu māḍkoḷtīri?"
+    en: "Tell me about the midday meal. What do you make for yourself?"
+  - who: keshava
+    t: "ಮಧ್ಯಾಹ್ನದ ಹೊತ್ತಿಗೆ ಅನ್ನ, ಸಾರು, ಒಂದು ಪಲ್ಯ ಮಾಡ್ತೀನಿ. ಒಬ್ಬನಿಗೆ ಅಂತ ಸ್ವಲ್ಪ ಮಾಡಿದ್ರೂ ಉಳಿಯುತ್ತೆ, ಅದನ್ನೇ ರಾತ್ರಿಗೂ ಬಿಸಿ ಮಾಡ್ಕೊಂಡು ತಿಂತೀನಿ. ಒಂದೊಂದು ದಿನ ಒಲೆ ಹಚ್ಚೋಕೂ ಮನಸ್ಸಾಗಲ್ಲ, ಆಗ ಒಂದೇ ಸಾರನ್ನ ಎರಡು ದಿನ ತಿಂತೀನಿ. ಊಟ ಆದ ಮೇಲೆ ಮಧ್ಯಾಹ್ನದ ಸ್ವಲ್ಪ ನಿದ್ದೆ, ಒಂದು ಗಂಟೆಯೋ ಒಂದೂವರೆ ಗಂಟೆಯೋ. ಸಂಜೆ ಆರು ಗಂಟೆಗೆ ತುಳಸಿ ಕಟ್ಟೆ ಮುಂದೆ ದೀಪ ಹಚ್ಚಿ, ಜಗುಲಿಯ ಆರಾಮ ಕುರ್ಚಿಯಲ್ಲಿ ಕೂತು ರೇಡಿಯೋ ಕೇಳ್ತೀನಿ. ರಾತ್ರಿ ಆಗ್ತಾ ಆಗ್ತಾ ರೇಡಿಯೋ ಸದ್ದೂ ನಿಲ್ಲುತ್ತೆ, ಆಮೇಲೆ ಮನೆಯಲ್ಲಿ ಹಜಾರದ ಗಡಿಯಾರದ ಸದ್ದು ಮಾತ್ರ."
+    tr: "Madhyāhnada hottige anna, sāru, oṃdu palya māḍtīni. Obbanige aṃta svalpa māḍidrū uḷiyutte, adannē rātrigū bisi māḍkoṃḍu tiṃtīni. Oṃdoṃdu dina ole hachchōkū manassāgalla, āga oṃdē sāranna eraḍu dina tiṃtīni. Ūṭa āda mēle madhyāhnada svalpa nidde, oṃdu gaṃṭeyō oṃdūvare gaṃṭeyō. Saṃje āru gaṃṭege tuḷasi kaṭṭe muṃde dīpa hachchi, jaguliya ārāma kurchiyalli kūtu rēḍiyō kēḷtīni. Rātri āgtā āgtā rēḍiyō saddū nillutte, āmēle maneyalli hajārada gaḍiyārada saddu mātra."
+    en: "By noon I make rice, sambar and one vegetable dish. Even when I make a little for one person, some is left over, and I heat the same up and eat it at night too. Some days I don't even feel like lighting the stove, and then I eat the same sambar for two days. After the meal there is a short afternoon nap, an hour or an hour and a half. At six in the evening I light the lamp in front of the tulsi platform, sit in the easy chair on the veranda and listen to the radio. As night comes on, the radio's sound also stops, and then in the house there is only the sound of the clock in the hall."
+  - who: revathi
+    t: "ಮಾತ್ರೆಗಳನ್ನ ತಪ್ಪದೆ ತಗೊಳ್ತೀರಾ? ಯಾವ ಹೊತ್ತಿಗೆ ತಗೊಳ್ತೀರಿ?"
+    tr: "Mātregaḷanna tappade tagoḷtīrā? Yāva hottige tagoḷtīri?"
+    en: "Do you take your tablets without fail? At what times do you take them?"
+  - who: keshava
+    t: "ಮೊಣಕಾಲು ನೋವಿಗೆ ಒಂದು, ಬೆಳಿಗ್ಗೆ ಊಟಕ್ಕೆ ಮೊದಲು. ಇನ್ನೊಂದು ರಾತ್ರಿ ಊಟದ ನಂತರ. ಆದ್ರೆ ಒಮ್ಮೊಮ್ಮೆ ಮರೆತು ಹೋಗುತ್ತೆ ಡಾಕ್ಟರ್, ಡಬ್ಬಿ ಮೇಲೆ ಹೊತ್ತು ಬರೆದಿಟ್ಟಿದ್ದೀನಿ, ಆದ್ರೆ ಅದನ್ನ ನೋಡೋದೇ ಮರೆತು ಹೋಗುತ್ತೆ. ಮರೆವು ಜಾಸ್ತಿ ಆಗಿದೆ. ಎರಡು ದಿನ ತಗೊಳ್ತೀನಿ, ಮೂರನೇ ದಿನ ಮರೀತೀನಿ."
+    tr: "Moṇakālu nōvige oṃdu, beḷigge ūṭakke modalu. Innoṃdu rātri ūṭada naṃtara. Ādre ommomme maretu hōgutte ḍākṭar, ḍabbi mēle hottu barediṭṭiddīni, ādre adanna nōḍōdē maretu hōgutte. Marevu jāsti āgide. Eraḍu dina tagoḷtīni, mūranē dina marītīni."
+    en: "One for the knee pain, in the morning before the meal. Another at night after the meal. But sometimes I forget, Doctor; I have written the times on the box, but I forget even to look at it. The forgetfulness has increased. I take them for two days, and on the third day I forget."
+  - who: prakash
+    t: "ಮರೆತು ಹೋಗೋದು ಇಷ್ಟು ದಿನದಿಂದ ಆಗ್ತಿದೆ ಅಂತ ನನಗೆ ಗೊತ್ತೇ ಇರಲಿಲ್ಲ."
+    tr: "Maretu hōgōdu iṣṭu dinadiṃda āgtide aṃta nanage gottē iralilla."
+    en: "I did not know at all that the forgetting has been happening for so long."
+  - who: revathi
+    t: "ರಾತ್ರಿ ನಿದ್ದೆ ಹೇಗೆ? ಯಾವಾಗ ಮಲಗ್ತೀರಿ, ಯಾವಾಗ ಏಳ್ತೀರಿ? ಬೇರೆ ಏನಾದ್ರೂ ತೊಂದರೆ ಇದ್ಯಾ?"
+    tr: "Rātri nidde hēge? Yāvāga malagtīri, yāvāga ēḷtīri? Bēre ēnādrū toṃdare idyā?"
+    en: "And how is your sleep at night? When do you go to bed, when do you get up? Is there any other trouble?"
+  - who: keshava
+    t: "ಹೇಗೆ ಹೇಳೋದು, ಒಂಥರಾ ವಿಚಿತ್ರ ಡಾಕ್ಟರ್. ಮೊದಲು ಹತ್ತು ಗಂಟೆಗೆ ಮಲಗ್ತಿದ್ದೆ. ಈಗ ಹನ್ನೊಂದೂ ದಾಟಿ ತಡವಾಗಿ ಮಲಗ್ತೀನಿ, ಯಾಕಂದ್ರೆ ಬೇಗ ಮಲಗಿದ್ರೆ ಯೋಚನೆಗಳು ಬರ್ತವೆ. ಮಲಗಿದ ಮೇಲೂ ಗಂಟೆಗಟ್ಟಲೆ ಹೊರಳಾಡ್ತೀನಿ, ನಿದ್ದೆ ಬರೋದು ಹನ್ನೆರಡೋ ಒಂದೋ ಗಂಟೆಗೆ. ಹಗಲು ತಲೆ ಭಾರ, ಮೈ ಕೈ ನೋವು, ಯಾವ ಕೆಲಸಕ್ಕೂ ಉತ್ಸಾಹ ಇರಲ್ಲ. ಎದ್ದು ನಿಂತಾಗ ನನಗೆ ಒಮ್ಮೊಮ್ಮೆ ತಲೆ ಸುತ್ತುತ್ತೆ, ರಾತ್ರಿ ಕಾಲು ಊದುತ್ತೆ. ಎದೆ ನೋವು ಇಲ್ಲ, ಆದ್ರೆ ಅಪರೂಪಕ್ಕೆ ಎದೆ ಉರಿಯುತ್ತೆ, ಹುಳಿ ತೇಗು ಬರುತ್ತೆ. ಇದೆಲ್ಲಾ ಸಣ್ಣ ವಿಷಯ ಅಂತ ನಾನೇ ಇಷ್ಟು ದಿನ ಸುಮ್ಮನಿದ್ದೆ."
+    tr: "Hēge hēḷōdu, oṃtharā vichitra ḍākṭar. Modalu hattu gaṃṭege malagtidde. Īga hannoṃdū dāṭi taḍavāgi malagtīni, yākaṃdre bēga malagidre yōchanegaḷu bartave. Malagida mēlū gaṃṭegaṭṭale horaḷāḍtīni, nidde barōdu hanneraḍō oṃdō gaṃṭege. Hagalu tale bhāra, mai kai nōvu, yāva kelasakkū utsāha iralla. Eddu niṃtāga nanage ommomme tale suttutte, rātri kālu ūdutte. Ede nōvu illa, ādre aparūpakke ede uriyutte, huḷi tēgu barutte. Idellā saṇṇa viṣaya aṃta nānē iṣṭu dina summanidde."
+    en: "How to say it, it's a sort of strange thing, Doctor. Earlier I used to go to bed at ten. Now I go to bed late, after eleven, because if I lie down early the thoughts come. Even after lying down I toss and turn for hours, and sleep comes at twelve or one. In the daytime my head feels heavy, my body aches, and I have no enthusiasm for any work. When I stand up I sometimes feel dizzy, and at night my feet swell. There is no chest pain, but rarely my chest burns and I get sour belching. All this I thought of as small matters, and so I stayed quiet until now."
+  - who: revathi
+    t: "ನಿದ್ದೆಗೆ ಏನಾದ್ರೂ ಮಾತ್ರೆ ತಗೊಳ್ತೀರಾ?"
+    tr: "Niddege ēnādrū mātre tagoḷtīrā?"
+    en: "Do you take any tablet for sleep?"
+  - who: keshava
+    t: "ಇಲ್ಲ, ಬಿಸಿ ಹಾಲು ಕುಡಿದು ಮಲಗ್ತೀನಿ, ಆದ್ರೆ ಅದರಿಂದ ಪ್ರಯೋಜನ ಆಗಲ್ಲ."
+    tr: "Illa, bisi hālu kuḍidu malagtīni, ādre adariṃda prayōjana āgalla."
+    en: "No, I drink hot milk and go to bed, but it doesn't help."
+  - who: revathi
+    t: "ಹೂಂ. ಕೈ ನಡುಕ, ಕಣ್ಣು ಮಂಜು, ಕಿವಿ ಸರಿಯಾಗಿ ಕೇಳಿಸುತ್ತಾ?"
+    tr: "Hūṃ. Kai naḍuka, kaṇṇu maṃju, kivi sariyāgi kēḷisuttā?"
+    en: "Hmm. Hand tremor, blurred vision, do you hear well?"
+  - who: keshava
+    t: "ಕೈ ನಡುಕ ಇಲ್ಲ. ಸಂಜೆ ಹೊತ್ತು ಕಣ್ಣು ಸ್ವಲ್ಪ ಮಂಜಾಗುತ್ತೆ. ಕಿವಿ ಸ್ವಲ್ಪ ಕಡಿಮೆ ಕೇಳಿಸುತ್ತೆ ಅಂತ ಇತ್ತೀಚೆಗೆ ಅನ್ನಿಸ್ತಿದೆ."
+    tr: "Kai naḍuka illa. Saṃje hottu kaṇṇu svalpa maṃjāgutte. Kivi svalpa kaḍime kēḷisutte aṃta ittīchege annistide."
+    en: "No hand tremor. In the evening my eyes get a little blurred. Lately I have begun to feel that my hearing is a little less."
+  - who: prakash
+    t: "ಕಿವಿ ಕಡಿಮೆ ಕೇಳಿಸ್ತಿದೆ ಅಂತ ನೀವು ಹೇಳಿದ್ದು ಇದೇ ಮೊದಲು ಅಪ್ಪ. ಫೋನಲ್ಲಿ ನೀವು ‘ಏನು?’ ಅಂತ ಕೇಳ್ತಿದ್ದದ್ದು ಈಗ ಅರ್ಥ ಆಯ್ತು."
+    tr: "Kivi kaḍime kēḷistide aṃta nīvu hēḷiddu idē modalu appa. Phōnalli nīvu ‘Ēnu?’ aṃta kēḷtiddaddu īga artha āytu."
+    en: "This is the first time you have said your hearing is less, Appa. Now I understand why you used to say ‘What?’ on the phone."
+  - who: revathi
+    t: "ಬೆನ್ನು ನೋವು, ಹೊಟ್ಟೆ ಉಬ್ಬರ, ಅಜೀರ್ಣ ಇದ್ಯಾ?"
+    tr: "Bennu nōvu, hoṭṭe ubbara, ajīrṇa idyā?"
+    en: "Is there back pain, bloating, indigestion?"
+  - who: keshava
+    t: "ಬೆನ್ನು ಸ್ವಲ್ಪ ಬಾಗಿದೆ, ಹೊಟ್ಟೆ ಉಬ್ಬರ ಒಮ್ಮೊಮ್ಮೆ. ಅಜೀರ್ಣ ಆದ್ರೆ ಊಟ ಬಿಟ್ಟು ಬಿಡ್ತೀನಿ, ಅದೂ ತಪ್ಪು ಅಂತ ಈಗ ಗೊತ್ತಾಯ್ತು."
+    tr: "Bennu svalpa bāgide, hoṭṭe ubbara ommomme. Ajīrṇa ādre ūṭa biṭṭu biḍtīni, adū tappu aṃta īga gottāytu."
+    en: "The back is a little bent, and sometimes there is bloating. When I have indigestion I skip the meal; now I know that is also wrong."
+  - who: revathi
+    t: "ಒಂದು ನಿಮಿಷ, ನಾಡಿ ನೋಡ್ತೀನಿ, ರಕ್ತದೊತ್ತಡ ಅಳೆಯುತ್ತೇನೆ. ಈಗ ಸ್ಟೆತೊಸ್ಕೋಪ್ ಇಡ್ತೀನಿ, ದೀರ್ಘವಾಗಿ ಉಸಿರು ತಗೊಳ್ಳಿ."
+    tr: "Oṃdu nimiṣa, nāḍi nōḍtīni, raktadottaḍa aḷeyuttēne. Īga sṭetoskōp iḍtīni, dīrghavāgi usiru tagoḷḷi."
+    en: "One minute, I'll check your pulse and measure the blood pressure. Now I'll place the stethoscope; breathe in deeply."
+  - who: revathi
+    t: "ರಕ್ತದೊತ್ತಡ ಇವತ್ತು ಸ್ವಲ್ಪ ಹೆಚ್ಚಿದೆ, ಆದ್ರೆ ಒಂದೇ ದಿನದ ಅಳತೆಯಿಂದ ಏನೂ ನಿರ್ಧರಿಸೋಕೆ ಆಗಲ್ಲ. ಸಕ್ಕರೆ ಬಗ್ಗೆ ಈಗಲೇ ಏನೂ ಹೇಳೋಕೆ ಆಗಲ್ಲ, ಪರೀಕ್ಷೆ ಮಾಡಿ ನೋಡೋಣ. ರಕ್ತ ಪರೀಕ್ಷೆ ಬರೀತೀನಿ, ಬೆಳಿಗ್ಗೆ ಊಟಕ್ಕೆ ಮೊದಲು ಮಾಡಿಸಿ."
+    tr: "Raktadottaḍa ivattu svalpa hechchide, ādre oṃdē dinada aḷateyiṃda ēnū nirdharisōke āgalla. Sakkare bagge īgalē ēnū hēḷōke āgalla, parīkṣe māḍi nōḍōṇa. Rakta parīkṣe barītīni, beḷigge ūṭakke modalu māḍisi."
+    en: "The blood pressure is a little high today, but nothing can be decided from one day's reading. About the sugar I can say nothing now; let's test and see. I'll write a blood test; please have it done in the morning before breakfast."
+  - who: keshava
+    t: "ರಕ್ತ ಪರೀಕ್ಷೆ ಅಂದ್ರೆ ರಕ್ತ ತೆಗೀತಾರಲ್ವಾ? ಬಲಗೈಗೆ ಪ್ಲಾಸ್ಟರ್ ಇದೆ, ಯಾವ ಕೈಯಲ್ಲಿ ತೆಗೀತಾರೆ?"
+    tr: "Rakta parīkṣe aṃdre rakta tegītāralvā? Balagaige plāsṭar ide, yāva kaiyalli tegītāre?"
+    en: "A blood test means they take blood, doesn't it? The right hand is in plaster; from which hand will they take it?"
+  - who: revathi
+    t: "ಎಡಗೈಯಿಂದ ತೆಗೀತಾರೆ, ಅದು ತೊಂದರೆ ಅಲ್ಲ. ಬೆಳಿಗ್ಗೆ ಏನೂ ತಿನ್ನದೆ ಬನ್ನಿ."
+    tr: "Eḍagaiyiṃda tegītāre, adu toṃdare alla. Beḷigge ēnū tinnade banni."
+    en: "They will take it from the left hand; that is not a problem. Come in the morning without eating anything."
+  - section: "The doctor explains and advises (careful register)"
+    learn: "careful ↔ everyday pairs: hēḷuttēne ↔ hēḷtīni (I will say) · māḍabēku ↔ māḍbēku (must do) · advice: -bēku (should) · -bāradu (should not) · irali (let there be) · causative: māḍisi (have it done) · condition: -didre (if not…) · dinā yārādarū nōḍali (someone should look in daily)"
+  - scene: "Dr. Revathi puts down her pen, folds her hands on the table and speaks in a careful, steady voice, the way a family doctor speaks when she wants her words to be remembered. For the next few minutes Prakash does not say anything."
+  - who: revathi
+    t: "ಈಗ ನಾನು ಹೇಳುವುದನ್ನು ಗಮನವಿಟ್ಟು ಕೇಳಿ. ಮೊದಲನೆಯದಾಗಿ, ನಿಮ್ಮ ಮೂಳೆ ಕೂಡಿಕೊಳ್ಳಲು ಸಮಯ ಹಿಡಿಯುತ್ತದೆ; ಅಲ್ಲಿಯವರೆಗೆ ಕೈಗೆ ಭಾರ ಹಾಕಬಾರದು, ಪ್ಲಾಸ್ಟರ್ ಒದ್ದೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಬೇಕು, ಸಾಕಷ್ಟು ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಳ್ಳಬೇಕು. ಎರಡನೆಯದಾಗಿ, ಊಟದಲ್ಲಿ ಉಪ್ಪು ಕಡಿಮೆ, ಕರಿದ ತಿಂಡಿ ಕಡಿಮೆ, ಸಿಹಿ ಕಡಿಮೆ ಇರಲಿ; ತಿಂಡಿಯನ್ನು ಬಿಟ್ಟುಬಿಡಬಾರದು. ಮೂರನೆಯದಾಗಿ, ಮಾತ್ರೆಗಳನ್ನು ಕ್ರಮ ತಪ್ಪದಂತೆ ತೆಗೆದುಕೊಳ್ಳಬೇಕು; ಮರೆವು ಇದ್ದರೆ ಯಾರಾದರೂ ನೆನಪಿಸಲಿ. ಪ್ಲಾಸ್ಟರ್ ತೆಗೆದ ನಂತರ ಕೈಗೆ ಫಿಸಿಯೋಥೆರಪಿ ಬೇಕಾಗುತ್ತದೆ; ಅದರ ಬಗ್ಗೆ ಆಗ ಹೇಳುತ್ತೇನೆ. ಇದೆಲ್ಲವನ್ನೂ ನಾನು ನಿಮ್ಮ ಮೇಲೆ ಹೇರುತ್ತಿಲ್ಲ; ನೀವು ಒಪ್ಪಿದರೆ ಮಾತ್ರ ಇದು ನಡೆಯುತ್ತದೆ, ಯಾಕೆಂದರೆ ಅಭ್ಯಾಸ ಬದಲಾಯಿಸುವವರು ನೀವೇ."
+    tr: "Īga nānu hēḷuvudannu gamanaviṭṭu kēḷi. Modalaneyadāgi, nimma mūḷe kūḍikoḷḷalu samaya hiḍiyuttade; alliyavarege kaige bhāra hākabāradu, plāsṭar oddeyāgadaṃte nōḍikoḷḷabēku, sākaṣṭu viśrāṃti tegedukoḷḷabēku. Eraḍaneyadāgi, ūṭadalli uppu kaḍime, karida tiṃḍi kaḍime, sihi kaḍime irali; tiṃḍiyannu biṭṭubiḍabāradu. Mūraneyadāgi, mātregaḷannu krama tappadaṃte tegedukoḷḷabēku; marevu iddare yārādarū nenapisali. Plāsṭar tegeda naṃtara kaige phisiyōtherapi bēkāguttade; adara bagge āga hēḷuttēne. Idellavannū nānu nimma mēle hēruttilla; nīvu oppidare mātra idu naḍeyuttade, yākeṃdare abhyāsa badalāyisuvavaru nīvē."
+    en: "Now please listen carefully to what I say. First, your bone will take time to knit; until then you must not put weight on the hand, you must see that the plaster does not get wet, and you must take enough rest. Second, let there be less salt, less fried snacks and fewer sweets in your food; you should not skip breakfast. Third, you must take the tablets regularly without a break; if there is forgetfulness, someone should remind you. After the plaster comes off the hand will need physiotherapy; I will tell you about that then. I am not imposing all this on you; it will work only if you agree, because the one who changes the habits is you yourself."
+  - who: keshava
+    t: "ಉಪ್ಪು ಕಡಿಮೆ ಅಂದ್ರೆ ಊಟದಲ್ಲಿ ರುಚಿಯೇ ಇರಲ್ಲ ಡಾಕ್ಟರ್. ಈಗಲೇ ರುಚಿ ಇಲ್ಲ ಅನ್ನಿಸ್ತಿದೆ."
+    tr: "Uppu kaḍime aṃdre ūṭadalli ruchiyē iralla ḍākṭar. Īgalē ruchi illa annistide."
+    en: "Less salt means there will be no taste at all in the meal, Doctor. Even now it seems to have no taste."
+  - who: revathi
+    t: "ಕೆಲವು ದಿನ ಹಾಗೆ ಅನ್ನಿಸುತ್ತದೆ; ನಾಲಿಗೆ ನಿಧಾನವಾಗಿ ಒಗ್ಗಿಕೊಳ್ಳುತ್ತದೆ. ಅಭ್ಯಾಸ ಬದಲಾಯಿಸುವುದು ಕಷ್ಟ, ನಿಜ. ಆದರೆ ಆಗದ ಕೆಲಸವಲ್ಲ."
+    tr: "Kelavu dina hāge annisuttade; nālige nidhānavāgi oggikoḷḷuttade. Abhyāsa badalāyisuvudu kaṣṭa, nija. Ādare āgada kelasavalla."
+    en: "For a few days it will feel so; the tongue gets used to it slowly. Changing a habit is hard, true. But it is not impossible."
+  - who: keshava
+    t: "ಸರಿ, ಪ್ರಯತ್ನ ಮಾಡ್ತೀನಿ. ಆದ್ರೆ ನಡೆಯೋದು ಹೇಗೆ? ಮೊಣಕಾಲು ನನ್ನ ಮಾತು ಕೇಳಲ್ಲ."
+    tr: "Sari, prayatna māḍtīni. Ādre naḍeyōdu hēge? Moṇakālu nanna mātu kēḷalla."
+    en: "Fine, I'll try. But how am I to walk? The knee doesn't listen to me."
+  - who: revathi
+    t: "ಈಗ ಮೆಟ್ಟಿಲು ಬೇಡ. ಸಮತಟ್ಟಾದ ದಾರಿಯಲ್ಲಿ ಯಾರಾದರೂ ಜೊತೆಯಲ್ಲಿದ್ದಾಗ ಸ್ವಲ್ಪ ದೂರ ನಡೆಯಿರಿ. ಮೊದಲು ಸ್ವಲ್ಪ ಸಾಕು."
+    tr: "Īga meṭṭilu bēḍa. Samataṭṭāda dāriyalli yārādarū joteyalliddāga svalpa dūra naḍeyiri. Modalu svalpa sāku."
+    en: "No stairs for now. Walk a short distance on level ground when someone is with you. A little is enough at first."
+  - who: revathi
+    t: "ಈಗ ಅತ್ಯಂತ ಮುಖ್ಯವಾದ ಮಾತು. ಕೇಶವ ಅವರೇ, ನಾನು ನಿಮ್ಮನ್ನು ಹೆದರಿಸುವುದಕ್ಕಾಗಿ ಹೇಳುತ್ತಿಲ್ಲ. ನೀವೇ ಈಗ ಹೇಳಿದ್ದನ್ನು ನೋಡಿ: ಒಬ್ಬರೇ ಊಟ, ಸರಿಯಾಗಿ ಬಾರದ ನಿದ್ದೆ, ಎದ್ದು ನಿಂತಾಗ ತಲೆ ಸುತ್ತು, ಮಾತ್ರೆ ಮರೆಯುವುದು, ನಡೆಯುವುದನ್ನೇ ಬಿಟ್ಟಿರುವುದು. ಇವೆಲ್ಲ ಒಂದೊಂದಾಗಿ ಸಣ್ಣ ವಿಷಯಗಳು. ಆದರೆ ಒಟ್ಟಿಗೆ ಸೇರಿದರೆ ಇನ್ನೊಮ್ಮೆ ಬೀಳುವ ಅಪಾಯ ಹೆಚ್ಚು. ಮುಂದಿನ ಕೆಲವು ತಿಂಗಳು ಒಬ್ಬರೇ ಇರುವುದು ಅಪಾಯ. ದಿನಾ ಯಾರಾದರೂ ನೋಡಲಿ, ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ ನಿಮ್ಮ ಜೊತೆ ಮಾತಾಡಲಿ; ಕನಿಷ್ಠ ಅಷ್ಟಾದರೂ ಬೇಕು. ಇದನ್ನು ನಿಗಾ ಇಡುವುದು ಅಂತ ಅಲ್ಲ, ಕಾಳಜಿ ಅಂತ ತೆಗೆದುಕೊಳ್ಳಿ; ಕಾಳಜಿಯನ್ನು ಸ್ವೀಕರಿಸುವುದು ಕೂಡ ಒಂದು ಬಲ."
+    tr: "Īga atyaṃta mukhyavāda mātu. Kēśava avarē, nānu nimmannu hedarisuvudakkāgi hēḷuttilla. Nīvē īga hēḷiddannu nōḍi: obbarē ūṭa, sariyāgi bārada nidde, eddu niṃtāga tale suttu, mātre mareyuvudu, naḍeyuvudannē biṭṭiruvudu. Ivella oṃdoṃdāgi saṇṇa viṣayagaḷu. Ādare oṭṭige sēridare innomme bīḷuva apāya hechchu. Muṃdina kelavu tiṃgaḷu obbarē iruvudu apāya. Dinā yārādarū nōḍali, beḷigge mattu saṃje nimma jote mātāḍali; kaniṣṭha aṣṭādarū bēku. Idannu nigā iḍuvudu aṃta alla, kāḷaji aṃta tegedukoḷḷi; kāḷajiyannu svīkarisuvudu kūḍa oṃdu bala."
+    en: "Now the most important thing. Keshava-avare, I am not saying this to frighten you. Look at what you yourself have said just now: meals alone, sleep that does not come properly, dizziness on standing up, forgetting tablets, having given up walking. Each of these is a small matter by itself. But when they come together, the risk of falling once more is greater. For the next few months, being alone is risky. Let someone look in on you every day, let someone talk with you morning and evening; at least that much is needed. Take this not as keeping watch but as care; accepting care is also a kind of strength."
+  - who: prakash
+    t: "ಅರ್ಥ ಆಯ್ತು ಡಾಕ್ಟರ್. ಅದನ್ನ ನಾನು ನೋಡ್ಕೊಳ್ತೀನಿ."
+    tr: "Artha āytu ḍākṭar. Adanna nānu nōḍkoḷtīni."
+    en: "I understand, Doctor. I will see to that."
+  - who: revathi
+    t: "ಒಳ್ಳೆಯದು ಪ್ರಕಾಶ್ ಅವರೇ. ಆದರೆ ‘ನೋಡಿಕೊಳ್ಳುತ್ತೇನೆ’ ಅಂದರೆ ದಿನಾ ನೋಡುವುದು; ವಾರಕ್ಕೊಂದು ಫೋನ್ ಸಾಕಾಗದು."
+    tr: "Oḷḷeyadu Prakāś avarē. Ādare ‘Nōḍikoḷḷuttēne’ aṃdare dinā nōḍuvudu; vārakkoṃdu phōn sākāgadu."
+    en: "Good, Prakash-avare. But ‘I will look after him’ means looking in every day; one phone call a week will not be enough."
+  - who: keshava
+    t: "ಡಾಕ್ಟರ್ ಹೇಳಿದ್ದು ನನಗೂ ಅರ್ಥ ಆಯ್ತು. ನನ್ನನ್ನ ಹೆದರಿಸ್ತಿಲ್ಲ ಅಂತಲೂ ಗೊತ್ತು. ಆದ್ರೆ ಮನೆಗೆ ಹೋದ ಮೇಲೆ ಏನಾಗಬೇಕು ಅಂತ ನಾನು ಇನ್ನೂ ಯೋಚಿಸಬೇಕು."
+    tr: "Ḍākṭar hēḷiddu nanagū artha āytu. Nannanna hedaristilla aṃtalū gottu. Ādre manege hōda mēle ēnāgabēku aṃta nānu innū yōchisabēku."
+    en: "I understood what the Doctor said. I also know she isn't trying to frighten me. But I still have to think what should happen once I go home."
+  - who: revathi
+    t: "ಯೋಚಿಸಿ, ಅವಸರ ಇಲ್ಲ. ಮೂರು ತಿಂಗಳ ನಂತರ ಬನ್ನಿ; ಅದಕ್ಕೆ ಮೊದಲು ರಕ್ತ ಪರೀಕ್ಷೆಯ ವರದಿ ಬಂದ ಮೇಲೆ ಒಮ್ಮೆ ತೋರಿಸಿ. ಎದೆ ನೋವು ಅಥವಾ ಉಸಿರು ಕಟ್ಟಿದಂತೆ ಆದರೆ ತಡ ಮಾಡದೆ ಕರೆ ಮಾಡಿ."
+    tr: "Yōchisi, avasara illa. Mūru tiṃgaḷa naṃtara banni; adakke modalu rakta parīkṣeya varadi baṃda mēle omme tōrisi. Ede nōvu athavā usiru kaṭṭidaṃte ādare taḍa māḍade kare māḍi."
+    en: "Do think; there is no hurry. Come after three months; before that, show me once when the blood test report is ready. If there is chest pain or a feeling of breathlessness, call without delay."
+  - who: keshava
+    t: "ಧನ್ಯವಾದ ಡಾಕ್ಟರ್. ನೀವು ಮೇಷ್ಟ್ರ ಹಾಗೇ ಕ್ರಮವಾಗಿ ಹೇಳಿದ್ರಿ."
+    tr: "Dhanyavāda ḍākṭar. Nīvu mēṣṭra hāgē kramavāgi hēḷidri."
+    en: "Thank you, Doctor. You spoke in order, like a teacher."
+  - who: prakash
+    t: "ಅಪ್ಪ, ಡಾಕ್ಟರ್ ಹೇಳಿದ್ದನ್ನ ಲತಾ ಮತ್ತು ನಾನು ಬರೆದಿಟ್ಟುಕೊಳ್ತೀವಿ. ನೀವು ನನಗೊಂದು ಮಾತು ಕೊಡಿ: ಇನ್ನು ಮೇಲೆ ಏನಾದ್ರೂ ಆದ್ರೆ ಅದೇ ದಿನ ಹೇಳ್ತೀರಿ."
+    tr: "Appa, ḍākṭar hēḷiddanna Latā mattu nānu barediṭṭukoḷtīvi. Nīvu nanagoṃdu mātu koḍi: innu mēle ēnādrū ādre adē dina hēḷtīri."
+    en: "Appa, Latha and I will write down what the Doctor said. Give me one promise: from now on, if anything happens, you will tell the same day."
+  - who: keshava
+    t: "ಕೊಡ್ತೀನಿ ಪ್ರಕಾಶ. ಇದು ನಾನು ಈ ಸಲ ಕಲಿತ ಪಾಠ."
+    tr: "Koḍtīni Prakāśa. Idu nānu ī sala kalita pāṭha."
+    en: "I give it, Prakash. This is the lesson I have learnt this time."
+  - section: "Home: the timetable, and what the evenings are like"
+    learn: "polite refusal ↔ honest opening: nānu innū magu alla (I am not a child yet) · hēge hēḷōdu, oṃtharā… (how to say it, it's sort of…) · hāgēnilla, ādre… (it isn't so, but…) · feelings: hṛdaya bhāra āgide (the heart is heavy) · manassu bichchi mātāḍu (open up) · niyamitavāgi (regularly) · abhyāsa biḍu (to break a habit)"
+  - scene: "The same day, about one in the afternoon. Prakash's flat. Latha has taken a half day and come home; Prakash phoned her from the clinic. On the dining table lies a sheet of paper on which she has written a timetable in a firm hand. Ananya, back from college, stands in the kitchen doorway."
+  - who: latha
+    t: "ಮಾವ, ಡಾಕ್ಟರ್ ಹೇಳಿದ್ದನ್ನ ಪ್ರಕಾಶ್ ಫೋನಲ್ಲಿ ಹೇಳಿದ್ರು, ನಾನು ಒಂದು ಪಟ್ಟಿ ಮಾಡಿದ್ದೀನಿ. ಬೆಳಿಗ್ಗೆ ಏಳೂವರೆಗೆ ಚಹಾ, ಎಂಟೂವರೆಗೆ ತಿಂಡಿ, ಆಮೇಲೆ ಮಾತ್ರೆ. ಮಧ್ಯಾಹ್ನ ಒಂದು ಗಂಟೆಗೆ ಊಟ, ಆಮೇಲೆ ಸ್ವಲ್ಪ ನಿದ್ದೆ. ಸಂಜೆ ನಾಲ್ಕು ಗಂಟೆಗೆ ಚಹಾ, ಆಮೇಲೆ ಅನನ್ಯ ಜೊತೆ ಕಟ್ಟಡದ ಕೆಳಗೆ ಸ್ವಲ್ಪ ನಡಿಗೆ. ರಾತ್ರಿ ಊಟ ಎಂಟು ಗಂಟೆಗೆ, ಉಪ್ಪು ಕಡಿಮೆ ಹಾಕಿ ಅಡುಗೆ ಮಾಡ್ತೀನಿ. ಇದನ್ನ ಫ್ರಿಜ್ ಮೇಲೆ ಹಾಕ್ತೀನಿ, ಎಲ್ಲರಿಗೂ ಕಾಣುತ್ತೆ. ಮಾವ, ಬೇಸರ ಮಾಡ್ಕೋಬೇಡಿ, ಇದು ಪ್ರಾರಂಭದ ಪಟ್ಟಿ ಅಷ್ಟೇ, ನೀವು ಹೇಳಿದ ಹಾಗೆ ಬದಲಾಯಿಸ್ತೀನಿ."
+    tr: "Māva, ḍākṭar hēḷiddanna Prakāś phōnalli hēḷidru, nānu oṃdu paṭṭi māḍiddīni. Beḷigge ēḷūvarege chahā, eṃṭūvarege tiṃḍi, āmēle mātre. Madhyāhna oṃdu gaṃṭege ūṭa, āmēle svalpa nidde. Saṃje nālku gaṃṭege chahā, āmēle Ananya jote kaṭṭaḍada keḷage svalpa naḍige. Rātri ūṭa eṃṭu gaṃṭege, uppu kaḍime hāki aḍuge māḍtīni. Idanna phrij mēle hāktīni, ellarigū kāṇutte. Māva, bēsara māḍkōbēḍi, idu prāraṃbhada paṭṭi aṣṭē, nīvu hēḷida hāge badalāyistīni."
+    en: "Mava, Prakash told me over the phone what the Doctor said, and I have made a list. Tea at seven-thirty in the morning, breakfast at eight-thirty, then the tablet. Lunch at one in the afternoon, then a little rest. Tea at four in the evening, then a short walk below the building with Ananya. Dinner at eight at night; I'll cook it with less salt. I'll put this on the fridge so that everybody can see it. Mava, please don't mind; this is only a first list, and I'll change it as you say."
+  - who: keshava
+    t: "ಇದೇನು, ಶಾಲೆಯ ಪಿರಿಯಡ್ ಟೈಂ ಟೇಬಲ್ ತರ ಇದೆಯಲ್ಲ! ನಾನೇ ಮೂವತ್ತೈದು ವರ್ಷ ಟೈಂ ಟೇಬಲ್ ಮಾಡಿದವನು. ನಾನು ಇನ್ನೂ ಮಗು ಅಲ್ಲ ಲತಾ, ಯಾವಾಗ ಏನು ಮಾಡಬೇಕು ಅಂತ ನನಗೇ ಗೊತ್ತು. ಇದನ್ನ ನೋಡಿದ್ರೆ ನಾನು ಯಾರದೋ ವಿದ್ಯಾರ್ಥಿ ಆದ ಹಾಗಿದೆ."
+    tr: "Idēnu, śāleya piriyaḍ ṭaiṃ ṭēbal tara ideyalla! Nānē mūvattaidu varṣa ṭaiṃ ṭēbal māḍidavanu. Nānu innū magu alla Latā, yāvāga ēnu māḍabēku aṃta nanagē gottu. Idanna nōḍidre nānu yāradō vidyārthi āda hāgide."
+    en: "What is this, it's like a school period timetable! I am the one who made timetables for thirty-five years. I am not a child yet, Latha; I know myself what is to be done when. Seeing this, I feel like somebody's pupil."
+  - who: ananya
+    t: "ಅಜ್ಜ, ನಿಮ್ಮ ಶಾಲೆಯಲ್ಲಿ ಟೈಂ ಟೇಬಲ್ ಇರ್ತಿತ್ತಲ್ಲ, ಎಲ್ಲರೂ ಅದಕ್ಕೆ ಹೊಂದಿಕೊಳ್ತಿದ್ರು ತಾನೇ?"
+    tr: "Ajja, nimma śāleyalli ṭaiṃ ṭēbal irtittalla, ellarū adakke hoṃdikoḷtidru tānē?"
+    en: "Ajja, there was a timetable in your school, and everyone used to fit in with it, didn't they?"
+  - who: keshava
+    t: "ಹೌದು. ಆದ್ರೆ ಅದನ್ನ ನಾನೇ ಮಾಡ್ತಿದ್ದೆ. ಬೇರೆಯವರು ನಮ್ಮ ಮೇಲೆ ಹೇರಿದ್ರೆ ಬೇರೆ ಅನ್ನಿಸುತ್ತೆ."
+    tr: "Haudu. Ādre adanna nānē māḍtidde. Bēreyavaru namma mēle hēridre bēre annisutte."
+    en: "Yes. But I was the one who made it. When others impose one on us, it feels different."
+  - who: latha
+    t: "ಮಾವ, ನಿಮ್ಮನ್ನ ಮಗು ಅಂತ ನಾನು ಅಂದುಕೊಂಡಿಲ್ಲ. ಆದ್ರೆ ಡಾಕ್ಟರ್ ಹೇಳಿದ್ರಲ್ಲ, ಮರೆವು ಇದೆ ಅಂತ. ಮನೆಯಲ್ಲಿ ಎಲ್ಲರಿಗೂ ಒಂದು ಕ್ರಮ ಇದ್ರೆ ಸುಲಭ ಅಂತ ಇದನ್ನ ಮಾಡಿದ್ದು, ಅಷ್ಟೇ. ನಿಮ್ಮನ್ನ ಕಟ್ಟಿ ಹಾಕೋ ಉದ್ದೇಶ ನನಗೆ ಇಲ್ಲ."
+    tr: "Māva, nimmanna magu aṃta nānu aṃdukoṃḍilla. Ādre ḍākṭar hēḷidralla, marevu ide aṃta. Maneyalli ellarigū oṃdu krama idre sulabha aṃta idanna māḍiddu, aṣṭē. Nimmanna kaṭṭi hākō uddēśa nanage illa."
+    en: "Mava, I don't think of you as a child. But the Doctor said, didn't she, that there is forgetfulness. I made this thinking that if everyone in the house has one order, it is easier; that's all. I have no intention of tying you down."
+  - who: keshava
+    t: "ನೀನು ಒಳ್ಳೆಯ ಉದ್ದೇಶದಿಂದ ಮಾಡಿದ್ದು ನನಗೆ ಗೊತ್ತು ಲತಾ. ಆದ್ರೆ ನನ್ನನ್ನ ಒಂದು ಪಟ್ಟಿಯ ಒಳಗೆ ಹಾಕೋದು ನನಗೆ ಇಷ್ಟ ಆಗ್ತಿಲ್ಲ."
+    tr: "Nīnu oḷḷeya uddēśadiṃda māḍiddu nanage gottu Latā. Ādre nannanna oṃdu paṭṭiya oḷage hākōdu nanage iṣṭa āgtilla."
+    en: "I know you did it with a good intention, Latha. But I don't like being put inside a list."
+  - who: latha
+    t: "ಮಾವ, ನೀವು ಹೇಳಿದ್ದು ಸರಿ. ನಾನು ನಿಮ್ಮನ್ನ ಕೇಳದೆ ಮಾಡಿದೆ. ಈಗ ನೀವೇ ಹೇಳಿ, ಯಾವ ಹೊತ್ತು ಬದಲಾಯಿಸಬೇಕು?"
+    tr: "Māva, nīvu hēḷiddu sari. Nānu nimmanna kēḷade māḍide. Īga nīvē hēḷi, yāva hottu badalāyisabēku?"
+    en: "Mava, you are right. I made it without asking you. Now you tell me, which time should be changed?"
+  - who: prakash
+    t: "ಅಪ್ಪ… ಇರಲಿ. ನೀವು ಹೇಳಿದ ಹಾಗೇ ಆಗಲಿ. ಪಟ್ಟಿಯನ್ನ ನಿಮ್ಮ ಇಷ್ಟಕ್ಕೆ ತಕ್ಕ ಹಾಗೆ ಬದಲಾಯಿಸೋಣ."
+    tr: "Appa… Irali. Nīvu hēḷida hāgē āgali. Paṭṭiyanna nimma iṣṭakke takka hāge badalāyisōṇa."
+    en: "Appa… never mind. Let it be as you say. We'll change the list to suit your liking."
+  - who: keshava
+    t: "ಹೂಂ. ಲತಾ, ನನ್ನ ಕೋಪ ನಿನ್ನ ಮೇಲಲ್ಲ, ನನ್ನ ಮೇಲೇ. ಡಾಕ್ಟರ್ ಮುಂದೆ ನಾನು ಎಲ್ಲಾ ಹೇಳಿದೆ, ಆದ್ರೆ ಒಂದು ವಿಷಯ ಬಿಟ್ಟೆ. ಅದನ್ನ ಈಗ ನಿಮ್ಮ ಮುಂದೆ ಹೇಳ್ತೀನಿ."
+    tr: "Hūṃ. Latā, nanna kōpa ninna mēlalla, nanna mēlē. Ḍākṭar muṃde nānu ellā hēḷide, ādre oṃdu viṣaya biṭṭe. Adanna īga nimma muṃde hēḷtīni."
+    en: "Hmm. Latha, my anger is not at you, it is at myself. In front of the Doctor I told everything, but I left out one thing. I'll tell it now in front of you."
+  - who: keshava
+    t: "ಹೇಗೆ ಹೇಳೋದು, ಒಂಥರಾ ಕಷ್ಟ. ಸಂಜೆ ಆರು ಗಂಟೆ ಆದ ಮೇಲೆ ಆ ಮನೆ ತುಂಬಾ ದೊಡ್ಡದಾಗಿ ಕಾಣುತ್ತೆ. ಶಾರದಾ ಇದ್ದಾಗ ಸಂಜೆ ಕಾಫಿ ನಾವಿಬ್ಬರೂ ಜಗುಲಿಯಲ್ಲೇ ಕುಡೀತಿದ್ವಿ, ಏನೂ ಮಾತಾಡದೆ ಇದ್ರೂ ಸಾಕಾಗ್ತಿತ್ತು. ಈಗ ದೀಪ ಹಚ್ಚಿದ ಮೇಲೆ ಏನು ಮಾಡೋದು ಅಂತ ಗೊತ್ತಾಗಲ್ಲ. ರೇಡಿಯೋ ಹಾಕ್ತೀನಿ, ಆದ್ರೆ ಅದರ ಮಾತು ಕಿವಿಯೊಳಗೆ ಹೋಗಲ್ಲ. ಹಗಲು ಹೇಗೋ ಕಳೆಯುತ್ತೆ, ಆದ್ರೆ ಸಂಜೆ ಮತ್ತು ರಾತ್ರಿ ತುಂಬಾ ಉದ್ದ. ಅದಕ್ಕೇ ತಡವಾಗಿ ಮಲಗೋದು. ಹೃದಯ ಭಾರ ಆಗಿದೆ ಅನ್ನೋ ಮಾತು ಪುಸ್ತಕದಲ್ಲಿ ಓದಿದ್ದೆ. ಈಗ ಅದರ ಅರ್ಥ ಗೊತ್ತಾಯ್ತು."
+    tr: "Hēge hēḷōdu, oṃtharā kaṣṭa. Saṃje āru gaṃṭe āda mēle ā mane tuṃbā doḍḍadāgi kāṇutte. Śāradā iddāga saṃje kāphi nāvibbarū jaguliyallē kuḍītidvi, ēnū mātāḍade idrū sākāgtittu. Īga dīpa hachchida mēle ēnu māḍōdu aṃta gottāgalla. Rēḍiyō hāktīni, ādre adara mātu kiviyoḷage hōgalla. Hagalu hēgō kaḷeyutte, ādre saṃje mattu rātri tuṃbā udda. Adakkē taḍavāgi malagōdu. Hṛdaya bhāra āgide annō mātu pustakadalli ōdidde. Īga adara artha gottāytu."
+    en: "How to say it, it's hard in a way. After six in the evening that house looks very big. When Sharada was there we both drank the evening coffee right there on the veranda, and even without saying anything it was enough. Now, after lighting the lamp, I don't know what to do. I put on the radio, but its talk does not go into my ears. The daytime somehow passes, but the evening and the night are very long. That is why I go to bed late. I had read the phrase ‘the heart has become heavy’ in books. Now I know its meaning."
+  - who: prakash
+    t: "ಅಪ್ಪ, ಇಷ್ಟು ತಿಂಗಳು ನಾನು ಫೋನ್ ಮಾಡಿದ್ದು ಬೆಳಿಗ್ಗೆ ಆಫೀಸಿಗೆ ಹೋಗೋ ದಾರಿಯಲ್ಲಿ. ಸಂಜೆ ಒಂದು ಸಲವೂ ಮಾಡಿರಲಿಲ್ಲ."
+    tr: "Appa, iṣṭu tiṃgaḷu nānu phōn māḍiddu beḷigge āphīsige hōgō dāriyalli. Saṃje oṃdu salavū māḍiralilla."
+    en: "Appa, all these months I phoned only in the morning on my way to the office. In the evening I did not phone even once."
+  - who: keshava
+    t: "ಸಂಜೆ ನೀನು ಸುಸ್ತಾಗಿರ್ತೀಯಾ ಅಂತ ಗೊತ್ತು, ಅದಕ್ಕೇ ಹೇಳ್ತಿರಲಿಲ್ಲ. ತಪ್ಪು ನಿನ್ನದಲ್ಲ."
+    tr: "Saṃje nīnu sustāgirtīyā aṃta gottu, adakkē hēḷtiralilla. Tappu ninnadalla."
+    en: "I know you are tired in the evening, so I did not say. The fault is not yours."
+  - who: latha
+    t: "ಮಾವ, ಇದನ್ನ ನೀವು ಇಷ್ಟು ದಿನ ಯಾರಿಗೂ ಹೇಳಲಿಲ್ಲ ಅಲ್ವಾ?"
+    tr: "Māva, idanna nīvu iṣṭu dina yārigū hēḷalilla alvā?"
+    en: "Mava, you didn't tell this to anyone all these days, did you?"
+  - who: keshava
+    t: "ಇಲ್ಲ. ಮಾತಾಡಿದ್ರೆ ನಿಮಗೆ ಹೊರೆ ಆಗುತ್ತೆ ಅಂತ ಅನ್ನಿಸ್ತಿತ್ತು. ಈಗ ಮನಸ್ಸು ಬಿಚ್ಚಿ ಹೇಳಿದ ಮೇಲೆ ಸ್ವಲ್ಪ ಹಗುರ ಆದ ಹಾಗಿದೆ."
+    tr: "Illa. Mātāḍidre nimage hore āgutte aṃta annistittu. Īga manassu bichchi hēḷida mēle svalpa hagura āda hāgide."
+    en: "No. I used to feel that talking would become a burden to you. Now that I've said it openly, I feel a little lighter."
+  - who: latha
+    t: "ಮಾವ, ಈ ಮನೆಯಲ್ಲಿ ಸಂಜೆ ಐದೂವರೆಯಿಂದ ಏಳೂವರೆ ತನಕ ಯಾರಾದರೂ ಇರ್ತಾರೆ. ಟಿವಿ ಬೇಡ ಅಂದ್ರೆ ಬೇಡ, ಒಟ್ಟಿಗೆ ಕೂತು ಮಾತಾಡೋಣ."
+    tr: "Māva, ī maneyalli saṃje aidūvareyiṃda ēḷūvare tanaka yārādarū irtāre. Ṭivi bēḍa aṃdre bēḍa, oṭṭige kūtu mātāḍōṇa."
+    en: "Mava, in this house somebody will be there from five-thirty to seven-thirty in the evening. If you don't want the TV, no TV; let us sit together and talk."
+  - who: keshava
+    t: "ಮಾತಾಡೋದು ಅಂದ್ರೆ ನನಗೆ ಹೇಳೋಕೆ ಏನು ಉಳೀತು ಅಂತಲೇ ಗೊತ್ತಿಲ್ಲ. ಆದ್ರೆ ನೀವು ಕೇಳಿದ್ರೆ ಹೇಳ್ತೀನಿ."
+    tr: "Mātāḍōdu aṃdre nanage hēḷōke ēnu uḷītu aṃtalē gottilla. Ādre nīvu kēḷidre hēḷtīni."
+    en: "About talking, I don't even know what I have left to say. But if you ask, I'll tell."
+  - who: ananya
+    t: "ಅಜ್ಜ, ಈ ವಾರ ಸಂಜೆ ನಾವೆಲ್ಲಾ ಇರ್ತೀವಿ. ನಾನು ನನ್ನ ಅಸೈನ್ಮೆಂಟ್ ನಿಮ್ಮ ಪಕ್ಕ ಕೂತು ಬರೀತೀನಿ, ನೀವು ಮಾತಾಡ್ತಾ ಇರಿ."
+    tr: "Ajja, ī vāra saṃje nāvellā irtīvi. Nānu nanna asainmeṃṭ nimma pakka kūtu barītīni, nīvu mātāḍtā iri."
+    en: "Ajja, this week we will all be here in the evenings. I'll write my assignment sitting next to you; you keep talking."
+  - who: ananya
+    t: "ಅಜ್ಜ, ಹಿಂದೆ ಅಜ್ಜಿ ಇದ್ದಾಗ ನಿಮ್ಮ ಸಂಜೆ ಹೇಗಿರ್ತಿತ್ತು?"
+    tr: "Ajja, hiṃde ajji iddāga nimma saṃje hēgirtittu?"
+    en: "Ajja, when Ajji was there, how were your evenings?"
+  - who: keshava
+    t: "ಆರು ಗಂಟೆಗೆ ದೀಪ, ಆರೂವರೆಗೆ ಕಾಫಿ, ಏಳು ಗಂಟೆಗೆ ಸುದ್ದಿ. ಅಷ್ಟೇ, ಆದ್ರೆ ಅದು ಸಾಕಿತ್ತು. ಬಾಕಿ ಇನ್ನೊಂದು ದಿನ ಹೇಳ್ತೀನಿ."
+    tr: "Āru gaṃṭege dīpa, ārūvarege kāphi, ēḷu gaṃṭege suddi. Aṣṭē, ādre adu sākittu. Bāki innoṃdu dina hēḷtīni."
+    en: "The lamp at six, coffee at six-thirty, the news at seven. That is all, but it was enough. The rest I'll tell another day."
+  - who: prakash
+    t: "ಲತಾ, ಪಟ್ಟಿಯಲ್ಲಿ ಸಂಜೆ ಭಾಗಕ್ಕೆ ‘ಮನೆಯವರ ಜೊತೆ ಕೂತು ಕಾಫಿ’ ಅಂತ ಬರೆ. ಉಳಿದದ್ದು ಅಪ್ಪ ಹೇಳಿದ ಹಾಗೆ."
+    tr: "Latā, paṭṭiyalli saṃje bhāgakke ‘Maneyavara jote kūtu kāphi’ aṃta bare. Uḷidaddu appa hēḷida hāge."
+    en: "Latha, in the list, for the evening part write ‘coffee sitting together with the family’. The rest as Appa says."
+  - who: prakash
+    t: "ಅಪ್ಪ, ಈ ವಾರ ಸಂಜೆ ಆರು ಗಂಟೆಗೆ ನಾನು ಮನೆಯಲ್ಲಿ ಇರ್ತೀನಿ. ಏನೇ ಆದ್ರೂ."
+    tr: "Appa, ī vāra saṃje āru gaṃṭege nānu maneyalli irtīni. Ēnē ādrū."
+    en: "Appa, this week at six in the evening I will be at home. Whatever happens."
+  - who: keshava
+    t: "ಸರಿ ಪ್ರಕಾಶ."
+    tr: "Sari Prakāśa."
+    en: "All right, Prakash."
+  - who: latha
+    t: "ಬರೆದೆ ಮಾವ. ಇದನ್ನ ಫ್ರಿಜ್ ಮೇಲೆ ಹಾಕಿದ್ದೀನಿ. ಪ್ರತಿ ಸಂಜೆ ಎಲ್ಲರೂ ಕೂತು ಕಾಫಿ ಕುಡಿಯೋಣ."
+    tr: "Barede māva. Idanna phrij mēle hākiddīni. Prati saṃje ellarū kūtu kāphi kuḍiyōṇa."
+    en: "I've written it, Mava. I've put it up on the fridge. Every evening let us all sit and have coffee together."
+  - who: latha
+    t: "ಮಾವ, ನಿಮ್ಮ ಹಳೆಯ ಕ್ರಮಕ್ಕೆ ಹೊಂದುವ ಹಾಗೆ ಪಟ್ಟಿ ಬದಲಾಯಿಸ್ತೀನಿ. ಇವತ್ತು ರಾತ್ರಿ ಒಂದು ಸಲ ನಿಮ್ಮ ದಿನವನ್ನ ಕ್ರಮವಾಗಿ ಹೇಳ್ತೀರಾ?"
+    tr: "Māva, nimma haḷeya kramakke hoṃduva hāge paṭṭi badalāyistīni. Ivattu rātri oṃdu sala nimma dinavanna kramavāgi hēḷtīrā?"
+    en: "Mava, I'll change the list to fit your old routine. Tonight, will you tell your day once in order?"
+  - who: keshava
+    t: "ಆಯ್ತು ಲತಾ. ಊಟ ಆದ ಮೇಲೆ ಹೇಳ್ತೀನಿ."
+    tr: "Āytu Latā. Ūṭa āda mēle hēḷtīni."
+    en: "All right, Latha. After dinner I'll tell it."
+  - section: "Model retelling: Keshava describes his day before the fall"
+    learn: "MODEL RETELLING — shadow this. Describing a routine in order: beḷigge edda takṣaṇa… āmēle… madhyāhnada hottige… rātri āgtā āgtā… · hiṃde nānu… īga mātra… · ittīchege · yāvāgalū / ommomme / aparūpakke · hēge hēḷōdu, oṃtharā…"
+  - scene: "Model retelling — shadow this. Wednesday night, after dinner. Latha wants to adjust the timetable around his own old order, and Ananya is recording. Keshava sits with his shawl and tells, slowly and clearly, what an ordinary day used to be before the fall."
+  - who: keshava
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳಿ. ಬೆಳಿಗ್ಗೆ ಎದ್ದ ತಕ್ಷಣ ನಾನು ಮುಖ ತೊಳೆದು ಪ್ರಾಣಾಯಾಮ ಮಾಡ್ತಿದ್ದೆ, ಆಮೇಲೆ ದೇವರ ಕೋಣೆಯಲ್ಲಿ ದೀಪ ಹಚ್ಚಿ ಪೂಜೆ ಮಾಡ್ತಿದ್ದೆ. ಅದಾದ ಮೇಲೆ ಜಗುಲಿಯಲ್ಲಿ ಕೂತು ಪತ್ರಿಕೆ ಓದ್ತಾ ಚಹಾ ಕುಡೀತಿದ್ದೆ. ತಿಂಡಿ ನಾನೇ ಮಾಡಿಕೊಳ್ತಿದ್ದೆ, ಆದ್ರೆ ಇತ್ತೀಚೆಗೆ ಒಮ್ಮೊಮ್ಮೆ ಅದನ್ನ ಬಿಟ್ಟು ಬಿಡ್ತಿದ್ದೆ. ಹಿಂದೆ ನಾನು ಪ್ರತಿದಿನ ದೇವಸ್ಥಾನಕ್ಕೆ ನಡೆದು ಹೋಗ್ತಿದ್ದೆ, ಈಗ ಮಾತ್ರ ಮೂರು ತಿಂಗಳಿಂದ ಹೋಗಿರಲಿಲ್ಲ."
+    tr: "Hēḷtīni kēḷi. Beḷigge edda takṣaṇa nānu mukha toḷedu prāṇāyāma māḍtidde, āmēle dēvara kōṇeyalli dīpa hachchi pūje māḍtidde. Adāda mēle jaguliyalli kūtu patrike ōdtā chahā kuḍītidde. Tiṃḍi nānē māḍikoḷtidde, ādre ittīchege ommomme adanna biṭṭu biḍtidde. Hiṃde nānu pratidina dēvasthānakke naḍedu hōgtidde, īga mātra mūru tiṃgaḷiṃda hōgiralilla."
+    en: "Let me tell you, listen. As soon as I got up in the morning I used to wash my face and do pranayama, and then light the lamp in the prayer room and do pooja. After that I used to sit on the veranda and drink tea while reading the paper. I used to make breakfast myself, but lately I would sometimes skip it. Earlier I used to walk to the temple every day; now, however, for three months I had not gone."
+  - who: keshava
+    t: "ಮಧ್ಯಾಹ್ನದ ಹೊತ್ತಿಗೆ ಅನ್ನ, ಸಾರು, ಪಲ್ಯ ಮಾಡಿಕೊಂಡು ಒಬ್ಬನೇ ಊಟ ಮಾಡ್ತಿದ್ದೆ. ರುಚಿ ಇರ್ತಿರಲಿಲ್ಲ, ಹಸಿವೂ ಇರ್ತಿರಲಿಲ್ಲ. ಊಟ ಆದ ಮೇಲೆ ಒಂದು ಗಂಟೆ ನಿದ್ದೆ ಮಾಡ್ತಿದ್ದೆ. ಸಂಜೆ ತುಳಸಿ ಕಟ್ಟೆ ಮುಂದೆ ದೀಪ ಹಚ್ಚಿ, ಆರಾಮ ಕುರ್ಚಿಯಲ್ಲಿ ಕೂತು ರೇಡಿಯೋ ಕೇಳ್ತಿದ್ದೆ. ಮಾತ್ರೆಗಳನ್ನ ಯಾವಾಗಲೂ ತಗೊಳ್ತಿರಲಿಲ್ಲ, ಒಮ್ಮೊಮ್ಮೆ ಮರೆತು ಬಿಡ್ತಿದ್ದೆ. ಅಪರೂಪಕ್ಕೆ ಮಾತ್ರ ಯಾರಾದ್ರೂ ಫೋನ್ ಮಾಡಿದ್ರೆ ಮನೆ ಬಾಗಿಲು ದಾಟಿ ಹೊರಗೆ ಹೋಗ್ತಿದ್ದೆ."
+    tr: "Madhyāhnada hottige anna, sāru, palya māḍikoṃḍu obbanē ūṭa māḍtidde. Ruchi irtiralilla, hasivū irtiralilla. Ūṭa āda mēle oṃdu gaṃṭe nidde māḍtidde. Saṃje tuḷasi kaṭṭe muṃde dīpa hachchi, ārāma kurchiyalli kūtu rēḍiyō kēḷtidde. Mātregaḷanna yāvāgalū tagoḷtiralilla, ommomme maretu biḍtidde. Aparūpakke mātra yārādrū phōn māḍidre mane bāgilu dāṭi horage hōgtidde."
+    en: "By noon I used to make rice, sambar and a vegetable dish and eat alone. There was no taste and no appetite either. After the meal I used to sleep for an hour. In the evening I used to light the lamp in front of the tulsi platform, sit in the easy chair and listen to the radio. I did not always take the tablets; sometimes I used to forget them. Only rarely, when somebody phoned, would I cross the doorstep and go out."
+  - who: keshava
+    t: "ರಾತ್ರಿ ಆಗ್ತಾ ಆಗ್ತಾ ಮನೆ ಸದ್ದಿಲ್ಲದೆ ಆಗ್ತಿತ್ತು, ಗಡಿಯಾರದ ಸದ್ದು ಮಾತ್ರ ಉಳೀತಿತ್ತು. ಹೇಗೆ ಹೇಳೋದು, ಒಂಥರಾ ಖಾಲಿ ಅನ್ನಿಸ್ತಿತ್ತು. ಅದಕ್ಕೇ ನಾನು ತಡವಾಗಿ ಮಲಗ್ತಿದ್ದೆ, ಗಂಟೆಗಟ್ಟಲೆ ಹೊರಳಾಡ್ತಿದ್ದೆ, ನಾಲ್ಕು ಗಂಟೆಗೆ ಎಚ್ಚರ ಆಗ್ತಿತ್ತು. ಹೀಗೆ ದಿನಗಳು ಒಂದರ ಹಿಂದೆ ಒಂದು ಹೋಗ್ತಿದ್ದವು, ಯಾವ ದಿನ ಯಾವುದು ಅಂತ ನನಗೇ ಗೊತ್ತಾಗ್ತಿರಲಿಲ್ಲ."
+    tr: "Rātri āgtā āgtā mane saddillade āgtittu, gaḍiyārada saddu mātra uḷītittu. Hēge hēḷōdu, oṃtharā khāli annistittu. Adakkē nānu taḍavāgi malagtidde, gaṃṭegaṭṭale horaḷāḍtidde, nālku gaṃṭege echchara āgtittu. Hīge dinagaḷu oṃdara hiṃde oṃdu hōgtiddavu, yāva dina yāvudu aṃta nanagē gottāgtiralilla."
+    en: "As night came on the house would grow silent, and only the sound of the clock remained. How to say it, it felt sort of empty. That is why I used to go to bed late, toss and turn for hours, and wake at four. That is how the days used to pass, one after another, and I myself could not tell which day was which."
+  - who: keshava
+    t: "ಇದು ನನ್ನ ದಿನ. ಈಗ ನನಗೇ ಅನ್ನಿಸ್ತಿದೆ, ಇದು ಹೀಗೇ ಮುಂದುವರಿಯೋದು ಸರಿಯಲ್ಲ ಅಂತ. ಡಾಕ್ಟರ್ ಹೇಳಿದ್ದೂ ಅದೇ. ಹಾಗಾಗಿ ಹಳೆಯ ಅಭ್ಯಾಸಗಳಲ್ಲಿ ಯಾವುದು ಉಳಿಸಬೇಕು, ಯಾವುದು ಬದಲಾಯಿಸಬೇಕು ಅಂತ ನಿಮ್ಮೆಲ್ಲರ ಜೊತೆ ಕೂತು ಯೋಚಿಸಬೇಕು. ಅದಕ್ಕೆ ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಬೇಕು."
+    tr: "Idu nanna dina. Īga nanagē annistide, idu hīgē muṃduvariyōdu sariyalla aṃta. Ḍākṭar hēḷiddū adē. Hāgāgi haḷeya abhyāsagaḷalli yāvudu uḷisabēku, yāvudu badalāyisabēku aṃta nimmellara jote kūtu yōchisabēku. Adakke nanage svalpa samaya bēku."
+    en: "This is my day. Now even I feel that it is not right for this to go on like this. What the Doctor said was the same. So which of the old habits to keep and which to change, I must sit and think together with all of you. For that I need a little time."
+  - chapter: "Chapter 4 — The stain on the ceiling"
+  - section: "The stain: telling the problem in order"
+    learn: "explaining a problem step by step: viṣaya ēnaṃdre… (the thing is…) · modalu saṇṇa kale, āmēle hani haniyāgi… (first a small stain, then drop by drop…) · continuing result: hechchuttalē ide (it keeps increasing), sōrtānē ide (it keeps leaking) · dinē dinē (day by day) · causative: ripēri māḍisu (have it repaired), ṭail hākisu (have tiles laid)"
+  - scene: "Wednesday, 16 December 2026, about four in the afternoon. The bathroom of Prakash's flat. A yellowish stain the size of a plate spreads across the ceiling, the paint around it peeling; a bucket stands on the floor. Mallesh the plumber has come with a bag of tools and a short ladder. Prakash and Latha, who is home on a half day, stand at the door; Keshava watches from the passage with his arm in the sling."
+  - who: mallesh
+    t: "ನಮಸ್ಕಾರ ಸಾರ್, ನಮಸ್ಕಾರ ಮೇಡಂ. ಫೋನಲ್ಲಿ ಛಾವಣಿಯಿಂದ ನೀರು ಬರ್ತಿದೆ ಅಂದ್ರಿ. ಮೊದಲಿಂದ ಹೇಳಿ, ಯಾವಾಗ ಶುರು ಆಯ್ತು?"
+    tr: "Namaskāra sār, namaskāra mēḍaṃ. Phōnalli chhāvaṇiyiṃda nīru bartide aṃdri. Modaliṃda hēḷi, yāvāga śuru āytu?"
+    en: "Namaskara sir, namaskara madam. On the phone you said water is coming from the ceiling. Tell me from the beginning; when did it start?"
+  - who: latha
+    t: "ನಮಸ್ಕಾರ ಮಲ್ಲೇಶ್. ಚಹಾ ಬೇಕಾ?"
+    tr: "Namaskāra mallēś. Chahā bēkā?"
+    en: "Namaskara, Mallesh. Would you like tea?"
+  - who: mallesh
+    t: "ಆಮೇಲೆ ಮೇಡಂ, ಮೊದಲು ಕೆಲಸ ನೋಡ್ತೀನಿ."
+    tr: "Āmēle mēḍaṃ, modalu kelasa nōḍtīni."
+    en: "Later, madam; let me first look at the work."
+  - who: prakash
+    t: "ವಿಷಯ ಏನಂದ್ರೆ ಮಲ್ಲೇಶ್, ಸುಮಾರು ಹತ್ತು ದಿನದ ಹಿಂದೆ ಬಾತ್ರೂಮ್ ಛಾವಣಿಯಲ್ಲಿ ಒಂದು ಸಣ್ಣ ಕಲೆ ಕಾಣಿಸ್ತು, ಹಳದಿ ಬಣ್ಣದ್ದು. ಮೊದಲು ನಾನು ಅದನ್ನ ಗಮನಿಸಲಿಲ್ಲ, ಪೈಪ್ ಎಲ್ಲೋ ಸ್ವಲ್ಪ ಸೋರ್ತಿರಬೇಕು ಅಂದುಕೊಂಡೆ. ಆಮೇಲೆ ಮೂರು ನಾಲ್ಕು ದಿನದಲ್ಲಿ ಕಲೆ ದೊಡ್ಡದಾಯ್ತು, ಬಣ್ಣ ಸುಲಿಯೋಕೆ ಶುರು ಆಯ್ತು. ಕಳೆದ ಭಾನುವಾರದಿಂದ ಹನಿ ಹನಿಯಾಗಿ ನೀರು ತೊಟ್ಟಿಕ್ತಿದೆ, ಅದಕ್ಕೆ ಒಂದು ಬಕೆಟ್ ಇಟ್ಟಿದ್ದೀನಿ. ಕೊನೆಗೆ ನಿನ್ನೆ ರಾತ್ರಿ ಒಂದು ಮೂಲೆಯಲ್ಲಿ ಪಾಚಿ ಕಟ್ಟೋದು ಕಾಣಿಸ್ತು. ಈಗ ಕಲೆ ದಿನೇ ದಿನೇ ಹೆಚ್ಚುತ್ತಲೇ ಇದೆ. ಒಂದು ವಾರ ನಾವು ಸುಮ್ಮನೆ ಕಾದೆವು, ಅದೇ ನಮ್ಮ ತಪ್ಪು ಅನ್ನಿಸ್ತಿದೆ."
+    tr: "Viṣaya ēnaṃdre mallēś, sumāru hattu dinada hiṃde bātrūm chhāvaṇiyalli oṃdu saṇṇa kale kāṇistu, haḷadi baṇṇaddu. Modalu nānu adanna gamanisalilla, paip ellō svalpa sōrtirabēku aṃdukoṃḍe. Āmēle mūru nālku dinadalli kale doḍḍadāytu, baṇṇa suliyōke śuru āytu. Kaḷeda bhānuvāradiṃda hani haniyāgi nīru toṭṭiktide, adakke oṃdu bakeṭ iṭṭiddīni. Konege ninne rātri oṃdu mūleyalli pāchi kaṭṭōdu kāṇistu. Īga kale dinē dinē hechchuttalē ide. Oṃdu vāra nāvu summane kādevu, adē namma tappu annistide."
+    en: "The thing is, Mallesh, about ten days ago a small stain appeared on the bathroom ceiling, a yellowish one. At first I didn't notice it; I thought some pipe must be leaking a little somewhere. Then within three or four days the stain grew bigger and the paint began to peel. Since last Sunday water has been dripping drop by drop, and I've put a bucket for it. Finally, last night I saw moss starting to grow in one corner. Now the stain keeps growing day by day. We simply waited for a week, and I feel that was our own mistake."
+  - who: keshava
+    t: "ಹತ್ತು ದಿನ ಅಂದ್ರೆ ಕಡಿಮೆ ಅಲ್ಲ. ಆದ್ರೆ ಯಾರದ್ದು ತಪ್ಪು ಅಂತ ಈಗಲೇ ತೀರ್ಮಾನ ಮಾಡೋದು ಬೇಡ. ಮಲ್ಲೇಶ್ ಏನು ಹೇಳ್ತಾರೆ ಅಂತ ಮೊದಲು ಕೇಳೋಣ."
+    tr: "Hattu dina aṃdre kaḍime alla. Ādre yāraddu tappu aṃta īgalē tīrmāna māḍōdu bēḍa. Mallēś ēnu hēḷtāre aṃta modalu kēḷōṇa."
+    en: "Ten days is not little. But let us not decide right now whose fault it is. First let us hear what Mallesh says."
+  - who: latha
+    t: "ಇನ್ನೊಂದು ವಿಷಯ ಹೇಳ್ತೀನಿ ಮಲ್ಲೇಶ್. ಮೇಲಿನ ಮನೆಯಲ್ಲಿ ಕೆಲವು ವಾರದಿಂದ ನವೀಕರಣ ನಡೀತಿದೆ, ಡ್ರಿಲ್ ಸದ್ದು, ಸುತ್ತಿಗೆ ಶಬ್ದ ಬೆಳಿಗ್ಗೆಯಿಂದ ಸಂಜೆ ತನಕ. ಅದನ್ನ ನಾವು ಸಹಿಸ್ಕೊಂಡಿದ್ವಿ, ಯಾಕಂದ್ರೆ ಕೆಲಸ ಮುಗಿಯುತ್ತೆ ಅಂತ ಗೊತ್ತಿತ್ತು. ಆದ್ರೆ ಕಳೆದ ಹತ್ತು ದಿನದಿಂದ ಸದ್ದೇ ಇಲ್ಲ. ಅಂದ್ರೆ ಕೆಲಸ ಬಾಕಿ ಇದೆ, ಯಾರೂ ಬರ್ತಿಲ್ಲ, ಆದ್ರೆ ನೀರು ಮಾತ್ರ ನಮ್ಮ ಮನೆಗೆ ಬರ್ತಿದೆ. ಈ ವಾರ ಮಾವ ನಮ್ಮ ಮನೆಯಲ್ಲಿ ಇದ್ದಾರೆ. ಆ ನೀರು ನೆಲಕ್ಕೆ ಬಿದ್ದು ನೆಲ ಒದ್ದೆ ಆದ್ರೆ ಅವರಿಗೆ ಅಪಾಯ ಅಂತ ನನಗೆ ಭಯ ಆಗ್ತಿದೆ."
+    tr: "Innoṃdu viṣaya hēḷtīni mallēś. Mēlina maneyalli kelavu vāradiṃda navīkaraṇa naḍītide, ḍril saddu, suttige śabda beḷiggeyiṃda saṃje tanaka. Adanna nāvu sahiskoṃḍidvi, yākaṃdre kelasa mugiyutte aṃta gottittu. Ādre kaḷeda hattu dinadiṃda saddē illa. Aṃdre kelasa bāki ide, yārū bartilla, ādre nīru mātra namma manege bartide. Ī vāra māva namma maneyalli iddāre. Ā nīru nelakke biddu nela odde ādre avarige apāya aṃta nanage bhaya āgtide."
+    en: "I'll tell you another thing, Mallesh. In the house upstairs renovation has been going on for some weeks, the noise of the drill and the hammering from morning till evening. We put up with it, because we knew the work would end. But for the last ten days there has been no noise at all. That means the work is pending, nobody is coming, but the water alone keeps coming into our house. Mava is with us this week. If that water falls on the floor and makes it wet, it is dangerous for him; that is what I fear."
+  - who: mallesh
+    t: "ಹೂಂ, ಅರ್ಥ ಆಯ್ತು. ಒಂದು ನಿಮಿಷ, ಏಣಿ ಹಾಕಿ ನೋಡ್ತೀನಿ."
+    tr: "Hūṃ, artha āytu. Oṃdu nimiṣa, ēṇi hāki nōḍtīni."
+    en: "Hmm, I understand. One minute, let me put up the ladder and look."
+  - section: "Mallesh explains by showing"
+    learn: "diagnosing and explaining: nija hēḷabēkaṃdre… (to tell the truth…) · modalu… āmēle… adāda mēle… (first… then… after that…) · sumāru (about) for a rough estimate · causative: ripēri māḍisu · kelasa māḍuttilla (not working) · oddeyāgu (to become wet)"
+  - scene: "Mallesh climbs the ladder with a small torch and presses the ceiling with his fingertips. He comes down, wipes his hand on a cloth and points, speaking quickly and plainly, showing everything as he talks."
+  - who: mallesh
+    t: "ಸಾರ್, ಇಲ್ಲಿ ನೋಡಿ. ಬಣ್ಣ ಸುಲಿದಿರೋ ಜಾಗ ಮೇಲಿನ ಮನೆಯ ಬಾತ್ರೂಮಿನ ಮೂಲೆಗೆ ಸರಿಯಾಗಿ ಕೆಳಗೆ ಇದೆ. ಇದು ನಿಮ್ಮ ಪೈಪ್ ಅಲ್ಲ, ನಿಮ್ಮ ಪೈಪ್ ಇಲ್ಲಿ ಗೋಡೆಯಲ್ಲಿದೆ, ಕೈ ಇಟ್ಟು ನೋಡಿ, ಒಣಗಿದೆ. ಆದ್ರೆ ಈ ಛಾವಣಿ ಒದ್ದೆಯಾಗಿದೆ, ನೀರು ಮೇಲಿಂದ ಇಳಿದು ಬರ್ತಿದೆ. ಮೇಲೆ ಹೊಸ ಟೈಲ್ ಹಾಕಿದ್ರೆ ಅದರ ಕೆಳಗೆ ಜಲನಿರೋಧಕ ಹಾಕಬೇಕು. ಅದು ಸರಿಯಾಗಿ ಹಾಕಿಲ್ಲ ಅನ್ನಿಸುತ್ತೆ, ಅಥವಾ ಹೊಸ ಪೈಪ್ ಜೋಡಣೆ ಸರಿಯಾಗಿ ಬಿಗಿ ಆಗಿಲ್ಲ. ನಿಜ ಹೇಳಬೇಕಂದ್ರೆ ಎರಡರಲ್ಲಿ ಯಾವುದು ಅಂತ ಮೇಲೆ ಹೋಗಿ ನೋಡದೆ ನನಗೆ ಖಚಿತವಾಗಿ ಹೇಳೋಕೆ ಆಗಲ್ಲ. ಆದ್ರೆ ಮೂಲ ಅಲ್ಲೇ ಇದೆ ಅನ್ನೋದು ಖಂಡಿತ."
+    tr: "Sār, illi nōḍi. Baṇṇa sulidirō jāga mēlina maneya bātrūmina mūlege sariyāgi keḷage ide. Idu nimma paip alla, nimma paip illi gōḍeyallide, kai iṭṭu nōḍi, oṇagide. Ādre ī chhāvaṇi oddeyāgide, nīru mēliṃda iḷidu bartide. Mēle hosa ṭail hākidre adara keḷage jalanirōdhaka hākabēku. Adu sariyāgi hākilla annisutte, athavā hosa paip jōḍaṇe sariyāgi bigi āgilla. Nija hēḷabēkaṃdre eraḍaralli yāvudu aṃta mēle hōgi nōḍade nanage khachitavāgi hēḷōke āgalla. Ādre mūla allē ide annōdu khaṃḍita."
+    en: "Sir, look here. The place where the paint has peeled is exactly below the corner of the upstairs bathroom. This is not your pipe; your pipe is here in the wall, put your hand on it, it is dry. But this ceiling is wet; water is coming down from above. If new tiles are laid upstairs, waterproofing has to go under them. It seems that has not been done properly, or the new pipe joint has not been tightened properly. To tell the truth, without going up and looking I can't say for certain which of the two it is. But that the source is there, that is certain."
+  - who: prakash
+    t: "ಅಂದ್ರೆ ನಮ್ಮ ಕಡೆ ತಪ್ಪಿಲ್ಲ ಅಂತ ಆಯ್ತು."
+    tr: "Aṃdre namma kaḍe tappilla aṃta āytu."
+    en: "So it means there is no fault on our side."
+  - who: mallesh
+    t: "ಇನ್ನೊಂದು ವಿಷಯ ಹೇಳ್ತೀನಿ ಸಾರ್, ನೀರು ಎಲ್ಲಿಂದ ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತೆ ಅಂತ ಒಂದು ಸಲ ತಿಳ್ಕೊಂಡ್ರೆ ನಿಮಗೇ ಸುಲಭ ಆಗುತ್ತೆ. ಮೇಲೆ ಟೈಲ್ ಕೆಳಗೆ ಜಲನಿರೋಧಕ ಇಲ್ಲದಿದ್ರೆ ನೀರು ಮೊದಲು ನೆಲದ ಒಳಗೆ ಇಳೀತದೆ, ಆಮೇಲೆ ಕಾಂಕ್ರೀಟಿನೊಳಗೆ ನಿಧಾನವಾಗಿ ಹರಿಯುತ್ತದೆ, ಕೊನೆಗೆ ನಿಮ್ಮ ಛಾವಣಿಯಲ್ಲಿ ಹನಿಯಾಗಿ ಹೊರಗೆ ಬರುತ್ತೆ. ಅದಕ್ಕೇ ಮೇಲೆ ಏನಾದ್ರೂ ಹೊಸ ಕೆಲಸ ನಡೆದ ಹತ್ತು ಹನ್ನೆರಡು ದಿನಕ್ಕೆ ಕೆಳಗೆ ಕಲೆ ಕಾಣುತ್ತೆ. ನೀರು ಇಂದು ಬಿದ್ದಿದ್ದು ನಾಳೆ ಬರೋದಿಲ್ಲ, ಅದಕ್ಕೆ ಸಮಯ ಹಿಡೀತದೆ. ಹಾಗಾಗಿ ಈಗ ಒಣಗಿದ ಹಾಗೆ ಕಂಡರೂ ಒಳಗೆ ಒದ್ದೆ ಇರುತ್ತೆ ಸಾರ್."
+    tr: "Innoṃdu viṣaya hēḷtīni sār, nīru elliṃda ellige hōgutte aṃta oṃdu sala tiḷkoṃḍre nimagē sulabha āgutte. Mēle ṭail keḷage jalanirōdhaka illadidre nīru modalu nelada oḷage iḷītade, āmēle kāṃkrīṭinoḷage nidhānavāgi hariyuttade, konege nimma chhāvaṇiyalli haniyāgi horage barutte. Adakkē mēle ēnādrū hosa kelasa naḍeda hattu hanneraḍu dinakke keḷage kale kāṇutte. Nīru iṃdu biddiddu nāḷe barōdilla, adakke samaya hiḍītade. Hāgāgi īga oṇagida hāge kaṃḍarū oḷage odde irutte sār."
+    en: "Another thing, sir; if you once know where the water goes from where, it becomes easier for you. If there is no waterproofing below the tiles upstairs, the water first goes down into the floor, then slowly flows inside the concrete, and finally comes out as a drop in your ceiling. That is why the stain shows below ten or twelve days after some new work upstairs. The water that fell today does not come out tomorrow; it takes time. So even if it looks dry now, it stays wet inside, sir."
+  - who: latha
+    t: "ಅದಕ್ಕೇ ನಮಗೆ ಇಷ್ಟು ತಡ ಆಗಿ ಗೊತ್ತಾಯ್ತು. ಅವರು ಕೆಲಸ ಮಾಡುವಾಗ ಏನೂ ಕಾಣಲಿಲ್ಲ, ನಿಲ್ಲಿಸಿದ ಮೇಲೆ ಕಲೆ ಬಂತು."
+    tr: "Adakkē namage iṣṭu taḍa āgi gottāytu. Avaru kelasa māḍuvāga ēnū kāṇalilla, nillisida mēle kale baṃtu."
+    en: "That is why we came to know so late. We saw nothing while they were working; the stain came after they stopped."
+  - who: mallesh
+    t: "ನಿಮ್ಮ ಕಡೆ ಏನೂ ಕೆಟ್ಟಿಲ್ಲ ಸಾರ್. ಆದ್ರೆ ಮೇಲೆ ಏನು ಮಾಡಿದ್ದಾರೆ ಅಂತ ನನಗೆ ಹೇಳೋಕೆ ಆಗಲ್ಲ, ನಾನು ಅಲ್ಲಿ ಕೈ ಹಾಕಿಲ್ಲ."
+    tr: "Nimma kaḍe ēnū keṭṭilla sār. Ādre mēle ēnu māḍiddāre aṃta nanage hēḷōke āgalla, nānu alli kai hākilla."
+    en: "Nothing on your side is out of order, sir. But what they have done upstairs I can't say; I haven't put my hand to it."
+  - who: latha
+    t: "ನಿಮ್ಮಿಂದ ಏನು ಮಾಡೋಕೆ ಆಗುತ್ತೆ ಮಲ್ಲೇಶ್? ನಮ್ಮ ಕಡೆಯ ಛಾವಣಿ ಸರಿಪಡಿಸ್ತೀರಾ?"
+    tr: "Nimmiṃda ēnu māḍōke āgutte mallēś? Namma kaḍeya chhāvaṇi saripaḍistīrā?"
+    en: "What can you do, Mallesh? Will you repair the ceiling on our side?"
+  - who: mallesh
+    t: "ಈಗ ಛಾವಣಿ ರಿಪೇರಿ ಮಾಡಿದ್ರೆ ಪ್ರಯೋಜನ ಇಲ್ಲ ಮೇಡಂ. ಮೇಲಿಂದ ನೀರು ಬರೋದು ನಿಲ್ಲದೆ ಬಣ್ಣ ಹಚ್ಚಿದ್ರೆ ಮತ್ತೆ ಸುಲಿಯುತ್ತೆ, ಹಣ ವ್ಯರ್ಥ. ಮೊದಲು ಅವರು ಸೋರಿಕೆ ನಿಲ್ಲಿಸಬೇಕು. ಆಮೇಲೆ ಛಾವಣಿ ಒಣಗೋಕೆ ಸ್ವಲ್ಪ ಕಾಲಾವಕಾಶ ಬಿಡಬೇಕು. ಅದಾದ ಮೇಲೆ ನಾನು ಬಂದು ಒಳಗಿನ ಪ್ಲಾಸ್ಟರ್ ಸರಿಪಡಿಸಿ ಸುಣ್ಣ ಬಣ್ಣ ಹಚ್ಚ್ತೀನಿ. ಇದಕ್ಕೆ ಸಾಮಗ್ರಿ ಸೇರಿ ಖರ್ಚು ಸುಮಾರು ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಆಗಬಹುದು. ಈಗಂತೂ ಒಂದು ಸಣ್ಣ ಸಹಾಯ ಮಾಡ್ತೀನಿ: ಕಲೆ ಕೆಳಗೆ ಪ್ಲಾಸ್ಟಿಕ್ ಕಟ್ಟಿ ನೀರು ಬಕೆಟ್ಟಿಗೇ ಹೋಗೋ ಹಾಗೆ ಮಾಡ್ತೀನಿ."
+    tr: "Īga chhāvaṇi ripēri māḍidre prayōjana illa mēḍaṃ. Mēliṃda nīru barōdu nillade baṇṇa hachchidre matte suliyutte, haṇa vyartha. Modalu avaru sōrike nillisabēku. Āmēle chhāvaṇi oṇagōke svalpa kālāvakāśa biḍabēku. Adāda mēle nānu baṃdu oḷagina plāsṭar saripaḍisi suṇṇa baṇṇa hachchtīni. Idakke sāmagri sēri kharchu sumāru hattu sāvira rūpāyi āgabahudu. Īgaṃtū oṃdu saṇṇa sahāya māḍtīni: kale keḷage plāsṭik kaṭṭi nīru bakeṭṭigē hōgō hāge māḍtīni."
+    en: "It is no use repairing the ceiling now, madam. If I paint without the water from above stopping, it will peel again and the money is wasted. First they must stop the leak. Then some time must be allowed for the ceiling to dry. After that I will come, set right the plaster inside and apply whitewash and paint. For this, with materials, the cost may be about ten thousand rupees. For now I'll do one small help: I'll tie plastic below the stain so that the water goes only into the bucket."
+  - who: prakash
+    t: "ಮಲ್ಲೇಶ್, ನಿಮ್ಮ ಅಂದಾಜಿಗೆ ಛಾವಣಿ ಒಣಗೋಕೆ ಎಷ್ಟು ದಿನ ಬೇಕಾಗಬಹುದು?"
+    tr: "Mallēś, nimma aṃdājige chhāvaṇi oṇagōke eṣṭu dina bēkāgabahudu?"
+    en: "Mallesh, by your estimate how many days might the ceiling need to dry?"
+  - who: mallesh
+    t: "ಈ ಡಿಸೆಂಬರ್ ತಂಪಿಗೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಹೊತ್ತು ಹಿಡೀತದೆ. ಸುಮಾರು ಒಂದು ವಾರ ಅಂತ ಹೇಳ್ತೀನಿ, ಆದ್ರೆ ಖಚಿತ ಅಲ್ಲ. ಮೇಲಿನಿಂದ ನೀರು ಬರೋದು ನಿಂತ ದಿನದಿಂದ ಲೆಕ್ಕ ಹಾಕಿ, ಅದಕ್ಕೆ ಮುಂಚೆ ಅಲ್ಲ."
+    tr: "Ī ḍiseṃbar taṃpige svalpa hechchu hottu hiḍītade. Sumāru oṃdu vāra aṃta hēḷtīni, ādre khachita alla. Mēliniṃda nīru barōdu niṃta dinadiṃda lekka hāki, adakke muṃche alla."
+    en: "In this December cold it takes a little longer. I'd say about a week, but not certain. Count from the day the water from above stops, not before."
+  - who: latha
+    t: "ಅಷ್ಟು ದಿನ ನೀರು ನೆಲಕ್ಕೆ ಬೀಳಲ್ಲ ತಾನೇ?"
+    tr: "Aṣṭu dina nīru nelakke bīḷalla tānē?"
+    en: "Water won't fall on the floor all those days, will it?"
+  - who: mallesh
+    t: "ಪ್ಲಾಸ್ಟಿಕ್ ಕಟ್ಟಿದ್ರೆ ಬಕೆಟ್ಟಿಗೇ ಬೀಳುತ್ತೆ ಮೇಡಂ, ಆದ್ರೂ ನೆಲ ಒರೆಸಿ ಒಣಗಿಸ್ಕೊಂಡಿರಿ. ಹಿರಿಯರು ಇರೋ ಮನೆ, ಜಾಗ್ರತೆ ಇರಲಿ."
+    tr: "Plāsṭik kaṭṭidre bakeṭṭigē bīḷutte mēḍaṃ, ādrū nela oresi oṇagiskoṃḍiri. Hiriyaru irō mane, jāgrate irali."
+    en: "If the plastic is tied it will fall only in the bucket, madam; even so, wipe the floor and keep it dry. It is a house with an elder; take care."
+  - who: prakash
+    t: "ಹತ್ತು ಸಾವಿರ! ಅದನ್ನ ನಾವ್ಯಾಕೆ ಕೊಡಬೇಕು? ನಾನು ಇದನ್ನ ಸುಮ್ಮನೆ ಬಿಡಲ್ಲ. ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮೈಂಟೆನೆನ್ಸ್ ಕಾರ್ಯದರ್ಶಿಗೆ ಲಿಖಿತ ದೂರು ಕೊಡ್ತೀನಿ."
+    tr: "Hattu sāvira! Adanna nāvyāke koḍabēku? Nānu idanna summane biḍalla. Nāḷe beḷigge maiṃṭenens kāryadarśige likhita dūru koḍtīni."
+    en: "Ten thousand! Why should we pay that? I won't let this go. Tomorrow morning I'll give a written complaint to the maintenance secretary."
+  - section: "Keshava's method: ask first, complain second"
+    learn: "how to begin a complaint: modalu oṃdu mātu, tappu tiḷiyabēḍi… (first one word, don't misunderstand…) · nimmanna dūrtilla, ādre… (I am not blaming you, but…) · modalu kēḷōṇa (let us ask first) · kūtu mātāḍōṇa (let us sit and talk) · aṣṭē alla (not only that) · polite request: hēḷabahudā? (could you tell?)"
+  - scene: "Mallesh has gone to the kitchen to wash his hands. In the passage Prakash is still holding the bucket he has just emptied. Keshava has taken a chair and sits down, with the quiet air of a headmaster who is about to settle a dispute between two classes."
+  - who: keshava
+    t: "ಪ್ರಕಾಶ, ಸ್ವಲ್ಪ ತಾಳು. ಈ ವಿಷಯ ಮೇಲಿನ ಮನೆಯವರಿಗೆ ಗೊತ್ತಿದೆಯಾ? ಇದುವರೆಗೆ ಯಾರಾದರೂ ಅವರ ಬಾಗಿಲು ತಟ್ಟಿದ್ದೀರಾ?"
+    tr: "Prakāśa, svalpa tāḷu. Ī viṣaya mēlina maneyavarige gottideyā? Iduvarege yārādarū avara bāgilu taṭṭiddīrā?"
+    en: "Prakash, wait a little. Do the people upstairs know about this matter? Has anyone knocked at their door so far?"
+  - who: prakash
+    t: "ತಟ್ಟಿಲ್ಲ ಅಪ್ಪ. ಒಂದು ಸಲ ಲಿಫ್ಟಲ್ಲಿ ಸಿಕ್ಕಿದಾಗ ಸದ್ದು ಸ್ವಲ್ಪ ಜಾಸ್ತಿ ಅಂತ ಅಷ್ಟೇ ಹೇಳಿದ್ದೆ. ಸೋರಿಕೆ ವಿಷಯ ಹೇಳಿಲ್ಲ."
+    tr: "Taṭṭilla appa. Oṃdu sala liphṭalli sikkidāga saddu svalpa jāsti aṃta aṣṭē hēḷidde. Sōrike viṣaya hēḷilla."
+    en: "No, Appa. Once when we met in the lift I only said the noise is a bit much. I haven't told them about the leak."
+  - who: keshava
+    t: "ನಾನು ಮೂವತ್ತೈದು ವರ್ಷದಲ್ಲಿ ಎಷ್ಟೋ ಜಗಳ ಬಗೆಹರಿಸಿದ್ದೀನಿ, ಮಕ್ಕಳದ್ದು, ಪೋಷಕರದ್ದು, ಮೇಷ್ಟ್ರುಗಳದ್ದು. ಅದರಲ್ಲಿ ಒಂದು ಪಾಠ ಕಲಿತೆ. ಲಿಖಿತ ದೂರು ಕೊಟ್ಟ ಮೇಲೆ ಮಾತು ಮುಗಿಯುತ್ತೆ, ಆಮೇಲೆ ಎರಡೂ ಕಡೆಯವರು ಗೆಲ್ಲೋದನ್ನ ಮಾತ್ರ ಯೋಚಿಸ್ತಾರೆ. ಒಮ್ಮೆ ಹಾಗಾದ್ರೆ ಸಮಸ್ಯೆಗಿಂತ ಕೋಪ ದೊಡ್ಡದಾಗುತ್ತೆ. ಅದಕ್ಕೇ ಮೊದಲು ಕೇಳೋಣ. ಅವರಿಗೆ ಇದು ಗೊತ್ತೇ ಇಲ್ಲದೆ ಇರಬಹುದು, ಗೊತ್ತಿದ್ದೂ ಏನೂ ಮಾಡಲಾಗದ ಸ್ಥಿತಿಯಲ್ಲಿ ಇರಬಹುದು. ಎರಡೂ ಇದ್ದಾಗ ಕೇಳೋದು ಒಂದೇ ದಾರಿ."
+    tr: "Nānu mūvattaidu varṣadalli eṣṭō jagaḷa bageharisiddīni, makkaḷaddu, pōṣakaraddu, mēṣṭrugaḷaddu. Adaralli oṃdu pāṭha kalite. Likhita dūru koṭṭa mēle mātu mugiyutte, āmēle eraḍū kaḍeyavaru gellōdanna mātra yōchistāre. Omme hāgādre samasyegiṃta kōpa doḍḍadāgutte. Adakkē modalu kēḷōṇa. Avarige idu gottē illade irabahudu, gottiddū ēnū māḍalāgada sthitiyalli irabahudu. Eraḍū iddāga kēḷōdu oṃdē dāri."
+    en: "In thirty-five years I have settled so many quarrels, children's, parents', teachers'. I learnt one lesson from them. After a written complaint is given, talking ends, and then both sides think only of winning. Once that happens, the anger becomes bigger than the problem. That is why let us ask first. They may not know about this at all, or they may know and be in a state where they can do nothing. In both cases, asking is the only way."
+  - who: ananya
+    t: "ಅಜ್ಜ, ದೂರು ಕೊಡೋದೇ ತಪ್ಪಾ? ಕೊಡಬೇಕಾದಾಗ ಕೊಡಬೇಕಲ್ವಾ?"
+    tr: "Ajja, dūru koḍōdē tappā? Koḍabēkādāga koḍabēkalvā?"
+    en: "Ajja, is giving a complaint itself wrong? When it has to be given, should it not be given?"
+  - who: keshava
+    t: "ತಪ್ಪಲ್ಲ ಮಗಳೇ, ಅದು ಕೊನೆಯ ಹೆಜ್ಜೆ, ಮೊದಲ ಹೆಜ್ಜೆ ಅಲ್ಲ. ಮೊದಲು ಕೇಳಿ, ಕೇಳಿದ ಮೇಲೂ ಅವರು ಏನೂ ಮಾಡದಿದ್ರೆ, ಆಗ ಲಿಖಿತವಾಗಿ ಕೊಡೋಣ. ಆಗ ನಾವು ಕೇಳಿದ್ದೆವು ಅನ್ನೋದೂ ನಮ್ಮ ಬಳಿ ಇರುತ್ತೆ, ಅದು ನಮ್ಮ ಮಾತಿಗೆ ಬಲ ಕೊಡುತ್ತೆ. ಅಷ್ಟೇ ಅಲ್ಲ, ನಾನೊಬ್ಬ ಮೇಷ್ಟ್ರಾಗಿ ಹೇಳೋದು: ಯಾರನ್ನಾದ್ರೂ ಮೊದಲು ಅಪರಾಧಿ ಮಾಡಿದ್ರೆ ಅವನು ಸತ್ಯ ಹೇಳೋದನ್ನೇ ನಿಲ್ಲಿಸ್ತಾನೆ."
+    tr: "Tappalla magaḷē, adu koneya hejje, modala hejje alla. Modalu kēḷi, kēḷida mēlū avaru ēnū māḍadidre, āga likhitavāgi koḍōṇa. Āga nāvu kēḷiddevu annōdū namma baḷi irutte, adu namma mātige bala koḍutte. Aṣṭē alla, nānobba mēṣṭrāgi hēḷōdu: yārannādrū modalu aparādhi māḍidre avanu satya hēḷōdannē nillistāne."
+    en: "It is not wrong, child; it is the last step, not the first. First ask, and if even after asking they do nothing, then let us give it in writing. Then we will also have the fact that we had asked, and that gives strength to our words. Not only that, I say as a teacher: if you make somebody a culprit first, he stops telling the truth."
+  - who: prakash
+    t: "ಅಪ್ಪ, ಇಲ್ಲಿ ಜನ ಯಾರ ಮಾತೂ ಕೇಳಲ್ಲ. ಎಲ್ಲರಿಗೂ ಅವಸರ. ಕೇಳೋ ಹೊತ್ತಿಗೆ ಇನ್ನೊಂದು ವಾರ ಹೋಗುತ್ತೆ."
+    tr: "Appa, illi jana yāra mātū kēḷalla. Ellarigū avasara. Kēḷō hottige innoṃdu vāra hōgutte."
+    en: "Appa, people here don't listen to anyone. Everyone is in a hurry. By the time we ask, another week will have gone."
+  - who: keshava
+    t: "ಇರಬಹುದು. ಆದ್ರೆ ಕೇಳದೆ ಕೋಪ ಮಾಡೋದು ತಪ್ಪು. ನಾನೇ ಮೊದಲು ಮಾತಾಡ್ತೀನಿ, ನೀನು ಪಕ್ಕದಲ್ಲಿ ಇದ್ದು ಸುಮ್ಮನೆ ಕೇಳು."
+    tr: "Irabahudu. Ādre kēḷade kōpa māḍōdu tappu. Nānē modalu mātāḍtīni, nīnu pakkadalli iddu summane kēḷu."
+    en: "It may be. But getting angry without asking is wrong. I'll speak first; you stay beside me and just listen."
+  - who: prakash
+    t: "ಸರಿ ಅಪ್ಪ. ಆದ್ರೆ ಯಾವ ಮಾತಿನಿಂದ ಶುರು ಮಾಡ್ತೀರಿ? ನನಗೆ ಅದೇ ಗೊತ್ತಾಗ್ತಿಲ್ಲ."
+    tr: "Sari appa. Ādre yāva mātiniṃda śuru māḍtīri? Nanage adē gottāgtilla."
+    en: "All right, Appa. But with which words will you begin? That is just what I don't know."
+  - who: keshava
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳು, ನಾಲ್ಕು ಹೆಜ್ಜೆ. ಮೊದಲ ಮಾತು ನಮಸ್ಕಾರ, ಆಮೇಲೆ ‘ತಪ್ಪು ತಿಳಿಯಬೇಡಿ’ ಅಂತ ಹೇಳಿ ನಾವು ಯಾಕೆ ಬಂದಿದ್ದೀವಿ ಅಂತ ಹೇಳೋದು. ಎರಡನೆಯದು, ಸಮಸ್ಯೆ ಅವರದು ಅಂತ ಅಲ್ಲ, ನಮ್ಮಿಬ್ಬರದು ಅಂತ ಹೇಳೋದು, ಯಾರ ಮೇಲೂ ಬೆರಳು ತೋರಿಸದೆ. ಮೂರನೆಯದು, ನಮಗೆ ಗೊತ್ತಿರೋ ವಿಷಯಗಳನ್ನ ಕ್ರಮವಾಗಿ ಹೇಳೋದು, ಊಹೆ ಅಲ್ಲ. ನಾಲ್ಕನೆಯದು, ‘ನೀವು ಏನು ಮಾಡಬಹುದು, ಯಾವಾಗ ಸಾಧ್ಯ’ ಅಂತ ಕೇಳಿ ಒಂದು ದಿನ ಮತ್ತು ಒಂದು ಹೊತ್ತು ಇಬ್ಬರೂ ಒಪ್ಪೋದು. ಇದರ ಬಗ್ಗೆ ನೀನು ಹೆಚ್ಚು ಮಾತಾಡಬೇಡ, ನಾನು ಹೇಳ್ತೀನಿ. ನೀನು ಬೇಕಾದ್ರೆ ಕೊನೆಯಲ್ಲಿ ಒಂದು ಮಾತು ಹೇಳು."
+    tr: "Hēḷtīni kēḷu, nālku hejje. Modala mātu namaskāra, āmēle ‘Tappu tiḷiyabēḍi’ aṃta hēḷi nāvu yāke baṃdiddīvi aṃta hēḷōdu. Eraḍaneyadu, samasye avaradu aṃta alla, nammibbaradu aṃta hēḷōdu, yāra mēlū beraḷu tōrisade. Mūraneyadu, namage gottirō viṣayagaḷanna kramavāgi hēḷōdu, ūhe alla. Nālkaneyadu, ‘Nīvu ēnu māḍabahudu, yāvāga sādhya’ aṃta kēḷi oṃdu dina mattu oṃdu hottu ibbarū oppōdu. Idara bagge nīnu hechchu mātāḍabēḍa, nānu hēḷtīni. Nīnu bēkādre koneyalli oṃdu mātu hēḷu."
+    en: "Let me tell you, listen, four steps. The first words are namaskara, and then saying ‘don't misunderstand’ and telling why we have come. Second, saying that the problem is not theirs but both of ours, without pointing a finger at anyone. Third, telling the things we know in order, not guesses. Fourth, asking ‘what can you do, and when is it possible’ and both agreeing on one day and one time. Don't speak much about it yourself; I will. If you like, say one word at the end."
+  - who: ananya
+    t: "ಅಜ್ಜ, ನಾನೂ ಬರಲಾ?"
+    tr: "Ajja, nānū baralā?"
+    en: "Ajja, shall I come too?"
+  - who: keshava
+    t: "ಬೇಡ ಮಗಳೇ. ಜಾಸ್ತಿ ಜನ ಹೋದ್ರೆ ಅವರಿಗೆ ಮುಜುಗರ ಆಗುತ್ತೆ. ಪ್ರಕಾಶ ಮತ್ತು ನಾನು ಸಾಕು."
+    tr: "Bēḍa magaḷē. Jāsti jana hōdre avarige mujugara āgutte. Prakāśa mattu nānu sāku."
+    en: "No, child. If more people go it will embarrass them. Prakash and I are enough."
+  - who: latha
+    t: "ಮಾವ, ಈ ಹೊತ್ತಿಗೆ ಅವರು ಮನೆಯಲ್ಲಿ ಇರಲ್ಲ. ಆರೂವರೆ ಮೇಲೆ ಹೋದ್ರೆ ಸರಿ. ಅಲ್ಲಿ ತನಕ ನಾನು ಚಹಾ ಮಾಡ್ತೀನಿ."
+    tr: "Māva, ī hottige avaru maneyalli iralla. Ārūvare mēle hōdre sari. Alli tanaka nānu chahā māḍtīni."
+    en: "Mava, they won't be at home at this hour. It is right to go after six-thirty. Till then I'll make tea."
+  - who: keshava
+    t: "ಲತಾ, ನೆಲ ಒದ್ದೆ ಆದ್ರೆ ಅಪಾಯ ಅಂತ ನೀನು ಭಯ ಪಟ್ಟಿದ್ದು ನನಗೆ ಅರ್ಥ ಆಯ್ತು. ಅದಕ್ಕೇ ನಾನು ಇದನ್ನ ಸುಮ್ಮನೆ ಬಿಡಲ್ಲ."
+    tr: "Latā, nela odde ādre apāya aṃta nīnu bhaya paṭṭiddu nanage artha āytu. Adakkē nānu idanna summane biḍalla."
+    en: "Latha, I understood your fear that if the floor gets wet it is dangerous. That is why I won't leave this alone."
+  - who: prakash
+    t: "ಸರಿ ಅಪ್ಪ. ನೀವು ಹೇಳಿದ ಕ್ರಮದಲ್ಲೇ ಹೋಗೋಣ."
+    tr: "Sari appa. Nīvu hēḷida kramadallē hōgōṇa."
+    en: "All right, Appa. Let us go in the order you said."
+  - section: "Upstairs: a polite statement and a careful reply"
+    learn: "polite complaint and reply: tappu tiḷiyabēḍi · nimmanna dūrtilla, ādre… · namagū kaṣṭa, nimagū kaṣṭa aṃta gottu (we know it is hard for us and hard for you) · yāvāga sādhya āgabahudu aṃta hēḷabahudā? (could you tell when it might be possible?) · ardha ardha koḍōṇa (let's each pay half) · careful reply: kṣame irali (please forgive) · javābdāri horuttēne (I take responsibility) ↔ spoken hortīni"
+  - scene: "The same day, a quarter to seven in the evening. The fourth floor. Raghavendra opens the door at once; behind him are dust sheets, stacked tiles and a half-finished bathroom with bare walls. He is in a house shirt, and he has the tired, hurried look of a man who has been avoiding a phone call."
+  - who: raghavendra
+    t: "ನಮಸ್ಕಾರ, ಬನ್ನಿ ಬನ್ನಿ. ಒಳಗೆ ಧೂಳು ಇದೆ, ಕ್ಷಮಿಸಿ. ಹೇಳಿ, ಏನು ಸೇವೆ?"
+    tr: "Namaskāra, banni banni. Oḷage dhūḷu ide, kṣamisi. Hēḷi, ēnu sēve?"
+    en: "Namaskara, come in, come in. There is dust inside, please excuse it. Tell me, how can I help?"
+  - who: keshava
+    t: "ನಮಸ್ಕಾರ ರಾಘವೇಂದ್ರ ಅವರೇ. ಮೊದಲು ಒಂದು ಮಾತು, ತಪ್ಪು ತಿಳಿಯಬೇಡಿ. ನಾನು ಪ್ರಕಾಶನ ತಂದೆ, ಈ ವಾರ ಮಾತ್ರ ಇಲ್ಲಿ ಇದ್ದೀನಿ. ನಿಮ್ಮನ್ನ ದೂರ್ತಿಲ್ಲ, ಆದ್ರೆ ಒಂದು ತೊಂದರೆ ಬಂದಿದೆ, ಅದನ್ನ ನಿಮ್ಮ ಜೊತೆ ಕೂತು ಮಾತಾಡೋಣ ಅಂತ ಬಂದಿದ್ದೀನಿ. ವಿಷಯ ಏನಂದ್ರೆ, ನಮ್ಮ ಬಾತ್ರೂಮಿನ ಛಾವಣಿಯಲ್ಲಿ ಹತ್ತು ದಿನದಿಂದ ಕಲೆ ದೊಡ್ಡದಾಗ್ತಿದೆ, ಈಗ ನೀರು ತೊಟ್ಟಿಕ್ತಿದೆ. ನಮ್ಮ ಪ್ಲಂಬರ್ ನೋಡಿ, ನಮ್ಮ ಪೈಪ್ ಒಣಗಿದೆ, ನೀರು ಮೇಲಿಂದ ಇಳೀತಿದೆ ಅಂತ ಹೇಳಿದ್ದಾರೆ. ನಿಮ್ಮ ನವೀಕರಣ ನಡೀತಿದೆ ಅಂತ ಗೊತ್ತು. ನಮಗೂ ಕಷ್ಟ, ನಿಮಗೂ ಕಷ್ಟ ಅಂತ ಗೊತ್ತು. ಯಾವಾಗ ಸಾಧ್ಯ ಆಗಬಹುದು ಅಂತ ಹೇಳಬಹುದಾ?"
+    tr: "Namaskāra rāghavēṃdra avarē. Modalu oṃdu mātu, tappu tiḷiyabēḍi. Nānu Prakāśana taṃde, ī vāra mātra illi iddīni. Nimmanna dūrtilla, ādre oṃdu toṃdare baṃdide, adanna nimma jote kūtu mātāḍōṇa aṃta baṃdiddīni. Viṣaya ēnaṃdre, namma bātrūmina chhāvaṇiyalli hattu dinadiṃda kale doḍḍadāgtide, īga nīru toṭṭiktide. Namma plaṃbar nōḍi, namma paip oṇagide, nīru mēliṃda iḷītide aṃta hēḷiddāre. Nimma navīkaraṇa naḍītide aṃta gottu. Namagū kaṣṭa, nimagū kaṣṭa aṃta gottu. Yāvāga sādhya āgabahudu aṃta hēḷabahudā?"
+    en: "Namaskara, Raghavendra-avare. First one word, please don't misunderstand. I am Prakash's father, and I am here only this week. I am not blaming you, but a trouble has come, and I have come to sit and talk about it with you. The thing is, in the ceiling of our bathroom a stain has been growing for ten days, and now water is dripping. Our plumber looked and said our pipe is dry and the water is coming down from above. We know your renovation is going on. We know it is hard for us and hard for you. Could you tell us when it might be possible to set it right?"
+  - who: raghavendra
+    t: "ನೀರು ಕೆಳಗೆ ಬರ್ತಿದೆಯಾ? ನನಗೆ ಅದು ಗೊತ್ತೇ ಇರಲಿಲ್ಲ."
+    tr: "Nīru keḷage bartideyā? Nanage adu gottē iralilla."
+    en: "Water is coming down? I did not know that at all."
+  - who: keshava
+    t: "ಹೌದು, ಹತ್ತು ದಿನದಿಂದ. ಹೇಳೋಕೆ ನಮ್ಮಿಂದಲೂ ತಡ ಆಯ್ತು."
+    tr: "Haudu, hattu dinadiṃda. Hēḷōke nammiṃdalū taḍa āytu."
+    en: "Yes, for ten days. There was delay from our side too in telling you."
+  - who: raghavendra
+    t: "ಹಿರಿಯರೇ, ತಮಗಾದ ತೊಂದರೆಗೆ ಕ್ಷಮೆ ಇರಲಿ. ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಹತ್ತು ದಿನದಿಂದ ಗುತ್ತಿಗೆದಾರ ಬಂದಿಲ್ಲ. ಅವನ ಜನ ಬೇರೆ ಕೆಲಸಕ್ಕೆ ಹೋಗಿದ್ದಾರೆ ಅಂತ ಹೇಳುತ್ತಾನೆ, ಫೋನ್ ಕೂಡ ಸರಿಯಾಗಿ ಎತ್ತುವುದಿಲ್ಲ. ಜಲನಿರೋಧಕ ಕೆಲಸ ಅರ್ಧ ಆಗಿದೆ ಅಂತ ನನಗೆ ಗೊತ್ತಿತ್ತು, ಆದರೆ ನೀರು ಕೆಳಗೆ ಇಳಿಯುತ್ತದೆ ಅಂತ ತಿಳಿದಿರಲಿಲ್ಲ. ನೀರಿನ ಸಂಪರ್ಕ ಕೊಟ್ಟು ಅರ್ಧ ಆದ ಬಾತ್ರೂಮನ್ನೇ ಬಳಸಿದ್ದೆವು. ನಿಮಗೆ ಮೊದಲೇ ತಿಳಿಸಬೇಕಿತ್ತು, ಮುಜುಗರದಿಂದ ತಿಳಿಸಲಿಲ್ಲ. ಈ ತಪ್ಪಿಗೆ ನಾನು ಜವಾಬ್ದಾರಿ ಹೊರುತ್ತೇನೆ."
+    tr: "Hiriyarē, tamagāda toṃdarege kṣame irali. Nija hēḷabēkeṃdare hattu dinadiṃda guttigedāra baṃdilla. Avana jana bēre kelasakke hōgiddāre aṃta hēḷuttāne, phōn kūḍa sariyāgi ettuvudilla. Jalanirōdhaka kelasa ardha āgide aṃta nanage gottittu, ādare nīru keḷage iḷiyuttade aṃta tiḷidiralilla. Nīrina saṃparka koṭṭu ardha āda bātrūmannē baḷasiddevu. Nimage modalē tiḷisabēkittu, mujugaradiṃda tiḷisalilla. Ī tappige nānu javābdāri horuttēne."
+    en: "Sir, please forgive the trouble caused to you. To tell the truth, the contractor has not come for ten days. He says his people have gone to other work, and he does not even pick up the phone properly. I knew the waterproofing work was half done, but I did not know that the water would go down below. We had used the half-finished bathroom with the water connection given. I should have told you earlier; out of embarrassment I did not. For this fault I take the responsibility."
+  - who: keshava
+    t: "ಹೂಂ, ಮುಂದೆ ಹೇಳಿ. ನಾವು ಕೇಳ್ತಿದ್ದೀವಿ."
+    tr: "Hūṃ, muṃde hēḷi. Nāvu kēḷtiddīvi."
+    en: "Hmm, go on. We are listening."
+  - who: raghavendra
+    t: "ಇನ್ನೊಂದು ಮಾತು ಹೇಳಬೇಕು. ಮುಂದಿನ ತಿಂಗಳು ನಮ್ಮ ಮನೆಗೆ ಬಂಧುಗಳು ಬರುವವರಿದ್ದಾರೆ, ಅವರು ಬರುವ ಮೊದಲು ಬಾತ್ರೂಮ್ ಮುಗಿಯಬೇಕು ಎಂಬ ಅವಸರದಲ್ಲಿ ನಾನು ಕೆಲಸ ಶುರು ಮಾಡಿಸಿದೆ. ಗುತ್ತಿಗೆದಾರನ ಮಾತನ್ನು ನಂಬಿ ಕೆಲಸ ಹೇಗೆ ನಡೆಯುತ್ತಿದೆ ಅಂತ ನಾನು ಸರಿಯಾಗಿ ನೋಡಲಿಲ್ಲ. ಹಣವನ್ನೂ ಮುಂಗಡವಾಗಿ ಕೊಟ್ಟಿದ್ದೆ, ಹಾಗಾಗಿ ಅವನಿಗೆ ಹೆಚ್ಚು ಒತ್ತಾಯ ಮಾಡೋದು ಕೂಡ ಕಷ್ಟವಾಯಿತು. ಇದೆಲ್ಲ ಸಮಜಾಯಿಷಿ ಅಲ್ಲ, ಕೇವಲ ಏನಾಯಿತು ಅನ್ನೋದನ್ನು ಹೇಳುತ್ತಿದ್ದೇನೆ. ನಿಮಗೆ ಮೊದಲೇ ತಿಳಿಸಬೇಕಿತ್ತು. ಮುಂದೆ ಇಂಥದ್ದು ನಡೆಯದಂತೆ ಪ್ರತಿ ದಿನ ನಾನೇ ಕೆಲಸ ನೋಡುತ್ತೇನೆ, ಗುತ್ತಿಗೆದಾರನ ಮಾತನ್ನು ಮಾತ್ರ ನಂಬಿ ಕೂರುವುದಿಲ್ಲ, ಮತ್ತು ನಿಮಗೆ ಪ್ರತಿ ಹಂತದಲ್ಲೂ ತಿಳಿಸುತ್ತೇನೆ."
+    tr: "Innoṃdu mātu hēḷabēku. Muṃdina tiṃgaḷu namma manege baṃdhugaḷu baruvavariddāre, avaru baruva modalu bātrūm mugiyabēku eṃba avasaradalli nānu kelasa śuru māḍiside. Guttigedārana mātannu naṃbi kelasa hēge naḍeyuttide aṃta nānu sariyāgi nōḍalilla. Haṇavannū muṃgaḍavāgi koṭṭidde, hāgāgi avanige hechchu ottāya māḍōdu kūḍa kaṣṭavāyitu. Idella samajāyiṣi alla, kēvala ēnāyitu annōdannu hēḷuttiddēne. Nimage modalē tiḷisabēkittu. Muṃde iṃthaddu naḍeyadaṃte prati dina nānē kelasa nōḍuttēne, guttigedārana mātannu mātra naṃbi kūruvudilla, mattu nimage prati haṃtadallū tiḷisuttēne."
+    en: "I must say one more thing. Relatives are due to come to our house next month, and in the hurry that the bathroom must be finished before they come, I had the work started. Trusting the contractor's word, I did not properly see how the work was going. I had also given the money in advance, so it became difficult even to press him much. All this is not an explanation, only telling what happened. I should have informed you earlier. So that nothing like this happens again, I will see the work myself every day, I will not sit relying only on the contractor's word, and I will inform you at every stage."
+  - who: keshava
+    t: "ಅದು ಅರ್ಥ ಆಗುತ್ತೆ ರಾಘವೇಂದ್ರ ಅವರೇ. ಮನೆಗೆ ಬಂಧುಗಳು ಬರೋದು ಅಂದ್ರೆ ಅವಸರ ಇದ್ದೇ ಇರುತ್ತೆ."
+    tr: "Adu artha āgutte rāghavēṃdra avarē. Manege baṃdhugaḷu barōdu aṃdre avasara iddē irutte."
+    en: "That is understandable, Raghavendra-avare. When relatives are coming home, there is bound to be a hurry."
+  - who: prakash
+    t: "ಸರ್, ನಾವು ಹತ್ತು ದಿನ ಇದನ್ನ ಸಹಿಸ್ಕೊಂಡಿದ್ದೀವಿ."
+    tr: "Sar, nāvu hattu dina idanna sahiskoṃḍiddīvi."
+    en: "Sir, we have put up with this for ten days."
+  - who: keshava
+    t: "ಪ್ರಕಾಶ, ಈಗ ಬೇಡ, ಅದನ್ನ ಆಮೇಲೆ ಮಾತಾಡೋಣ. ರಾಘವೇಂದ್ರ ಅವರೇ, ನೀವು ಕ್ಷಮೆ ಕೇಳಿದ್ದೇ ನಮಗೆ ಸಾಕು. ಈಗ ಮುಂದೇನು ಅಂತ ಯೋಚಿಸೋಣ. ಗುತ್ತಿಗೆದಾರ ನಾಳೆ ಬರೋದು ಸಾಧ್ಯವಾ?"
+    tr: "Prakāśa, īga bēḍa, adanna āmēle mātāḍōṇa. Rāghavēṃdra avarē, nīvu kṣame kēḷiddē namage sāku. Īga muṃdēnu aṃta yōchisōṇa. Guttigedāra nāḷe barōdu sādhyavā?"
+    en: "Prakash, not now; we'll talk of that later. Raghavendra-avare, your having asked pardon is enough for us. Now let us think about what next. Is it possible for the contractor to come tomorrow?"
+  - who: raghavendra
+    t: "ನಾನು ಇವತ್ತು ರಾತ್ರಿಯೇ ಅವನ ಮನೆಗೆ ಹೋಗಿ ಕರೆದುಕೊಂಡು ಬರುತ್ತೇನೆ. ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಅವನು ಬರುತ್ತಾನೆ ಅಂತ ನಾನು ಭರವಸೆ ಕೊಡುತ್ತೇನೆ."
+    tr: "Nānu ivattu rātriyē avana manege hōgi karedukoṃḍu baruttēne. Nāḷe beḷigge avanu baruttāne aṃta nānu bharavase koḍuttēne."
+    en: "I will go to his house this very night and bring him. I give an assurance that he will come tomorrow morning."
+  - who: keshava
+    t: "ಒಳ್ಳೆಯದು. ಸೋರಿಕೆ ನಿಲ್ಲೋಕೆ ಎಷ್ಟು ದಿನ ಬೇಕಾಗಬಹುದು ಅಂತ ಅವನನ್ನ ಕೇಳಿ ನಮಗೆ ಹೇಳ್ತೀರಾ? ಭಾನುವಾರದ ಒಳಗೆ ಆಗುತ್ತಾ?"
+    tr: "Oḷḷeyadu. Sōrike nillōke eṣṭu dina bēkāgabahudu aṃta avananna kēḷi namage hēḷtīrā? Bhānuvārada oḷage āguttā?"
+    en: "Good. Will you ask him how many days it may take for the leak to stop and tell us? Will it be done before Sunday?"
+  - who: raghavendra
+    t: "ಜಲನಿರೋಧಕ ಹೊಸದಾಗಿ ಹಾಕಬೇಕು, ಅದು ಒಣಗೋಕೂ ಬಿಡಬೇಕು. ಆದ್ರೂ ಭಾನುವಾರದ ಒಳಗೆ ಸೋರಿಕೆ ನಿಲ್ಲಿಸ್ತೀನಿ ಅಂತ ನಾನು ಮಾತು ಕೊಡ್ತೀನಿ. ಉಳಿದ ಕೆಲಸ ಮುಂದಿನ ವಾರ ನಡೀಲಿ. ಸೋರಿಕೆ ನಿಲ್ಲೋ ತನಕ ನಮ್ಮ ಮನೆಯ ಬಾತ್ರೂಮ್ ಬಳಸೋದನ್ನೂ ನಿಲ್ಲಿಸ್ತೀನಿ."
+    tr: "Jalanirōdhaka hosadāgi hākabēku, adu oṇagōkū biḍabēku. Ādrū bhānuvārada oḷage sōrike nillistīni aṃta nānu mātu koḍtīni. Uḷida kelasa muṃdina vāra naḍīli. Sōrike nillō tanaka namma maneya bātrūm baḷasōdannū nillistīni."
+    en: "The waterproofing has to be laid afresh, and it has to be left to dry too. Even so, I give my word that I'll stop the leak before Sunday. Let the remaining work go on next week. Until the leak stops I'll also stop using our bathroom."
+  - who: prakash
+    t: "ಇನ್ನೊಂದು ವಿಷಯ. ನಮ್ಮ ಛಾವಣಿ ರಿಪೇರಿಗೆ ಮಲ್ಲೇಶ್ ಸುಮಾರು ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಅಂದ್ರು. ಅದನ್ನ ಯಾರು ಕೊಡೋದು?"
+    tr: "Innoṃdu viṣaya. Namma chhāvaṇi ripērige mallēś sumāru hattu sāvira rūpāyi aṃdru. Adanna yāru koḍōdu?"
+    en: "One more matter. For repairing our ceiling Mallesh said about ten thousand rupees. Who is to pay that?"
+  - who: raghavendra
+    t: "ಹಾನಿ ನನ್ನ ಮನೆಯಿಂದ ಆಗಿದೆ, ಹಾಗಾಗಿ ಪೂರ್ತಿ ಖರ್ಚು ನಾನೇ ಕೊಡುತ್ತೇನೆ."
+    tr: "Hāni nanna maneyiṃda āgide, hāgāgi pūrti kharchu nānē koḍuttēne."
+    en: "The damage has come from my house, so I will pay the whole cost myself."
+  - who: keshava
+    t: "ಇಲ್ಲ ರಾಘವೇಂದ್ರ ಅವರೇ, ಅರ್ಧ ಅರ್ಧ ಕೊಡೋಣ. ಕಾರಣ ಹೇಳ್ತೀನಿ. ಕಲೆ ಮೊದಲು ಕಾಣಿಸಿದ್ದು ಹತ್ತು ದಿನದ ಹಿಂದೆ, ಆದ್ರೆ ನಾವು ನಿಮಗೆ ಹೇಳಿದ್ದು ಇವತ್ತು. ನಾವು ಮೊದಲೇ ಬಂದು ಹೇಳಿದ್ದರೆ ಸೋರಿಕೆ ಇಷ್ಟು ದಿನ ನಡೀತಿರಲಿಲ್ಲ, ಹಾನಿಯೂ ಇಷ್ಟು ಆಗ್ತಿರಲಿಲ್ಲ. ಹಾಗಾಗಿ ಕಾಯಿಸಿದ್ದರ ಒಂದು ಭಾಗದ ಹೊಣೆ ನಮ್ಮದೂ ಇದೆ. ಅಷ್ಟೇ ಅಲ್ಲ, ನೆರೆಯವರ ನಡುವೆ ಲೆಕ್ಕ ಇಟ್ಟರೆ ಸಂಬಂಧ ಹಾಳಾಗುತ್ತೆ. ನೀವು ಅರ್ಧ, ನಾವು ಅರ್ಧ, ಅಷ್ಟೇ."
+    tr: "Illa rāghavēṃdra avarē, ardha ardha koḍōṇa. Kāraṇa hēḷtīni. Kale modalu kāṇisiddu hattu dinada hiṃde, ādre nāvu nimage hēḷiddu ivattu. Nāvu modalē baṃdu hēḷiddare sōrike iṣṭu dina naḍītiralilla, hāniyū iṣṭu āgtiralilla. Hāgāgi kāyisiddara oṃdu bhāgada hoṇe nammadū ide. Aṣṭē alla, nereyavara naḍuve lekka iṭṭare saṃbaṃdha hāḷāgutte. Nīvu ardha, nāvu ardha, aṣṭē."
+    en: "No, Raghavendra-avare, let us each pay half. I'll tell you the reason. The stain was first seen ten days ago, but we told you today. If we had come and told you earlier, the leak would not have gone on for so many days, and the damage would not have been so much. So a part of the responsibility for the waiting is ours too. Not only that, if neighbours keep accounts between them, the relationship is spoiled. You half, we half, that is all."
+  - who: raghavendra
+    t: "ತಮ್ಮ ದೊಡ್ಡ ಮನಸ್ಸಿಗೆ ವಂದನೆಗಳು. ಹಾಗಾದರೆ ಹಾಗೇ ಆಗಲಿ, ಅರ್ಧ ಅರ್ಧ."
+    tr: "Tamma doḍḍa manassige vaṃdanegaḷu. Hāgādare hāgē āgali, ardha ardha."
+    en: "My thanks for your large heart. Then let it be so, half and half."
+  - who: keshava
+    t: "ಒಂದು ಚೀಟಿ ಬರೆದುಕೊಳ್ಳೋಣ, ಮುಂದೆ ಯಾರಿಗೂ ಮರೆತು ಹೋಗದಿರಲಿ. ಗುತ್ತಿಗೆದಾರ ನಾಳೆ ಬೆಳಿಗ್ಗೆ, ಸೋರಿಕೆ ನಿಲ್ಲೋದು ಭಾನುವಾರದ ಒಳಗೆ, ಆಮೇಲೆ ಛಾವಣಿ ಒಣಗಿದ ಮೇಲೆ ಮಲ್ಲೇಶ್ ರಿಪೇರಿ ಮಾಡಿಸೋದು, ಖರ್ಚು ಅರ್ಧ ಅರ್ಧ. ಇದರಲ್ಲಿ ಏನಾದ್ರೂ ಬದಲಾದ್ರೆ ಇಬ್ಬರೂ ಮೊದಲು ಒಬ್ಬರಿಗೊಬ್ಬರು ಹೇಳಬೇಕು."
+    tr: "Oṃdu chīṭi baredukoḷḷōṇa, muṃde yārigū maretu hōgadirali. Guttigedāra nāḷe beḷigge, sōrike nillōdu bhānuvārada oḷage, āmēle chhāvaṇi oṇagida mēle mallēś ripēri māḍisōdu, kharchu ardha ardha. Idaralli ēnādrū badalādre ibbarū modalu obbarigobbaru hēḷabēku."
+    en: "Let us write a note, so that nobody forgets later. The contractor tomorrow morning, the leak to stop before Sunday, then after the ceiling dries, Mallesh to do the repair, and the cost half and half. If anything changes in this, each of us must tell the other first."
+  - who: raghavendra
+    t: "ನಾನೇ ಬರೆಯುತ್ತೇನೆ. ಇಲ್ಲಿ ನೋಡಿ, ಸರಿಯಾಗಿದೆಯಾ?"
+    tr: "Nānē bareyuttēne. Illi nōḍi, sariyāgideyā?"
+    en: "I will write it myself. Look here, is it right?"
+  - who: keshava
+    t: "ಸರಿ ಇದೆ. ಸಹಿ ಹಾಕೋಕೆ ನನ್ನ ಬಲಗೈ ಈಗ ಸಿದ್ಧ ಇಲ್ಲ, ಪ್ರಕಾಶ ಹಾಕ್ತಾನೆ."
+    tr: "Sari ide. Sahi hākōke nanna balagai īga siddha illa, Prakāśa hāktāne."
+    en: "It is correct. My right hand is not ready to sign now; Prakash will sign."
+  - who: prakash
+    t: "ನಾನು ಹಾಕ್ತೀನಿ. ಇನ್ನು ಮೇಲೆ ಏನಾದ್ರೂ ಆದ್ರೆ ನಾನೇ ಬಂದು ಕೇಳ್ತೀನಿ ಸರ್, ದೂರು ಕೊಡೋದಿಲ್ಲ."
+    tr: "Nānu hāktīni. Innu mēle ēnādrū ādre nānē baṃdu kēḷtīni sar, dūru koḍōdilla."
+    en: "I'll sign. From now on, if anything happens, I'll come and ask myself, sir; I won't give a complaint."
+  - who: raghavendra
+    t: "ಒಂದು ಪ್ರತಿಯನ್ನ ಮಾಹಿತಿಗಾಗಿ ಕಾರ್ಯದರ್ಶಿಗೆ ಕೊಟ್ಟರೆ ನಿಮ್ಮ ಅಭ್ಯಂತರ ಇಲ್ಲ ತಾನೇ?"
+    tr: "Oṃdu pratiyanna māhitigāgi kāryadarśige koṭṭare nimma abhyaṃtara illa tānē?"
+    en: "If I give a copy to the secretary for information, you have no objection, have you?"
+  - who: prakash
+    t: "ಇಲ್ಲ, ಕೊಡಿ."
+    tr: "Illa, koḍi."
+    en: "No, do give it."
+  - who: keshava
+    t: "ಒಳ್ಳೆಯದು. ಇಷ್ಟೇ ಅಲ್ಲ, ನಾಳೆ ಸಂಜೆ ಗುತ್ತಿಗೆದಾರ ಬಂದಿದ್ದನಾ ಅಂತ ಒಂದು ಮಾತು ಕೇಳ್ತೀನಿ ರಾಘವೇಂದ್ರ ಅವರೇ, ಅದು ದೂರು ಅಲ್ಲ, ವಿಚಾರಣೆ ಅಷ್ಟೇ."
+    tr: "Oḷḷeyadu. Iṣṭē alla, nāḷe saṃje guttigedāra baṃdiddanā aṃta oṃdu mātu kēḷtīni rāghavēṃdra avarē, adu dūru alla, vichāraṇe aṣṭē."
+    en: "Good. Not only that, tomorrow evening I'll ask one word, whether the contractor came, Raghavendra-avare; that is not a complaint, just an inquiry."
+  - who: raghavendra
+    t: "ಖಂಡಿತ ಕೇಳಿ. ನಾನೇ ನಾಳೆ ಸಂಜೆ ಬಂದು ತಿಳಿಸುತ್ತೇನೆ."
+    tr: "Khaṃḍita kēḷi. Nānē nāḷe saṃje baṃdu tiḷisuttēne."
+    en: "Certainly, ask. I myself will come tomorrow evening and tell you."
+  - who: raghavendra
+    t: "ತಮ್ಮಂಥ ಹಿರಿಯರು ನೇರವಾಗಿ ಬಂದು ಹೇಳಿದ್ದರಿಂದ ನನಗೆ ತುಂಬಾ ಸಮಾಧಾನ ಆಯ್ತು. ನನಗೆ ತುಂಬಾ ಮುಜುಗರ ಆಗಿತ್ತು. ಇನ್ನೊಂದು ಸಲ ಕ್ಷಮೆ ಇರಲಿ."
+    tr: "Tammaṃtha hiriyaru nēravāgi baṃdu hēḷiddariṃda nanage tuṃbā samādhāna āytu. Nanage tuṃbā mujugara āgittu. Innoṃdu sala kṣame irali."
+    en: "I felt great relief because an elder like you came directly and told me. I had been very embarrassed. Once more, please forgive."
+  - who: keshava
+    t: "ಮುಜುಗರ ಬೇಡ ರಾಘವೇಂದ್ರ ಅವರೇ. ಎಲ್ಲರಿಗೂ ಒಂದಲ್ಲ ಒಂದು ದಿನ ಹೀಗೇ ಆಗುತ್ತೆ."
+    tr: "Mujugara bēḍa rāghavēṃdra avarē. Ellarigū oṃdalla oṃdu dina hīgē āgutte."
+    en: "Don't be embarrassed, Raghavendra-avare. It happens like this to everyone one day or another."
+  - section: "Evening: tea, and a father who was right"
+    learn: "a witness and an admission: hiṃde hāgittu, īga hīgide (it used to be like that, now it is like this) · aṣṭē alla · nīvu hēḷiddu sari (what you said was right) · kōpadalli mātāḍabēḍa (don't speak in anger) · manassige hachchikoḷḷabēḍa (don't take it to heart)"
+  - scene: "The same evening, a little after seven. In Prakash's flat, Jayanthi, the retired nurse from the flat across the landing, has come with a flask of tea and a plate of biscuits; she heard about the leak from Latha in the lift. She sits on the edge of the sofa."
+  - who: jayanthi
+    t: "ಕೇಶವ ಅವರೇ, ರಾಘವೇಂದ್ರ ಅವರ ಮನೆಯಿಂದ ನೀವು ಹೋದ ತಕ್ಷಣ ಅವರು ಲಿಫ್ಟ್ ಹತ್ತಿ ಕೆಳಗೆ ಹೋದ್ರು, ಆಮೇಲೆ ಅವರ ಗುತ್ತಿಗೆದಾರನ ಜೊತೆ ಫೋನಲ್ಲಿ ಮಾತಾಡೋದು ನನಗೆ ಕೇಳಿಸ್ತು. ಅಂದ್ರೆ ನೀವು ಹೇಳಿದ್ದು ಕೆಲಸ ಮಾಡಿದೆ. ಹಿಂದೆ ಹಾಗಿತ್ತು, ಈಗ ಹೀಗಿದೆ: ಹಿಂದೆ ಈ ಕಟ್ಟಡದಲ್ಲಿ ಯಾರದ್ದಾದ್ರೂ ಮನೆಯಲ್ಲಿ ಮದುವೆ, ಅನಾರೋಗ್ಯ ಅಂದ್ರೆ ಎಲ್ಲರೂ ಬಾಗಿಲಿಗೆ ಬರ್ತಿದ್ರು. ಈಗ ಎಲ್ಲರಿಗೂ ಅವಸರ. ಚಿಕ್ಕ ವಿಷಯಕ್ಕೂ ಕಟ್ಟಡದ ಮೆಸೇಜ್ ಗುಂಪಿನಲ್ಲಿ ಬರೀತಾರೆ, ಆಮೇಲೆ ವಾಗ್ವಾದ. ಅಷ್ಟೇ ಅಲ್ಲ, ಒಬ್ಬರ ಮುಖ ಇನ್ನೊಬ್ಬರು ನೋಡೋದೇ ಕಡಿಮೆ ಆಗಿದೆ. ನೀವು ಬಾಗಿಲು ತಟ್ಟಿ ಮಾತಾಡಿದ್ದು ನನಗೆ ಹಳೆಯ ದಿನಗಳನ್ನ ನೆನಪಿಸ್ತು."
+    tr: "Kēśava avarē, rāghavēṃdra avara maneyiṃda nīvu hōda takṣaṇa avaru liphṭ hatti keḷage hōdru, āmēle avara guttigedārana jote phōnalli mātāḍōdu nanage kēḷistu. Aṃdre nīvu hēḷiddu kelasa māḍide. Hiṃde hāgittu, īga hīgide: hiṃde ī kaṭṭaḍadalli yāraddādrū maneyalli maduve, anārōgya aṃdre ellarū bāgilige bartidru. Īga ellarigū avasara. Chikka viṣayakkū kaṭṭaḍada mesēj guṃpinalli barītāre, āmēle vāgvāda. Aṣṭē alla, obbara mukha innobbaru nōḍōdē kaḍime āgide. Nīvu bāgilu taṭṭi mātāḍiddu nanage haḷeya dinagaḷanna nenapistu."
+    en: "Keshava-avare, as soon as you left Raghavendra's house he took the lift down, and then I could hear him talking on the phone with his contractor. That means what you said has worked. It used to be like that, now it is like this: in the past in this building, if there was a wedding or an illness in anybody's house, everyone came to the door. Now everyone is in a hurry. Even for a small matter they write in the building's message group, and afterwards there is an argument. Not only that, people seldom look at one another's faces. Your knocking at the door and talking reminded me of the old days."
+  - who: keshava
+    t: "ಹಿಂದೆ ಸಾಗರದಲ್ಲೂ ಹಾಗೇ ಇತ್ತು ಜಯಂತಿ ಅವರೇ. ಈಗ ಅಲ್ಲೂ ಬದಲಾಗ್ತಿದೆ."
+    tr: "Hiṃde Sāgaradallū hāgē ittu jayaṃti avarē. Īga allū badalāgtide."
+    en: "It was like that in Sagara too, Jayanthi-avare. Now it is changing there too."
+  - who: prakash
+    t: "ಅಪ್ಪ, ನೀವು ಹೇಳಿದ್ದು ಸರಿ, ನಾನು ಒಪ್ಪಿಕೊಳ್ತೀನಿ. ನಾನು ನಾಳೆ ದೂರು ಕೊಟ್ಟಿದ್ರೆ ಇದು ಇಷ್ಟು ಸುಲಭವಾಗಿ ಆಗ್ತಿರಲಿಲ್ಲ. ಕೋಪದಲ್ಲಿ ನಾನು ಏನು ಬರೆದಿರ್ತಿದ್ದೆ ಅಂತ ಈಗ ಯೋಚಿಸಿದ್ರೆ ಬೇಸರ ಆಗುತ್ತೆ."
+    tr: "Appa, nīvu hēḷiddu sari, nānu oppikoḷtīni. Nānu nāḷe dūru koṭṭidre idu iṣṭu sulabhavāgi āgtiralilla. Kōpadalli nānu ēnu baredirtidde aṃta īga yōchisidre bēsara āgutte."
+    en: "Appa, what you said was right. If I had given a complaint tomorrow, this would not have been so easy. When I think now what I would have written in anger, I feel bad."
+  - who: keshava
+    t: "ನಿನ್ನ ಕೋಪದಲ್ಲಿ ತಪ್ಪಿಲ್ಲ ಪ್ರಕಾಶ. ಕೋಪದಲ್ಲಿ ಮಾತಾಡಬೇಡ ಅಂತ ಹೇಳಿದ್ದು ಅಷ್ಟೇ. ನಾಳೆ ಗುತ್ತಿಗೆದಾರ ಬರದಿದ್ರೆ ನೀನೇ ಮತ್ತೆ ಹೋಗಿ ಮಾತಾಡು."
+    tr: "Ninna kōpadalli tappilla Prakāśa. Kōpadalli mātāḍabēḍa aṃta hēḷiddu aṣṭē. Nāḷe guttigedāra baradidre nīnē matte hōgi mātāḍu."
+    en: "There is no fault in your anger, Prakash. I only said don't speak in anger. If the contractor doesn't come tomorrow, you yourself go again and talk."
+  - who: jayanthi
+    t: "ಈಗ ಚಹಾ ಕುಡೀರಿ ಕೇಶವ ಅವರೇ. ಡಾಕ್ಟರ್ ಏನು ಹೇಳಿದ್ರು ಇವತ್ತು?"
+    tr: "Īga chahā kuḍīri Kēśava avarē. Ḍākṭar ēnu hēḷidru ivattu?"
+    en: "Now have your tea, Keshava-avare. What did the Doctor say today?"
+  - who: ananya
+    t: "ಜಯಂತಿ ಆಂಟಿ, ನೀವು ಹೇಳಿದ ಮೇಲೆ ನನಗೂ ಹಾಗೇ ಅನ್ನಿಸ್ತು. ನಮ್ಮ ಫ್ಲ್ಯಾಟಿನ ಎದುರು ಮನೆಯವರ ಹೆಸರೂ ನನಗೆ ಸರಿಯಾಗಿ ಗೊತ್ತಿಲ್ಲ."
+    tr: "Jayaṃti āṃṭi, nīvu hēḷida mēle nanagū hāgē annistu. Namma phlyāṭina eduru maneyavara hesarū nanage sariyāgi gottilla."
+    en: "Jayanthi Aunty, after you said it I felt the same. I don't even properly know the names of the people in the flat across from ours."
+  - who: keshava
+    t: "ಉಪ್ಪು ಕಡಿಮೆ ತಿನ್ನಬೇಕು, ಮಾತ್ರೆ ತಪ್ಪದೆ ತಗೋಬೇಕು. ಮತ್ತೆ ದಿನಾ ಯಾರಾದ್ರೂ ನೋಡಲಿ ಅಂದ್ರು."
+    tr: "Uppu kaḍime tinnabēku, mātre tappade tagōbēku. Matte dinā yārādrū nōḍali aṃdru."
+    en: "To eat less salt, to take the tablets without fail. And she said someone should look in every day."
+  - who: jayanthi
+    t: "ಸರಿಯಾಗೇ ಹೇಳಿದ್ದಾರೆ. ನಾನು ಮೂವತ್ತು ವರ್ಷ ನರ್ಸ್ ಆಗಿದ್ದೆ, ನನಗೆ ಗೊತ್ತು. ಒಂದು ಸಲ ಬಿದ್ದವರು ಇನ್ನೊಂದು ಸಲ ಬೀಳೋ ಸಾಧ್ಯತೆ ಜಾಸ್ತಿ, ಅದನ್ನ ಮನಸ್ಸಿಗೆ ಹಚ್ಚಿಕೊಳ್ಳಬೇಡಿ, ಆದ್ರೆ ಮರೆಯಲೂ ಬೇಡಿ."
+    tr: "Sariyāgē hēḷiddāre. Nānu mūvattu varṣa nars āgidde, nanage gottu. Oṃdu sala biddavaru innoṃdu sala bīḷō sādhyate jāsti, adanna manassige hachchikoḷḷabēḍi, ādre mareyalū bēḍi."
+    en: "She has said it rightly. I was a nurse for thirty years, I know. Those who have fallen once are more likely to fall again; don't take it to heart, but don't forget it either."
+  - who: keshava
+    t: "ಮರೆಯೋದಿಲ್ಲ."
+    tr: "Mareyōdilla."
+    en: "I won't forget."
+  - who: latha
+    t: "ಮಾವ, ಈ ಚಹಾ ಉಪ್ಪಿಲ್ಲದ್ದು ಅಲ್ಲ, ಸಕ್ಕರೆ ಕಡಿಮೆ ಹಾಕಿದ್ದೀನಿ. ಕುಡೀರಿ."
+    tr: "Māva, ī chahā uppilladdu alla, sakkare kaḍime hākiddīni. Kuḍīri."
+    en: "Mava, this tea isn't unsalted, but I've put less sugar. Please drink."
+  - who: keshava
+    t: "ಹೂಂ ಲತಾ, ಚೆನ್ನಾಗಿದೆ. ಇವತ್ತಿನ ದಿನ ಕೆಟ್ಟದ್ದಲ್ಲ."
+    tr: "Hūṃ Latā, chennāgide. Ivattina dina keṭṭaddalla."
+    en: "Hmm, Latha, it is good. Today was not a bad day."
+  - section: "Model retelling: Prakash tells Vinay the whole matter"
+    learn: "MODEL RETELLING — shadow this. Explaining a problem and its settlement in order: viṣaya ēnaṃdre… · modalu oṃdu mātu, tappu tiḷiyabēḍi… · nimmanna dūrtilla, ādre… · namagū kaṣṭa, nimagū kaṣṭa aṃta gottu · yāvāga sādhya āgabahudu aṃta hēḷabahudā? · ardha ardha koḍōṇa"
+  - scene: "Model retelling — shadow this. Wednesday, about half past nine at night. Prakash stands on the balcony with the phone. Vinay has phoned to ask about Appa's wrist and has heard from Latha that something happened with the ceiling. Prakash tells him the whole thing calmly, from stain to settlement."
+  - who: vinay
+    t: "ಅಣ್ಣ, ಅಪ್ಪನ ಕೈ ಹೇಗಿದೆ? ಅತ್ತಿಗೆ ಛಾವಣಿ ಅಂತ ಮೆಸೇಜ್ ಮಾಡಿದ್ರು. ಏನಾಯ್ತು?"
+    tr: "Aṇṇa, appana kai hēgide? Attige chhāvaṇi aṃta mesēj māḍidru. Ēnāytu?"
+    en: "Anna, how is Appa's hand? Athige messaged something about the ceiling. What happened?"
+  - who: prakash
+    t: "ಕೈ ನೋವು ಸ್ವಲ್ಪ ಕಡಿಮೆ ಇದೆ ವಿನಯ್, ಅಪ್ಪ ಮಾತಾಡೋದೂ ಸ್ವಲ್ಪ ಹೆಚ್ಚಾಗಿದೆ. ಇವತ್ತು ಡಾಕ್ಟರ್ ಹತ್ತಿರ ಹೋಗಿದ್ವಿ, ಅದರ ಬಗ್ಗೆ ಆಮೇಲೆ ಹೇಳ್ತೀನಿ. ಮೊದಲು ಛಾವಣಿ ವಿಷಯ ಹೇಳ್ತೀನಿ, ಯಾಕಂದ್ರೆ ಅಪ್ಪ ಅದರಲ್ಲಿ ದೊಡ್ಡ ಪಾತ್ರ ವಹಿಸಿದ್ರು."
+    tr: "Kai nōvu svalpa kaḍime ide Vinay, appa mātāḍōdū svalpa hechchāgide. Ivattu ḍākṭar hattira hōgidvi, adara bagge āmēle hēḷtīni. Modalu chhāvaṇi viṣaya hēḷtīni, yākaṃdre appa adaralli doḍḍa pātra vahisidru."
+    en: "The hand pain is a little less, Vinay, and Appa talks a little more too. We went to the doctor today; I'll tell you about that later. First I'll tell the ceiling matter, because Appa played a big part in it."
+  - who: prakash
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳು. ವಿಷಯ ಏನಂದ್ರೆ, ಹತ್ತು ದಿನದ ಹಿಂದೆ ನಮ್ಮ ಬಾತ್ರೂಮ್ ಛಾವಣಿಯಲ್ಲಿ ಸಣ್ಣ ಕಲೆ ಕಾಣಿಸ್ತು, ಆಮೇಲೆ ಹನಿ ಹನಿಯಾಗಿ ನೀರು ತೊಟ್ಟಿಕ್ಕೋಕೆ ಶುರು ಆಯ್ತು. ಮಲ್ಲೇಶ್ ಬಂದು ನೋಡಿ, ನಮ್ಮ ಪೈಪ್ ಒಣಗಿದೆ, ನೀರು ಮೇಲಿನ ಮನೆಯ ನವೀಕರಣದಿಂದ ಬರ್ತಿದೆ ಅಂತ ಹೇಳಿದ್ರು. ನನಗೆ ಕೋಪ ಬಂತು, ನಾಳೆ ಲಿಖಿತ ದೂರು ಕೊಡ್ತೀನಿ ಅಂದೆ. ಆದ್ರೆ ಅಪ್ಪ ‘ಮೊದಲು ಕೇಳೋಣ, ಕೋಪದಲ್ಲಿ ಬರೆಯೋದು ಬೇಡ’ ಅಂದ್ರು, ಅದಕ್ಕೇ ಅವರ ಜೊತೆ ಹೋದೆ."
+    tr: "Hēḷtīni kēḷu. Viṣaya ēnaṃdre, hattu dinada hiṃde namma bātrūm chhāvaṇiyalli saṇṇa kale kāṇistu, āmēle hani haniyāgi nīru toṭṭikkōke śuru āytu. Mallēś baṃdu nōḍi, namma paip oṇagide, nīru mēlina maneya navīkaraṇadiṃda bartide aṃta hēḷidru. Nanage kōpa baṃtu, nāḷe likhita dūru koḍtīni aṃde. Ādre appa ‘Modalu kēḷōṇa, kōpadalli bareyōdu bēḍa’ aṃdru, adakkē avara jote hōde."
+    en: "Let me tell you, listen. The thing is, ten days ago a small stain appeared on our bathroom ceiling, and then water began to drip drop by drop. Mallesh came and looked and said our pipe is dry and the water is coming from the renovation in the house upstairs. I got angry and said I'd give a written complaint tomorrow. But Appa said, ‘Let us ask first, no writing in anger,’ and that is why I went with him."
+  - who: prakash
+    t: "ನಾವು ಮೇಲೆ ಹೋದ್ವಿ. ಅಪ್ಪ ಮೊದಲು ಒಂದು ಮಾತು, ತಪ್ಪು ತಿಳಿಯಬೇಡಿ ಅಂತ ಶುರು ಮಾಡಿದ್ರು. ನಿಮ್ಮನ್ನ ದೂರ್ತಿಲ್ಲ, ಆದ್ರೆ ತೊಂದರೆ ಬಂದಿದೆ, ನಮಗೂ ಕಷ್ಟ ನಿಮಗೂ ಕಷ್ಟ ಅಂತ ಗೊತ್ತು, ಯಾವಾಗ ಸಾಧ್ಯ ಆಗಬಹುದು ಅಂತ ಹೇಳಬಹುದಾ ಅಂತ ಕೇಳಿದ್ರು. ರಾಘವೇಂದ್ರ ಅವರಿಗೆ ಸೋರಿಕೆ ವಿಷಯ ಗೊತ್ತೇ ಇರಲಿಲ್ಲ, ಗುತ್ತಿಗೆದಾರ ಹತ್ತು ದಿನದಿಂದ ಬಂದಿರಲಿಲ್ಲ. ಅವರು ಕ್ಷಮೆ ಕೇಳಿ ಜವಾಬ್ದಾರಿ ಹೊತ್ತರು, ಅವರ ಮುಜುಗರ ನನಗೆ ಕಾಣಿಸ್ತು."
+    tr: "Nāvu mēle hōdvi. Appa modalu oṃdu mātu, tappu tiḷiyabēḍi aṃta śuru māḍidru. Nimmanna dūrtilla, ādre toṃdare baṃdide, namagū kaṣṭa nimagū kaṣṭa aṃta gottu, yāvāga sādhya āgabahudu aṃta hēḷabahudā aṃta kēḷidru. Rāghavēṃdra avarige sōrike viṣaya gottē iralilla, guttigedāra hattu dinadiṃda baṃdiralilla. Avaru kṣame kēḷi javābdāri hottaru, avara mujugara nanage kāṇistu."
+    en: "We went upstairs. Appa began with ‘First one word, please don't misunderstand.’ He said, ‘I am not blaming you, but a trouble has come, we know it is hard for us and hard for you; could you tell us when it might be possible?’ Raghavendra had not known about the leak at all; the contractor had not come for ten days. He asked pardon and took the responsibility; I could see his embarrassment."
+  - who: prakash
+    t: "ಕೊನೆಗೆ ಏನಾಯ್ತು ಅಂದ್ರೆ, ಗುತ್ತಿಗೆದಾರ ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಬರ್ತಾನೆ, ಭಾನುವಾರದ ಒಳಗೆ ಸೋರಿಕೆ ನಿಲ್ಲುತ್ತೆ, ಆಮೇಲೆ ಛಾವಣಿ ಒಣಗಿದ ಮೇಲೆ ಮಲ್ಲೇಶ್ ರಿಪೇರಿ ಮಾಡ್ತಾರೆ. ಖರ್ಚು ಸುಮಾರು ಹತ್ತು ಸಾವಿರ. ಅವರು ಪೂರ್ತಿ ಕೊಡ್ತೀನಿ ಅಂದ್ರು, ಆದ್ರೆ ಅಪ್ಪ ‘ನಾವೂ ಹತ್ತು ದಿನ ಹೇಳದೆ ಕಾದಿದ್ವಿ, ಅರ್ಧ ಅರ್ಧ ಕೊಡೋಣ’ ಅಂದ್ರು. ಎಲ್ಲಾ ಒಂದು ಚೀಟಿಯಲ್ಲಿ ಬರೆದು ನಾನು ಸಹಿ ಹಾಕಿದೆ, ಅಪ್ಪನ ಬಲಗೈ ಪ್ಲಾಸ್ಟರ್ ಆಗಿದೆ ಅಲ್ವಾ. ಇದೆಲ್ಲ ಮುಗಿಯೋಕೆ ಒಂದು ತಾಸು ಕೂಡ ಹಿಡಿಯಲಿಲ್ಲ."
+    tr: "Konege ēnāytu aṃdre, guttigedāra nāḷe beḷigge bartāne, bhānuvārada oḷage sōrike nillutte, āmēle chhāvaṇi oṇagida mēle mallēś ripēri māḍtāre. Kharchu sumāru hattu sāvira. Avaru pūrti koḍtīni aṃdru, ādre appa ‘Nāvū hattu dina hēḷade kādidvi, ardha ardha koḍōṇa’ aṃdru. Ellā oṃdu chīṭiyalli baredu nānu sahi hākide, appana balagai plāsṭar āgide alvā. Idella mugiyōke oṃdu tāsu kūḍa hiḍiyalilla."
+    en: "In the end, what happened was: the contractor will come tomorrow morning, the leak will stop before Sunday, then after the ceiling dries Mallesh will repair it. The cost is about ten thousand. He said he would pay it all, but Appa said, ‘We too waited ten days without telling; let us pay half and half.’ We wrote everything on one note and I signed it; Appa's right hand is in plaster, isn't it. All this did not take even an hour."
+  - who: prakash
+    t: "ವಿನಯ್, ನಾನು ಇವತ್ತು ಒಂದು ಪಾಠ ಕಲಿತೆ. ಕೋಪ ಬಂದಾಗ ಬರೆಯೋದಕ್ಕಿಂತ ಕೇಳೋದು ಮೊದಲು. ಇಷ್ಟು ವರ್ಷ ಫ್ಯಾಕ್ಟರಿಯಲ್ಲಿ ಜನರನ್ನ ನಿಭಾಯಿಸಿದವನಿಗೆ ನನ್ನ ತಂದೆ ಇದನ್ನ ಕಲಿಸಬೇಕಾಯ್ತು ಅಂತ ಒಂದು ಕಡೆ ನಗು ಬರುತ್ತೆ, ಇನ್ನೊಂದು ಕಡೆ ಮನಸ್ಸು ತುಂಬುತ್ತೆ. ಒಟ್ಟಿನಲ್ಲಿ ಹೇಳ್ಬೇಕಂದ್ರೆ, ಮೊದಲು ಕೇಳು, ಆಮೇಲೆ ಬರಿ; ಅದೇ ಅಪ್ಪ ಕಲಿಸಿದ್ದು. ಅದನ್ನ ನೀನೂ ನೆನಪಿಡು."
+    tr: "Vinay, nānu ivattu oṃdu pāṭha kalite. Kōpa baṃdāga bareyōdakkiṃta kēḷōdu modalu. Iṣṭu varṣa phyākṭariyalli janaranna nibhāyisidavanige nanna taṃde idanna kalisabēkāytu aṃta oṃdu kaḍe nagu barutte, innoṃdu kaḍe manassu tuṃbutte. Oṭṭinalli hēḷbēkaṃdre, modalu kēḷu, āmēle bari; adē appa kalisiddu. Adanna nīnū nenapiḍu."
+    en: "Vinay, I learnt a lesson today. When anger comes, asking should come before writing. On one side I smile that my father had to teach this to someone who has handled people in a factory all these years; on the other side my heart fills. In short, ask first, write afterwards; that is what Appa taught. You too remember it."
+  - who: vinay
+    t: "ಅಪ್ಪ ಇನ್ನೂ ಅದೇ ಮೇಷ್ಟ್ರು ಅಣ್ಣ. ನಾಳೆ ರಾತ್ರಿ ಊಟಕ್ಕೆ ಬರ್ತೀನಿ, ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಒಂದು ವಿಷಯ ಹೇಳಬೇಕು."
+    tr: "Appa innū adē mēṣṭru aṇṇa. Nāḷe rātri ūṭakke bartīni, nimmellarigū oṃdu viṣaya hēḷabēku."
+    en: "Appa is still the same teacher, Anna. I'll come for dinner tomorrow night; I have something to tell all of you."
+  - who: prakash
+    t: "ಯಾವ ವಿಷಯ ವಿನಯ್?"
+    tr: "Yāva viṣaya Vinay?"
+    en: "What matter, Vinay?"
+  - who: vinay
+    t: "ಬಂದ ಮೇಲೆ ಹೇಳ್ತೀನಿ ಅಣ್ಣ. ಫೋನಲ್ಲಿ ಹೇಳೋ ಹಾಗಿಲ್ಲ."
+    tr: "Baṃda mēle hēḷtīni aṇṇa. Phōnalli hēḷō hāgilla."
+    en: "I'll tell you when I come, Anna. It's not the kind to tell on the phone."

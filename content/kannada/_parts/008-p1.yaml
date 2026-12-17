@@ -1,0 +1,653 @@
+lines:
+  - chapter: "Chapter 1 — The night bus and the bathroom floor"
+  - section: "Dawn at the bus station: a short, stiff exchange"
+    learn: "night travel: rātri bas (night bus), kiṭaki pakka (window side), bas nildāṇa (bus station), ṭikeṭ kādirisu (to book a ticket), chīla iḷisu (to put down the bags) · when/while: bas alugāḍidāgalella (whenever the bus shook), ēḷeṃṭu gaṃṭe prayāṇa māḍuvāga (while travelling seven or eight hours) · past perfect: kādirisidde (I had booked), hēḷidda (he had told) · beḷagina jāva (early dawn), hēgō nibhāyiside (I somehow managed)"
+  - scene: "Monday, 14 December 2026, a little after six in the morning. The bus station in Bengaluru; the night bus from Sagara has just come in. It is cold and overcast. Keshava climbs down slowly with one cloth bag in his left hand, his right wrist in plaster. Prakash is waiting at the gate."
+  - who: prakash
+    t: "ಅಪ್ಪ! ಇಲ್ಲಿ, ಇಲ್ಲಿ ಇದ್ದೀನಿ. ಚೀಲ ಕೊಡಿ, ನಾನು ತಗೊಳ್ತೀನಿ."
+    tr: "Appa! Illi, illi iddīni. Chīla koḍi, nānu tagoḷtīni."
+    en: "Appa! Here, I'm here. Give me the bag, I'll take it."
+  - who: keshava
+    t: "ಇರ್ಲಿ ಪ್ರಕಾಶ, ಇದು ಹಗುರ. ಒಂದೇ ಚೀಲ, ಅದನ್ನೂ ಎಡಗೈಲಿ ಹಿಡಿದುಕೊಂಡು ಬಂದಿದ್ದೀನಿ."
+    tr: "Irli Prakāśa, idu hagura. Oṃdē chīla, adannū eḍagaili hiḍidukoṃḍu baṃdiddīni."
+    en: "Leave it, Prakash, it's light. It's just one bag, and I've carried it in my left hand all the way."
+  - who: prakash
+    t: "ಕೊಡಿ ಅಪ್ಪ. ಬಲಗೈಲಿ ಏನನ್ನೂ ಎತ್ತಬಾರದು ಅಂತ ಹೇಳಿದ್ದಾರಲ್ವಾ? ಎಡಗೈಲೂ ಬೇಡ, ಇವತ್ತು ನಾನು ಇದ್ದೀನಿ."
+    tr: "Koḍi appa. Balagaili ēnannū ettabāradu aṃta hēḷiddāralvā? Eḍagailū bēḍa, ivattu nānu iddīni."
+    en: "Give it, Appa. They told you not to lift anything with the right hand, didn't they? Not with the left either. Today I'm here."
+  - who: keshava
+    t: "ಸರಿ, ತಗೋ."
+    tr: "Sari, tagō."
+    en: "All right, take it."
+  - who: prakash
+    t: "ಕೈ ತೋರಿಸಿ ಅಪ್ಪ. ಮೊಣಕೈ ತನಕ ಪ್ಲಾಸ್ಟರ್ ಇದೆ ಅಲ್ವಾ? ಬೆರಳು ಆಡಿಸೋಕೆ ಆಗ್ತಿದ್ಯಾ?"
+    tr: "Kai tōrisi appa. Moṇakai tanaka plāsṭar ide alvā? Beraḷu āḍisōke āgtidyā?"
+    en: "Show me your hand, Appa. The plaster goes up to the elbow, doesn't it? Can you move your fingers?"
+  - who: keshava
+    t: "ಸ್ವಲ್ಪ ಆಡಿಸ್ತೀನಿ. ಬೆರಳು ಊದಿಲ್ಲ, ಅದೇ ಸಮಾಧಾನ."
+    tr: "Svalpa āḍistīni. Beraḷu ūdilla, adē samādhāna."
+    en: "A little. The fingers aren't swollen, that is some comfort."
+  - who: keshava
+    t: "ಈ ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ಜನ ಎಷ್ಟು! ಬೆಳಗಿನ ಜಾವಾನೇ ಹೀಗಿದೆ."
+    tr: "Ī bas nildāṇadalli jana eṣṭu! Beḷagina jāvānē hīgide."
+    en: "So many people at this bus station! And it is like this even in the early dawn."
+  - who: prakash
+    t: "ಇಲ್ಲಿ ಯಾವಾಗಲೂ ಹೀಗೇ ಅಪ್ಪ."
+    tr: "Illi yāvāgalū hīgē appa."
+    en: "It is always like this here, Appa."
+  - who: prakash
+    t: "ಬಸ್ಸಿನಲ್ಲಿ ನಿದ್ದೆ ಬಂತಾ?"
+    tr: "Bassinalli nidde baṃtā?"
+    en: "Did you manage to sleep on the bus?"
+  - who: keshava
+    t: "ಕಿಟಕಿ ಪಕ್ಕದ ಸೀಟು ಸಿಕ್ತು, ಆದ್ರೆ ನಿದ್ದೆ ಎಲ್ಲಿ? ಬಸ್ ಅಲುಗಾಡಿದಾಗಲೆಲ್ಲ ಕೈ ನೋಯ್ತಿತ್ತು. ಅದಕ್ಕೇ ಕೈಯನ್ನ ಮಡಿಲ ಮೇಲೆ ಇಟ್ಟುಕೊಂಡೇ ಕೂತಿದ್ದೆ. ಹೊರಗೆ ಕತ್ತಲೆ, ಒಳಗೆ ಎಲ್ಲರೂ ನಿದ್ದೆ, ನಾನೊಬ್ಬನೇ ಎಚ್ಚರ. ಬೆಳಗಿನ ಜಾವ ನಾಲ್ಕೂವರೆಗೇ ಬೆಂಗಳೂರಿನ ದೀಪಗಳು ಕಾಣಿಸ್ತು."
+    tr: "Kiṭaki pakkada sīṭu siktu, ādre nidde elli? Bas alugāḍidāgalella kai nōytittu. Adakkē kaiyanna maḍila mēle iṭṭukoṃḍē kūtidde. Horage kattale, oḷage ellarū nidde, nānobbanē echchara. Beḷagina jāva nālkūvaregē beṃgaḷūrina dīpagaḷu kāṇistu."
+    en: "I got a window seat, but where was the sleep? Whenever the bus shook, my hand hurt. So I sat with my hand resting on my lap the whole time. Darkness outside, everyone asleep inside, and only I awake. By half past four, in the early dawn, the lights of Bengaluru came into view."
+  - who: prakash
+    t: "ನೋವು ನಿವಾರಕ ಇವತ್ತು ಬೆಳಗ್ಗೆ ತಗೊಂಡ್ರಾ?"
+    tr: "Nōvu nivāraka ivattu beḷagge tagoṃḍrā?"
+    en: "Did you take your painkiller this morning?"
+  - who: keshava
+    t: "ಬಸ್ಸಿಂದ ಇಳಿಯೋ ಮುಂಚೆ ತಗೊಂಡೆ. ಈಗ ನೋವು ಅಷ್ಟಿಲ್ಲ."
+    tr: "Bassiṃda iḷiyō muṃche tagoṃḍe. Īga nōvu aṣṭilla."
+    en: "I took it just before getting off the bus. The pain isn't much now."
+  - who: prakash
+    t: "ನಾನು ಭಾನುವಾರ ಬೆಳಗ್ಗೇನೇ ಟಿಕೆಟ್ ಕಾದಿರಿಸಿದ್ದೆ. ಆದ್ರೆ ನೀವು ಒಬ್ಬರೇ ಏಳೆಂಟು ಗಂಟೆ ಪ್ರಯಾಣ ಮಾಡ್ತೀರಿ ಅಂತ ನೆನೆಸಿಕೊಂಡಾಗ ನನಗೇ ರಾತ್ರಿ ನಿದ್ದೆ ಬರಲಿಲ್ಲ. ಬೆಳಗಿನ ಬಸ್ ಹತ್ತಿ ಅಂತ ಹೇಳೋಣ ಅಂದ್ರೆ ಅದಕ್ಕೆ ಟಿಕೆಟ್ ಸಿಗಲಿಲ್ಲ."
+    tr: "Nānu bhānuvāra beḷaggēnē ṭikeṭ kādirisidde. Ādre nīvu obbarē ēḷeṃṭu gaṃṭe prayāṇa māḍtīri aṃta nenesikoṃḍāga nanagē rātri nidde baralilla. Beḷagina bas hatti aṃta hēḷōṇa aṃdre adakke ṭikeṭ sigalilla."
+    en: "I had booked the ticket on Sunday morning itself. But when I thought of you travelling alone for seven or eight hours, I could not sleep that night either. I wanted to say take the morning bus, but there was no ticket for it."
+  - who: keshava
+    t: "ಸುಬ್ಬಣ್ಣನ ಮೊಮ್ಮಗ ರಾಘು ನಿನ್ನೆ ರಾತ್ರಿ ನನ್ನನ್ನ ಬಸ್ ಹತ್ತಿಸಿ, ಚೀಲ ಮೇಲಿನ ಜಾಗದಲ್ಲಿ ಇಟ್ಟು ಹೋದ. ಕಂಡಕ್ಟರ್‌ಗೂ ಹೇಳಿದ್ದ, ‘ಹಿರಿಯರು, ಕೈಗೆ ಪೆಟ್ಟಾಗಿದೆ, ನೋಡ್ಕೊಳ್ಳಿ’ ಅಂತ. ಹಾಗಾಗಿ ಹೇಗೋ ನಿಭಾಯಿಸಿದೆ, ಏನೂ ಕಷ್ಟ ಆಗಲಿಲ್ಲ."
+    tr: "Subbaṇṇana mommaga Rāghu ninne rātri nannanna bas hattisi, chīla mēlina jāgadalli iṭṭu hōda. Kaṃḍakṭar-gū hēḷidda, ‘Hiriyaru, kaige peṭṭāgide, nōḍkoḷḷi’ aṃta. Hāgāgi hēgō nibhāyiside, ēnū kaṣṭa āgalilla."
+    en: "Subbanna's grandson Raghu put me on the bus last night, placed my bag in the rack above, and left. He had also told the conductor, ‘An elderly man, his hand is hurt, please look after him.’ So I somehow managed; it was not hard at all."
+  - who: prakash
+    t: "ಕಾರು ಹೊರಗೆ ನಿಲ್ಲಿಸಿದ್ದೀನಿ. ನಿಧಾನ ನಡೀರಿ, ಮೆಟ್ಟಿಲು ಇದೆ."
+    tr: "Kāru horage nillisiddīni. Nidhāna naḍīri, meṭṭilu ide."
+    en: "I've parked the car outside. Walk slowly; there's a step."
+  - who: keshava
+    t: "ಹೂಂ, ನಿಧಾನವಾಗೇ ಬರ್ತಿದ್ದೀನಿ."
+    tr: "Hūṃ, nidhānavāgē bartiddīni."
+    en: "Yes, I'm coming slowly."
+  - scene: "In the car, driving south through the quiet Monday-morning streets towards Jayanagar. For a while neither of them speaks."
+  - who: keshava
+    t: "ಬೆಂಗಳೂರಿನ ಬೆಳಗು ಹೀಗೇ ಮೋಡ ಕವಿದಿರುತ್ತೆ ಅಲ್ವಾ? ಸಾಗರದಲ್ಲಿ ಈ ಹೊತ್ತಿಗೆ ಮಂಜು ಇರುತ್ತೆ."
+    tr: "Beṃgaḷūrina beḷagu hīgē mōḍa kavidirutte alvā? Sāgaradalli ī hottige maṃju irutte."
+    en: "Bengaluru mornings are always overcast like this, aren't they? In Sagara at this hour there would be mist."
+  - who: prakash
+    t: "ಇಲ್ಲಿ ಮಂಜು ಅಷ್ಟಿಲ್ಲ, ಆದ್ರೆ ಬೆಳಗ್ಗೆ ತಣ್ಣಗಿರುತ್ತೆ. ಸ್ವೆಟರ್ ಹಾಕಿದ್ದೀರಲ್ಲ?"
+    tr: "Illi maṃju aṣṭilla, ādre beḷagge taṇṇagirutte. Sveṭar hākiddīralla?"
+    en: "There is not so much mist here, but the mornings are cold. You are wearing a sweater, aren't you?"
+  - who: keshava
+    t: "ಹಾಕಿದ್ದೀನಿ. ನಿನ್ನ ಅಮ್ಮ… ಅಲ್ಲ, ಲತಾ ಫೋನಲ್ಲೇ ಹೇಳಿದ್ಲು."
+    tr: "Hākiddīni. Ninna amma… Alla, Latā phōnallē hēḷidlu."
+    en: "I am. Your mother… no, Latha told me on the phone."
+  - who: prakash
+    t: "ಹೂಂ."
+    tr: "Hūṃ."
+    en: "Hm."
+  - who: prakash
+    t: "ಲತಾ ರಾತ್ರಿನೇ ನಿಮ್ಮ ಕೋಣೆ ಸಿದ್ಧ ಮಾಡಿದ್ದಾಳೆ. ಅನನ್ಯ ತನ್ನ ಕೋಣೆ ಬಿಟ್ಟುಕೊಟ್ಟಿದ್ದಾಳೆ, ಈ ವಾರ ಅವಳು ಸ್ಟಡಿ ರೂಮಿನಲ್ಲಿ ಮಲಗ್ತಾಳೆ. ನೀವು ಬಂದ ಮೇಲೆ ಮೊದಲು ವಿಶ್ರಾಂತಿ ತಗೊಳ್ಳಿ, ಮಿಕ್ಕದ್ದು ಆಮೇಲೆ. ಮನೆಯಲ್ಲಿ ಎಲ್ಲರೂ ಕಾಯ್ತಿದ್ದಾರೆ."
+    tr: "Latā rātrinē nimma kōṇe siddha māḍiddāḷe. Ananya tanna kōṇe biṭṭukoṭṭiddāḷe, ī vāra avaḷu sṭaḍi rūminalli malagtāḷe. Nīvu baṃda mēle modalu viśrāṃti tagoḷḷi, mikkaddu āmēle. Maneyalli ellarū kāytiddāre."
+    en: "Latha got your room ready last night. Ananya has given up her own room; this week she'll sleep in the study. Once you've arrived, rest first; the rest can wait."
+  - who: keshava
+    t: "ಅಯ್ಯೋ, ಮಗುವಿಗೆ ತೊಂದರೆ ಆಯ್ತಲ್ಲ. ಅವಳಿಗೆ ಪರೀಕ್ಷೆ, ಪ್ರಾಜೆಕ್ಟ್ ಅಂತ ಎಷ್ಟೋ ಕೆಲಸ ಇರುತ್ತೆ, ಅದರ ಮಧ್ಯೆ ಈ ಮುದುಕನಿಗೋಸ್ಕರ ಕೋಣೆ ಬಿಟ್ಟುಕೊಟ್ಟಳಲ್ಲ."
+    tr: "Ayyō, maguvige toṃdare āytalla. Avaḷige parīkṣe, prājekṭ aṃta eṣṭō kelasa irutte, adara madhye ī mudukanigōskara kōṇe biṭṭukoṭṭaḷalla."
+    en: "Oh dear, I've put the child to trouble. She must have so much work, exams and projects, and in the middle of it she gave up her room for this old man."
+  - who: prakash
+    t: "ತೊಂದರೆ ಏನಿಲ್ಲ ಅಪ್ಪ. ಅವಳೇ ಕೇಳಿ ಬಿಟ್ಟುಕೊಟ್ಟಳು."
+    tr: "Toṃdare ēnilla appa. Avaḷē kēḷi biṭṭukoṭṭaḷu."
+    en: "It's no trouble, Appa. She herself asked to give it up."
+  - who: prakash
+    t: "ಅಪ್ಪ, ಇಷ್ಟು ಹೊತ್ತು ನಾನು ಏನೂ ಕೇಳಿಲ್ಲ. ಮನೆಗೆ ಹೋದ ಮೇಲೆ ಎಲ್ಲಾ ಹೇಳ್ತೀರಲ್ವಾ?"
+    tr: "Appa, iṣṭu hottu nānu ēnū kēḷilla. Manege hōda mēle ellā hēḷtīralvā?"
+    en: "Appa, I haven't asked you anything all this time. You'll tell us everything once we get home, won't you?"
+  - who: keshava
+    t: "ಹೇಳ್ತೀನಿ, ಹೇಳ್ತೀನಿ. ಮೊದಲು ಒಂದು ಕಪ್ ಕಾಫಿ ಕುಡೀಲಿ."
+    tr: "Hēḷtīni, hēḷtīni. Modalu oṃdu kap kāphi kuḍīli."
+    en: "I will tell you, I will. Let me have a cup of coffee first."
+  - section: "Coffee at the table: telling the whole fall in order"
+    learn: "telling in order: hēḷtīni kēḷi (listen, let me tell you) · ēnāytu aṃdre… (what happened was…) · modalu… āmēle… adāda mēle… konege… (first… then… after that… finally…) · iddakkiddaṃte (suddenly), aṣṭaralli (by then, just then) · conjunctive chains: jāri biddu, muggarisi bidde, eddēḷalāgade (without being able to get up)"
+  - scene: "The dining table in Prakash's flat, a little after seven. Latha has made filter coffee. Ananya, who is up early, has hugged her grandfather and now sits next to him with her phone face down on the table."
+  - who: latha
+    t: "ಬನ್ನಿ ಮಾವ, ಬನ್ನಿ. ಚೀಲ ಅಲ್ಲೇ ಇಡಿ, ಪ್ರಕಾಶ ಕೋಣೆಗೆ ತಗೊಂಡು ಹೋಗ್ತಾನೆ. ಮೊದಲು ಬಿಸಿ ಬಿಸಿ ಕಾಫಿ ಕುಡೀರಿ, ಆಮೇಲೆ ಮಾತಾಡೋಣ. ದೂರದ ಪ್ರಯಾಣ ಮಾಡಿ ಬಂದಿದ್ದೀರಿ, ಮೊದಲು ಸ್ವಲ್ಪ ಸುಧಾರಿಸಿಕೊಳ್ಳಿ."
+    tr: "Banni māva, banni. Chīla allē iḍi, Prakāśa kōṇege tagoṃḍu hōgtāne. Modalu bisi bisi kāphi kuḍīri, āmēle mātāḍōṇa. Dūrada prayāṇa māḍi baṃdiddīri, modalu svalpa sudhārisikoḷḷi."
+    en: "Come, come, Maava. Leave the bag there, Prakash will take it to the room. First have some hot coffee, then we'll talk. You've made a long journey, so rest a little first. Everyone at home is waiting."
+  - who: ananya
+    t: "ಅಜ್ಜ, ಕೈ ಜಾಸ್ತಿ ನೋಯ್ತಿಲ್ಲ ತಾನೇ? ಇಲ್ಲಿ ಕೂತ್ಕೊಳ್ಳಿ, ಕೈ ಕೆಳಗೆ ದಿಂಬು ಇಡ್ತೀನಿ."
+    tr: "Ajja, kai jāsti nōytilla tānē? Illi kūtkoḷḷi, kai keḷage diṃbu iḍtīni."
+    en: "Ajja, your hand isn't hurting too much, is it? Sit here, I'll put a cushion under your arm."
+  - who: keshava
+    t: "ಬಾ ಮಗಳೇ. ನಿನ್ನ ಕೋಣೆ ಬಿಟ್ಟುಕೊಟ್ಟಿದ್ದೀಯಂತೆ. ಈ ಮುದುಕನಿಗೋಸ್ಕರ ನಿನಗೆ ತೊಂದರೆ ಆಯ್ತು, ನನಗೆ ಬೇಜಾರಾಗ್ತಿದೆ. ಒಂದು ವಾರ ಅಷ್ಟೇ, ಆಮೇಲೆ ನಾನು ಹೋಗ್ತೀನಿ."
+    tr: "Bā magaḷē. Ninna kōṇe biṭṭukoṭṭiddīyaṃte. Ī mudukanigōskara ninage toṃdare āytu, nanage bējārāgtide. Oṃdu vāra aṣṭē, āmēle nānu hōgtīni."
+    en: "Come, child. I hear you've given up your room. You have been put to trouble for an old man, and I feel bad. It is only a week, then I will go."
+  - who: ananya
+    t: "ತೊಂದರೆ ಅಲ್ಲ ಅಜ್ಜ. ಒಂದು ವಾರ ನಿಮ್ಮ ಜೊತೆ ಇರೋ ಅವಕಾಶ ಸಿಕ್ತಲ್ಲ, ಅದೇ ನನಗೆ ಸಂತೋಷ ಅಜ್ಜ. ನನ್ನ ಕೋಣೆಯಲ್ಲಿ ನಿಮ್ಮ ಜೊತೆ ಮಾತಾಡ್ತಾ ಕೂತ್ಕೊಳ್ಳೋಣ ಅಂತ ಕಾಯ್ತಿದ್ದೆ."
+    tr: "Toṃdare alla ajja. Oṃdu vāra nimma jote irō avakāśa siktalla, adē nanage Saṃtōṣa ajja. Nanna kōṇeyalli nimma jote mātāḍtā kūtkoḷḷōṇa aṃta kāytidde."
+    en: "It's no trouble, Ajja. I get a week with you, and that is what makes me glad, Ajja. I have been waiting to sit and talk with you in my room."
+  - who: latha
+    t: "ಮಾವ, ಸುಷ್ಮಾ ಫೋನಲ್ಲಿ ಹೇಳಿದ್ದು ನಮಗೆ ಅರ್ಧ ಮಾತ್ರ ಗೊತ್ತು. ನಿಧಾನವಾಗಿ, ಮೊದಲಿಂದ ಹೇಳ್ತೀರಾ? ನಮಗೆ ಅರ್ಥ ಆಗಬೇಕು. ಯಾರೂ ನಿಮ್ಮನ್ನ ಮಧ್ಯದಲ್ಲಿ ತಡೆಯಲ್ಲ, ಪೂರ್ತಿ ಕೇಳ್ತೀವಿ."
+    tr: "Māva, Suṣmā phōnalli hēḷiddu namage ardha mātra gottu. Nidhānavāgi, modaliṃda hēḷtīrā? Namage artha āgabēku. Yārū nimmanna madhyadalli taḍeyalla, pūrti kēḷtīvi."
+    en: "Maava, we know only half of what Sushma told us on the phone. Will you tell it slowly, from the beginning? We need to understand. Nobody will interrupt you in the middle; we will listen to all of it."
+  - who: keshava
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳಿ. ಆದ್ರೆ ಯಾರೂ ಗಾಬರಿ ಆಗಬೇಡಿ, ಯಾಕಂದ್ರೆ ಈಗ ಎಲ್ಲಾ ಮುಗಿದು ಹೋಗಿದೆ. ಏನಾಯ್ತು ಅಂದ್ರೆ, ಶುಕ್ರವಾರ ರಾತ್ರಿ ಹತ್ತು ಗಂಟೆ ಆಗಿತ್ತು. ಮೊದಲು ನಾನು ಊಟ ಮುಗಿಸಿ ಪಾತ್ರೆ ತೊಳೆದಿಟ್ಟೆ, ಆಮೇಲೆ ಮಲಗೋ ಮುಂಚೆ ಮುಖ ತೊಳೆಯೋಣ ಅಂತ ಸ್ನಾನದ ಮನೆಗೆ ಹೋದೆ. ಬೆಳಕು ಹಾಕಿ, ಸಾಬೂನು ತಗೊಳ್ಳೋಕೆ ಬಗ್ಗಿದೆ. ಸಂಜೆ ಸ್ನಾನ ಮಾಡಿದ್ದ ನೀರು ನೆಲದ ಮೇಲೆ ಇನ್ನೂ ಇತ್ತು, ನಾನು ಅದನ್ನ ಗಮನಿಸಿರಲಿಲ್ಲ. ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಕಾಲು ಜಾರಿತು. ಗೋಡೆಯ ಹಿಡಿಕೆ ಹಿಡಿಯೋಣ ಅಂತ ಕೈ ಚಾಚಿದೆ, ಆದ್ರೆ ಅದು ಅಲುಗಾಡ್ತಿತ್ತು, ಕೈಗೆ ಸಿಗಲಿಲ್ಲ. ಮುಗ್ಗರಿಸಿ ಜೋರಾಗಿ ಬಿದ್ದೆ, ಬಲಗೈ ಊರಿದೆ, ಅಲ್ಲೇ ಏನೋ ಚಟ್ ಅಂತ ಸದ್ದಾಯ್ತು."
+    tr: "Hēḷtīni kēḷi. Ādre yārū gābari āgabēḍi, yākaṃdre īga ellā mugidu hōgide. Ēnāytu aṃdre, śukravāra rātri hattu gaṃṭe āgittu. Modalu nānu ūṭa mugisi pātre toḷediṭṭe, āmēle malagō muṃche mukha toḷeyōṇa aṃta snānada manege hōde. Beḷaku hāki, sābūnu tagoḷḷōke baggide. Saṃje snāna māḍidda nīru nelada mēle innū ittu, nānu adanna gamanisiralilla. Iddakkiddaṃte kālu jāritu. Gōḍeya hiḍike hiḍiyōṇa aṃta kai chāchide, ādre adu alugāḍtittu, kaige sigalilla. Muggarisi jōrāgi bidde, balagai ūride, allē ēnō chaṭ aṃta saddāytu."
+    en: "Listen, let me tell you, but nobody should be alarmed, because it is all over now. What happened was this: it was ten o'clock on Friday night. First I finished my meal and washed the vessels, then, before going to bed, I went to the bathroom to wash my face. I switched on the light and bent down to pick up the soap. The water from my evening bath was still on the floor and I hadn't noticed it. Suddenly my foot slipped. I stretched out my hand for the grip on the wall, but it was wobbling and I couldn't catch it. I stumbled and fell hard, put my right hand down, and something went crack right there."
+  - who: latha
+    t: "ಅಯ್ಯೋ ದೇವರೇ. ಆಮೇಲೆ?"
+    tr: "Ayyō dēvarē. Āmēle?"
+    en: "Oh dear God. And then?"
+  - who: keshava
+    t: "ಆಗ ನನಗೆ ನೋವು ಗೊತ್ತಾಗಲೇ ಇಲ್ಲ, ಮೊದಲು ಉಳುಕಿದೆ ಅಂತ ಅಂದುಕೊಂಡೆ. ಎದ್ದೇಳೋಕೆ ನೋಡಿದೆ, ಆದ್ರೆ ಎದ್ದೇಳಲಾಗಲಿಲ್ಲ. ಬೆನ್ನು ನೋಯ್ತಿತ್ತು, ತಲೆ ಸುತ್ತಿದ ಹಾಗಾಯ್ತು, ಕಾಲು ಮರಗಟ್ಟಿತ್ತು. ಮನೆಯಲ್ಲಿ ಯಾರೂ ಇರಲಿಲ್ಲ, ನಾನೊಬ್ಬನೇ. ಮೊಬೈಲ್ ನನ್ನ ಹತ್ತಿರ ಇರಲಿಲ್ಲ, ಅದು ಮಲಗೋ ಕೋಣೆಯಲ್ಲಿ ಚಾರ್ಜಿಗೆ ಹಾಕಿತ್ತು. ಹಾಗಾಗಿ ಬೇರೆ ದಾರಿ ಇಲ್ಲದೆ ಜೋರಾಗಿ ಕೂಗಿಕೊಂಡೆ, ಆದ್ರೆ ನಮ್ಮ ಮನೆ ಬೀದಿಯ ಕೊನೆಯಲ್ಲಿದೆ, ಯಾರಿಗೆ ಕೇಳಿಸ್ತದೆ ಅಂತ ನನಗೇ ಸಂಶಯ ಇತ್ತು. ಕೂಗಿ ಕೂಗಿ ಗಂಟಲು ಒಣಗಿತು. ಅಷ್ಟರಲ್ಲಿ ಯಾರೋ ಬಾಗಿಲು ತಟ್ಟಿದ ಸದ್ದು ಕೇಳಿಸ್ತು."
+    tr: "Āga nanage nōvu gottāgalē illa, modalu uḷukide aṃta aṃdukoṃḍe. Eddēḷōke nōḍide, ādre eddēḷalāgalilla. Bennu nōytittu, tale suttida hāgāytu, kālu maragaṭṭittu. Maneyalli yārū iralilla, nānobbanē. Mobail nanna hattira iralilla, adu malagō kōṇeyalli chārjige hākittu. Hāgāgi bēre dāri illade jōrāgi kūgikoṃḍe, ādre namma mane bīdiya koneyallide, yārige kēḷistade aṃta nanagē saṃśaya ittu. Kūgi kūgi gaṃṭalu oṇagitu. Aṣṭaralli yārō bāgilu taṭṭida saddu kēḷistu."
+    en: "At first I didn't even feel the pain; I thought I had only sprained it. I tried to get up, but I couldn't. My back hurt, I felt dizzy, and my foot had gone numb. There was nobody at home, I was alone. I didn't have my mobile with me; it was in the bedroom, on charge. So, with no other way, I called out loudly, but our house is at the end of the street and I myself doubted whether anyone would hear. I shouted until my throat went dry. Just then I heard the sound of someone knocking at the door."
+  - who: ananya
+    t: "ಯಾರು ಅದು, ಅಜ್ಜ?"
+    tr: "Yāru adu, ajja?"
+    en: "Who was it, Ajja?"
+  - who: keshava
+    t: "ಸುಬ್ಬಣ್ಣನ ಮೊಮ್ಮಗ ರಾಘು. ನಮ್ಮ ಪಕ್ಕದ ಮನೆಯವನು, ಕಾಲೇಜು ಓದ್ತಿರೋ ಹುಡುಗ, ಆ ರಾತ್ರಿ ತಡವಾಗಿ ಮನೆಗೆ ಬರ್ತಿದ್ದ. ನನ್ನ ಕೂಗು ಅವನಿಗೆ ಕೇಳಿಸಿತ್ತು. ಮುಂದಿನ ಬಾಗಿಲಿಗೆ ಒಳಗಿಂದ ಬೋಲ್ಟ್ ಹಾಕಿತ್ತು, ಹಾಗಾಗಿ ಹೆದರಿ ಓಡಿ ಬಂದವನು ಬಾಗಿಲು ತಟ್ಟಿ ತಟ್ಟಿ ಕೊನೆಗೆ ಹಿತ್ತಲ ಬಾಗಿಲಲ್ಲಿ ಬಂದ. ಅದಕ್ಕೆ ಬೋಲ್ಟ್ ಹಾಕಿರಲಿಲ್ಲ. ನನ್ನನ್ನ ನೆಲದ ಮೇಲೆ ನೋಡಿ ಅವನ ಮುಖ ಬೆಳ್ಳಗಾಯ್ತು, ಆದ್ರೂ ಗಾಬರಿ ತೋರಿಸದೆ ‘ಅಜ್ಜ, ಏನೂ ಆಗಲ್ಲ, ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ’ ಅಂತ ಹೇಳ್ತಾನೇ ಇದ್ದ. ಒಂದೇ ನಿಮಿಷದಲ್ಲಿ ತಾಲ್ಲೂಕು ಆಸ್ಪತ್ರೆಗೆ ಕರೆ ಮಾಡಿದ. ಆಂಬ್ಯುಲೆನ್ಸ್ ಬರೋಕೆ ಅರ್ಧ ಗಂಟೆ ಆಯ್ತು, ಅಷ್ಟೂ ಹೊತ್ತು ಅವನೇ ನನ್ನ ಪಕ್ಕ ಕೂತಿದ್ದ."
+    tr: "Subbaṇṇana mommaga Rāghu. Namma pakkada maneyavanu, kālēju ōdtirō huḍuga, ā rātri taḍavāgi manege bartidda. Nanna kūgu avanige kēḷisittu. Muṃdina bāgilige oḷagiṃda bōlṭ hākittu, hāgāgi hedari ōḍi baṃdavanu bāgilu taṭṭi taṭṭi konege hittala bāgilalli baṃda. Adakke bōlṭ hākiralilla. Nannanna nelada mēle nōḍi avana mukha beḷḷagāytu, ādrū gābari tōrisade ‘Ajja, ēnū āgalla, nānu illē iddīni’ aṃta hēḷtānē idda. Oṃdē nimiṣadalli tāllūku āspatrege kare māḍida. Āṃbyulens barōke ardha gaṃṭe āytu, aṣṭū hottu avanē nanna pakka kūtidda."
+    en: "Subbanna's grandson Raghu. He lives in the house next to ours, a boy studying in college, and he was coming home late that night. He had heard my shouting. The front door was bolted from inside, so he came running in fear, knocked and knocked, and finally came round to the back door. That one wasn't bolted. When he saw me on the floor, his face went pale, but without showing panic he kept saying, ‘Ajja, nothing will happen, I'm right here.’ Within a minute he phoned the taluk hospital. The ambulance took half an hour to come, and all that time he sat beside me."
+  - who: ananya
+    t: "ಅಷ್ಟೂ ಹೊತ್ತು ಪಕ್ಕದಲ್ಲೇ ಇದ್ದನಾ?"
+    tr: "Aṣṭū hottu pakkadallē iddanā?"
+    en: "Did he stay right beside you all that time?"
+  - who: keshava
+    t: "ಹೌದು ಮಗಳೇ, ನನ್ನ ಎಡಗೈ ಹಿಡಿದುಕೊಂಡು."
+    tr: "Haudu magaḷē, nanna eḍagai hiḍidukoṃḍu."
+    en: "Yes, child, holding my left hand."
+  - who: latha
+    t: "ಆ ಹುಡುಗ ದೇವರ ಹಾಗೆ ಬಂದ ಅನ್ನಿ ಮಾವ."
+    tr: "Ā huḍuga dēvara hāge baṃda anni māva."
+    en: "Say that boy came like a godsend, Maava."
+  - who: keshava
+    t: "ಹೌದು. ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಮೊದಲು ತುರ್ತು ಚಿಕಿತ್ಸೆ ಕೊಟ್ಟರು. ಶುಶ್ರೂಷಕಿ ನೋವು ನಿವಾರಕ ಕೊಟ್ಟು ಕೈ ಮೇಲೆ ಐಸ್ ಇಟ್ಟರು. ಆಮೇಲೆ ಎಕ್ಸ್ರೇ ತೆಗೆದರು, ಮೂಳೆಯಲ್ಲಿ ಬಿರುಕು ಇದೆ ಅಂತ ಡಾಕ್ಟರ್ ಹೇಳಿದ್ರು. ಅದಾದ ಮೇಲೆ ಬಲಗೈಗೆ ಪ್ಲಾಸ್ಟರ್ ಹಾಕಿದ್ರು. ಇದೆಲ್ಲಾ ಮುಗಿಯೋ ತನಕ ನಾನು ಗಂಟೆಗಟ್ಟಲೆ ಕಾದು ಕೂತಿದ್ದೆ. ನಿಮ್ಮ ಅಮ್ಮನ ಜೊತೆ ಆಸ್ಪತ್ರೆಗೆ ಎಷ್ಟೋ ಸಲ ಹೋಗಿದ್ದೆ, ಆದ್ರೆ ನಾನೇ ರೋಗಿಯಾಗಿ ಅಲ್ಲಿ ಮಲಗಿದ್ದು ಅದೇ ಮೊದಲ ಬಾರಿ. ಕೊನೆಗೆ ಕಾಗದ ಪತ್ರ ಎಲ್ಲಾ ಒಂದು ಕವರಿನಲ್ಲಿ ಹಾಕಿ ಕೊಟ್ಟರು. ಶನಿವಾರ ಮಧ್ಯಾಹ್ನ ರಾಘು ನನ್ನನ್ನ ಮನೆಗೆ ಕರ್ಕೊಂಡು ಹೋದ."
+    tr: "Haudu. Āspatreyalli modalu turtu chikitse koṭṭaru. Śuśrūṣaki nōvu nivāraka koṭṭu kai mēle ais iṭṭaru. Āmēle eksrē tegedaru, mūḷeyalli biruku ide aṃta ḍākṭar hēḷidru. Adāda mēle balagaige plāsṭar hākidru. Idellā mugiyō tanaka nānu gaṃṭegaṭṭale kādu kūtidde. Nimma ammana jote āspatrege eṣṭō sala hōgidde, ādre nānē rōgiyāgi alli malagiddu adē modala bāri. Konege kāgada patra ellā oṃdu kavarinalli hāki koṭṭaru. Śanivāra madhyāhna Rāghu nannanna manege karkoṃḍu hōda."
+    en: "Yes. At the hospital they first gave me emergency treatment. The nurse gave me a painkiller and put ice on my hand. Then they took an X-ray, and the doctor said there was a crack in the bone. After that they put a plaster on my right arm. I sat waiting for hours until all this was over. I had gone to hospitals with your mother many times, but lying there as the patient myself was the first time. Finally they put all the papers in one cover and handed it to me. On Saturday afternoon Raghu took me home."
+  - who: latha
+    t: "ಆ ಶುಶ್ರೂಷಕಿ ಒಳ್ಳೆಯವರಾ ಮಾವ?"
+    tr: "Ā śuśrūṣaki oḷḷeyavarā māva?"
+    en: "Was the nurse a kind person, Maava?"
+  - who: keshava
+    t: "ತುಂಬಾ ಒಳ್ಳೆಯವರು. ಕೈ ಹಿಡಿದು ‘ಹೆದರಬೇಡಿ ಅಜ್ಜ’ ಅಂತ ಹೇಳ್ತಿದ್ದರು."
+    tr: "Tuṃbā oḷḷeyavaru. Kai hiḍidu ‘Hedarabēḍi ajja’ aṃta hēḷtiddaru."
+    en: "Very kind. She held my hand and kept saying, ‘Don't be afraid, Ajja.’"
+  - who: prakash
+    t: "ರಾಘುಗೆ ನಾನೇ ಫೋನ್ ಮಾಡಿ ಧನ್ಯವಾದ ಹೇಳ್ತೀನಿ."
+    tr: "Rāghuge nānē phōn māḍi dhanyavāda hēḷtīni."
+    en: "I will phone Raghu myself and thank him."
+  - who: keshava
+    t: "ಹೇಳು. ಆದ್ರೆ ಅವನು ‘ಏನೂ ಇಲ್ಲ’ ಅಂತಾನೆ, ನನಗೆ ಗೊತ್ತು."
+    tr: "Hēḷu. Ādre avanu ‘Ēnū illa’ aṃtāne, nanage gottu."
+    en: "Do. But he will say ‘it was nothing’, I know."
+  - who: prakash
+    t: "ಸರಿ. ಈಗ ಹೇಳಿ, ಯಾಕೆ ನಮಗೆ ಹೇಳಲಿಲ್ಲ?"
+    tr: "Sari. Īga hēḷi, yāke namage hēḷalilla?"
+    en: "All right. Now tell me, why didn't you tell us?"
+  - section: "Why I did not tell: hurt, defence and an honest answer"
+    learn: "giving reasons: nija hēḷabēkaṃdre… (to tell the truth…) · yākaṃdre, adakkē, hāgāgi (because, that's why, so) · hēḷalilla yāke (why I did not tell) · floor management: svalpa tāḷu, nānu hēḷi mugistīni (wait a little, let me finish) · feelings: bēsara āytu (I felt hurt), jīva bāyige baṃtu (my heart came to my mouth), kai kālu āḍalilla (I was stunned), manassige hachchikoḷḷabēḍa (don't take it to heart)"
+  - scene: "The same table. Prakash has put his cup down. Latha watches both of them."
+  - who: keshava
+    t: "ಸಣ್ಣ ವಿಷಯ ಅಂತ ಅಂದುಕೊಂಡೆ ಪ್ರಕಾಶ. ಮೂಳೆ ಜೋಡಿಸಿ ಪ್ಲಾಸ್ಟರ್ ಹಾಕಿದ ಮೇಲೆ, ‘ಇದು ದೊಡ್ಡ ವಿಷಯ ಅಲ್ಲ, ಹೇಗೋ ನಿಭಾಯಿಸ್ತೀನಿ’ ಅಂತ ಮನಸ್ಸಿಗೆ ಹೇಳಿಕೊಂಡೆ. ಹಾಗಾಗಿ ಯಾರಿಗೂ ಗೊತ್ತಾಗದಂತೆ ಎರಡು ದಿನ ಕಳೆದೆ."
+    tr: "Saṇṇa viṣaya aṃta aṃdukoṃḍe Prakāśa. Mūḷe jōḍisi plāsṭar hākida mēle, ‘Idu doḍḍa viṣaya alla, hēgō nibhāyistīni’ aṃta manassige hēḷikoṃḍe. Hāgāgi yārigū gottāgadaṃte eraḍu dina kaḷede."
+    en: "I thought it was a small matter, Prakash. Once the bone was set and the plaster was on, I told myself, ‘This is no big thing, I'll manage somehow.’ So, without anyone noticing, I got through two days."
+  - who: prakash
+    t: "ಅಪ್ಪ, ನಾನು ಗದರ್ತಿಲ್ಲ, ಆದ್ರೆ ನನಗೆ ತುಂಬಾ ಬೇಸರ ಆಯ್ತು. ಶುಕ್ರವಾರ ರಾತ್ರಿ ನೀವು ನೆಲದ ಮೇಲೆ ಬಿದ್ದಿದ್ರಿ. ಶನಿವಾರ ನಾನು ಆಫೀಸಲ್ಲಿ ಕೂತು ಮೀಟಿಂಗ್ ಮಾಡ್ತಿದ್ದೆ. ಭಾನುವಾರ ಬೆಳಗ್ಗೆ ಸುಷ್ಮಾ ಫೋನ್ ಮಾಡೋ ತನಕ ನನಗೆ ಏನೂ ಗೊತ್ತೇ ಇರಲಿಲ್ಲ. ಎರಡು ದಿನ, ಅಪ್ಪ! ನೀವು ಒಬ್ಬಂಟಿಯಾಗಿ ಆಸ್ಪತ್ರೆಗೆ ಹೋದ್ರಿ, ಒಬ್ಬರೇ ಮನೆಗೆ ಬಂದ್ರಿ, ಇಷ್ಟೆಲ್ಲಾ ಹೊಣೆ ಹೊತ್ತು ಎಲ್ಲಾ ನೀವೇ ನಿಭಾಯಿಸಿದ್ರಿ. ಆ ಹೊತ್ತಲ್ಲಿ ನಾನು ಅಲ್ಲಿ ಇರಬೇಕಿತ್ತು. ಏನಾದ್ರೂ ಆಗಿದ್ದಿದ್ರೆ ನಾನು ಏನು ಮಾಡ್ತಿದ್ದೆ ಅಂತ ಯೋಚಿಸಿದ್ರೆ ನನಗೆ ಉಸಿರು ಕಟ್ಟುತ್ತೆ. ಮಗನಾಗಿ ನಾನೇನು ಮಾಡ್ತಿದ್ದೀನಿ ಅಂತ ನನಗೇ ಪ್ರಶ್ನೆ ಬರ್ತಿದೆ."
+    tr: "Appa, nānu gadartilla, ādre nanage tuṃbā bēsara āytu. Śukravāra rātri nīvu nelada mēle biddidri. Śanivāra nānu āphīsalli kūtu mīṭiṃg māḍtidde. Bhānuvāra beḷagge Suṣmā phōn māḍō tanaka nanage ēnū gottē iralilla. Eraḍu dina, appa! Nīvu obbaṃṭiyāgi āspatrege hōdri, obbarē manege baṃdri, iṣṭellā hoṇe hottu ellā nīvē nibhāyisidri. Ā hottalli nānu alli irabēkittu. Ēnādrū āgiddidre nānu ēnu māḍtidde aṃta yōchisidre nanage usiru kaṭṭutte. Maganāgi nānēnu māḍtiddīni aṃta nanagē praśne bartide."
+    en: "Appa, I'm not scolding you, but I felt very hurt. On Friday night you were lying on the floor. On Saturday I was sitting in the office holding a meeting. Until Sushma phoned on Sunday morning, I knew nothing at all. Two days, Appa! You went to the hospital alone, you came home alone, you took all that responsibility and managed it all yourself. At that time I should have been there. When I think what I would have done if something had happened, I can't breathe. As a son, I find myself asking what I am doing."
+  - who: keshava
+    t: "ಪ್ರಕಾಶ, ಸ್ವಲ್ಪ ತಾಳು, ನಾನು ಹೇಳಿ ಮುಗಿಸ್ತೀನಿ. ನಿನ್ನ ಮೇಲೆ ನಂಬಿಕೆ ಇಲ್ಲ ಅಂತ ನಾನು ಹೇಳದೆ ಇದ್ದದ್ದಲ್ಲ. ನಾನು ಮೂವತ್ತೈದು ವರ್ಷ ಶಾಲೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡಿದವನು, ಯಾರಿಗೂ ಹೊರೆ ಆಗಬಾರದು ಅಂತ ಬದುಕಿದವನು. ನೀನು ಕೆಲಸ ಬಿಟ್ಟು ಓಡಿ ಬಂದ್ರೆ ನಿನ್ನ ಫ್ಯಾಕ್ಟರಿಗೆ ತೊಂದರೆ, ಮನೆಗೆ ತೊಂದರೆ, ಅದಕ್ಕೇ ಹೇಳಲಿಲ್ಲ. ನಿನಗೆ ಹೇಳಿದ್ರೆ ನೀನು ಹೀಗೇ ಗಾಬರಿ ಆಗ್ತೀಯ ಅಂತ ನನಗೆ ಗೊತ್ತಿತ್ತು. ಅಷ್ಟೇ ಅಲ್ಲ, ಸೋಮವಾರ ಬೆಳಗ್ಗೆ ಹೇಳೋಣ ಅಂತ ದಿನ ಮುಂದೆ ಹಾಕ್ತಾ ಹೋದೆ. ಸುಳ್ಳು ಹೇಳೋ ಉದ್ದೇಶ ನನಗೆ ಇರಲಿಲ್ಲ, ಹೇಳದೆ ಉಳಿದೆ ಅಷ್ಟೇ. ಬೇಕಂತ ನಿನಗೆ ನೋವು ಮಾಡಿಲ್ಲ."
+    tr: "Prakāśa, svalpa tāḷu, nānu hēḷi mugistīni. Ninna mēle naṃbike illa aṃta nānu hēḷade iddaddalla. Nānu mūvattaidu varṣa śāleyalli kelasa māḍidavanu, yārigū hore āgabāradu aṃta badukidavanu. Nīnu kelasa biṭṭu ōḍi baṃdre ninna phyākṭarige toṃdare, manege toṃdare, adakkē hēḷalilla. Ninage hēḷidre nīnu hīgē gābari āgtīya aṃta nanage gottittu. Aṣṭē alla, sōmavāra beḷagge hēḷōṇa aṃta dina muṃde hāktā hōde. Suḷḷu hēḷō uddēśa nanage iralilla, hēḷade uḷide aṣṭē. Bēkaṃta ninage nōvu māḍilla."
+    en: "Prakash, wait a little, let me finish. It isn't that I didn't tell you because I had no trust in you. I worked thirty-five years in a school, and I have lived so as never to be a burden to anyone. If you left your work and came running, your factory would suffer and your home would suffer, and that is why I didn't tell. I knew that if I told you, you would be alarmed like this. Not only that, I kept putting it off, thinking I would say it on Monday morning. I had no intention of lying; I simply stayed silent. I did not hurt you on purpose."
+  - who: prakash
+    t: "ಆದ್ರೂ ಸುಷ್ಮಾ ಕೇಳಿದಾಗ ‘ಏನಿಲ್ಲ’ ಅಂತ ಹೇಳಿದ್ರಲ್ಲ ಅಪ್ಪ. ಅದು ಸುಳ್ಳೇ ಅಲ್ವಾ?"
+    tr: "Ādrū Suṣmā kēḷidāga ‘Ēnilla’ aṃta hēḷidralla appa. Adu suḷḷē alvā?"
+    en: "Even so, when Sushma asked, you said ‘nothing’, Appa. Isn't that a lie?"
+  - who: keshava
+    t: "ಹೌದು, ಅದು ತಪ್ಪೇ. ಭಾನುವಾರ ಬೆಳಗ್ಗೆ ಸುಷ್ಮಾ ಯಾವಾಗಿನ ಹಾಗೆ ಫೋನ್ ಮಾಡಿದ್ಲು. ನನ್ನ ಧ್ವನಿ ಕೇಳಿದ ತಕ್ಷಣ ‘ಅಪ್ಪ, ಏನಾಗಿದೆ?’ ಅಂದ್ಲು. ನಾನು ‘ಏನಿಲ್ಲ’ ಅಂದೆ, ಅವಳು ನಂಬಲಿಲ್ಲ. ಸುಬ್ಬಣ್ಣನಿಗೆ ಫೋನ್ ಮಾಡಿದ್ಲು, ಅವನು ಎಲ್ಲಾ ಹೇಳಿಬಿಟ್ಟ."
+    tr: "Haudu, adu tappē. Bhānuvāra beḷagge Suṣmā yāvāgina hāge phōn māḍidlu. Nanna dhvani kēḷida takṣaṇa ‘Appa, ēnāgide?’ aṃdlu. Nānu ‘Ēnilla’ aṃde, avaḷu naṃbalilla. Subbaṇṇanige phōn māḍidlu, avanu ellā hēḷibiṭṭa."
+    en: "Yes, that was wrong. On Sunday morning Sushma phoned as usual. The moment she heard my voice she said, ‘Appa, what's the matter?’ I said, ‘Nothing,’ and she didn't believe me. She phoned Subbanna, and he told her everything."
+  - who: prakash
+    t: "ಸುಷ್ಮಾ ಫೋನಲ್ಲಿ ಅಳ್ತಿದ್ಲು ಅಪ್ಪ. ಅವಳಿಗೆ ಧೈರ್ಯ ಹೇಳೋಕೂ ನನ್ನಿಂದ ಆಗ್ಲಿಲ್ಲ."
+    tr: "Suṣmā phōnalli aḷtidlu appa. Avaḷige dhairya hēḷōkū nanniṃda āglilla."
+    en: "Sushma was crying on the phone, Appa. I couldn't even comfort her."
+  - who: keshava
+    t: "ಅಯ್ಯೋ… ಅವಳಿಗೂ ನೋವು ಮಾಡಿದೆ ನಾನು."
+    tr: "Ayyō… Avaḷigū nōvu māḍide nānu."
+    en: "Oh… I hurt her too."
+  - who: latha
+    t: "ಒಡಹುಟ್ಟಿದವರಲ್ಲಿ ಸುಷ್ಮಾಗೇ ಯಾವಾಗಲೂ ಮೊದಲು ಅನುಮಾನ ಬರುತ್ತೆ ಮಾವ. ಅವಳು ಬಿಡೋಳಲ್ಲ."
+    tr: "Oḍahuṭṭidavaralli Suṣmāgē yāvāgalū modalu anumāna barutte māva. Avaḷu biḍōḷalla."
+    en: "Among the brothers and sister, Sushma is always the first to suspect something, Maava. She doesn't let go."
+  - who: latha
+    t: "ಇಬ್ಬರೂ ಒಂದು ನಿಮಿಷ ನಿಲ್ಲಿಸಿ. ಮಾವ ಹೇಳ್ತಿದ್ದಾರೆ, ಯಾರಿಗೂ ಹೊರೆ ಆಗಬಾರದು ಅಂತ. ಪ್ರಕಾಶ ಹೇಳ್ತಿದ್ದಾನೆ, ತಾನು ಅಲ್ಲಿ ಇರಬೇಕಿತ್ತು ಅಂತ. ಎರಡೂ ಒಂದೇ ಪ್ರೀತಿಯಿಂದ ಬಂದ ಮಾತು. ಕಾಫಿ ಆರೋ ಮುಂಚೆ ಕುಡೀರಿ."
+    tr: "Ibbarū oṃdu nimiṣa nillisi. Māva hēḷtiddāre, yārigū hore āgabāradu aṃta. Prakāśa hēḷtiddāne, tānu alli irabēkittu aṃta. Eraḍū oṃdē prītiyiṃda baṃda mātu. Kāphi ārō muṃche kuḍīri."
+    en: "Both of you, stop for a minute. Maava is saying he never wanted to be a burden to anyone. Prakash is saying he should have been there. Both come from the same love. Drink your coffee before it goes cold."
+  - who: prakash
+    t: "ಸರಿ ಲತಾ. ನಾನು ಜೋರಾಗಿ ಮಾತಾಡಿದೆ."
+    tr: "Sari Latā. Nānu jōrāgi mātāḍide."
+    en: "All right, Latha. I spoke too loudly."
+  - who: keshava
+    t: "ಪ್ರಕಾಶ, ನಿಜ ಹೇಳಬೇಕಂದ್ರೆ ನಾನು ಹೆದರಿದ್ದೆ. ಆ ರಾತ್ರಿ ಕತ್ತಲೆಯಲ್ಲಿ ಬಿದ್ದಿದ್ದಾಗ ಜೀವ ಬಾಯಿಗೆ ಬಂತು. ಈ ದೊಡ್ಡ ಮನೆಯಲ್ಲಿ ನಾನು ಒಬ್ಬಂಟಿ, ಏನಾದ್ರೂ ಆದ್ರೆ ಯಾರಿಗೂ ಗೊತ್ತಾಗಲ್ಲ ಅಂತ ಅನ್ನಿಸಿ ಉಸಿರು ಬಿಗಿ ಹಿಡಿದು ಕೂತಿದ್ದೆ. ಕೈ ಕಾಲು ಆಡಲಿಲ್ಲ, ಕೂಗೋಣ ಅಂದ್ರೂ ಧ್ವನಿ ಹೊರಗೆ ಬರ್ತಿರಲಿಲ್ಲ. ಇದನ್ನ ನಿನಗೆ ಫೋನಲ್ಲಿ ಹೇಳೋಕೆ ನನ್ನ ನಾಲಿಗೆ ಹೊರಳಲಿಲ್ಲ. ಹೇಳಿಕೊಳ್ಳೋ ಸ್ವಭಾವ ನನ್ನದಲ್ಲ, ಆದ್ರೆ ಈಗ ಹೇಳ್ತಿದ್ದೀನಿ. ಇಷ್ಟು ವರ್ಷ ನಿಮಗೆಲ್ಲ ಧೈರ್ಯ ಹೇಳಿದವನು ನಾನೇ, ಆದ್ರೆ ಆ ರಾತ್ರಿ ನನಗೇ ಧೈರ್ಯ ಇರಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮನಸ್ಸಿಗೆ ಹಚ್ಚಿಕೊಳ್ಳಬೇಡ."
+    tr: "Prakāśa, nija hēḷabēkaṃdre nānu hedaridde. Ā rātri kattaleyalli biddiddāga jīva bāyige baṃtu. Ī doḍḍa maneyalli nānu obbaṃṭi, ēnādrū ādre yārigū gottāgalla aṃta annisi usiru bigi hiḍidu kūtidde. Kai kālu āḍalilla, kūgōṇa aṃdrū dhvani horage bartiralilla. Idanna ninage phōnalli hēḷōke nanna nālige horaḷalilla. Hēḷikoḷḷō svabhāva nannadalla, ādre īga hēḷtiddīni. Iṣṭu varṣa nimagella dhairya hēḷidavanu nānē, ādre ā rātri nanagē dhairya iralilla. Dayaviṭṭu manassige hachchikoḷḷabēḍa."
+    en: "Prakash, to tell the truth, I was frightened. Lying there in the dark that night, my heart came into my mouth. I was alone in this big house, and I thought that if anything happened nobody would know, and I sat holding my breath. I was stunned, and when I tried to shout my voice would not come out. My tongue would not turn to tell you this on the phone. It is not in my nature to confide, but I am telling you now. All these years I was the one who gave all of you courage, but that night I had none myself. Please don't take it to heart."
+  - who: prakash
+    t: "ಸರಿ ಅಪ್ಪ. ಈಗ ಇಲ್ಲಿ ಬಂದಿದ್ದೀರಲ್ಲ, ಅಷ್ಟು ಸಾಕು."
+    tr: "Sari appa. Īga illi baṃdiddīralla, aṣṭu sāku."
+    en: "All right, Appa. You're here now, and that is enough."
+  - who: ananya
+    t: "ಅಜ್ಜ, ಕೇಳ್ತಾ ನನಗೂ ಜೀವ ಬಾಯಿಗೆ ಬಂತು. ನೀವು ಅಷ್ಟು ಹೊತ್ತು ಕತ್ತಲೆಯಲ್ಲಿ ಒಬ್ಬರೇ ಇದ್ದಿರಿ ಅಂತ ಯೋಚಿಸಿದ್ರೆ ನನಗೆ ಮಾತೇ ಹೊರಡ್ತಿಲ್ಲ."
+    tr: "Ajja, kēḷtā nanagū jīva bāyige baṃtu. Nīvu aṣṭu hottu kattaleyalli obbarē iddiri aṃta yōchisidre nanage mātē horaḍtilla."
+    en: "Ajja, listening to this, my heart came into my mouth too. When I think that you were alone in the dark for so long, I can't find words."
+  - who: keshava
+    t: "ಕ್ಷಮಿಸು ಮಗಳೇ, ನಿನಗೂ ಗಾಬರಿ ಮಾಡಿದೆ."
+    tr: "Kṣamisu magaḷē, ninagū gābari māḍide."
+    en: "Forgive me, child, I frightened you too."
+  - who: latha
+    t: "ಸುಷ್ಮಾ ನಾಳೆ ಸಂಜೆ ಧಾರವಾಡದಿಂದ ರೈಲಲ್ಲಿ ಬರ್ತಾಳೆ, ಟಿಕೆಟ್ ಆಗಿದೆ. ಆಮೇಲೆ ಎಲ್ಲರೂ ಒಟ್ಟಿಗೆ ಇರ್ತೀವಿ. ವಿನಯನಿಗೂ ಹೇಳಿದ್ದೀನಿ, ಅವನು ಈ ವಾರ ಒಂದು ಸಂಜೆ ಬರ್ತೀನಿ ಅಂದಿದ್ದಾನೆ."
+    tr: "Suṣmā nāḷe saṃje Dhāravāḍadiṃda railalli bartāḷe, ṭikeṭ āgide. Āmēle ellarū oṭṭige irtīvi. Vinayanigū hēḷiddīni, avanu ī vāra oṃdu saṃje bartīni aṃdiddāne."
+    en: "Sushma is coming by train from Dharwad tomorrow evening; the ticket is done. After that we'll all be together. I've told Vinay too; he said he will come one evening this week."
+  - who: prakash
+    t: "ನಾನು ಸಂಜೆ ಬೇಗ ಬರ್ತೀನಿ. ಇವತ್ತು ಅಪ್ಪನ ಜೊತೆ ಕೂತು ಊಟ ಮಾಡೋಣ."
+    tr: "Nānu saṃje bēga bartīni. Ivattu appana jote kūtu ūṭa māḍōṇa."
+    en: "I will come back early this evening. Let us sit and have dinner with Appa today."
+  - who: keshava
+    t: "ಸರಿ. ಆದ್ರೆ ನನ್ನ ಬಗ್ಗೆ ತಲೆ ಕೆಡಿಸಿಕೊಳ್ಳಬೇಡ, ನಿನ್ನ ಕೆಲಸ ನೋಡ್ಕೋ."
+    tr: "Sari. Ādre nanna bagge tale keḍisikoḷḷabēḍa, ninna kelasa nōḍkō."
+    en: "All right. But don't trouble your head about me; look after your work."
+  - section: "Ananya asks: ‘And then?’ and a detail told more carefully"
+    learn: "a listener's questions: āmēle? (and then?), eṣṭu hottu idri? (how long were you there?) · reporting numbers carefully: ardha gaṃṭe annistu, ādre oṃdu gaṃṭe āgittu (it felt like half an hour, but it had been an hour) · mareyalāre (I cannot forget), eṣṭō hottu (a long while) · hiṃdina rātri (the previous night) · hēḷikoḷḷu (to confide)"
+  - scene: "A little later. Prakash has gone to change for work. Latha is washing cups. Ananya has turned her chair to face her grandfather."
+  - who: ananya
+    t: "ಅಜ್ಜ, ಬಲಗೈ ಅಂದ್ರೆ ನೀವು ಬರೆಯೋ ಕೈ ಅಲ್ವಾ?"
+    tr: "Ajja, balagai aṃdre nīvu bareyō kai alvā?"
+    en: "Ajja, the right hand is the one you write with, isn't it?"
+  - who: keshava
+    t: "ಹೌದು, ಮೂವತ್ತೈದು ವರ್ಷ ಬೋರ್ಡ್ ಮೇಲೆ ಬರೆದ ಕೈ ಅದು. ಈಗ ಒಂದು ಸಹಿ ಹಾಕೋಕೂ ಆಗಲ್ಲ, ಎಡಗೈಲಿ ಚಮಚ ಹಿಡಿಯೋಕೂ ಕಷ್ಟ ಆಗ್ತಿದೆ."
+    tr: "Haudu, mūvattaidu varṣa bōrḍ mēle bareda kai adu. Īga oṃdu sahi hākōkū āgalla, eḍagaili chamacha hiḍiyōkū kaṣṭa āgtide."
+    en: "Yes, that hand wrote on the board for thirty-five years. Now I cannot even sign my name, and even holding a spoon in the left hand is difficult."
+  - who: ananya
+    t: "ಅಜ್ಜ, ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಲಾ? ನೀವು ನೆಲದ ಮೇಲೆ ಎಷ್ಟು ಹೊತ್ತು ಇದ್ರಿ?"
+    tr: "Ajja, oṃdu praśne kēḷalā? Nīvu nelada mēle eṣṭu hottu idri?"
+    en: "Ajja, may I ask one question? How long were you on the floor?"
+  - who: keshava
+    t: "ಎಷ್ಟು ಹೊತ್ತು ಅಂತ ನನಗೇ ಸರಿಯಾಗಿ ಗೊತ್ತಿಲ್ಲ. ಮೊದಲು ಅರ್ಧ ಗಂಟೆ ಇರಬೇಕು ಅಂದುಕೊಂಡೆ. ಆದ್ರೆ ರಾಘು ಆಮೇಲೆ ಹೇಳಿದ, ಅವನು ಬಂದಾಗ ಹನ್ನೊಂದು ಗಂಟೆ ಆಗಿತ್ತು ಅಂತ. ಅಂದ್ರೆ ನಾನು ಬಿದ್ದು ಒಂದು ಗಂಟೆ ಆಗಿತ್ತು. ಕೂಗೋದು ಬಿಟ್ಟು ಸುಮ್ಮನೆ ಕೂತಿದ್ದ ಹೊತ್ತು ನನ್ನ ಲೆಕ್ಕಕ್ಕೇ ಬರಲಿಲ್ಲ, ಆ ಹೊತ್ತಲ್ಲಿ ಸಮಯ ನಿಂತು ಹೋದ ಹಾಗಿತ್ತು. ಆಗ ಒಂದು ಸಣ್ಣ ವಿಷಯ ಗಮನಕ್ಕೆ ಬಂತು, ಹಜಾರದ ಗಡಿಯಾರದ ಟಿಕ್ ಟಿಕ್ ಸದ್ದು ಮಾತ್ರ ಕೇಳಿಸ್ತಿತ್ತು. ನನ್ನ ಜೀವನದಲ್ಲಿ ಅಷ್ಟು ಸ್ಪಷ್ಟವಾಗಿ ಆ ಗಡಿಯಾರ ಯಾವತ್ತೂ ಕೇಳಿಸಿರಲಿಲ್ಲ. ಆ ಸದ್ದನ್ನ ನಾನು ಮರೆಯಲಾರೆ."
+    tr: "Eṣṭu hottu aṃta nanagē sariyāgi gottilla. Modalu ardha gaṃṭe irabēku aṃdukoṃḍe. Ādre Rāghu āmēle hēḷida, avanu baṃdāga hannoṃdu gaṃṭe āgittu aṃta. Aṃdre nānu biddu oṃdu gaṃṭe āgittu. Kūgōdu biṭṭu summane kūtidda hottu nanna lekkakkē baralilla, ā hottalli samaya niṃtu hōda hāgittu. Āga oṃdu saṇṇa viṣaya gamanakke baṃtu, hajārada gaḍiyārada ṭik ṭik saddu mātra kēḷistittu. Nanna jīvanadalli aṣṭu spaṣṭavāgi ā gaḍiyāra yāvattū kēḷisiralilla. Ā saddanna nānu mareyalāre."
+    en: "I don't know exactly myself. First I thought it must have been half an hour. But Raghu told me afterwards that it was eleven o'clock when he arrived, which means an hour had passed since I fell. The time I sat silent, having stopped shouting, did not count in my reckoning at all; it was as if time had stopped. Then I noticed one small thing: all I could hear was the tick-tock of the clock in the hall. In all my life I had never heard that clock so clearly. I cannot forget that sound."
+  - who: ananya
+    t: "ಒಂದು ಗಂಟೆ, ಕತ್ತಲೆಯಲ್ಲಿ. ಆಮೇಲೆ?"
+    tr: "Oṃdu gaṃṭe, kattaleyalli. Āmēle?"
+    en: "An hour, in the dark. And then?"
+  - who: keshava
+    t: "ಆಮೇಲೆ ಎಲ್ಲಾ ನಾನು ಹೇಳಿದ ಹಾಗೇ. ಆದ್ರೆ ಒಂದು ವಿಷಯ ಇನ್ನೂ ಇದೆ ಮಗಳೇ. ಆ ಕತ್ತಲೆಯಲ್ಲಿ ಇದ್ದಾಗ ನಿನ್ನ ಅಜ್ಜಿ ‘ಹುಷಾರು, ಸ್ನಾನದ ಮನೆ ನೆಲ ಜಾರುತ್ತೆ’ ಅಂತ ಯಾವಾಗಲೂ ಹೇಳ್ತಿದ್ದ ಮಾತು ನೆನಪಾಯ್ತು."
+    tr: "Āmēle ellā nānu hēḷida hāgē. Ādre oṃdu viṣaya innū ide magaḷē. Ā kattaleyalli iddāga ninna ajji ‘Huṣāru, snānada mane nela jārutte’ aṃta yāvāgalū hēḷtidda mātu nenapāytu."
+    en: "After that everything is as I told it. But there is one thing more, child. While I lay in that darkness, I remembered what your grandmother always used to say: ‘Be careful, the bathroom floor is slippery.’"
+  - who: ananya
+    t: "ಹೌದಾ ಅಜ್ಜ?"
+    tr: "Haudā ajja?"
+    en: "Is that so, Ajja?"
+  - who: keshava
+    t: "ಹೂಂ. ಅದನ್ನ ಇನ್ನೊಂದು ದಿನ ಹೇಳ್ತೀನಿ. ಈಗ ನನಗೆ ಸ್ವಲ್ಪ ಮಲಗಬೇಕು ಅನ್ನಿಸ್ತಿದೆ."
+    tr: "Hūṃ. Adanna innoṃdu dina hēḷtīni. Īga nanage svalpa malagabēku annistide."
+    en: "Yes. I'll tell you that another day. Right now I feel I should lie down for a little."
+  - who: latha
+    t: "ಬನ್ನಿ ಮಾವ, ಕೋಣೆ ತೋರಿಸ್ತೀನಿ. ಹಾಸಿಗೆ ಹಾಸಿದೆ."
+    tr: "Banni māva, kōṇe tōristīni. Hāsige hāside."
+    en: "Come, Maava, I'll show you the room. The bed is made."
+  - who: keshava
+    t: "ಹೂಂ, ಬರ್ತೀನಿ. ನಿಮ್ಮ ಮನೆಯಲ್ಲಿ ಇಷ್ಟು ದಿನ ಉಳಿಯೋದು ಇದೇ ಮೊದಲ ಬಾರಿ ಅಲ್ವಾ?"
+    tr: "Hūṃ, bartīni. Nimma maneyalli iṣṭu dina uḷiyōdu idē modala bāri alvā?"
+    en: "Yes, I will come. This is the first time I am staying so many days in your house, isn't it?"
+  - who: latha
+    t: "ಹೌದು ಮಾವ. ಅದಕ್ಕೇ ನಮಗೆ ಖುಷಿ."
+    tr: "Haudu māva. Adakkē namage khuṣi."
+    en: "Yes, Maava. That is why we are glad."
+  - section: "Model retelling: Ananya's voice note"
+    learn: "MODEL RETELLING — shadow this. The story in order: modalu… āmēle… adāda mēle… konege… · ēnāytu aṃdre… · aṣṭaralli, iddakkiddaṃte · nija hēḷabēkaṃdre…"
+  - scene: "Model retelling — shadow this. Monday night, in the study. Ananya, lying on a mattress on the floor, records a voice note for her friend Shruti."
+  - who: ananya
+    t: "ಶ್ರುತಿ, ಇವತ್ತು ನಡೆದ ಒಂದು ವಿಷಯ ಹೇಳ್ತೀನಿ ಕೇಳು. ಏನಾಯ್ತು ಅಂದ್ರೆ, ಹಿಂದಿನ ಶುಕ್ರವಾರ ರಾತ್ರಿ ನನ್ನ ಅಜ್ಜ, ಸಾಗರದ ಮನೆಯಲ್ಲಿ ಒಬ್ಬರೇ ಇರೋ ನನ್ನ ಎಪ್ಪತ್ತನಾಲ್ಕು ವರ್ಷದ ಅಜ್ಜ, ಸ್ನಾನದ ಮನೆಯಲ್ಲಿ ಕಾಲು ಜಾರಿ ಬಿದ್ದರು. ಮೊದಲು ಅವರಿಗೆ ಉಳುಕಿದೆ ಅಂತ ಅನ್ನಿಸ್ತು, ಆದ್ರೆ ಅವರಿಗೆ ಎದ್ದೇಳಲಾಗಲಿಲ್ಲ. ಮೊಬೈಲ್ ಬೇರೆ ಕೋಣೆಯಲ್ಲಿತ್ತು, ಹಾಗಾಗಿ ಅವರು ಸುಮಾರು ಒಂದು ಗಂಟೆ ಕತ್ತಲೆಯಲ್ಲಿ ನೆಲದ ಮೇಲೆ ಬಿದ್ದಿದ್ದರು, ಯಾರಿಗೂ ಕೇಳಿಸದ ಹಾಗೆ ಕೂಗ್ತಾ."
+    tr: "Śruti, ivattu naḍeda oṃdu viṣaya hēḷtīni kēḷu. Ēnāytu aṃdre, hiṃdina śukravāra rātri nanna ajja, Sāgarada maneyalli obbarē irō nanna eppattanālku varṣada ajja, snānada maneyalli kālu jāri biddaru. Modalu avarige uḷukide aṃta annistu, ādre avarige eddēḷalāgalilla. Mobail bēre kōṇeyallittu, hāgāgi avaru sumāru oṃdu gaṃṭe kattaleyalli nelada mēle biddiddaru, yārigū kēḷisada hāge kūgtā."
+    en: "Shruti, let me tell you something that happened; listen. What happened was that last Friday night my seventy-four-year-old grandfather, who lives alone in the house in Sagara, slipped in the bathroom and fell. At first he thought he had only sprained it, but he could not get up. His mobile was in another room, so he lay on the floor in the dark for about an hour, shouting where nobody could hear."
+  - who: ananya
+    t: "ಅಷ್ಟರಲ್ಲಿ ಪಕ್ಕದ ಮನೆಯ ಹುಡುಗ ಅವರ ಕೂಗು ಕೇಳಿ ಹೆದರಿ ಓಡಿ ಬಂದ. ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಯಾರೋ ಬಾಗಿಲು ತಟ್ಟಿದ ಸದ್ದು ಕೇಳಿಸ್ತು ಅಂತ ಅಜ್ಜ ಹೇಳಿದ್ರು, ಆ ಸದ್ದು ಅವರಿಗೆ ಎಷ್ಟು ದೊಡ್ಡ ಸಮಾಧಾನ ಕೊಟ್ಟಿರಬೇಕು. ಅದಾದ ಮೇಲೆ ಆಂಬ್ಯುಲೆನ್ಸ್ ಬಂತು, ತಾಲ್ಲೂಕು ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಎಕ್ಸ್ರೇ ತೆಗೆದು, ಮೂಳೆಯಲ್ಲಿ ಬಿರುಕು ಇದೆ ಅಂತ ಹೇಳಿ, ಬಲಗೈಗೆ ಪ್ಲಾಸ್ಟರ್ ಹಾಕಿದ್ರು. ಶನಿವಾರ ಅವರು ಮತ್ತೆ ಒಬ್ಬರೇ ಆ ದೊಡ್ಡ ಮನೆಗೆ ವಾಪಸ್ ಹೋದ್ರು, ಯಾರಿಗೂ ಏನೂ ಹೇಳದೆ."
+    tr: "Aṣṭaralli pakkada maneya huḍuga avara kūgu kēḷi hedari ōḍi baṃda. Iddakkiddaṃte yārō bāgilu taṭṭida saddu kēḷistu aṃta ajja hēḷidru, ā saddu avarige eṣṭu doḍḍa samādhāna koṭṭirabēku. Adāda mēle āṃbyulens baṃtu, tāllūku āspatreyalli eksrē tegedu, mūḷeyalli biruku ide aṃta hēḷi, balagaige plāsṭar hākidru. Śanivāra avaru matte obbarē ā doḍḍa manege vāpas hōdru, yārigū ēnū hēḷade."
+    en: "By then the boy from the next house had heard his shouting and came running in fear. Suddenly, Ajja said, he heard the sound of someone knocking at the door; that sound must have been such a great relief to him. After that the ambulance came, and at the taluk hospital they took an X-ray, said there was a crack in the bone, and put a plaster on his right arm. On Saturday he went back, alone again, to that big house, telling nobody anything."
+  - who: ananya
+    t: "ಅವರು ಯಾರಿಗೂ ಹೇಳಲಿಲ್ಲ, ಯಾಕಂದ್ರೆ ತಮ್ಮಿಂದ ಯಾರಿಗೂ ಹೊರೆ ಆಗಬಾರದು ಅಂತ ಅವರ ಯೋಚನೆ. ಭಾನುವಾರ ಬೆಳಗ್ಗೆ ಸುಷ್ಮಾ ಅತ್ತೆ ಫೋನ್ ಮಾಡಿದಾಗ ಧ್ವನಿ ಕೇಳಿಯೇ ಅವರಿಗೆ ಅನುಮಾನ ಬಂತು. ಅವರು ಸುಬ್ಬಣ್ಣ ತಾತನ ಹತ್ತಿರ ಕೇಳಿದ್ರು, ಆಗ ಸತ್ಯ ಹೊರಗೆ ಬಂತು. ಅಪ್ಪ ಮೊದಲು ತುಂಬಾ ಬೇಸರ ಮಾಡ್ಕೊಂಡ್ರು, ಅಜ್ಜನ ಮೇಲೆ ಸ್ವಲ್ಪ ಕೋಪವೂ ಬಂತು. ಅದಾದ ಮೇಲೆ ಅಜ್ಜ ರಾತ್ರಿ ಬಸ್ಸಲ್ಲಿ ಇಲ್ಲಿಗೆ ಬಂದ್ರು, ಕೈಗೆ ಪ್ಲಾಸ್ಟರ್ ಇಟ್ಕೊಂಡು, ಒಂದೇ ಚೀಲ ಹಿಡಿದು."
+    tr: "Avaru yārigū hēḷalilla, yākaṃdre tammiṃda yārigū hore āgabāradu aṃta avara yōchane. Bhānuvāra beḷagge Suṣmā atte phōn māḍidāga dhvani kēḷiyē avarige anumāna baṃtu. Avaru Subbaṇṇa tātana hattira kēḷidru, āga satya horage baṃtu. Appa modalu tuṃbā bēsara māḍkoṃḍru, ajjana mēle svalpa kōpavū baṃtu. Adāda mēle ajja rātri bassalli illige baṃdru, kaige plāsṭar iṭkoṃḍu, oṃdē chīla hiḍidu."
+    en: "He told nobody, because his thinking was that he must never be a burden to anyone. On Sunday morning, when Sushma Atte phoned, she doubted something from his voice alone. She asked old Subbanna, and then the truth came out. Dad was very hurt at first, and a little angry with Ajja too. After that Ajja came here by the night bus, with the plaster on his hand, holding just one bag."
+  - who: ananya
+    t: "ಕೊನೆಗೆ ಅಜ್ಜ ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡಿದ್ರು. ನಿಜ ಹೇಳಬೇಕಂದ್ರೆ, ಅವರು ಹೆದರಿದ್ದರು, ಮತ್ತು ಆ ವಿಷಯವನ್ನ ಇಷ್ಟು ದಿನ ಯಾರಿಗೂ ಹೇಳಿರಲಿಲ್ಲ. ಇವತ್ತು ಬೆಳಗ್ಗೆ ಕಾಫಿ ಕುಡೀತಾ ಅದನ್ನ ನಮ್ಮೆಲ್ಲರ ಮುಂದೆ, ನಿಧಾನವಾಗಿ ಒಂದೊಂದೇ ಮಾತಲ್ಲಿ ಹೇಳಿದ್ರು. ಅಪ್ಪ ಸ್ವಲ್ಪ ಹೊತ್ತು ಸುಮ್ಮನಾದ್ರು, ಆಮೇಲೆ ‘ಈಗ ಬಂದಿದ್ದೀರಲ್ಲ, ಅಷ್ಟು ಸಾಕು’ ಅಂದ್ರು. ಆದ್ರೆ ಯಾಕೋ ಅಜ್ಜನ ಮನಸ್ಸಲ್ಲಿ ಇನ್ನೂ ಏನೋ ಇದೆ ಅನ್ನಿಸ್ತು, ಅವರು ಹೇಳಬೇಕಾದದ್ದು ಇನ್ನೂ ಬಾಕಿ ಇದೆ ಅನ್ನೋ ಹಾಗೆ."
+    tr: "Konege ajja manassu bichchi mātāḍidru. Nija hēḷabēkaṃdre, avaru hedariddaru, mattu ā viṣayavanna iṣṭu dina yārigū hēḷiralilla. Ivattu beḷagge kāphi kuḍītā adanna nammellara muṃde, nidhānavāgi oṃdoṃdē mātalli hēḷidru. Appa svalpa hottu summanādru, āmēle ‘Īga baṃdiddīralla, aṣṭu sāku’ aṃdru. Ādre yākō ajjana manassalli innū ēnō ide annistu, avaru hēḷabēkādaddu innū bāki ide annō hāge."
+    en: "Finally Ajja opened his heart. To tell the truth, he had been frightened, and he had told nobody about it until now. This morning, over coffee, he said it in front of all of us, slowly, one word at a time. Dad was silent for a while, and then said, ‘You're here now, and that is enough.’ But somehow I felt there is still something more in Ajja's mind, as if what he has to say is still pending."
+  - chapter: "Chapter 2 — The house in Sagara"
+  - section: "A place that made you: outside first"
+    learn: "describing in order: modalu horaginiṃda… āmēle oḷage… (first from the outside… then inside) · places: edurugaḍe (in front), pakkadalli (beside), hiṃbhāgadalli (at the back) · relative clause: nānu huṭṭida mane (the house I was born in), hariyuva haḷḷa (the stream that flows) · aṣṭē alla (not only that) · kaṇṇige kaṭṭidaṃte nenapide (I remember it as if before my eyes)"
+  - scene: "Tuesday, 15 December 2026, about nine in the morning. The sitting corner by the window in Prakash's flat. Prakash has gone to the plant and Latha to the bank. Keshava sits in a cane chair with a shawl round his shoulders; Ananya sits opposite with her laptop open and a recording app running on her phone."
+  - who: ananya
+    t: "ಅಜ್ಜ, ನನಗೊಂದು ಸಹಾಯ ಬೇಕು. ನನ್ನ ಕಾಲೇಜಿನ ಅಸೈನ್ಮೆಂಟಿಗೆ ‘ನನ್ನನ್ನ ರೂಪಿಸಿದ ಒಂದು ಸ್ಥಳ’ ಅಂತ ಒಂದು ಬರಹ ಬರೀಬೇಕು. ನಾನು ಸಾಗರದ ಮನೆ ಬಗ್ಗೆ ಬರೀಲಾ? ನೀವು ಹೇಳ್ತೀರಾ? ನಾನು ರೆಕಾರ್ಡ್ ಮಾಡ್ಕೊಳ್ತೀನಿ."
+    tr: "Ajja, nanagoṃdu sahāya bēku. Nanna kālējina asainmeṃṭige ‘Nannanna rūpisida oṃdu sthaḷa’ aṃta oṃdu baraha barībēku. Nānu Sāgarada mane bagge barīlā? Nīvu hēḷtīrā? Nānu rekārḍ māḍkoḷtīni."
+    en: "Ajja, I need some help. For my college assignment I have to write a piece called ‘A place that made me’. May I write about the Sagara house? Will you tell me about it? I'll record it."
+  - who: keshava
+    t: "ನನ್ನ ಮನೆ ಬಗ್ಗೆ ಬರೀತೀಯಾ? ಹಾಗಾದ್ರೆ ಹೇಳ್ತೀನಿ, ಆದ್ರೆ ಒಂದು ಕ್ರಮದಲ್ಲಿ ಹೇಳ್ತೀನಿ. ನಾನು ಮೇಷ್ಟ್ರು, ಕ್ರಮ ಬಿಡೋಕೆ ಆಗಲ್ಲ. ಮೊದಲು ಹೊರಗಿನಿಂದ, ಆಮೇಲೆ ಒಳಗೆ, ಆಮೇಲೆ ಅಲ್ಲಿದ್ದ ಜನ. ಸರಿನಾ? ಆಮೇಲೆ ನೀನು ಬೇಕಾದ್ರೆ ಪ್ರಶ್ನೆ ಕೇಳು, ನಾನು ಹೇಳ್ತಾ ಹೋಗ್ತೀನಿ."
+    tr: "Nanna mane bagge barītīyā? Hāgādre hēḷtīni, ādre oṃdu kramadalli hēḷtīni. Nānu mēṣṭru, krama biḍōke āgalla. Modalu horaginiṃda, āmēle oḷage, āmēle allidda jana. Sarinā? Āmēle nīnu bēkādre praśne kēḷu, nānu hēḷtā hōgtīni."
+    en: "You want to write about my house? Then I'll tell you, but I'll tell it in order. I am a teacher; I can't give up order. First from the outside, then inside, and then the people who lived there. All right? Then ask whatever questions you like, and I'll keep telling."
+  - who: ananya
+    t: "ಸರಿ ಅಜ್ಜ. ಹೇಳಿ, ರೆಕಾರ್ಡ್ ಆಗ್ತಿದೆ."
+    tr: "Sari ajja. Hēḷi, rekārḍ āgtide."
+    en: "All right, Ajja. Go ahead, it's recording."
+  - who: keshava
+    t: "ಮೊದಲು ಹೊರಗಿನಿಂದ ಹೇಳ್ತೀನಿ ಕೇಳು. ಸಾಗರದ ಪೇಟೆಯಿಂದ ನಮ್ಮ ಬೀದಿಗೆ ಬರೋ ದಾರಿ ಕಿರಿದಾದದ್ದು, ಎರಡೂ ಕಡೆ ಹಲಸಿನ ಮರ, ತೆಂಗಿನ ಮರ. ಬೀದಿಯ ಕೊನೆಯಲ್ಲಿ ಎಡಕ್ಕೆ ನಮ್ಮ ಮನೆ. ಎದುರುಗಡೆ ಮರದ ಗೇಟು, ಅದನ್ನ ತೆಗೆದ್ರೆ ವಿಶಾಲವಾದ ಅಂಗಳ. ಅಂಗಳದ ಮಧ್ಯದಲ್ಲಿ ತುಳಸಿ ಕಟ್ಟೆ ಇದೆ, ನಿನ್ನ ಅಜ್ಜಿ ಪ್ರತಿ ಸಂಜೆ ಅಲ್ಲಿ ದೀಪ ಹಚ್ತಿದ್ರು. ಕಟ್ಟೆಯ ಪಕ್ಕದಲ್ಲಿ ಒಂದು ಹೂದೋಟ, ಅದರ ಹಿಂದೆ ಮನೆ. ಹಂಚಿನ ಮನೆ, ಹಳೆಯ ಕಾಲದ್ದು, ನಮ್ಮ ತಂದೆ ಕಟ್ಟಿಸಿದ್ದು. ನಾನು ಹುಟ್ಟಿದ ಮನೆ ಅದೇ, ನನ್ನ ಮಕ್ಕಳು ಬೆಳೆದ ಮನೆಯೂ ಅದೇ."
+    tr: "Modalu horaginiṃda hēḷtīni kēḷu. Sāgarada pēṭeyiṃda namma bīdige barō dāri kiridādaddu, eraḍū kaḍe halasina mara, teṃgina mara. Bīdiya koneyalli eḍakke namma mane. Edurugaḍe marada gēṭu, adanna tegedre viśālavāda aṃgaḷa. Aṃgaḷada madhyadalli tuḷasi kaṭṭe ide, ninna ajji prati saṃje alli dīpa hachtidru. Kaṭṭeya pakkadalli oṃdu hūdōṭa, adara hiṃde mane. Haṃchina mane, haḷeya kāladdu, namma taṃde kaṭṭisiddu. Nānu huṭṭida mane adē, nanna makkaḷu beḷeda maneyū adē."
+    en: "First I'll tell you from the outside; listen. The road that comes from Sagara town to our street is narrow, with jackfruit trees and coconut trees on both sides. At the end of the street, on the left, is our house. In front is a wooden gate, and when you open it there is a spacious courtyard. In the middle of the courtyard stands the tulsi platform, where your grandmother lit a lamp every evening. Beside the platform there is a flower garden, and behind it the house. A tile-roofed house, of the old days, built by our father. It is the house I was born in, and the house my children grew up in."
+  - who: ananya
+    t: "ಬೀದಿಯ ಕೊನೆಯಲ್ಲಿ ಅಂದ್ರಿ… ಅಂದ್ರೆ ಅದರ ಆಮೇಲೆ ದಾರಿ ಇಲ್ಲವಾ?"
+    tr: "Bīdiya koneyalli aṃdri… Aṃdre adara āmēle dāri illavā?"
+    en: "You said at the end of the street… does that mean there is no road beyond it?"
+  - who: keshava
+    t: "ದಾರಿ ಇದೆ, ಆದ್ರೆ ಅದು ಹೊಲದ ದಾರಿ. ನಮ್ಮದು ಕೊನೆಯ ಮನೆ, ಅಂದ್ರೆ ಅದರ ಆಮೇಲೆ ಹೊಲಗಳು ಶುರು."
+    tr: "Dāri ide, ādre adu holada dāri. Nammadu koneya mane, aṃdre adara āmēle holagaḷu śuru."
+    en: "There is a road, but it is a field path. Ours is the last house; I mean, after it the fields begin."
+  - who: ananya
+    t: "ಅಂಗಳದ ಬಗ್ಗೆ ಇನ್ನೂ ಹೇಳಿ ಅಜ್ಜ. ಬೆಳಗ್ಗೆ ಅಲ್ಲಿ ಹೇಗಿರ್ತಿತ್ತು?"
+    tr: "Aṃgaḷada bagge innū hēḷi ajja. Beḷagge alli hēgirtittu?"
+    en: "Tell me more about the courtyard, Ajja. What was it like there in the morning?"
+  - who: keshava
+    t: "ಅಂಗಳದ ನೆಲ ಕೆಂಪು ಕಲ್ಲಿನದು, ಮಳೆ ಬಂದ್ರೆ ಪಾಚಿ ಹಿಡಿದು ಹಸಿರಾಗ್ತಿತ್ತು. ಬೆಳಗ್ಗೆ ನಿನ್ನ ಅಜ್ಜಿ ಎದ್ದು ಅಂಗಳಕ್ಕೆ ನೀರು ಚಿಮುಕಿಸಿ ರಂಗೋಲಿ ಹಾಕ್ತಿದ್ರು. ಆ ಹೊತ್ತಿಗೆ ಹೂದೋಟದಲ್ಲಿ ಕೋಗಿಲೆ ಕೂಗೋದು, ಮರಗಳಲ್ಲಿ ಹಕ್ಕಿಗಳ ಚಿಲಿಪಿಲಿ ಕೇಳಿಸ್ತಿತ್ತು. ಎದುರಿಗೆ ಹಳ್ಳಿ ದಾರಿ, ಅದರಾಚೆ ಒಂದು ಹಳ್ಳ ಹರಿಯುತ್ತೆ. ಅಷ್ಟೇ ಅಲ್ಲ, ಆ ಹಳ್ಳದ ಸದ್ದು ರಾತ್ರಿ ಮಲಗಿದಾಗಲೂ ಕೇಳಿಸುತ್ತೆ. ಹರಿಯುವ ನೀರಿನ ಸದ್ದು ಕೇಳ್ತಾ ನಾನು ಪ್ರತಿ ರಾತ್ರಿ ನಿದ್ದೆ ಮಾಡ್ತಿದ್ದೆ. ಈಗಲೂ ಕಣ್ಣು ಮುಚ್ಚಿದ್ರೆ ಆ ಅಂಗಳ ಕಣ್ಣಿಗೆ ಕಟ್ಟಿದಂತೆ ನೆನಪಿದೆ. ಮಳೆಗಾಲದಲ್ಲಿ ಆ ಕಲ್ಲಿನ ಮೇಲೆ ನಡೆಯೋಕೆ ಹುಷಾರಾಗಿರಬೇಕಾಗ್ತಿತ್ತು, ಯಾಕಂದ್ರೆ ಪಾಚಿ ಜಾರುತ್ತೆ."
+    tr: "Aṃgaḷada nela keṃpu kallinadu, maḷe baṃdre pāchi hiḍidu hasirāgtittu. Beḷagge ninna ajji eddu aṃgaḷakke nīru chimukisi raṃgōli hāktidru. Ā hottige hūdōṭadalli kōgile kūgōdu, maragaḷalli hakkigaḷa chilipili kēḷistittu. Edurige haḷḷi dāri, adarāche oṃdu haḷḷa hariyutte. Aṣṭē alla, ā haḷḷada saddu rātri malagidāgalū kēḷisutte. Hariyuva nīrina saddu kēḷtā nānu prati rātri nidde māḍtidde. Īgalū kaṇṇu muchchidre ā aṃgaḷa kaṇṇige kaṭṭidaṃte nenapide. Maḷegāladalli ā kallina mēle naḍeyōke huṣārāgirabēkāgtittu, yākaṃdre pāchi jārutte."
+    en: "The courtyard floor is of red stone, and when the rain came, moss would grow and turn it green. In the morning your grandmother would get up, sprinkle water on the courtyard and draw the rangoli. By then the cuckoo would be calling in the flower garden and the chirping of birds would be heard in the trees. In front is the village road, and beyond it a stream flows. Not only that, the sound of that stream can be heard even when you lie down at night. I used to fall asleep every night listening to the sound of flowing water. Even now, if I close my eyes, I remember that courtyard as if it were before my eyes. In the rains one had to be careful walking on that stone, because moss is slippery."
+  - who: ananya
+    t: "ಆ ಹಳ್ಳ ಮನೆಯಿಂದ ಕಾಣ್ತಿತ್ತಾ ಅಜ್ಜ?"
+    tr: "Ā haḷḷa maneyiṃda kāṇtittā ajja?"
+    en: "Could you see that stream from the house, Ajja?"
+  - who: keshava
+    t: "ಕಾಣ್ತಿತ್ತು. ದೇವರ ಕೋಣೆ ಪಕ್ಕದ ಕಿಟಕಿಯಿಂದ ನೋಡಿದ್ರೆ ಹಳ್ಳದ ಮೇಲಿನ ಸಣ್ಣ ಸೇತುವೆ ಕಾಣ್ತಿತ್ತು. ಬೆಳಗ್ಗೆ ಹಾಲಿನವರು ಆ ಸೇತುವೆ ದಾಟಿ ಬರೋದು ಕಾಣ್ತಿತ್ತು. ಈಗ ಆ ಸೇತುವೆ ಹೇಗಿದೆಯೋ ಗೊತ್ತಿಲ್ಲ, ಆದ್ರೆ ಆಗ ಹಾಗಿತ್ತು."
+    tr: "Kāṇtittu. Dēvara kōṇe pakkada kiṭakiyiṃda nōḍidre haḷḷada mēlina saṇṇa sētuve kāṇtittu. Beḷagge hālinavaru ā sētuve dāṭi barōdu kāṇtittu. Īga ā sētuve hēgideyō gottilla, ādre āga hāgittu."
+    en: "I could. If you looked from the window beside the prayer room, you could see the small bridge over the stream. In the morning you could see the milkman crossing that bridge. I don't know how that bridge is now, but that is how it was then."
+  - who: ananya
+    t: "ನೀವು ಹೇಳ್ತಿದ್ರೆ ನನಗೆ ಒಂದೊಂದು ಜಾಗಾನೂ ಕಾಣ್ತಿದೆ ಅಜ್ಜ."
+    tr: "Nīvu hēḷtidre nanage oṃdoṃdu jāgānū kāṇtide ajja."
+    en: "As you tell it, I can see every single place, Ajja."
+  - section: "Inside the house, room by room"
+    learn: "inside the house: jaguli (veranda), hajāra (hall), dēvara kōṇe (prayer room), aḍuge mane (kitchen), aṭṭa (loft) · adjectives: viśāla (spacious), haḷeya kālada (of the old days), ettaravāgi niṃta (standing tall) · comparison: hiṃde hāgittu, īga hīgide (it was like that, now it is like this) · haḷatāgu (to grow old, worn), baṇṇa māsu (colour fades)"
+  - scene: "About ten in the morning. Ananya has brought two cups of tea. She asks him to go inside the house now, in the same order."
+  - who: ananya
+    t: "ಈಗ ಒಳಗೆ ಹೋಗೋಣ ಅಜ್ಜ. ಜಗುಲಿಯಿಂದ ಶುರು ಮಾಡಿ."
+    tr: "Īga oḷage hōgōṇa ajja. Jaguliyiṃda śuru māḍi."
+    en: "Now let us go inside, Ajja. Start from the veranda."
+  - who: keshava
+    t: "ಹೂಂ. ಒಳಗೆ ಬರೋಣ. ಮುಂದೆ ಜಗುಲಿ, ಅಲ್ಲಿ ಎರಡು ಮರದ ಕಂಬ, ಕಂಬದ ಪಕ್ಕ ನನ್ನ ಆರಾಮ ಕುರ್ಚಿ. ಅಲ್ಲಿ ಕೂತು ಪತ್ರಿಕೆ ಓದ್ತಿದ್ದೆ. ಜಗುಲಿಯಿಂದ ಮರದ ಬಾಗಿಲು ದಾಟಿದ್ರೆ ಹಜಾರ. ಹಜಾರ ಎಷ್ಟು ವಿಶಾಲ ಅಂದ್ರೆ, ಹಬ್ಬದ ದಿನ ಇಪ್ಪತ್ತು ಜನ ಕೂತು ಊಟ ಮಾಡ್ತಿದ್ದೆವು. ನೆಲ ಕೆಂಪು ಬಣ್ಣದ್ದು, ಹೊಳೆಯುವ ನೆಲ. ಗೋಡೆಗೆ ಸುಣ್ಣ ಹಚ್ಚಿದೆ, ಒಂದು ಗೋಡೆಯ ಮೇಲೆ ಹಳೆಯ ಗಡಿಯಾರ, ಇನ್ನೊಂದು ಕಡೆ ಪುಸ್ತಕದ ಕಪಾಟು. ಹಜಾರದ ಪಕ್ಕದಲ್ಲಿ ದೇವರ ಕೋಣೆ, ಹಿಂಭಾಗದಲ್ಲಿ ಅಡುಗೆ ಮನೆ. ಜಗುಲಿಯ ಅಂಚಿನಲ್ಲಿ ಕೂತು ಬರೋ ಹೋಗೋ ಜನರನ್ನ ‘ಬನ್ನಿ’ ಅಂತ ಕರೀತಿದ್ದೆ."
+    tr: "Hūṃ. Oḷage barōṇa. Muṃde jaguli, alli eraḍu marada kaṃba, kaṃbada pakka nanna ārāma kurchi. Alli kūtu patrike ōdtidde. Jaguliyiṃda marada bāgilu dāṭidre hajāra. Hajāra eṣṭu viśāla aṃdre, habbada dina ippattu jana kūtu ūṭa māḍtiddevu. Nela keṃpu baṇṇaddu, hoḷeyuva nela. Gōḍege suṇṇa hachchide, oṃdu gōḍeya mēle haḷeya gaḍiyāra, innoṃdu kaḍe pustakada kapāṭu. Hajārada pakkadalli dēvara kōṇe, hiṃbhāgadalli aḍuge mane. Jaguliya aṃchinalli kūtu barō hōgō janaranna ‘Banni’ aṃta karītidde."
+    en: "Yes. Let's come inside. In front is the veranda, with two wooden pillars, and next to a pillar my easy chair. I used to sit there reading the newspaper. If you cross the wooden door from the veranda, there is the hall. The hall is so spacious that on festival days twenty people sat and ate in it. The floor is red and gleaming. The wall is whitewashed; on one wall there is an old clock, and on the other side a bookshelf. Beside the hall is the prayer room, and at the back the kitchen. Sitting at the edge of the veranda I used to call to the people passing by, ‘Come in.’"
+  - who: ananya
+    t: "ಆ ಹಳೆಯ ಗಡಿಯಾರ ಈಗಲೂ ನಡೀತಿದೆಯಾ ಅಜ್ಜ?"
+    tr: "Ā haḷeya gaḍiyāra īgalū naḍītideyā ajja?"
+    en: "Is that old clock still running, Ajja?"
+  - who: keshava
+    t: "ನಡೀತಿದೆ ಮಗಳೇ. ಪ್ರತಿ ಭಾನುವಾರ ನಾನೇ ಕೀ ತಿರುಗಿಸ್ತೀನಿ. ಆ ರಾತ್ರಿ ಅದರ ಸದ್ದು ಮಾತ್ರ ಕೇಳಿಸ್ತಿತ್ತು ಅಂತ ನಿನಗೆ ಹೇಳಿದ್ದೆ ಅಲ್ವಾ, ಅದೇ ಗಡಿಯಾರ. ಅದು ನಿಂತ್ರೆ ಮನೆ ಬದುಕಿಲ್ಲ ಅನ್ನೋ ಹಾಗೆ ಅನ್ನಿಸುತ್ತೆ ನನಗೆ."
+    tr: "Naḍītide magaḷē. Prati bhānuvāra nānē kī tirugistīni. Ā rātri adara saddu mātra kēḷistittu aṃta ninage hēḷidde alvā, adē gaḍiyāra. Adu niṃtre mane badukilla annō hāge annisutte nanage."
+    en: "It is running, child. Every Sunday I wind it myself. I told you that on that night only its sound could be heard, didn't I? It's that very clock. If it stops, it feels to me as if the house itself is not alive."
+  - who: ananya
+    t: "ದೇವರ ಕೋಣೆ ಹೇಗಿದೆ ಅಜ್ಜ? ಅಡುಗೆ ಮನೆ?"
+    tr: "Dēvara kōṇe hēgide ajja? Aḍuge mane?"
+    en: "What is the prayer room like, Ajja? And the kitchen?"
+  - who: keshava
+    t: "ದೇವರ ಕೋಣೆ ಚಿಕ್ಕದು, ಒಬ್ಬರು ಮಾತ್ರ ಕೂರೋ ಅಷ್ಟು. ಒಂದು ಕಡೆ ಹಿತ್ತಾಳೆ ದೀಪ, ಇನ್ನೊಂದು ಕಡೆ ನಿನ್ನ ಅಜ್ಜಿ ಬೆಳಗ್ಗೆ ತಂದಿಡ್ತಿದ್ದ ಹೂವು. ಅಡುಗೆ ಮನೆಯಲ್ಲಿ ಮಣ್ಣಿನ ಒಲೆ ಇದೆ, ಒಣ ಕಟ್ಟಿಗೆ ಹಚ್ಚಿ ಬೆಳಗ್ಗೆ ನೀರು ಕಾಯಿಸ್ತಿದ್ರು. ಆ ಹೊಗೆಯ ವಾಸನೆ, ಕಾಫಿ ವಾಸನೆ, ಎಲ್ಲಾ ಸೇರಿ ಒಂದೇ ವಾಸನೆ ಆಗ್ತಿತ್ತು, ಅದನ್ನ ನಾನು ಎಲ್ಲಿದ್ರೂ ಗುರುತು ಹಿಡೀತೀನಿ. ಮೇಲೆ ಮಾಳಿಗೆ ಇದೆ, ಅಲ್ಲಿ ಅಟ್ಟ, ಅಟ್ಟದಲ್ಲಿ ಕಬ್ಬಿಣದ ಪೆಟ್ಟಿಗೆಗಳು, ಹಳೆಯ ಪುಸ್ತಕಗಳು. ಮೆಟ್ಟಿಲು ಹತ್ತೋದು ಈಗ ನನಗೆ ಕಷ್ಟ, ಆದ್ರೆ ಮೊದಲು ದಿನಾ ಹತ್ತುತ್ತಿದ್ದೆ."
+    tr: "Dēvara kōṇe chikkadu, obbaru mātra kūrō aṣṭu. Oṃdu kaḍe hittāḷe dīpa, innoṃdu kaḍe ninna ajji beḷagge taṃdiḍtidda hūvu. Aḍuge maneyalli maṇṇina ole ide, oṇa kaṭṭige hachchi beḷagge nīru kāyistidru. Ā hogeya vāsane, kāphi vāsane, ellā sēri oṃdē vāsane āgtittu, adanna nānu ellidrū gurutu hiḍītīni. Mēle māḷige ide, alli aṭṭa, aṭṭadalli kabbiṇada peṭṭigegaḷu, haḷeya pustakagaḷu. Meṭṭilu hattōdu īga nanage kaṣṭa, ādre modalu dinā hattuttidde."
+    en: "The prayer room is small, just enough for one person to sit. On one side a brass lamp, on the other the flowers your grandmother used to bring in every morning. In the kitchen there is a mud hearth, and in the morning she would light dry firewood and heat the water. That smell of smoke and the smell of coffee all became one smell, and I would recognise it wherever I was. Upstairs is the upper floor, and there the loft, and in the loft iron trunks and old books. Climbing the steps is hard for me now, but earlier I climbed them every day."
+  - who: ananya
+    t: "ಅಟ್ಟದಲ್ಲಿ ಇನ್ನೂ ಏನಿದೆ ಅಜ್ಜ?"
+    tr: "Aṭṭadalli innū ēnide ajja?"
+    en: "What else is there in the loft, Ajja?"
+  - who: keshava
+    t: "ನಿನ್ನ ಅಪ್ಪ, ಅತ್ತೆ ಚಿಕ್ಕವರಾಗಿದ್ದಾಗ ಓದಿದ ಪುಸ್ತಕಗಳು, ಒಂದು ಹಳೆಯ ಹಾರ್ಮೋನಿಯಂ, ಮತ್ತೆ ನಿನ್ನ ಅಜ್ಜಿಯ ಹಳೆಯ ಸೀರೆಗಳು. ಅವನ್ನ ನಾನು ಮುಟ್ಟೋದಿಲ್ಲ, ಹಾಗೇ ಇಟ್ಟಿದ್ದೀನಿ."
+    tr: "Ninna appa, atte chikkavarāgiddāga ōdida pustakagaḷu, oṃdu haḷeya hārmōniyaṃ, matte ninna ajjiya haḷeya sīregaḷu. Avanna nānu muṭṭōdilla, hāgē iṭṭiddīni."
+    en: "The books your father and aunt read as children, an old harmonium, and your grandmother’s old saris. I don't touch them; I have kept them just as they are."
+  - who: ananya
+    t: "ಮತ್ತೆ ಹಿತ್ತಲಲ್ಲಿ ಏನೇನಿದೆ?"
+    tr: "Matte hittalalli ēnēnide?"
+    en: "And what is there in the backyard?"
+  - who: keshava
+    t: "ಹಿತ್ತಲು ಮನೆಯ ಹಿಂಭಾಗದಲ್ಲಿದೆ. ಅಲ್ಲಿ ಒಂದು ಬಾವಿ, ಬಾವಿಯ ಸುತ್ತ ಬಾಳೆ ತೋಟ. ಅದರಾಚೆ ಅಡಿಕೆ ತೋಟ, ಎತ್ತರವಾಗಿ ನಿಂತ ಮರಗಳು, ಒಂದರ ಹಿಂದೆ ಒಂದು. ಮಳೆಗಾಲದಲ್ಲಿ ನೀನು ಒಂದು ಸಲ ಬರಬೇಕು. ಹಂಚಿನ ಮೇಲೆ ಮಳೆ ಬೀಳೋ ಸದ್ದು, ಒದ್ದೆ ಮಣ್ಣಿನ ವಾಸನೆ, ಎಲ್ಲಾ ಕಡೆ ಹಸಿರು ಪಾಚಿ. ಆಗ ಹಿತ್ತಲು ಪ್ರಶಾಂತ ಅಂದ್ರೆ ಪ್ರಶಾಂತ. ತಂಪು ನೆರಳಲ್ಲಿ ಕೂತು ಕಾಫಿ ಕುಡಿದ್ರೆ ಬೇರೇನೂ ಬೇಡ ಅನ್ನಿಸುತ್ತೆ. ಹಿಂದೆ ಹಾಗಿತ್ತು, ಈಗಲೂ ಹಾಗೇ ಇದೆ ಅಂತ ನಾನು ಅಂದುಕೊಂಡಿದ್ದೀನಿ. ಬಾವಿಯ ನೀರು ಬೇಸಿಗೆಯಲ್ಲೂ ತಂಪು."
+    tr: "Hittalu maneya hiṃbhāgadallide. Alli oṃdu bāvi, bāviya sutta bāḷe tōṭa. Adarāche aḍike tōṭa, ettaravāgi niṃta maragaḷu, oṃdara hiṃde oṃdu. Maḷegāladalli nīnu oṃdu sala barabēku. Haṃchina mēle maḷe bīḷō saddu, odde maṇṇina vāsane, ellā kaḍe hasiru pāchi. Āga hittalu praśāṃta aṃdre praśāṃta. Taṃpu neraḷalli kūtu kāphi kuḍidre bērēnū bēḍa annisutte. Hiṃde hāgittu, īgalū hāgē ide aṃta nānu aṃdukoṃḍiddīni. Bāviya nīru bēsigeyallū taṃpu."
+    en: "The backyard is at the back of the house. There is a well, and around the well a banana grove. Beyond it the areca garden, tall trees standing one behind another. You should come once in the rainy season. The sound of rain falling on the tiles, the smell of wet earth, green moss everywhere. Then the backyard is peaceful, truly peaceful. If you sit in the cool shade and drink coffee, you feel you want nothing else. It was like that before, and I assume it is still the same. The well water stays cool even in summer."
+  - who: ananya
+    t: "ಮಳೆಗಾಲದಲ್ಲಿ ಖಂಡಿತ ಬರ್ತೀನಿ ಅಜ್ಜ."
+    tr: "Maḷegāladalli khaṃḍita bartīni ajja."
+    en: "I'll certainly come in the rainy season, Ajja."
+  - who: keshava
+    t: "ಬಾ ಮಗಳೇ. ಆಗ ನಿನಗೆ ಕಾಫಿ ನಾನೇ ಮಾಡಿ ಕೊಡ್ತೀನಿ."
+    tr: "Bā magaḷē. Āga ninage kāphi nānē māḍi koḍtīni."
+    en: "Come, child. Then I will make the coffee for you myself."
+  - who: ananya
+    t: "ಮನೆಯಲ್ಲಿ ನಿಮ್ಮ ಇಷ್ಟದ ಜಾಗ ಯಾವುದು ಅಜ್ಜ?"
+    tr: "Maneyalli nimma iṣṭada jāga yāvudu ajja?"
+    en: "Which is your favourite place in the house, Ajja?"
+  - who: keshava
+    t: "ಜಗುಲಿ, ಸಂಜೆ ಹೊತ್ತು. ಆರಾಮ ಕುರ್ಚಿ, ಕೈಯಲ್ಲಿ ಕಾಫಿ ಲೋಟ, ಎದುರಿಗೆ ತುಳಸಿ ಕಟ್ಟೆಯ ದೀಪ. ಅಲ್ಲಿ ಕೂತಿದ್ರೆ ದಿನದ ಎಲ್ಲಾ ಆಯಾಸ ಹೋಗ್ತಿತ್ತು. ನಿನ್ನ ಅಜ್ಜಿಯೂ ಪಕ್ಕದಲ್ಲಿ ಕೂತು ಹೂ ಕಟ್ತಿದ್ರು."
+    tr: "Jaguli, saṃje hottu. Ārāma kurchi, kaiyalli kāphi lōṭa, edurige tuḷasi kaṭṭeya dīpa. Alli kūtidre dinada ellā āyāsa hōgtittu. Ninna ajjiyū pakkadalli kūtu hū kaṭtidru."
+    en: "The veranda, in the evening. The easy chair, a cup of coffee in my hand, and in front the lamp on the tulsi platform. Sitting there, all the day's tiredness would go. Your grandmother too would sit beside me, stringing flowers."
+  - who: ananya
+    t: "ಹಿಂದೆ ಹೀಗಿತ್ತು ಅಂತ ಹೇಳಿದ್ರಿ ಅಜ್ಜ. ಈಗ ಆ ಮನೆ ಹೇಗಿದೆ?"
+    tr: "Hiṃde hīgittu aṃta hēḷidri ajja. Īga ā mane hēgide?"
+    en: "You said how it used to be, Ajja. How is the house now?"
+  - who: keshava
+    t: "ಹೇಗೆ ಹೇಳೋದು… ನಾನು ಹೊರಟಾಗ ಮನೆ ಹಾಗೇ ಇದೆ ಅಂತ ನನಗೆ ಅನ್ನಿಸ್ತು. ಆದ್ರೆ ಬಣ್ಣ ಮಾಸಿದೆ, ಮಾಳಿಗೆಯ ಒಂದು ಕಡೆ ಹಂಚು ಜಾರಿದೆ. ಅಂದ್ರೆ ಮನೆ ಹಳತಾಗ್ತಿದೆ ಅಂತ ನನಗೇ ಗೊತ್ತು. ಅದನ್ನ ಈಗ ಸರಿ ಮಾಡಿಸದಿದ್ರೆ ಮಳೆಗಾಲದಲ್ಲಿ ಕಷ್ಟ ಆಗುತ್ತೆ."
+    tr: "Hēge hēḷōdu… Nānu horaṭāga mane hāgē ide aṃta nanage annistu. Ādre baṇṇa māside, māḷigeya oṃdu kaḍe haṃchu jāride. Aṃdre mane haḷatāgtide aṃta nanagē gottu. Adanna īga sari māḍisadidre maḷegāladalli kaṣṭa āgutte."
+    en: "How shall I put it… when I left, it seemed to me that the house was just the same. But the colour has faded, and on one side of the upper floor a tile has slipped. I mean, I myself know the house is growing old. If it isn't repaired now, there will be trouble in the rains."
+  - section: "Subbanna's call: the street then and now"
+    learn: "then versus now: hiṃde hāgittu, īga hīgide · tuṃbā badalāgide (has changed a lot), hāgē ide (is just the same) · oṃdu kaḍe… innoṃdu kaḍe… (on one side… on the other) · oṃdu kāladalli (once upon a time), haḷeya nereyavaru (old neighbours) · hāgāgi (so, therefore) · rustic Malnad speech: kaṇayya, kaṇamma (you know)"
+  - scene: "Eleven o'clock. Keshava's phone rings; the name on the screen is Subbanna. Keshava puts it on speaker so that Ananya can hear."
+  - who: subbanna
+    t: "ಹಲೋ, ಕೇಶವ? ನಾನು ಸುಬ್ಬಣ್ಣ ಕಣಯ್ಯ. ಬೆಂಗಳೂರು ತಲುಪಿದ್ದೀಯಾ? ಕೈ ಹೇಗಿದೆ?"
+    tr: "Halō, Kēśava? Nānu Subbaṇṇa kaṇayya. Beṃgaḷūru talupiddīyā? Kai hēgide?"
+    en: "Hello, Keshava? It's Subbanna, you know. Have you reached Bengaluru? How is the hand?"
+  - who: keshava
+    t: "ತಲುಪಿದೆ ಸುಬ್ಬಣ್ಣ, ಬೆಳಗ್ಗೇನೇ ಬಂದೆ. ಕೈ ಪರವಾಗಿಲ್ಲ. ನೀನು ಹೇಗಿದ್ದೀಯಾ?"
+    tr: "Talupide Subbaṇṇa, beḷaggēnē baṃde. Kai paravāgilla. Nīnu hēgiddīyā?"
+    en: "I've reached, Subbanna; I came this morning itself. The hand is not bad. How are you?"
+  - who: subbanna
+    t: "ನಾನು ನಿನ್ನ ಮನೆ ಕಡೆ ಹೋಗಿ ಬಂದೆ ಕಣಯ್ಯ. ಬೀಗ ಸರಿ ಇದೆ. ತುಳಸಿಗೆ ರಾಘು ನೀರು ಹಾಕ್ತಾನೆ. ಚಿಂತೆ ಮಾಡಬೇಡ. ಮಾಳಿಗೆಯ ಹಂಚು ಜಾರಿದ್ದನ್ನ ನಾನೂ ನೋಡಿದೆ, ಸರಿ ಮಾಡಿಸೋಣ ಅಂತ ರಾಘುಗೆ ಹೇಳಿದ್ದೀನಿ."
+    tr: "Nānu ninna mane kaḍe hōgi baṃde kaṇayya. Bīga sari ide. Tuḷasige Rāghu nīru hāktāne. Chiṃte māḍabēḍa. Māḷigeya haṃchu jāriddanna nānū nōḍide, sari māḍisōṇa aṃta Rāghuge hēḷiddīni."
+    en: "I went and had a look at your house, you know. The lock is fine. Raghu waters the tulsi. Don't worry. I saw the slipped tile on the upper floor too; I've told Raghu we'll get it repaired."
+  - who: keshava
+    t: "ಹುಡುಗನಿಗೆ ದೇವರು ಒಳ್ಳೇದು ಮಾಡ್ಲಿ. ಸುಬ್ಬಣ್ಣ, ನನ್ನ ಮೊಮ್ಮಗಳು ನಮ್ಮ ಮನೆ ಬಗ್ಗೆ ಬರೀತಿದ್ದಾಳೆ. ನಾನು ಮನೆಯ ವಿಷಯ ಎಲ್ಲಾ ಹೇಳಿದೆ. ನೀನೇ ಹೇಳು, ಈಗ ನಮ್ಮ ಬೀದಿ ಹೇಗಿದೆ? ಅವನು ಇಲ್ಲದಿದ್ರೆ ನಾನು ಈಗ ಇಲ್ಲಿ ಹೀಗೆ ಮಾತಾಡ್ತಾ ಕೂತಿರ್ತಿರಲಿಲ್ಲ."
+    tr: "Huḍuganige dēvaru oḷḷēdu māḍli. Subbaṇṇa, nanna mommagaḷu namma mane bagge barītiddāḷe. Nānu maneya viṣaya ellā hēḷide. Nīnē hēḷu, īga namma bīdi hēgide? Avanu illadidre nānu īga illi hīge mātāḍtā kūtirtiralilla."
+    en: "May God do good to the boy. Subbanna, my granddaughter is writing about our house. I've told her everything about the house. You tell her, how is our street now? If it weren't for him I wouldn't be sitting here talking like this now."
+  - who: subbanna
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳು ಕಣಯ್ಯ. ಹಿಂದೆ ಹಾಗಿತ್ತು, ಈಗ ಹೀಗಿದೆ. ಹಿಂದೆ ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಹತ್ತು ಹನ್ನೆರಡು ಹಂಚಿನ ಮನೆ, ಎಲ್ಲರಿಗೂ ಎಲ್ಲರ ಹೆಸರು ಗೊತ್ತು. ಈಗ ಶಾನುಭೋಗರ ಮನೆ ಮಾರಿ ಹೋಯ್ತು, ಅಲ್ಲಿ ಎರಡು ಅಂತಸ್ತಿನ ಹೊಸ ಮನೆ ಎದ್ದಿದೆ, ಗೇಟಿಗೆ ಬೀಗ, ಯಾರು ಇರ್ತಾರೋ ಗೊತ್ತಿಲ್ಲ. ಭಟ್ಟರ ಮನೆ ಶಿಥಿಲ ಆಗಿದೆ, ಅವರ ಮಕ್ಕಳು ಬೆಂಗಳೂರಿಗೆ ಹೋದ್ರು. ತಿರುವಿನಲ್ಲಿ ಒಂದು ದೊಡ್ಡ ಅಂಗಡಿ ಬಂದಿದೆ, ರಾತ್ರಿ ಹತ್ತರವರೆಗೂ ದೀಪ ಇರುತ್ತೆ. ಹಾಗಾಗಿ ಬೀದಿ ಮೊದಲಿನ ಹಾಗೆ ಪ್ರಶಾಂತ ಅಲ್ಲ, ತುಂಬಾ ಬದಲಾಗಿದೆ. ನಿನ್ನ ಮನೆ ಮಾತ್ರ ಹಾಗೇ ಇದೆ ಕಣಯ್ಯ, ಆದ್ರೆ ಬಣ್ಣ ಮಾಸಿದೆ."
+    tr: "Hēḷtīni kēḷu kaṇayya. Hiṃde hāgittu, īga hīgide. Hiṃde namma bīdiyalli hattu hanneraḍu haṃchina mane, ellarigū ellara hesaru gottu. Īga Śānubhōgara mane māri hōytu, alli eraḍu aṃtastina hosa mane eddide, gēṭige bīga, yāru irtārō gottilla. Bhaṭṭara mane śithila āgide, avara makkaḷu beṃgaḷūrige hōdru. Tiruvinalli oṃdu doḍḍa aṃgaḍi baṃdide, rātri hattaravaregū dīpa irutte. Hāgāgi bīdi modalina hāge praśāṃta alla, tuṃbā badalāgide. Ninna mane mātra hāgē ide kaṇayya, ādre baṇṇa māside."
+    en: "Listen, let me tell you, you know. It used to be like that, now it is like this. Before, our street had ten or twelve tiled houses, and everyone knew everyone's name. Now the Shanubhoga house has been sold, and a new two-storey house has come up there, with a lock on the gate, and who will live there I don't know. The Bhatta house has become dilapidated, and their children went off to Bengaluru. A big shop has come at the bend, and its light stays on till ten at night. So the street is not peaceful like before; it has changed a lot. Only your house is just the same, you know, but the colour has faded."
+  - who: keshava
+    t: "ಶಾನುಭೋಗರ ಮನೆ ಮಾರಿದ್ರಾ? ನೀನು ನನಗೆ ಹೇಳೇ ಇರಲಿಲ್ಲ."
+    tr: "Śānubhōgara mane māridrā? Nīnu nanage hēḷē iralilla."
+    en: "The Shanubhoga house was sold? You never told me."
+  - who: subbanna
+    t: "ಹೇಳೋಣ ಅಂತಿದ್ದೆ ಕಣಯ್ಯ. ನೀನು ಬಿದ್ದ ವಿಷಯದಲ್ಲಿ ಮರೆತು ಹೋಯ್ತು."
+    tr: "Hēḷōṇa aṃtidde kaṇayya. Nīnu bidda viṣayadalli maretu hōytu."
+    en: "I was going to tell you, you know. With the news of your fall it slipped my mind."
+  - who: ananya
+    t: "ತಾತ, ಆ ಹೊಸ ಅಂಗಡಿಯಲ್ಲಿ ಏನೆಲ್ಲಾ ಸಿಗುತ್ತೆ?"
+    tr: "Tāta, ā hosa aṃgaḍiyalli ēnellā sigutte?"
+    en: "Taata, what all do they sell in that new shop?"
+  - who: subbanna
+    t: "ಎಲ್ಲಾ ಕಣಮ್ಮ, ದಿನಸಿ, ತರಕಾರಿ, ಹಾಲು. ಒಂದು ಕಾಲದಲ್ಲಿ ಪೇಟೆಗೆ ನಡೆದು ಹೋಗ್ತಿದ್ವಿ, ಈಗ ತಿರುವಿನಲ್ಲೇ ಸಿಗುತ್ತೆ. ಒಂದು ಕಡೆ ಅನುಕೂಲ ಆಗಿದೆ, ಇನ್ನೊಂದು ಕಡೆ ಹಳೆಯ ಮುಖಗಳು ಕಡಿಮೆ ಆಗ್ತಿವೆ. ನಿನ್ನ ಅಜ್ಜ ಈ ಹೊಸ ಅಂಗಡಿಗೆ ಹೋಗೋದೇ ಇಲ್ಲ ಕಣಮ್ಮ, ಪೇಟೆಗೇ ಹೋಗ್ತಾನೆ."
+    tr: "Ellā kaṇamma, dinasi, tarakāri, hālu. Oṃdu kāladalli pēṭege naḍedu hōgtidvi, īga tiruvinallē sigutte. Oṃdu kaḍe anukūla āgide, innoṃdu kaḍe haḷeya mukhagaḷu kaḍime āgtive. Ninna ajja ī hosa aṃgaḍige hōgōdē illa kaṇamma, pēṭegē hōgtāne."
+    en: "Everything, child: provisions, vegetables, milk. Once upon a time we used to walk to the market; now you get it at the bend itself. On one side it has become convenient, on the other the old faces are getting fewer. Your grandfather never goes to this new shop, child; he goes to the market only."
+  - who: keshava
+    t: "ಭಟ್ಟರ ಮಕ್ಕಳೂ ಹೋದ್ರಾ?"
+    tr: "Bhaṭṭara makkaḷū hōdrā?"
+    en: "Did the Bhatta children go too?"
+  - who: subbanna
+    t: "ಹೌದು ಕಣಯ್ಯ. ಮನೆಯಲ್ಲಿ ಅವರ ತಾಯಿ ಒಬ್ಬರೇ ಇದ್ದಾರೆ. ಹಳೆಯ ನೆರೆಯವರು ಅಂದ್ರೆ ಈಗ ನಾನು, ಭಟ್ಟರ ತಾಯಿ, ನೀನು, ಅಷ್ಟೇ. ಸಂಜೆ ಅವರು ಜಗುಲಿಯಲ್ಲಿ ಒಬ್ಬರೇ ಕೂತಿರ್ತಾರೆ."
+    tr: "Haudu kaṇayya. Maneyalli avara tāyi obbarē iddāre. Haḷeya nereyavaru aṃdre īga nānu, Bhaṭṭara tāyi, nīnu, aṣṭē. Saṃje avaru jaguliyalli obbarē kūtirtāre."
+    en: "Yes, you know. Their mother is alone in the house. As for the old neighbours, now it's only me, the Bhattas' mother, and you. In the evenings she sits alone on the veranda."
+  - who: subbanna
+    t: "ಸರಿ, ಕೈ ನೋಡ್ಕೊ. ಬಂದಾಗ ಹೇಳು, ಕಾಯ್ತೀನಿ."
+    tr: "Sari, kai nōḍko. Baṃdāga hēḷu, kāytīni."
+    en: "All right, take care of the hand. Tell me when you come; I'll be waiting."
+  - who: keshava
+    t: "ಸರಿ ಸುಬ್ಬಣ್ಣ. ರಾಘುಗೆ ನಾನು ಕೇಳ್ದೆ ಅಂತ ಹೇಳು."
+    tr: "Sari Subbaṇṇa. Rāghuge nānu kēḷde aṃta hēḷu."
+    en: "All right, Subbanna. Tell Raghu I asked after him."
+  - scene: "The call ends. Keshava looks out of the window for a long moment; the tea in his cup has gone cold."
+  - who: ananya
+    t: "ಅಜ್ಜ?"
+    tr: "Ajja?"
+    en: "Ajja?"
+  - who: keshava
+    t: "ಹಾಗಾದ್ರೆ ನಮ್ಮ ಬೀದಿ ಬದಲಾಗಿದೆ."
+    tr: "Hāgādre namma bīdi badalāgide."
+    en: "So our street has changed."
+  - who: ananya
+    t: "ನೀವು ಬೇಜಾರು ಮಾಡ್ಕೊಂಡ್ರಾ ಅಜ್ಜ?"
+    tr: "Nīvu bējāru māḍkoṃḍrā ajja?"
+    en: "Did you feel bad, Ajja?"
+  - who: keshava
+    t: "ಬೇಜಾರು ಅಲ್ಲ ಮಗಳೇ. ನನ್ನ ಮನಸ್ಸಲ್ಲಿ ನನ್ನ ಬೀದಿ ಹಿಂದಿನ ಹಾಗೇ ಇತ್ತು. ಅದು ನನ್ನ ನೆನಪಲ್ಲಿ ಮಾತ್ರ ಹಾಗಿದೆ ಅಂತ ಈಗ ಗೊತ್ತಾಯ್ತು. ಕೇಳಿದ್ದು ಒಳ್ಳೇದೇ, ಆದ್ರೆ ಕೇಳೋಕೆ ಸ್ವಲ್ಪ ಕಷ್ಟ ಆಯ್ತು."
+    tr: "Bējāru alla magaḷē. Nanna manassalli nanna bīdi hiṃdina hāgē ittu. Adu nanna nenapalli mātra hāgide aṃta īga gottāytu. Kēḷiddu oḷḷēdē, ādre kēḷōke svalpa kaṣṭa āytu."
+    en: "Not bad, child. In my mind my street was just as before. Now I know that it is like that only in my memory. It was good to hear, but it was a little hard to hear."
+  - who: ananya
+    t: "ನೀವು ಹೇಳಿದ ಮನೆಯನ್ನೂ, ಸುಬ್ಬಣ್ಣ ತಾತ ಹೇಳಿದ ಬೀದಿಯನ್ನೂ ಎರಡನ್ನೂ ಬರೀತೀನಿ ಅಜ್ಜ. ಹಿಂದೆ ಹೇಗಿತ್ತು, ಈಗ ಹೇಗಿದೆ ಅಂತ."
+    tr: "Nīvu hēḷida maneyannū, Subbaṇṇa tāta hēḷida bīdiyannū eraḍannū barītīni ajja. Hiṃde hēgittu, īga hēgide aṃta."
+    en: "I'll write both, Ajja, the house you described and the street Subbanna Taata described. How it was before, and how it is now."
+  - section: "Evening: Sushma arrives and describes the people"
+    learn: "describing people: nagumukha (smiling face), mṛdu svabhāva (gentle nature), atithi satkāra (hospitality), haṭhamāri (stubborn), muṃgōpa (quick temper), hṛdayavaṃta (kind-hearted), biḷi kūdalu, baggida bennu (bent back) · adjective phrases: biḷi kūdalina, nagumukhada · naḍeyuva dhāṭi, mātina dhāṭi (manner of walking, of speaking) · hiṃde muṃde nōḍu (to look before you leap) · manassu hagura āytu (my heart felt lighter)"
+  - scene: "Tuesday evening, a little after eight. The bell rings. Sushma has come from Dharwad by train with one bag and a steel box. Latha opens the door; Sushma puts down her bag and goes straight to her father."
+  - who: sushma
+    t: "ಅಪ್ಪ! ಕೈ ತೋರಿಸಿ. ದೇವರೇ, ಇಷ್ಟು ದೊಡ್ಡ ಪ್ಲಾಸ್ಟರಾ! ನಾನು ಏನೂ ಹೇಳಲ್ಲ, ಈಗ ಜಗಳ ಬೇಡ. ಮೊದಲು ನಿಮ್ಮನ್ನ ಕಣ್ಣಾರೆ ನೋಡಬೇಕಿತ್ತು. ನೀವು ಚೆನ್ನಾಗಿದ್ದೀರಿ ಅಂತ ನನ್ನ ಮನಸ್ಸಿಗೆ ಅನ್ನಿಸೋ ತನಕ ನಾನು ಸುಮ್ಮನಿರಲ್ಲ."
+    tr: "Appa! Kai tōrisi. Dēvarē, iṣṭu doḍḍa plāsṭarā! Nānu ēnū hēḷalla, īga jagaḷa bēḍa. Modalu nimmanna kaṇṇāre nōḍabēkittu. Nīvu chennāgiddīri aṃta nanna manassige annisō tanaka nānu summaniralla."
+    en: "Appa! Show me your hand. Dear God, such a big plaster! I won't say anything, no quarrel now. I only needed to see you with my own eyes first. I won't be at peace until my heart feels that you are well."
+  - who: keshava
+    t: "ಬಾ ಸುಷ್ಮಾ. ನೀನು ಹೀಗೆ ಓಡಿ ಬಂದಿದ್ದೀಯಲ್ಲ, ಶಾಲೆಗೆ ರಜೆ ಹಾಕಿದ್ದೀಯಾ?"
+    tr: "Bā Suṣmā. Nīnu hīge ōḍi baṃdiddīyalla, śālege raje hākiddīyā?"
+    en: "Come, Sushma. You've come running like this; have you taken leave from school?"
+  - who: sushma
+    t: "ಹಾಕಿದ್ದೀನಿ ಅಪ್ಪ, ಸೋಮವಾರದ ತನಕ. ಅದರ ಬಗ್ಗೆ ಚಿಂತೆ ಬೇಡ."
+    tr: "Hākiddīni appa, sōmavārada tanaka. Adara bagge chiṃte bēḍa."
+    en: "I have, Appa, till Monday. Don't worry about that."
+  - who: latha
+    t: "ಸುಷ್ಮಾ, ಏನಿದು ಡಬ್ಬಿ?"
+    tr: "Suṣmā, ēnidu ḍabbi?"
+    en: "Sushma, what is this box?"
+  - who: sushma
+    t: "ಚಕ್ಕುಲಿ. ಅಪ್ಪನಿಗೆ ಇಷ್ಟ ಅಂತ ಮಾಡ್ಕೊಂಡು ಬಂದೆ. ಅಮ್ಮ ಮಾಡ್ತಿದ್ದ ಹಾಗೆ ಆಗಿಲ್ಲ, ಆದ್ರೂ."
+    tr: "Chakkuli. Appanige iṣṭa aṃta māḍkoṃḍu baṃde. Amma māḍtidda hāge āgilla, ādrū."
+    en: "Chakli. I made it because Appa likes it. It hasn't come out the way Amma made it, but still."
+  - who: keshava
+    t: "ಶಾರದಾ ಮಾಡ್ತಿದ್ದ ಹಾಗೆ ಮಾಡೋಕೆ ಯಾರಿಗೂ ಬರಲ್ಲ. ಆದ್ರೂ ರುಚಿ ಚೆನ್ನಾಗಿದೆ ಮಗಳೇ."
+    tr: "Śāradā māḍtidda hāge māḍōke yārigū baralla. Ādrū ruchi chennāgide magaḷē."
+    en: "Nobody can make it the way Sharada made it. Even so, it tastes good, child."
+  - scene: "After dinner. Everyone is at the table; Vinay's chair is empty. Ananya tells her aunt about the assignment and the recording."
+  - who: ananya
+    t: "ಅತ್ತೆ, ನಾನು ಅಜ್ಜನ ಹತ್ತಿರ ಸಾಗರದ ಮನೆ ಬಗ್ಗೆ ಕೇಳಿ ರೆಕಾರ್ಡ್ ಮಾಡ್ಕೊಂಡೆ. ಆದ್ರೆ ಆ ಮನೆಯಲ್ಲಿ ಇದ್ದ ಜನರ ಬಗ್ಗೆ ಇನ್ನೂ ಕೇಳಿಲ್ಲ. ನೀವು ಹೇಳ್ತೀರಾ? ಅಜ್ಜ ಹೇಳಿದ್ದನ್ನ ಬರೆದಿದ್ದೀನಿ, ನಿಮ್ಮ ಕಣ್ಣಿಂದ ಕೂಡ ನೋಡಬೇಕು."
+    tr: "Atte, nānu ajjana hattira Sāgarada mane bagge kēḷi rekārḍ māḍkoṃḍe. Ādre ā maneyalli idda janara bagge innū kēḷilla. Nīvu hēḷtīrā? Ajja hēḷiddanna barediddīni, nimma kaṇṇiṃda kūḍa nōḍabēku."
+    en: "Atte, I asked Ajja about the Sagara house and recorded it. But I haven't yet asked about the people who lived in it. Will you tell me? I've written what Ajja said; I want to see it through your eyes too."
+  - who: sushma
+    t: "ನಾನು ಹೇಳ್ತೀನಿ. ಅಮ್ಮನ ಬಗ್ಗೆ ಹೇಳದೆ ಆ ಮನೆ ಬಗ್ಗೆ ಬರೆಯೋಕೆ ಸಾಧ್ಯನೇ ಇಲ್ಲ. ಅಮ್ಮ ಕುಳ್ಳಗೆ, ಗೋಧಿ ಬಣ್ಣ, ಯಾವಾಗಲೂ ನಗುಮುಖ. ಬಿಳಿ ಕೂದಲು ಬಂದ ಮೇಲೂ ಅದನ್ನ ಮುಚ್ಚೋ ಪ್ರಯತ್ನ ಮಾಡಲಿಲ್ಲ. ಮೃದು ಸ್ವಭಾವ, ಆದ್ರೆ ಶಿಸ್ತು ಅಂದ್ರೆ ಶಿಸ್ತು, ಬೆಳಗ್ಗೆ ಐದೂವರೆಗೆ ಎದ್ದು ಅಂಗಳ ಗುಡಿಸ್ತಿದ್ರು. ಅತಿಥಿ ಸತ್ಕಾರದಲ್ಲಿ ಅವರಿಗೆ ಸಾಟಿ ಇಲ್ಲ, ಮನೆಗೆ ಬಂದವರು ಊಟ ಮಾಡದೆ ಹೋಗೋ ಹಾಗೇ ಇರಲಿಲ್ಲ. ಮಾತು ಕಡಿಮೆ, ಆದ್ರೆ ಅವರ ಕಣ್ಣು ಹೊಳೀತಿತ್ತು. ಅವರ ನಡೆಯುವ ಧಾಟಿ ನನಗೆ ಈಗಲೂ ಕಣ್ಣಿಗೆ ಕಟ್ಟಿದಂತೆ ಇದೆ: ವೇಗವಾಗಿ, ಆದ್ರೆ ಸದ್ದಿಲ್ಲದೆ."
+    tr: "Nānu hēḷtīni. Ammana bagge hēḷade ā mane bagge bareyōke sādhyanē illa. Amma kuḷḷage, gōdhi baṇṇa, yāvāgalū nagumukha. Biḷi kūdalu baṃda mēlū adanna muchchō prayatna māḍalilla. Mṛdu svabhāva, ādre śistu aṃdre śistu, beḷagge aidūvarege eddu aṃgaḷa guḍistidru. Atithi satkāradalli avarige sāṭi illa, manege baṃdavaru ūṭa māḍade hōgō hāgē iralilla. Mātu kaḍime, ādre avara kaṇṇu hoḷītittu. Avara naḍeyuva dhāṭi nanage īgalū kaṇṇige kaṭṭidaṃte ide: vēgavāgi, ādre saddillade."
+    en: "I'll tell you. I can't write about that house without saying something about Amma. Amma was short, wheat-coloured, always with a smiling face. Even after white hair came she made no effort to hide it. Gentle by nature, but when it came to discipline, it was discipline: she got up at half past five and swept the courtyard. In hospitality nobody matched her; nobody who came to the house could leave without eating. She spoke little, but her eyes shone. Her manner of walking I still see as if before my eyes: quick, but without a sound."
+  - who: prakash
+    t: "ಸುಷ್ಮಾ, ಒಂದು ಸಣ್ಣ ತಿದ್ದುಪಡಿ. ಅಮ್ಮ ಐದೂವರೆಗೆ ಅಲ್ಲ, ಐದು ಗಂಟೆಗೇ ಎದ್ದಿರ್ತಿದ್ರು. ಮೊದಲು ಒಲೆ ಹಚ್ಚಿ ನೀರು ಕಾಯಿಸಿ, ಆಮೇಲೆ ಅಂಗಳ ಗುಡಿಸ್ತಿದ್ರು."
+    tr: "Suṣmā, oṃdu saṇṇa tiddupaḍi. Amma aidūvarege alla, aidu gaṃṭegē eddirtidru. Modalu ole hachchi nīru kāyisi, āmēle aṃgaḷa guḍistidru."
+    en: "Sushma, one small correction. Amma didn't get up at half past five; she was up at five itself. First she lit the hearth and heated the water, and then she swept the courtyard."
+  - who: sushma
+    t: "ಹೌದು ಅಣ್ಣ, ನೀನು ಹೇಳೋದು ಸರಿ. ನೀನು ಯಾವಾಗಲೂ ಆ ಹೊತ್ತಿಗೇ ಎದ್ದು ಅಮ್ಮನ ಜೊತೆ ಕೂತಿರ್ತಿದ್ದೆ."
+    tr: "Haudu aṇṇa, nīnu hēḷōdu sari. Nīnu yāvāgalū ā hottigē eddu ammana jote kūtirtidde."
+    en: "Yes, Anna, you're right. You were always up at that hour, sitting with Amma."
+  - who: keshava
+    t: "ಐದು ಗಂಟೆಗೇ. ಅವಳು ಗಡಿಯಾರ ನೋಡ್ತಿರಲಿಲ್ಲ, ಹೊತ್ತು ಅವಳಿಗೆ ಗೊತ್ತಾಗ್ತಿತ್ತು."
+    tr: "Aidu gaṃṭegē. Avaḷu gaḍiyāra nōḍtiralilla, hottu avaḷige gottāgtittu."
+    en: "At five itself. She didn't look at the clock; she just knew the time."
+  - who: ananya
+    t: "ಅಜ್ಜಿ ಬಗ್ಗೆ ಇಷ್ಟು ಕಣ್ಣಿಗೆ ಕಟ್ಟಿದ ಹಾಗೆ ಹೇಳ್ತೀರಲ್ಲ ಅತ್ತೆ."
+    tr: "Ajji bagge iṣṭu kaṇṇige kaṭṭida hāge hēḷtīralla atte."
+    en: "You describe Ajji so vividly, Atte."
+  - who: sushma
+    t: "ಮರೆತ್ರೆ ತಾನೇ ನೆನಪಿಸ್ಕೊಳ್ಳೋದು ಮಗಳೇ. ನಾನು ಮರೆತೇ ಇಲ್ಲ."
+    tr: "Maretre tānē nenapiskoḷḷōdu magaḷē. Nānu maretē illa."
+    en: "One remembers only when one has forgotten, child. I have not forgotten at all."
+  - who: ananya
+    t: "ಅತ್ತೆ, ಅಪ್ಪನ ಬಗ್ಗೆ ಹೇಳಿ. ಅವರು ಚಿಕ್ಕವರಿದ್ದಾಗ ಹೇಗಿದ್ರು?"
+    tr: "Atte, appana bagge hēḷi. Avaru chikkavariddāga hēgidru?"
+    en: "Atte, tell me about Dad. What was he like when he was small?"
+  - who: sushma
+    t: "ಅಣ್ಣ ಚಿಕ್ಕವನಿದ್ದಾಗ ತೆಳ್ಳಗೆ, ಉದ್ದ ಕಾಲಿನ ಹುಡುಗ, ಯಾವಾಗಲೂ ಮೊಣಕಾಲಿನ ಮೇಲೆ ತರಚಿದ ಗಾಯ. ಒಂದು ಸಲ ಹಠ ಹಿಡಿದ್ರೆ ಬಿಡ್ತಿರಲಿಲ್ಲ, ಹಠಮಾರಿ ಅಂತ ನಾವೆಲ್ಲ ಕರೀತಿದ್ವಿ. ಮುಂಗೋಪ ಇತ್ತು, ಆದ್ರೆ ಕೋಪ ಬಂದ ಸ್ವಲ್ಪ ಹೊತ್ತಿಗೇ ತಣ್ಣಗಾಗ್ತಿದ್ದ. ತಮ್ಮ ವಿನಯ ಹುಟ್ಟಿದ ಮೇಲೆ ಅವನನ್ನ ಹೆಗಲ ಮೇಲೆ ಕೂರಿಸ್ಕೊಂಡು ಅಂಗಳದಲ್ಲಿ ತಿರುಗಿಸ್ತಿದ್ದ. ಹೃದಯವಂತ ಹುಡುಗ, ಹೊರಗೆ ಮಾತ್ರ ಗಂಟು ಮುಖ. ಅಪ್ಪನ ಹಾಗೇ ತನ್ನ ಮನಸ್ಸಲ್ಲಿರೋದನ್ನ ಬೇಗ ಹೇಳ್ತಿರಲಿಲ್ಲ. ವಿಜ್ಞಾನ ಪುಸ್ತಕ ಹಿಡಿದು ಅಟ್ಟದ ಮೇಲೆ ಕೂತು ಗಂಟೆಗಟ್ಟಲೆ ಓದ್ತಿದ್ದ, ಅಮ್ಮ ಕರೆದ್ರೂ ಕೇಳಿಸ್ತಿರಲಿಲ್ಲ."
+    tr: "Aṇṇa chikkavaniddāga teḷḷage, udda kālina huḍuga, yāvāgalū moṇakālina mēle tarachida gāya. Oṃdu sala haṭha hiḍidre biḍtiralilla, haṭhamāri aṃta nāvella karītidvi. Muṃgōpa ittu, ādre kōpa baṃda svalpa hottigē taṇṇagāgtidda. Tamma Vinaya huṭṭida mēle avananna hegala mēle kūriskoṃḍu aṃgaḷadalli tirugistidda. Hṛdayavaṃta huḍuga, horage mātra gaṃṭu mukha. Appana hāgē tanna manassallirōdanna bēga hēḷtiralilla. Vijñāna pustaka hiḍidu aṭṭada mēle kūtu gaṃṭegaṭṭale ōdtidda, amma karedrū kēḷistiralilla."
+    en: "When Anna was small he was a thin boy with long legs, always with a scraped knee. Once he took up a stubborn stand he wouldn't let go; we all called him stubborn. He had a temper, but a little while after he got angry he would cool down. After our brother Vinay was born he would sit him on his shoulder and walk him round the courtyard. A kind-hearted boy, with a scowling face only on the outside. Like Appa, he did not quickly say what was in his heart. He would sit in the loft with a science book and read for hours, and not hear even when Amma called."
+  - who: prakash
+    t: "ಹಠ ಇತ್ತು ಅಂತ ಒಪ್ಕೋತೀನಿ. ಆದ್ರೆ ಮುಂಗೋಪ ಅಂದ್ರೆ ಸ್ವಲ್ಪ ಜಾಸ್ತಿ ಆಯ್ತು ಸುಷ್ಮಾ."
+    tr: "Haṭha ittu aṃta opkōtīni. Ādre muṃgōpa aṃdre svalpa jāsti āytu Suṣmā."
+    en: "I'll admit there was stubbornness. But quick temper is a bit too much, Sushma."
+  - who: ananya
+    t: "ಅತ್ತೆ, ಅಜ್ಜನ ಬಗ್ಗೆ ಹೇಳಿ."
+    tr: "Atte, ajjana bagge hēḷi."
+    en: "Atte, tell me about Ajja."
+  - who: sushma
+    t: "ಅಪ್ಪ ಒಂದು ಕಾಲದಲ್ಲಿ ಎತ್ತರವಾಗಿ ನಿಂತು ಪಾಠ ಹೇಳ್ತಿದ್ರು. ಈಗ ಬೆನ್ನು ಸ್ವಲ್ಪ ಬಗ್ಗಿದೆ, ಕೂದಲೆಲ್ಲ ಬಿಳಿ, ಆದ್ರೂ ಕಣ್ಣು ಹೊಳೆಯೋದು ಹಾಗೇ ಇದೆ. ಯಾವ ತೀರ್ಮಾನ ತಗೊಳ್ಳೋದಕ್ಕೂ ಮೊದಲು ಹಿಂದೆ ಮುಂದೆ ನೋಡ್ತಾರೆ, ಆದ್ರೆ ತಗೊಂಡ ಮೇಲೆ ಹಠಮಾರಿ. ಅವರ ಮಾತಿನ ಧಾಟಿ ಯಾವಾಗಲೂ ಮೇಷ್ಟ್ರದ್ದು, ಒಂದೊಂದು ವಿಷಯನ್ನೂ ಕ್ರಮವಾಗಿ ಹೇಳ್ತಾರೆ. ಊರಿನಲ್ಲಿ ಯಾರು ಸಹಾಯ ಕೇಳಿ ಬಂದ್ರೂ ಇಲ್ಲ ಅನ್ನೋದಿಲ್ಲ, ಅಷ್ಟು ಹೃದಯವಂತ. ಆದ್ರೆ ತನಗೆ ಏನಾದ್ರೂ ಕಷ್ಟ ಬಂದ್ರೆ ಯಾರಿಗೂ ಹೇಳೋದಿಲ್ಲ. ಈ ಸಲ ಕೂಡ ಅದೇ ಆಯ್ತು, ಅದಕ್ಕೆ ನನಗೆ ಆಶ್ಚರ್ಯ ಆಗಲಿಲ್ಲ, ಬೇಸರ ಆಯ್ತು ಅಷ್ಟೇ."
+    tr: "Appa oṃdu kāladalli ettaravāgi niṃtu pāṭha hēḷtidru. Īga bennu svalpa baggide, kūdalella biḷi, ādrū kaṇṇu hoḷeyōdu hāgē ide. Yāva tīrmāna tagoḷḷōdakkū modalu hiṃde muṃde nōḍtāre, ādre tagoṃḍa mēle haṭhamāri. Avara mātina dhāṭi yāvāgalū mēṣṭraddu, oṃdoṃdu viṣayannū kramavāgi hēḷtāre. Ūrinalli yāru sahāya kēḷi baṃdrū illa annōdilla, aṣṭu hṛdayavaṃta. Ādre tanage ēnādrū kaṣṭa baṃdre yārigū hēḷōdilla. Ī sala kūḍa adē āytu, adakke nanage āścharya āgalilla, bēsara āytu aṣṭē."
+    en: "Appa once stood tall and taught lessons. Now his back is a little bent and his hair is all white, but his eyes still shine as before. Before taking any decision he looks before and behind, but once he has taken it he is stubborn. His manner of speaking is always a teacher's; he tells each matter in order. Whoever in the village came asking for help, he never said no; he is that kind-hearted. But if he himself has any trouble, he tells nobody. This time too it was the same; that is why I wasn't surprised, I only felt hurt."
+  - who: keshava
+    t: "ನನ್ನ ಬಗ್ಗೆ ನೀನು ಹೀಗೆ ಹೇಳೋದು ಕೇಳಿ ನನಗೆ ಹೊಸದು ಅನ್ನಿಸ್ತಿದೆ. ಆದ್ರೆ ಕೊನೆಯ ಮಾತು ಸರಿ, ಒಪ್ಪಿಕೊಳ್ತೀನಿ."
+    tr: "Nanna bagge nīnu hīge hēḷōdu kēḷi nanage hosadu annistide. Ādre koneya mātu sari, oppikoḷtīni."
+    en: "Hearing you speak about me like this feels new to me. But the last remark is right; I admit it."
+  - who: ananya
+    t: "ಅತ್ತೆ, ಹೊರಗಿನ ಜನರ ಬಗ್ಗೆ? ಅಕ್ಕಪಕ್ಕದ ಮನೆಯವರ ಬಗ್ಗೆ?"
+    tr: "Atte, horagina janara bagge? Akkapakkada maneyavara bagge?"
+    en: "Atte, what about the people outside? The neighbours?"
+  - who: sushma
+    t: "ಭಟ್ಟರು ಬೋಳು ತಲೆ, ಮಾತುಗಾರ, ಒಂದು ಮಾತು ಶುರು ಮಾಡಿದ್ರೆ ಅರ್ಧ ಗಂಟೆ ಬಿಡ್ತಿರಲಿಲ್ಲ. ಶಾನುಭೋಗರು ಮುಂಗೋಪಿ, ಆದ್ರೆ ಯಾರಿಗೇ ಕಷ್ಟ ಬಂದ್ರೂ ಮೊದಲು ಓಡಿ ಬರ್ತಿದ್ದವರು ಅವರೇ. ಇಬ್ಬರೂ ನಮ್ಮ ಬೀದಿಯ ಮುಖ್ಯ ಜನ."
+    tr: "Bhaṭṭaru bōḷu tale, mātugāra, oṃdu mātu śuru māḍidre ardha gaṃṭe biḍtiralilla. Śānubhōgaru muṃgōpi, ādre yārigē kaṣṭa baṃdrū modalu ōḍi bartiddavaru avarē. Ibbarū namma bīdiya mukhya jana."
+    en: "Bhatta had a bald head and was talkative; once he started a conversation he wouldn't stop for half an hour. Shanubhoga was quick-tempered, but whoever was in trouble, he was the first to come running. Both were important people of our street."
+  - who: latha
+    t: "ಸರಿ, ರಾತ್ರಿ ಆಯ್ತು. ಮಾವ, ನಾಳೆ ಬೆಳಗ್ಗೆ ಹತ್ತು ಗಂಟೆಗೆ ಡಾಕ್ಟರ್ ಹತ್ತಿರ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಇದೆ. ಬೇಗ ಮಲಗಿ. ಸುಷ್ಮಾ, ನಿನಗೂ ಹಾಸಿಗೆ ಹಾಸಿದೆ."
+    tr: "Sari, rātri āytu. Māva, nāḷe beḷagge hattu gaṃṭege ḍākṭar hattira apāyiṃṭmeṃṭ ide. Bēga malagi. Suṣmā, ninagū hāsige hāside."
+    en: "All right, it's late. Maava, tomorrow at ten in the morning you have an appointment with the doctor. Go to bed early. Sushma, your bed is made too."
+  - who: keshava
+    t: "ಸರಿ ಲತಾ. ಸುಷ್ಮಾ, ನಿನ್ನನ್ನ ನೋಡಿ ಮನಸ್ಸು ಹಗುರ ಆಯ್ತು."
+    tr: "Sari Latā. Suṣmā, ninnanna nōḍi manassu hagura āytu."
+    en: "All right, Latha. Sushma, seeing you made my heart feel lighter."
+  - scene: "Later that night, in the kitchen. Sushma and Prakash are washing the cups, speaking in low voices so that nothing carries to the room where their father lies."
+  - who: sushma
+    t: "ಅಣ್ಣ, ಒಂದು ಮಾತು ನಿಧಾನವಾಗಿ ಹೇಳ್ತೀನಿ, ಅಪ್ಪನಿಗೆ ಕೇಳಿಸಬಾರದು. ನಾನು ಎರಡು ವರ್ಷದಿಂದ ಅಪ್ಪನ ಧ್ವನಿಯನ್ನ ಫೋನಲ್ಲೇ ಕೇಳ್ತಿದ್ದೆ. ಇವತ್ತು ಅವರ ಮುಖ ನೋಡಿದೆ, ಚಿಕ್ಕದಾಗಿದ್ದಾರೆ ಅಣ್ಣ. ಆ ದೊಡ್ಡ ಮನೆಯಲ್ಲಿ ಅವರು ಒಬ್ಬರೇ ಇರೋದು ಇನ್ನು ಸರಿ ಅಲ್ಲ ಅಂತ ನನಗೆ ಅನ್ನಿಸ್ತಿದೆ. ಏನು ಮಾಡೋದು ಅಂತ ನನಗೂ ಗೊತ್ತಿಲ್ಲ, ಆದ್ರೆ ಅವರನ್ನ ಒಬ್ಬರನ್ನೇ ವಾಪಸ್ ಕಳಿಸೋಕೆ ನನ್ನಿಂದ ಆಗಲ್ಲ. ನಾಳೆ ಡಾಕ್ಟರ್ ಏನು ಹೇಳ್ತಾರೆ ಅಂತ ನೋಡೋಣ. ಅವರು ಒಪ್ಪೋದು ಸುಲಭ ಅಲ್ಲ ಅಂತ ನನಗೆ ಗೊತ್ತು, ಆ ಮನೆ ಅವರ ಜೀವ."
+    tr: "Aṇṇa, oṃdu mātu nidhānavāgi hēḷtīni, appanige kēḷisabāradu. Nānu eraḍu varṣadiṃda appana dhvaniyanna phōnallē kēḷtidde. Ivattu avara mukha nōḍide, chikkadāgiddāre aṇṇa. Ā doḍḍa maneyalli avaru obbarē irōdu innu sari alla aṃta nanage annistide. Ēnu māḍōdu aṃta nanagū gottilla, ādre avaranna obbarannē vāpas kaḷisōke nanniṃda āgalla. Nāḷe ḍākṭar ēnu hēḷtāre aṃta nōḍōṇa. Avaru oppōdu sulabha alla aṃta nanage gottu, ā mane avara jīva."
+    en: "Anna, I'll say one thing slowly; Appa must not hear. For two years I've been hearing Appa's voice only on the phone. Today I saw his face, and he has become small, Anna. I feel it is no longer right for him to live alone in that big house. I don't know what to do either, but I can't bring myself to send him back alone. Let's see what the doctor says tomorrow. I know it won't be easy for him to agree; that house is his life."
+  - who: prakash
+    t: "ನನಗೂ ಅದೇ ಯೋಚನೆ ಸುಷ್ಮಾ. ಆದ್ರೆ ಅಪ್ಪನ ಮುಂದೆ ಈಗಲೇ ಇದನ್ನ ಮಾತಾಡೋದು ಬೇಡ."
+    tr: "Nanagū adē yōchane Suṣmā. Ādre appana muṃde īgalē idanna mātāḍōdu bēḍa."
+    en: "I have the same thought, Sushma. But let's not talk about this in front of Appa right now."
+  - who: sushma
+    t: "ಅಪ್ಪ ಆ ಮನೆ ಬಿಟ್ಟು ಬರ್ತಾರೆ ಅಂತ ನಿನಗೆ ಅನ್ನಿಸ್ತಿದ್ಯಾ ಅಣ್ಣ?"
+    tr: "Appa ā mane biṭṭu bartāre aṃta ninage annistidyā aṇṇa?"
+    en: "Do you think Appa would leave that house and come, Anna?"
+  - who: prakash
+    t: "ಗೊತ್ತಿಲ್ಲ ಸುಷ್ಮಾ. ಅದು ಅವರ ಜೀವ. ಕೇಳೋಕೇ ಕಷ್ಟ ಆಗುತ್ತೆ."
+    tr: "Gottilla Suṣmā. Adu avara jīva. Kēḷōkē kaṣṭa āgutte."
+    en: "I don't know, Sushma. That house is his life. Even asking will be hard."
+  - who: sushma
+    t: "ಹೂಂ. ಆದ್ರೆ ನಾವು ಸುಮ್ಮನೆ ಕಾಯ್ತಾ ಇರೋಕೆ ಆಗಲ್ಲ ಅಣ್ಣ."
+    tr: "Hūṃ. Ādre nāvu summane kāytā irōke āgalla aṇṇa."
+    en: "Yes. But we cannot go on just waiting, Anna."
+  - who: prakash
+    t: "ನಾಳೆ ನೋಡೋಣ ಸುಷ್ಮಾ. ಈಗ ಮಲಗು, ಬೆಳಗ್ಗೆ ಬೇಗ ಹೊರಡಬೇಕು."
+    tr: "Nāḷe nōḍōṇa Suṣmā. Īga malagu, beḷagge bēga horaḍabēku."
+    en: "Let us see tomorrow, Sushma. Go to sleep now; we have to leave early in the morning."
+  - section: "Model retelling: Keshava describes the house, start to finish"
+    learn: "MODEL RETELLING — shadow this. Describing a place in order: modalu horaginiṃda… āmēle oḷage… · hiṃde hāgittu, īga hīgide · oṃdu kaḍe… innoṃdu kaḍe… · aṣṭē alla · aṃdre · kaṇṇige kaṭṭidaṃte nenapide"
+  - scene: "Model retelling — shadow this. Tuesday, late at night. Before sleeping, Keshava sits up in bed with his shawl and, for Ananya's recording, tells the whole thing once more from start to finish, slowly, like a lesson."
+  - who: keshava
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳು. ಮೊದಲು ಹೊರಗಿನಿಂದ. ಸಾಗರದ ಪೇಟೆಯಿಂದ ಬರೋ ಕಿರಿದಾದ ದಾರಿ ನಮ್ಮ ಬೀದಿಗೆ ಸೇರುತ್ತೆ, ಬೀದಿಯ ಕೊನೆಯಲ್ಲಿ ನನ್ನ ಮನೆ ಇದೆ. ಎದುರುಗಡೆ ಮರದ ಗೇಟು, ಅದರ ಒಳಗೆ ವಿಶಾಲವಾದ ಅಂಗಳ, ಅಂಗಳದ ಮಧ್ಯದಲ್ಲಿ ತುಳಸಿ ಕಟ್ಟೆ. ಅದರ ಹಿಂದೆ ನಾನು ಹುಟ್ಟಿದ ಹಂಚಿನ ಮನೆ, ನಮ್ಮ ತಂದೆ ಕಟ್ಟಿಸಿದ್ದು. ಪಕ್ಕದಲ್ಲಿ ಹೂದೋಟ, ಎದುರಿಗೆ ಹರಿಯುವ ಹಳ್ಳ, ಬೆಳಗ್ಗೆ ಕೋಗಿಲೆಯ ಕೂಗು. ನನ್ನ ಜೀವನದ ಹೆಚ್ಚಿನ ಭಾಗ ಅಲ್ಲೇ ಕಳೆದಿದ್ದೀನಿ, ಎರಡೂ ಕಡೆ ಹಲಸು, ತೆಂಗಿನ ಮರ."
+    tr: "Hēḷtīni kēḷu. Modalu horaginiṃda. Sāgarada pēṭeyiṃda barō kiridāda dāri namma bīdige sērutte, bīdiya koneyalli nanna mane ide. Edurugaḍe marada gēṭu, adara oḷage viśālavāda aṃgaḷa, aṃgaḷada madhyadalli tuḷasi kaṭṭe. Adara hiṃde nānu huṭṭida haṃchina mane, namma taṃde kaṭṭisiddu. Pakkadalli hūdōṭa, edurige hariyuva haḷḷa, beḷagge kōgileya kūgu. Nanna jīvanada hechchina bhāga allē kaḷediddīni, eraḍū kaḍe halasu, teṃgina mara."
+    en: "Listen. First from the outside. The narrow road that comes from Sagara town joins our street, and at the end of the street is my house. In front is a wooden gate, inside it a spacious courtyard, and in the middle of the courtyard the tulsi platform. Behind it the tile-roofed house I was born in, built by our father. Beside it the flower garden, in front the flowing stream, and in the morning the call of the cuckoo. I have spent most of my life there, with jackfruit and coconut trees on both sides."
+  - who: keshava
+    t: "ಆಮೇಲೆ ಒಳಗೆ. ಜಗುಲಿ ದಾಟಿದ್ರೆ ವಿಶಾಲವಾದ ಹಜಾರ, ಅದರ ಪಕ್ಕದಲ್ಲಿ ದೇವರ ಕೋಣೆ, ಹಿಂಭಾಗದಲ್ಲಿ ಮಣ್ಣಿನ ಒಲೆ ಇರೋ ಅಡುಗೆ ಮನೆ. ಮೇಲೆ ಮಾಳಿಗೆ, ಅಲ್ಲಿ ಅಟ್ಟ. ಹಿತ್ತಲಲ್ಲಿ ಬಾವಿ, ಬಾಳೆ ತೋಟ, ಅದರಾಚೆ ಎತ್ತರವಾಗಿ ನಿಂತ ಅಡಿಕೆ ಮರಗಳು. ಮಳೆಗಾಲದಲ್ಲಿ ಹಂಚಿನ ಮೇಲೆ ಮಳೆ ಬೀಳೋ ಸದ್ದು, ಒದ್ದೆ ಮಣ್ಣಿನ ವಾಸನೆ, ಎಲ್ಲಾ ಕಡೆ ಹಸಿರು ಪಾಚಿ. ಅಟ್ಟದಲ್ಲಿ ಕಬ್ಬಿಣದ ಪೆಟ್ಟಿಗೆಗಳು, ಹಳೆಯ ಪುಸ್ತಕಗಳು ಇವೆ, ಹಜಾರದಲ್ಲಿ ಹಳೆಯ ಗಡಿಯಾರ."
+    tr: "Āmēle oḷage. Jaguli dāṭidre viśālavāda hajāra, adara pakkadalli dēvara kōṇe, hiṃbhāgadalli maṇṇina ole irō aḍuge mane. Mēle māḷige, alli aṭṭa. Hittalalli bāvi, bāḷe tōṭa, adarāche ettaravāgi niṃta aḍike maragaḷu. Maḷegāladalli haṃchina mēle maḷe bīḷō saddu, odde maṇṇina vāsane, ellā kaḍe hasiru pāchi. Aṭṭadalli kabbiṇada peṭṭigegaḷu, haḷeya pustakagaḷu ive, hajāradalli haḷeya gaḍiyāra."
+    en: "Then inside. Crossing the veranda you reach the spacious hall, beside it the prayer room, and at the back the kitchen with its mud hearth. Upstairs the upper floor, and there the loft. In the backyard the well, the banana grove, and beyond it the tall areca trees. In the rains, the sound of rain on the tiles, the smell of wet earth, green moss everywhere. In the loft are iron trunks and old books, and in the hall the old clock."
+  - who: keshava
+    t: "ಹಿಂದೆ ಹಾಗಿತ್ತು, ಈಗ ಹೀಗಿದೆ. ಹಿಂದೆ ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಎಲ್ಲರಿಗೂ ಎಲ್ಲರ ಹೆಸರು ಗೊತ್ತಿತ್ತು. ಈಗ ಹೊಸ ಮನೆಗಳು ಬಂದಿವೆ, ಹಳೆಯ ನೆರೆಯವರು ಕಡಿಮೆ ಆಗಿದ್ದಾರೆ. ಒಂದು ಕಡೆ ಹೊಸ ಅಂಗಡಿಯಿಂದ ಅನುಕೂಲ, ಇನ್ನೊಂದು ಕಡೆ ಹಳೆಯ ಮುಖಗಳ ಕೊರತೆ. ನನ್ನ ಮನೆಯ ಬಣ್ಣ ಮಾಸಿದೆ, ಹಂಚು ಜಾರಿದೆ, ಆದ್ರೂ ಮನೆ ಹಾಗೇ ಇದೆ. ಶಾನುಭೋಗರ ಮನೆ ಮಾರಿ ಹೋಗಿದೆ, ಭಟ್ಟರ ಮನೆ ಶಿಥಿಲ ಆಗಿದೆ. ನನ್ನ ಮನೆ ಇವೆಲ್ಲದರ ಮಧ್ಯೆ ಇನ್ನೂ ನಿಂತಿದೆ."
+    tr: "Hiṃde hāgittu, īga hīgide. Hiṃde namma bīdiyalli ellarigū ellara hesaru gottittu. Īga hosa manegaḷu baṃdive, haḷeya nereyavaru kaḍime āgiddāre. Oṃdu kaḍe hosa aṃgaḍiyiṃda anukūla, innoṃdu kaḍe haḷeya mukhagaḷa korate. Nanna maneya baṇṇa māside, haṃchu jāride, ādrū mane hāgē ide. Śānubhōgara mane māri hōgide, Bhaṭṭara mane śithila āgide. Nanna mane ivelladara madhye innū niṃtide."
+    en: "It used to be like that, now it is like this. Before, everyone in our street knew everyone's name. Now new houses have come and the old neighbours have become fewer. On one side there is convenience from the new shop, on the other a shortage of old faces. The colour of my house has faded and a tile has slipped, yet the house is just the same. The Shanubhoga house has been sold, and the Bhatta house has become dilapidated. My house still stands in the middle of all this."
+  - who: keshava
+    t: "ಅಷ್ಟೇ ಅಲ್ಲ, ಆ ಮನೆಯಲ್ಲಿ ಜನ ಇದ್ದರು. ನಿನ್ನ ಅಜ್ಜಿ ಶಾರದಾ ಕುಳ್ಳಗೆ, ನಗುಮುಖದ, ಮೃದು ಸ್ವಭಾವದ ಹೆಣ್ಣು, ಅತಿಥಿ ಸತ್ಕಾರದಲ್ಲಿ ಅವಳಿಗೆ ಸಾಟಿ ಇಲ್ಲ. ಒಟ್ಟಿನಲ್ಲಿ ಹೇಳ್ಬೇಕಂದ್ರೆ, ಅದು ಬರೀ ಹಂಚಿನ ಮನೆ ಅಲ್ಲ, ನನ್ನ ಜೀವನದ ಅರ್ಧ ಭಾಗ. ಅಂದ್ರೆ, ಆ ಮನೆಯನ್ನ ನಾನು ಕಣ್ಣಿಗೆ ಕಟ್ಟಿದಂತೆ ನೆನಪಿಟ್ಟುಕೊಂಡಿದ್ದೀನಿ. ಅವಳು ಬೆಳಗ್ಗೆ ಐದು ಗಂಟೆಗೇ ಎದ್ದು ಒಲೆ ಹಚ್ತಿದ್ದಳು, ಮನೆಗೆ ಬಂದವರು ಊಟ ಮಾಡದೆ ಹೋಗ್ತಿರಲಿಲ್ಲ. ನನ್ನ ಮಕ್ಕಳು ಅಲ್ಲೇ ಬೆಳೆದರು."
+    tr: "Aṣṭē alla, ā maneyalli jana iddaru. Ninna ajji Śāradā kuḷḷage, nagumukhada, mṛdu svabhāvada heṇṇu, atithi satkāradalli avaḷige sāṭi illa. Oṭṭinalli hēḷbēkaṃdre, adu barī haṃchina mane alla, nanna jīvanada ardha bhāga. Aṃdre, ā maneyanna nānu kaṇṇige kaṭṭidaṃte nenapiṭṭukoṃḍiddīni. Avaḷu beḷagge aidu gaṃṭegē eddu ole hachtiddaḷu, manege baṃdavaru ūṭa māḍade hōgtiralilla. Nanna makkaḷu allē beḷedaru."
+    en: "Not only that, there were people in that house. Your grandmother Sharada was a short woman with a smiling face and a gentle nature, and in hospitality nobody matched her. In short, it is not just a tile-roofed house but half of my life. I mean, I remember that house as if it were before my eyes. She got up at five in the morning itself and lit the hearth, and nobody who came to the house left without eating. My children grew up there."

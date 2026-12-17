@@ -1,0 +1,708 @@
+scenes:
+  s-1:
+    - q: "ಸ್ಯಾಮ್ ಯಾಕೆ ಬಂದ?"
+      q_en: "Why did Sam come?"
+      keys: ["ಪಿಜಿ|pg|ಪಿ.ಜಿ", "ರೂಮ್|room"]
+      a: "ಪಿಜಿ ರೂಮ್ ಬೇಕಿತ್ತು, ಅದಕ್ಕೆ ಬಂದ."
+      a_en: "He wanted a PG room, so he came."
+    - q: "ಶೂ ಎಲ್ಲಿ ಬಿಡಬೇಕು?"
+      q_en: "Where should he leave his shoes?"
+      keys: ["ಇಲ್ಲೇ|ಇಲ್ಲಿ", "ಬಿಡ"]
+      a: "ಇಲ್ಲೇ ಬಿಡಬೇಕು."
+      a_en: "He should leave them right here."
+    - q: "ನಿಮ್ ದೇಶದಲ್ಲಿ ಮನೆ ಒಳಗೆ ಶೂ ಹಾಕ್ಕೊಂಡು ಹೋಗ್ತಾರಾ?"
+      q_en: "In your country, do people go inside the house wearing shoes? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಮ್ ದೇಶದಲ್ಲೂ ಶೂ ಬಿಡ್ತಾರೆ."
+      a_en: "No, in our country too they take shoes off."
+  s-2:
+    - q: "ಸ್ಯಾಮ್ ಏನು ಕುಡೀತಾನೆ?"
+      q_en: "What is Sam drinking?"
+      keys: ["ಕಾಫಿ|coffee|ಕಾಪಿ"]
+      a: "ಕಾಫಿ ಕುಡೀತಾನೆ, ಸಕ್ಕರೆ ಕಮ್ಮಿ."
+      a_en: "He is having coffee, with little sugar."
+    - q: "ಸ್ಯಾಮ್ ಎಲ್ಲಿಂದ ಬಂದಿದಾನೆ?"
+      q_en: "Where has Sam come from?"
+      keys: ["ಸ್ವಿ|switz|ಸ್ವಿಜ"]
+      a: "ಸ್ವಿಟ್ಜರ್ಲ್ಯಾಂಡಿಂದ ಬಂದಿದಾನೆ."
+      a_en: "He has come from Switzerland."
+    - q: "ನಿಮಗೆ ಕಾಫಿ ಇಷ್ಟಾನಾ, ಟೀ ಇಷ್ಟಾನಾ?"
+      q_en: "Do you like coffee or tea? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಕಾಫಿ ಇಷ್ಟ, ಆದ್ರೆ ಸಕ್ಕರೆ ಕಮ್ಮಿ ಹಾಕ್ಬೇಕು."
+      a_en: "I like coffee, but it needs little sugar."
+  s-3:
+    - q: "ಕಿರಣ್ ಏನು ಆಡ್ತಾನೆ?"
+      q_en: "What does Kiran play?"
+      keys: ["ಕ್ರಿಕೆಟ್|cricket"]
+      a: "ಕಿರಣ್ ಕ್ರಿಕೆಟ್ ಆಡ್ತಾನೆ."
+      a_en: "Kiran plays cricket."
+    - q: "ಕಿರಣ್ ಸ್ಯಾಮ್‌ಗೆ ಏನು ಕೇಳಿದ?"
+      q_en: "What did Kiran ask Sam?"
+      keys: ["ಆರ್‌ಸಿಬಿ|rcb|ಆರ್ ಸಿ ಬಿ|ಫ್ಯಾನ್|fan"]
+      a: "ನೀವು ಆರ್‌ಸಿಬಿ ಫ್ಯಾನಾ ಅಂತ ಕೇಳಿದ."
+      a_en: "He asked whether he is an RCB fan."
+    - q: "ನಿಮಗೆ ಕ್ರಿಕೆಟ್ ಇಷ್ಟಾನಾ?"
+      q_en: "Do you like cricket? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಂಗೆ ಕ್ರಿಕೆಟ್ ತುಂಬಾ ಇಷ್ಟ."
+      a_en: "Yes, I like cricket a lot."
+  s-4:
+    - q: "ಶ್ವೇತಾ ಏನು ಕೆಲಸ ಮಾಡ್ತಾಳೆ?"
+      q_en: "What work does Shwetha do?"
+      keys: ["ಐಟಿ|it"]
+      a: "ಶ್ವೇತಾ ಐಟಿಲಿ ಕೆಲಸ ಮಾಡ್ತಾಳೆ."
+      a_en: "Shwetha works in IT."
+    - q: "ಬೆಂಗಳೂರಲ್ಲಿ ಎಲ್ರೂ ಏನು ಮಾತಾಡ್ತಾರೆ ಅಂತ ಶ್ವೇತಾ ಹೇಳಿದಳು?"
+      q_en: "What did Shwetha say everyone in Bengaluru speaks?"
+      keys: ["ಇಂಗ್ಲಿಷ್|english|ಇಂಗ್ಲೀಷ್"]
+      a: "ಎಲ್ರೂ ಇಂಗ್ಲಿಷ್ ಮಾತಾಡ್ತಾರೆ ಅಂತ ಹೇಳಿದಳು."
+      a_en: "She said everyone speaks English."
+    - q: "ನೀವು ಕನ್ನಡ ಯಾಕೆ ಕಲೀತಿದೀರಿ?"
+      q_en: "Why are you learning Kannada? (your opinion)"
+      keys: []
+      a: "ನಾನು ಬೆಂಗಳೂರಲ್ಲಿ ಇರ್ತೀನಿ, ಅದಕ್ಕೆ ಕಲೀತಿದೀನಿ."
+      a_en: "I live in Bengaluru, so I am learning it."
+  s-5:
+    - q: "ಸ್ಯಾಮ್‌ಗೆ ಎಷ್ಟು ವಯಸ್ಸು?"
+      q_en: "How old is Sam?"
+      keys: ["ಇಪ್ಪತ್ತೆಂಟು|ಇಪ್ಪತ್ತ|28|twenty"]
+      a: "ಸ್ಯಾಮ್‌ಗೆ ಇಪ್ಪತ್ತೆಂಟು ವಯಸ್ಸು."
+      a_en: "Sam is twenty-eight."
+    - q: "ಅಜ್ಜಿ ಲಕ್ಷ್ಮೀಗೆ ಏನು ಹೇಳಿದರು?"
+      q_en: "What did Ajji tell Lakshmi?"
+      keys: ["ಊಟ|oota"]
+      a: "ಸ್ಯಾಮ್‌ಗೆ ಊಟ ಹಾಕು ಅಂತ ಹೇಳಿದರು."
+      a_en: "She said to give Sam some food."
+    - q: "ನಿಮ್ ಮನೇಲಿ ಯಾರು ಮದುವೆ ಬಗ್ಗೆ ಜಾಸ್ತಿ ಕೇಳ್ತಾರೆ?"
+      q_en: "Who in your home asks most about marriage? (your opinion)"
+      keys: []
+      a: "ನಮ್ ಅಮ್ಮ ಮದುವೆ ಬಗ್ಗೆ ಜಾಸ್ತಿ ಕೇಳ್ತಾರೆ."
+      a_en: "My mother asks the most about marriage."
+  s-6:
+    - q: "ಇವತ್ತು ಊಟಕ್ಕೆ ಏನು ಇತ್ತು?"
+      q_en: "What was there for dinner today?"
+      keys: ["ಬಿಸಿಬೇಳೆ|bisibele|ಬಿಸಿ"]
+      a: "ಇವತ್ತು ಬಿಸಿಬೇಳೆಬಾತ್ ಇತ್ತು."
+      a_en: "There was bisibele bath today."
+    - q: "ಇಲ್ಲಿ 'ಸಾಕು' ಅಂದ್ರೆ ಏನು ಅಂತ ಅಪ್ಪ ಹೇಳಿದರು?"
+      q_en: "What did Appa say 'saaku' means here?"
+      keys: ["ಇನ್ನೂ|innu", "ಸ್ವಲ್ಪ|svalpa|swalpa"]
+      a: "ಇಲ್ಲಿ 'ಸಾಕು' ಅಂದ್ರೆ 'ಇನ್ನೂ ಸ್ವಲ್ಪ' ಅಂತ ಹೇಳಿದರು."
+      a_en: "He said here 'enough' means 'a little more'."
+    - q: "ನಿಮಗೆ ಖಾರ ಇಷ್ಟಾನಾ?"
+      q_en: "Do you like spicy food? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಂಗೆ ಖಾರ ಕಮ್ಮಿ ಇದ್ರೆ ಇಷ್ಟ."
+      a_en: "No, I like it when it is less spicy."
+  s-7:
+    - q: "ಭಾನುವಾರ ಯಾರು ಬರ್ತಾರೆ?"
+      q_en: "Who is coming on Sunday?"
+      keys: ["ಹುಡುಗ|huduga", "ಮನೆಯವರು|maneyavaru"]
+      a: "ಹುಡುಗನ ಮನೆಯವರು ಬರ್ತಾರೆ."
+      a_en: "The boy's family is coming."
+    - q: "ಹುಡುಗ ಎಲ್ಲಿ ಇದಾನೆ?"
+      q_en: "Where does the boy live?"
+      keys: ["ಅಮೆರಿಕ|america|ಅಮೇರಿಕಾ"]
+      a: "ಹುಡುಗ ಅಮೆರಿಕಾದಲ್ಲಿ ಇದಾನೆ."
+      a_en: "The boy lives in America."
+    - q: "ಶ್ವೇತಾ ಜಾಗದಲ್ಲಿ ನೀವು ಇದ್ರೆ ಏನು ಮಾಡ್ತಿದ್ರಿ?"
+      q_en: "If you were in Shwetha's place, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅವರನ್ನ ನೋಡ್ತಿದ್ದೆ, ಆದ್ರೆ ಈಗಲೇ ಮದುವೆ ಆಗ್ತಿರ್ಲಿಲ್ಲ."
+      a_en: "I would meet them, but I would not marry right now."
+  s-8:
+    - q: "ಹಾಲಿನವನು ಎಷ್ಟು ಗಂಟೆಗೆ ಬಂದ?"
+      q_en: "At what time did the milkman come?"
+      keys: ["ಐದೂವರೆ|ಐದು|5:30|5.30|half past five"]
+      a: "ಹಾಲಿನವನು ಐದೂವರೆಗೆ ಬಂದ."
+      a_en: "The milkman came at half past five."
+    - q: "ಸ್ಯಾಮ್ ಕಿರಣ್‌ಗೆ ಏನು ಕೇಳಿದ?"
+      q_en: "What did Sam ask Kiran?"
+      keys: ["ಯಾಕೆ|yaake", "ಎಬ್ಬಿಸಿ|ebbisi"]
+      a: "ಮತ್ತೆ ಮಲಗೋದಾದ್ರೆ ಯಾಕೆ ಎಬ್ಬಿಸಿದ್ರಿ ಅಂತ ಕೇಳಿದ."
+      a_en: "He asked why Kiran woke him up if he goes back to sleep."
+    - q: "ನೀವು ಬೆಳಿಗ್ಗೆ ಬೇಗ ಏಳ್ತೀರಾ?"
+      q_en: "Do you get up early in the morning? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಾನು ಬೆಳಿಗ್ಗೆ ತಡವಾಗಿ ಏಳ್ತೀನಿ."
+      a_en: "No, I get up late in the morning."
+  s-9:
+    - q: "ರಂಗೋಲಿ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is rangoli?"
+      keys: ["ಬಾಗಿಲ|bagila|ಬಾಗಿಲು", "ಅಕ್ಕಿ|akki|ಹಿಟ್ಟು|hittu"]
+      a: "ಅಕ್ಕಿ ಹಿಟ್ಟಲ್ಲಿ ಬಾಗಿಲ ಮುಂದೆ ಹಾಕೋದು."
+      a_en: "It is drawn in rice flour in front of the door."
+    - q: "ಸ್ಯಾಮ್‌ನ ರಂಗೋಲಿ ಹೇಗಿತ್ತು?"
+      q_en: "How did Sam's rangoli look?"
+      keys: ["ಹಾವು|haavu"]
+      a: "ಹಾವು ತರ ಇತ್ತು."
+      a_en: "It looked like a snake."
+    - q: "ನಿಮ್ ದೇಶದಲ್ಲಿ ಮನೆ ಮುಂದೆ ಏನಾದ್ರೂ ಹಾಕ್ತಾರಾ?"
+      q_en: "In your country, do people put something in front of the house? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಮ್ ದೇಶದಲ್ಲಿ ಹೂವು ಹಾಕ್ತಾರೆ."
+      a_en: "Yes, in our country people put flowers."
+  s-10:
+    - q: "ಅಜ್ಜಿ ಯಾವ ಕೈ ಕೊಡೋಕೆ ಹೇಳಿದರು?"
+      q_en: "Which hand did Ajji ask him to hold out?"
+      keys: ["ಬಲಗೈ|balagai|ಬಲ"]
+      a: "ಬಲಗೈ ಕೊಡೋಕೆ ಹೇಳಿದರು."
+      a_en: "She asked for the right hand."
+    - q: "ಸ್ಯಾಮ್ ಏನು ತಿಂದ?"
+      q_en: "What did Sam eat?"
+      keys: ["ಬಾಳೆಹಣ್ಣು|baalehannu|ಬಾಳೆ", "ಕಲ್ಲುಸಕ್ಕರೆ|kallusakkare|ಸಕ್ಕರೆ"]
+      a: "ಬಾಳೆಹಣ್ಣು, ಕಲ್ಲುಸಕ್ಕರೆ ತಿಂದ."
+      a_en: "He ate banana and rock sugar."
+    - q: "ನೀವು ಬೆಳಿಗ್ಗೆ ಸ್ನಾನ ಮಾಡ್ತೀರಾ, ರಾತ್ರಿ ಮಾಡ್ತೀರಾ?"
+      q_en: "Do you bathe in the morning or at night? (your opinion)"
+      keys: []
+      a: "ನಾನು ಬೆಳಿಗ್ಗೆ ಸ್ನಾನ ಮಾಡ್ತೀನಿ."
+      a_en: "I bathe in the morning."
+  s-11:
+    - q: "ಡಿಕಾಕ್ಷನ್ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is decoction?"
+      keys: ["ಸ್ಟ್ರಾಂಗ್|strong", "ಕಾಫಿ|coffee", "ಕಪ್ಪು|kappu"]
+      a: "ತುಂಬಾ ಸ್ಟ್ರಾಂಗ್ ಕಾಫಿ ನೀರು."
+      a_en: "Very strong coffee liquid."
+    - q: "ಕಾಫಿಗೆ ಎಷ್ಟು ಹಾಲು ಹಾಕ್ತಾರೆ?"
+      q_en: "How much milk goes into the coffee?"
+      keys: ["ಮೂರು|mooru|3", "ಭಾಗ|bhaaga"]
+      a: "ಒಂದು ಭಾಗ ಡಿಕಾಕ್ಷನ್, ಮೂರು ಭಾಗ ಹಾಲು."
+      a_en: "One part decoction, three parts milk."
+    - q: "ಸ್ಯಾಮ್ ಕಾಫಿ ಸುರಿದಾಗ ಏನಾಯ್ತು?"
+      q_en: "What happened when Sam poured the coffee?"
+      keys: ["ಕೆಳಗೆ|kelage", "ಬಿತ್ತು|bittu|ಚೆಲ್ಲ"]
+      a: "ಸ್ವಲ್ಪ ಕಾಫಿ ಕೆಳಗೆ ಬಿತ್ತು."
+      a_en: "A little coffee spilled on the floor."
+    - q: "ನಿಮಗೆ ಅಡುಗೆ ಮಾಡೋಕೆ ಬರುತ್ತಾ?"
+      q_en: "Can you cook? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಬರುತ್ತೆ, ನಾನು ಕಾಫಿ ಮಾಡ್ತೀನಿ."
+      a_en: "A little; I can make coffee."
+  s-12:
+    - q: "ಬೆಳಿಗ್ಗೆ ತಿಂಡಿಗೆ ಏನು ಇತ್ತು?"
+      q_en: "What was there for breakfast?"
+      keys: ["ದೋಸೆ|dose|ಮಸಾಲೆ"]
+      a: "ಮಸಾಲೆ ದೋಸೆ ಇತ್ತು."
+      a_en: "There was masala dose."
+    - q: "ದೋಸೆನ ಹೇಗೆ ತಿನ್ನಬೇಕು?"
+      q_en: "How should you eat dose?"
+      keys: ["ಕೈ|kai", "ಚಟ್ನಿ|chatni|ಚಟ್ನೀಲಿ"]
+      a: "ಕೈಯಲ್ಲಿ ಸ್ವಲ್ಪ ಮುರಿದು, ಚಟ್ನೀಲಿ ಅದ್ದಿ ತಿನ್ನಬೇಕು."
+      a_en: "With your hand: tear a piece off, dip it in chutney and eat."
+    - q: "ಅಪ್ಪಂಗೆ 'ನೀನು' ಅನ್ನಬಹುದಾ?"
+      q_en: "Can you say 'neenu' to Appa?"
+      keys: ["ನೀವು|neevu|ಬೇಡ|beda"]
+      a: "ಇಲ್ಲ, ಅಪ್ಪಂಗೆ 'ನೀವು' ಅನ್ನಬೇಕು."
+      a_en: "No, you should say 'neevu' to Appa."
+    - q: "ನೀವು ಊಟ ಕೈಯಲ್ಲಿ ತಿಂತೀರಾ, ಚಮಚದಲ್ಲಿ ತಿಂತೀರಾ?"
+      q_en: "Do you eat with your hand or with a spoon? (your opinion)"
+      keys: []
+      a: "ನಾನು ಚಮಚದಲ್ಲಿ ತಿಂತೀನಿ, ಆದ್ರೆ ದೋಸೆ ಕೈಯಲ್ಲಿ ತಿಂತೀನಿ."
+      a_en: "I eat with a spoon, but I eat dose with my hand."
+  s-13:
+    - q: "ಸುರೇಶ್ ಎಲ್ಲಿ ಇದಾನೆ?"
+      q_en: "Where does Suresh live?"
+      keys: ["ಮೈಸೂರು|mysuru|mysore|ಮೈಸೂರ"]
+      a: "ಸುರೇಶ್ ಮೈಸೂರಲ್ಲಿ ಇದಾನೆ."
+      a_en: "Suresh lives in Mysuru."
+    - q: "ಅಪ್ಪನ ತಮ್ಮನ್ನ ಏನು ಅಂತ ಕರೀತಾರೆ?"
+      q_en: "What do you call Dad's younger brother?"
+      keys: ["ಚಿಕ್ಕಪ್ಪ|chikkappa"]
+      a: "ಅಪ್ಪನ ತಮ್ಮನ್ನ ಚಿಕ್ಕಪ್ಪ ಅಂತ ಕರೀತಾರೆ."
+      a_en: "Dad's younger brother is called chikkappa."
+    - q: "ಅಮ್ಮನ ಅಣ್ಣ, ತಮ್ಮನ್ನ ಏನು ಅಂತ ಕರೀತಾರೆ?"
+      q_en: "What do you call Mum's brothers?"
+      keys: ["ಮಾವ|maava"]
+      a: "ಅಮ್ಮನ ಅಣ್ಣ, ತಮ್ಮ ಎಲ್ಲಾ ಮಾವ."
+      a_en: "Mum's elder and younger brothers are all maava."
+    - q: "ನಿಮ್ ಫ್ಯಾಮಿಲಿಲಿ ಎಷ್ಟು ಜನ ಇದಾರೆ?"
+      q_en: "How many people are there in your family? (your opinion)"
+      keys: []
+      a: "ನಮ್ ಫ್ಯಾಮಿಲಿಲಿ ಐದು ಜನ ಇದಾರೆ."
+      a_en: "There are five people in our family."
+  s-14:
+    - q: "ಮಂಜುಳಾ ಏನು ಕೆಲಸ ಮಾಡ್ತಾಳೆ?"
+      q_en: "What work does Manjula do?"
+      keys: ["ಪಾತ್ರೆ|paatre", "ಕಸ|kasa", "ಒರೆಸ|orese"]
+      a: "ಪಾತ್ರೆ ತೊಳೀತಾಳೆ, ಕಸ ಹೊಡೀತಾಳೆ, ಒರೆಸ್ತಾಳೆ."
+      a_en: "She washes dishes, sweeps and mops."
+    - q: "ಮಂಜುಳಾಗೆ ಯಾಕೆ ರಜೆ ಬೇಕು?"
+      q_en: "Why does Manjula need leave?"
+      keys: ["ತಂಗಿ|tangi", "ಮದುವೆ|maduve"]
+      a: "ಅವಳ ತಂಗಿ ಮದುವೆ, ಅದಕ್ಕೆ ರಜೆ ಬೇಕು."
+      a_en: "Her younger sister's wedding, so she needs leave."
+    - q: "ಮಂಜುಳಾ ಸ್ಯಾಮ್‌ನ ಏನು ಅಂತ ಕರೀತಾಳೆ?"
+      q_en: "What does Manjula call Sam?"
+      keys: ["ಸಾರ್|saar|sir"]
+      a: "ಸ್ಯಾಮ್ ಸಾರ್ ಅಂತ ಕರೀತಾಳೆ."
+      a_en: "She calls him Sam sir."
+    - q: "ಮನೇಲಿ ಕೆಲಸದವರಿಗೆ ಸಹಾಯ ಮಾಡ್ಬೇಕಾ?"
+      q_en: "Should one help the house help at home? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅವರಿಗೆ ದುಡ್ಡು ಬೇಕಾದ್ರೆ ಸಹಾಯ ಮಾಡ್ಬೇಕು."
+      a_en: "Yes, if they need money, one should help."
+  s-15:
+    - q: "ಸ್ಯಾಮ್ ಮಾರ್ಕೆಟ್‌ನಲ್ಲಿ ಏನೇನು ತಗೊಂಡ?"
+      q_en: "What did Sam buy in the market?"
+      keys: ["ಟೊಮೇಟೊ|tomato|ಟೊಮ್ಯಾಟೊ", "ಈರುಳ್ಳಿ|eerulli|onion", "ಬೀನ್ಸ್|beans", "ಮಲ್ಲಿಗೆ|mallige|jasmine"]
+      a: "ಟೊಮೇಟೊ, ಈರುಳ್ಳಿ, ಬೀನ್ಸ್, ಮಲ್ಲಿಗೆ ತಗೊಂಡ."
+      a_en: "He bought tomatoes, onions, beans and jasmine."
+    - q: "ಟೊಮೇಟೊ ಕೊನೆಗೆ ಕೇಜಿಗೆ ಎಷ್ಟಕ್ಕೆ ಸಿಕ್ತು?"
+      q_en: "In the end, what was the price per kilo of tomatoes?"
+      keys: ["ಮೂವತ್ತೈದು|ಮೂವತ್ತ|35"]
+      a: "ಕೇಜಿಗೆ ಮೂವತ್ತೈದು ರೂಪಾಯಿಗೆ ಸಿಕ್ತು."
+      a_en: "He got it for thirty-five rupees a kilo."
+    - q: "ಮಲ್ಲಿಗೆ ಹೇಗೆ ಮಾರ್ತಾರೆ?"
+      q_en: "How is jasmine sold?"
+      keys: ["ಮೊಳ|mola"]
+      a: "ಮಲ್ಲಿಗೆ ಮೊಳ ಲೆಕ್ಕದಲ್ಲಿ ಮಾರ್ತಾರೆ."
+      a_en: "Jasmine is sold by the mola."
+    - q: "ನೀವು ಚೌಕಾಸಿ ಮಾಡ್ತೀರಾ?"
+      q_en: "Do you bargain? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಾನು ಸ್ವಲ್ಪ ಚೌಕಾಸಿ ಮಾಡ್ತೀನಿ."
+      a_en: "Yes, I bargain a little."
+  s-16:
+    - q: "ಶ್ವೇತಾಗೆ ಯಾಕೆ ಟೆನ್ಷನ್?"
+      q_en: "Why is Shwetha stressed?"
+      keys: ["ಹುಡುಗ|huduga", "ಫ್ಯಾಮಿಲಿ|family|ಮನೆಯವರು", "ನಾಳೆ|naale"]
+      a: "ನಾಳೆ ಹುಡುಗನ ಫ್ಯಾಮಿಲಿ ಬರ್ತಿದೆ, ಅದಕ್ಕೆ."
+      a_en: "The boy's family is coming tomorrow."
+    - q: "ಹುಡುಗನ ಅಮ್ಮ ಫೋನಲ್ಲಿ ಏನು ಹೇಳಿದರು?"
+      q_en: "What did the boy's mother say on the phone?"
+      keys: ["ಏನೂ ಬೇಡ|enoo beda|ಬೇಡ", "ಅಮೆರಿಕ|america|ಅಮೇರಿಕಾ"]
+      a: "ನಮಗೆ ಏನೂ ಬೇಡ, ಆದ್ರೆ ಹುಡುಗ ಅಮೆರಿಕಾದಲ್ಲಿ ಇದಾನೆ ಅಂತ ಹೇಳಿದರು."
+      a_en: "She said they want nothing, but the boy lives in America."
+    - q: "ಅವರು ಏನೋ ಬೇಕು ಅಂತ ಅನ್ನೋದು ನಿಮಗೆ ಗೊತ್ತಾಯ್ತಾ?"
+      q_en: "Could you tell that they want something? What do you think? (your opinion)"
+      keys: []
+      a: "ಹೌದು, 'ಏನೂ ಬೇಡ, ಆದ್ರೆ' ಅಂದ್ರೆ ಏನೋ ಬೇಕು ಅಂತ."
+      a_en: "Yes, 'we want nothing, but' means they want something."
+  s-17:
+    - q: "ಇವತ್ತು ಲಂಚ್‌ಗೆ ಏನು ಇತ್ತು?"
+      q_en: "What was there for lunch today?"
+      keys: ["ರಾಗಿ|raagi", "ಮುದ್ದೆ|mudde"]
+      a: "ರಾಗಿ ಮುದ್ದೆ, ಬಸ್ಸಾರು ಇತ್ತು."
+      a_en: "There was ragi mudde and bassaru."
+    - q: "ಮುದ್ದೆನ ಅಗಿಬೇಕಾ?"
+      q_en: "Should you chew mudde?"
+      keys: ["ನುಂಗ|nunga", "ಅಗಿ|agi|ಬೇಡ"]
+      a: "ಇಲ್ಲ, ಅಗಿಬಾರದು, ನುಂಗಬೇಕು."
+      a_en: "No, you should not chew it, you swallow it."
+    - q: "ಊಟ ಯಾವ ಕೈಯಲ್ಲಿ ತಿನ್ನಬೇಕು?"
+      q_en: "Which hand do you eat with?"
+      keys: ["ಬಲಗೈ|balagai|ಬಲ"]
+      a: "ಬಲಗೈಯಲ್ಲಿ ತಿನ್ನಬೇಕು."
+      a_en: "You eat with the right hand."
+    - q: "ನಿಮಗೆ ಮುದ್ದೆ ಇಷ್ಟ ಆಯ್ತಾ?"
+      q_en: "Did you like mudde? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ವಿಚಿತ್ರ, ಆದ್ರೆ ಸಾರು ತುಂಬಾ ಇಷ್ಟ ಆಯ್ತು."
+      a_en: "A bit strange, but I liked the saaru a lot."
+  s-18:
+    - q: "ಶ್ವೇತಾ ಆಫೀಸ್ ಎಲ್ಲಿದೆ?"
+      q_en: "Where is Shwetha's office?"
+      keys: ["ಬೆಳ್ಳಂದೂರ್|bellandur|ಬೆಳ್ಳಂದೂರು", "ಔಟರ್|outer|ರಿಂಗ್|ring"]
+      a: "ಔಟರ್ ರಿಂಗ್ ರೋಡಲ್ಲಿ, ಬೆಳ್ಳಂದೂರ್ ಹತ್ರ ಇದೆ."
+      a_en: "It is on the Outer Ring Road, near Bellandur."
+    - q: "ಆಫೀಸ್‌ಗೆ ಹೋಗೋಕೆ ಎಷ್ಟು ಟೈಮ್ ಆಗುತ್ತೆ?"
+      q_en: "How long does it take to get to the office?"
+      keys: ["ಒಂದೂವರೆ|ondoovare|ಒಂದೂವರೆ ಗಂಟೆ|1.5|ಒಂದುವರೆ"]
+      a: "ಒಂದೂವರೆ ಗಂಟೆ ಆಗುತ್ತೆ."
+      a_en: "It takes an hour and a half."
+    - q: "ಶ್ವೇತಾಗೆ ಯಾವ ಭಯ ಇದೆ?"
+      q_en: "What fear does Shwetha have?"
+      keys: ["ಲೇಆಫ್|layoff|ಲೇ ಆಫ್|ಕೆಲಸ|kelasa"]
+      a: "ಲೇಆಫ್ಸ್ ಭಯ ಇದೆ, ಕೆಲಸ ಹೋಗುತ್ತೆ ಅಂತ."
+      a_en: "She fears layoffs, that she will lose her job."
+    - q: "ಶ್ವೇತಾ ಅಪ್ಪ ಅಮ್ಮ ಮದುವೆಗೆ ಮುಂಚೆ ಎಷ್ಟು ಸಲ ನೋಡಿದ್ರು ಅಂತ ಶ್ವೇತಾ ಹೇಳಿದಳು?"
+      q_en: "How many times did Shwetha say her parents saw each other before the wedding?"
+      keys: ["ಒಂದೇ ಸಲ|ಒಂದು ಸಲ|ondu sala|once|1"]
+      a: "ಒಂದೇ ಸಲ ನೋಡಿದ್ರು ಅಂತ ಹೇಳಿದಳು."
+      a_en: "She said only once."
+    - q: "ನೀವು ವಾರಕ್ಕೆ ಎಷ್ಟು ದಿನ ಆಫೀಸ್‌ಗೆ ಹೋಗ್ತೀರಾ?"
+      q_en: "How many days a week do you go to the office? (your opinion)"
+      keys: []
+      a: "ನಾನು ವಾರಕ್ಕೆ ಮೂರು ದಿನ ಆಫೀಸ್‌ಗೆ ಹೋಗ್ತೀನಿ."
+      a_en: "I go to the office three days a week."
+  s-19:
+    - q: "ಅಮ್ಮ ಅಪ್ಪನ್ನ ಎಷ್ಟು ಸಲ ನೋಡಿದ್ದರು?"
+      q_en: "How many times had Amma seen Appa?"
+      keys: ["ಎರಡು|eraDu|2|two"]
+      a: "ಎರಡು ಸಲ ನೋಡಿದ್ದರು."
+      a_en: "She had seen him twice."
+    - q: "ಅಮ್ಮ ಅಪ್ಪನ್ನ ಎರಡನೇ ಸಲ ಎಲ್ಲಿ ನೋಡಿದರು?"
+      q_en: "Where did Amma see Appa the second time?"
+      keys: ["ದೇವಸ್ಥಾನ|devasthaana|ಮಲ್ಲೇಶ್ವರಂ|malleshwaram"]
+      a: "ಮಲ್ಲೇಶ್ವರಂ ದೇವಸ್ಥಾನದಲ್ಲಿ, ದೂರದಿಂದ."
+      a_en: "At the Malleshwaram temple, from a distance."
+    - q: "ಮದುವೆ ಆದ ಮೊದಲ ದಿನ ಅಮ್ಮ ಏನು ತಪ್ಪು ಮಾಡಿದರು?"
+      q_en: "What mistake did Amma make on her first day after the wedding?"
+      keys: ["ಉಪ್ಪು|uppu|salt", "ಸಾಂಬಾರ|saambaar|sambar"]
+      a: "ಸಾಂಬಾರಲ್ಲಿ ಉಪ್ಪು ಜಾಸ್ತಿ ಹಾಕಿದ್ದರು."
+      a_en: "She put too much salt in the sambar."
+    - q: "ನಿಮ್ಮ ಪ್ರಕಾರ ಅರೇಂಜ್ಡ್ ಮ್ಯಾರೇಜ್ ಒಳ್ಳೇದಾ?"
+      q_en: "In your opinion, is arranged marriage a good thing? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಗೊತ್ತಿಲ್ಲ, ಆದ್ರೆ ಮಾತಾಡಿ ನಿಧಾನವಾಗಿ ತೀರ್ಮಾನ ಮಾಡ್ಬೇಕು."
+      a_en: "I don't know, but one should talk and decide slowly."
+  s-20:
+    - q: "ಅಜ್ಜಿಗೆ ಮದುವೆ ಆದಾಗ ಎಷ್ಟು ವಯಸ್ಸು?"
+      q_en: "How old was Ajji when she got married?"
+      keys: ["ಹದಿನಾರು|hadinaaru|16|sixteen"]
+      a: "ಅಜ್ಜಿಗೆ ಹದಿನಾರು ವರ್ಷ."
+      a_en: "Ajji was sixteen."
+    - q: "ಅಜ್ಜಿಯ ಮನೇಲಿ ಎಷ್ಟು ಜನ ಇರ್ತಿದ್ದರು?"
+      q_en: "How many people lived in Ajji's house?"
+      keys: ["ಹದಿನೆಂಟು|hadinentu|18|eighteen"]
+      a: "ಒಂದೇ ಮನೇಲಿ ಹದಿನೆಂಟು ಜನ ಇರ್ತಿದ್ದರು."
+      a_en: "Eighteen people lived in one house."
+    - q: "ತಾತ ಅಜ್ಜಿಗೆ ರಾತ್ರಿ ಏನು ಕಲಿಸಿದರು?"
+      q_en: "What did Grandpa teach Ajji at night?"
+      keys: ["ಓದೋದು|odu|ಓದ"]
+      a: "ಲಾಂದ್ರದ ಬೆಳಕಲ್ಲಿ ಓದೋದು ಕಲಿಸಿದರು."
+      a_en: "He taught her to read by lantern light."
+    - q: "ಕೂಡು ಕುಟುಂಬ ಒಳ್ಳೇದಾ, ಒಬ್ಬೊಬ್ಬರೇ ಇರೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is a joint family better, or living on your own? (your opinion)"
+      keys: []
+      a: "ನನ್ ಪ್ರಕಾರ ಎಲ್ರೂ ಜೊತೆಲಿ ಇರೋದು ಒಳ್ಳೇದು."
+      a_en: "In my opinion it is better to live together."
+  s-21:
+    - q: "ವಿಮಲಾ ಆಂಟಿ ಏನು ತಂದಿದ್ದರು?"
+      q_en: "What had Vimala Aunty brought?"
+      keys: ["ಹೋಳಿಗೆ|holige"]
+      a: "ಸ್ವಲ್ಪ ಹೋಳಿಗೆ ತಂದಿದ್ದರು."
+      a_en: "She had brought some holige."
+    - q: "ವಿಮಲಾ ಆಂಟಿ ಸ್ಯಾಮ್‌ಗೆ ಏನೇನು ಕೇಳಿದರು?"
+      q_en: "What all did Vimala Aunty ask Sam?"
+      keys: ["ಸಂಬಳ|sambala", "ಮದುವೆ|maduve", "ಎಲ್ಲಿಂದ|ellinda", "ಹುಡುಗಿ|hudugi"]
+      a: "ಎಲ್ಲಿಂದ, ಸಂಬಳ ಎಷ್ಟು, ಮದುವೆ ಆಗಿದ್ಯಾ ಅಂತ ಕೇಳಿದರು."
+      a_en: "She asked where from, what salary, whether he is married."
+    - q: "ಕಿರಣ್ ಸ್ಯಾಮ್‌ಗೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Kiran tell Sam?"
+      keys: ["ಸಂಬಳ|sambala", "ಹೇಳ್ಬೇಡಿ|helbedi|ಬೇಡ"]
+      a: "ಸಂಬಳ ಹೇಳ್ಬೇಡಿ ಅಂತ ಹೇಳಿದ."
+      a_en: "He said not to tell her his salary."
+    - q: "ನಿಮ್ ನೆರೆಹೊರೆಯವರು ನಿಮ್ಮ ಬಗ್ಗೆ ತುಂಬಾ ಕೇಳ್ತಾರಾ?"
+      q_en: "Do your neighbours ask a lot about you? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಮ್ ನೆರೆಯವರು ಹಾಗೆ ಕೇಳಲ್ಲ."
+      a_en: "No, our neighbours don't ask like that."
+  s-22:
+    - q: "ಹುಡುಗ ಹೇಗೆ ಬರ್ತಾನೆ?"
+      q_en: "How will the boy join?"
+      keys: ["ವಿಡಿಯೋ|video", "ಕಾಲ್|call"]
+      a: "ಅವನು ಅಮೆರಿಕದಲ್ಲಿ ಇದಾನೆ, ವಿಡಿಯೋ ಕಾಲ್‌ನಲ್ಲಿ ಬರ್ತಾನೆ."
+      a_en: "He is in America, so he will join by video call."
+    - q: "ಚೌಚೌ ಬಾತ್ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is chow chow bath?"
+      keys: ["ಉಪ್ಪಿಟ್ಟು|uppittu", "ಕೇಸರಿಬಾತ್|kesaribath|ಕೇಸರಿ"]
+      a: "ಉಪ್ಪಿಟ್ಟು, ಕೇಸರಿಬಾತ್ ಎರಡೂ ಸೇರಿ."
+      a_en: "Uppittu and kesari bath together."
+    - q: "ಶ್ವೇತಾ ನಾಳೆ ಏನು ಹಾಕ್ಕೊಳ್ತಾಳೆ?"
+      q_en: "What will Shwetha wear tomorrow?"
+      keys: ["ಕುರ್ತಾ|kurta"]
+      a: "ಕುರ್ತಾ ಹಾಕ್ಕೊಳ್ತಾಳೆ, ತಲೇಲಿ ಮಲ್ಲಿಗೆ ಹೂವು."
+      a_en: "She will wear a kurta, with jasmine in her hair."
+    - q: "ನೀವು ಯಾವ ಬಟ್ಟೆ ಹಾಕ್ಕೊಳ್ತಿದ್ರಿ, ಸೀರೆನಾ ಕುರ್ತಾನಾ?"
+      q_en: "What would you wear, a saree or a kurta? (your opinion)"
+      keys: []
+      a: "ನಾನು ಕುರ್ತಾ ಹಾಕ್ಕೊಳ್ತಿದ್ದೆ, ಅದು ಸುಲಭ."
+      a_en: "I would wear a kurta, it is easy."
+  s-23:
+    - q: "ಮದುವೆಗೆ ಎಷ್ಟು ಜನಕ್ಕೆ ಊಟ ಬೇಕು ಅಂತ ಅಪ್ಪ ಹೇಳಿದರು?"
+      q_en: "For how many people did Appa say food would be needed at the wedding?"
+      keys: ["ಸಾವಿರ|saavira|1000|thousand"]
+      a: "ಸಾವಿರ ಜನಕ್ಕೆ ಊಟ ಬೇಕು."
+      a_en: "Food for a thousand people."
+    - q: "ಅಮ್ಮ ಅಪ್ಪ ಮಗಳ ಮದುವೆಗೆ ಏನು ಉಳಿಸಿದಾರೆ?"
+      q_en: "What have Amma and Appa saved for their daughter's wedding?"
+      keys: ["ಚಿನ್ನ|chinna|gold", "ದುಡ್ಡು|duddu"]
+      a: "ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ದುಡ್ಡು ಉಳಿಸಿದಾರೆ, ಚಿನ್ನನೂ ಇದೆ."
+      a_en: "They saved money bit by bit, and there is gold too."
+    - q: "ಮದುವೆಗೆ ಹಣ ಉಳಿಸೋದು ಸರಿನಾ?"
+      q_en: "Is it right to save money for a wedding? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಉಳಿಸಬೇಕು, ಆದ್ರೆ ಸಾಲ ಮಾಡ್ಬಾರದು."
+      a_en: "One should save a little, but not take loans."
+  s-24:
+    - q: "ವರದಕ್ಷಿಣೆ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is varadakshine (dowry)?"
+      keys: ["ದುಡ್ಡು|duddu|ಹಣ", "ಚಿನ್ನ|chinna|ಕಾರು|kaaru"]
+      a: "ಹುಡುಗಿ ಮನೆಯವರು ಹುಡುಗನ ಮನೆಯವರಿಗೆ ದುಡ್ಡು, ಚಿನ್ನ ಕೊಡೋದು."
+      a_en: "The girl's family giving money and gold to the boy's family."
+    - q: "ವರದಕ್ಷಿಣೆಗೆ ಈಗ ಜನ ಏನು ಅಂತಾರೆ?"
+      q_en: "What do people call dowry nowadays?"
+      keys: ["ಗಿಫ್ಟ್|gift"]
+      a: "ಈಗ ಅದಕ್ಕೆ ಗಿಫ್ಟ್ ಅಂತಾರೆ."
+      a_en: "Now they call it a gift."
+    - q: "ಶ್ವೇತಾಗೆ ಯಾರ ಬಗ್ಗೆ ಭಯ?"
+      q_en: "Whom is Shwetha worried about?"
+      keys: ["ಅಪ್ಪ|appa"]
+      a: "ಅಪ್ಪನ ಬಗ್ಗೆ ಭಯ, ಅವರು ಸಾಲ ಮಾಡ್ತಾರೆ."
+      a_en: "She is worried about Dad, he will take a loan."
+    - q: "ವರದಕ್ಷಿಣೆ ಬಗ್ಗೆ ನಿಮ್ ಅಭಿಪ್ರಾಯ ಏನು?"
+      q_en: "What is your opinion about dowry? (your opinion)"
+      keys: []
+      a: "ನನ್ ಪ್ರಕಾರ ಅದು ತಪ್ಪು, ಅದು ಇರಬಾರದು."
+      a_en: "In my opinion it is wrong and should not exist."
+  s-25:
+    - q: "ಹುಡುಗನ ಮನೆಯವರು ನಾಳೆ ಎಷ್ಟು ಗಂಟೆಗೆ ಬರ್ತಾರೆ?"
+      q_en: "At what time will the boy's family come tomorrow?"
+      keys: ["ಹನ್ನೊಂದು|hannondu|11|eleven"]
+      a: "ಹನ್ನೊಂದು ಗಂಟೆಗೆ ಬರ್ತಾರೆ."
+      a_en: "They will come at eleven o'clock."
+    - q: "ಅವರು ಏನು ಮಾತಾಡ್ಬೇಕು ಅಂದರು?"
+      q_en: "What did they say they want to discuss?"
+      keys: ["ಮುಖಾಮುಖಿ|mukhamukhi|ಕೆಲವು|kelavu|ವಿಷಯ|vishaya"]
+      a: "ಕೆಲವು ವಿಷಯ ಮುಖಾಮುಖಿ ಮಾತಾಡ್ಬೇಕು ಅಂದರು."
+      a_en: "They said some things must be discussed face to face."
+    - q: "ಇಂಥ ಫೋನ್ ಬಂದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಿ?"
+      q_en: "If you got such a call, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಏನು ಕೇಳ್ತಾರೆ ಅಂತ ನೇರವಾಗಿ ಕೇಳ್ತೀನಿ."
+      a_en: "I would ask directly what they want."
+  s-26:
+    - q: "ಅಮ್ಮ ಕಿರಣ್‌ನ ಏನು ತರೋಕೆ ಕಳಿಸಿದರು?"
+      q_en: "What did Amma send Kiran to bring?"
+      keys: ["ಮಲ್ಲಿಗೆ|mallige", "ಮೈಸೂರು|mysore|ಪಾಕ್|pak"]
+      a: "ಎರಡು ಮಾರು ಮಲ್ಲಿಗೆ, ಅರ್ಧ ಕೆಜಿ ಮೈಸೂರು ಪಾಕ್ ತರೋಕೆ."
+      a_en: "Two lengths of jasmine and half a kilo of Mysore pak."
+    - q: "ಅಪ್ಪನ ಶರ್ಟ್ ಎಲ್ಲಿದೆ?"
+      q_en: "Where is Appa's shirt?"
+      keys: ["ಬೀರು|beeru", "ಕಪಾಟು|kapaatu|ಕಪಾಟಿನಲ್ಲಿ|ಎರಡನೇ"]
+      a: "ಬೀರುವಿನ ಎರಡನೇ ಕಪಾಟಿನಲ್ಲಿ ಇದೆ."
+      a_en: "It is on the second shelf of the cupboard."
+    - q: "ಅಮ್ಮ ಸ್ಯಾಮ್‌ಗೆ ಏನು ಹೇಳಿದರು?"
+      q_en: "What did Amma tell Sam?"
+      keys: ["ಸುಮ್ಮನಿರಿ|summaniri|ಸುಮ್ಮನೆ|summane|ಮನೇಲೇ|manele"]
+      a: "ಮನೇಲೇ ಇರಿ, ಸ್ವಲ್ಪ ಸುಮ್ಮನಿರಿ ಅಂತ ಹೇಳಿದರು."
+      a_en: "She told him to stay home and keep quiet."
+    - q: "ಮನೇಲಿ ಇಂಥ ದಿನ ನೀವು ಏನು ಮಾಡ್ತೀರಿ?"
+      q_en: "On a busy day like this at home, what do you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಸಹಾಯ ಮಾಡ್ತೀನಿ, ಮನೆ ಕ್ಲೀನ್ ಮಾಡ್ತೀನಿ."
+      a_en: "I help and clean the house."
+  s-27:
+    - q: "ಶ್ವೇತಾ ಏನು ಹಾಕ್ಕೊಂಡಿದಾಳೆ?"
+      q_en: "What is Shwetha wearing?"
+      keys: ["ಕುರ್ತಾ|kurta"]
+      a: "ಕುರ್ತಾ ಹಾಕ್ಕೊಂಡಿದಾಳೆ, ಮಲ್ಲಿಗೆ ಮುಡಿದಿದಾಳೆ."
+      a_en: "She is wearing a kurta, with jasmine in her hair."
+    - q: "ಅಜ್ಜಿ ಶ್ವೇತಾಗೆ ಏನು ನೆನಪಿಟ್ಕೊಳ್ಳೋಕೆ ಹೇಳಿದರು?"
+      q_en: "What did Ajji tell Shwetha to remember?"
+      keys: ["ನಿರ್ಧಾರ|nirdhaara|ನಿಂದೇ|ninde", "ಬಟ್ಟೆ|batte"]
+      a: "ಬಟ್ಟೆನೂ ನಿಂದು, ನಿರ್ಧಾರಾನೂ ನಿಂದೇ ಅಂತ ಹೇಳಿದರು."
+      a_en: "She said the clothes and the decision are both hers."
+    - q: "ಮಲ್ಲಿಗೆ ಮಾರಿಗೆ ಎಷ್ಟು?"
+      q_en: "How much is jasmine per length?"
+      keys: ["ನೂರೈವತ್ತು|noorainavattu|150"]
+      a: "ಮಾರಿಗೆ ನೂರೈವತ್ತು ರೂಪಾಯಿ."
+      a_en: "A hundred and fifty rupees a length."
+    - q: "ಅಮ್ಮನ ಮಾತು ಕೇಳ್ಬೇಕಾ, ನಿಮ್ ಮನಸ್ಸಿನ ಮಾತು ಕೇಳ್ಬೇಕಾ?"
+      q_en: "Should you follow your mother or your own heart? (your opinion)"
+      keys: []
+      a: "ಇಬ್ಬರ ಮಾತೂ ಕೇಳಿ, ಆಮೇಲೆ ನಾನೇ ತೀರ್ಮಾನ ಮಾಡ್ತೀನಿ."
+      a_en: "I listen to both, then I decide myself."
+  s-28:
+    - q: "ಹುಡುಗನ ಮನೆಯವರು ಯಾವ ಕಾರಲ್ಲಿ ಬಂದರು?"
+      q_en: "In what car did the boy's family come?"
+      keys: ["ಇನ್ನೋವಾ|innova"]
+      a: "ದೊಡ್ಡ ಇನ್ನೋವಾ ಕಾರಲ್ಲಿ ಬಂದರು, ಡ್ರೈವರ್ ಜೊತೆ."
+      a_en: "In a big Innova, with a driver."
+    - q: "ದಾರೀಲಿ ಅವರಿಗೆ ಏನು ತೊಂದರೆ ಆಯ್ತು?"
+      q_en: "What trouble did they have on the way?"
+      keys: ["ಟ್ರಾಫಿಕ್|traffic", "ಸಿಲ್ಕ್|silk"]
+      a: "ಸಿಲ್ಕ್ ಬೋರ್ಡ್ ಟ್ರಾಫಿಕ್‌ನಲ್ಲಿ ಒಂದು ಗಂಟೆ ಆಯ್ತು."
+      a_en: "They spent an hour in the Silk Board traffic."
+    - q: "ರಂಗೋಲಿ ಯಾರು ಹಾಕಿದರು?"
+      q_en: "Who drew the rangoli?"
+      keys: ["ಅಮ್ಮ|amma|ಲಕ್ಷ್ಮೀ|lakshmi"]
+      a: "ಅಮ್ಮ ಬೆಳಿಗ್ಗೆ ಐದು ಗಂಟೆಗೆ ಎದ್ದು ಹಾಕಿದರು."
+      a_en: "Amma got up at five and drew it."
+    - q: "ಅತಿಥಿಗಳು ಮನೆಗೆ ಬಂದ್ರೆ ನೀವು ಮೊದಲು ಏನು ಕೊಡ್ತೀರಾ?"
+      q_en: "When guests come home, what do you offer first? (your opinion)"
+      keys: []
+      a: "ನಾನು ಮೊದಲು ನೀರು ಕೊಡ್ತೀನಿ, ಆಮೇಲೆ ಕಾಫಿ."
+      a_en: "I give water first, then coffee."
+  s-29:
+    - q: "ಶಂಕರ್ ಅವರ ಮನೆ ಎಲ್ಲಿದೆ?"
+      q_en: "Where is Shankar's home?"
+      keys: ["ವೈಟ್‌ಫೀಲ್ಡ್|whitefield|ತುಮಕೂರು|tumakuru"]
+      a: "ವೈಟ್‌ಫೀಲ್ಡ್ ಕಡೆ ಇದೆ, ಊರು ತುಮಕೂರು."
+      a_en: "Near Whitefield; their native place is Tumakuru."
+    - q: "ರಮೇಶ್ ಅವರ ಊರು ಯಾವುದು?"
+      q_en: "What is Ramesh's native place?"
+      keys: ["ಮದ್ದೂರು|maddur", "ಮಂಡ್ಯ|mandya"]
+      a: "ಮಂಡ್ಯ ಹತ್ರ ಮದ್ದೂರು."
+      a_en: "Maddur, near Mandya."
+    - q: "'ನಮ್ಮವರೇ' ಅಂದ್ರೆ ಏನು ಅಂತ ಕಿರಣ್ ಹೇಳಿದ?"
+      q_en: "What did Kiran say 'nammavare' means?"
+      keys: ["ಜಾತಿ|jaati"]
+      a: "'ನಮ್ಮವರೇ' ಅಂದ್ರೆ ಅದೇ ಜಾತಿ ಅಂತ."
+      a_en: "'Nammavare' means the same caste."
+    - q: "ಮದುವೆಗೆ ಜಾತಿ, ಜಾತಕ ಮುಖ್ಯನಾ?"
+      q_en: "Do caste and horoscope matter for marriage? (your opinion)"
+      keys: []
+      a: "ನನ್ ಪ್ರಕಾರ ಮುಖ್ಯ ಅಲ್ಲ, ಇಬ್ಬರಿಗೂ ಇಷ್ಟ ಆಗ್ಬೇಕು."
+      a_en: "In my opinion they don't matter; both must like each other."
+  s-30:
+    - q: "ಪ್ರದೀಪ್ ಎಲ್ಲಿಂದ ಮಾತಾಡ್ತಿದಾನೆ?"
+      q_en: "Where is Pradeep speaking from?"
+      keys: ["ಸಿಯಾಟಲ್|seattle|ಅಮೆರಿಕ|america"]
+      a: "ಅಮೆರಿಕಾದ ಸಿಯಾಟಲ್‌ನಿಂದ."
+      a_en: "From Seattle, in America."
+    - q: "ಅಲ್ಲಿ ಈಗ ಎಷ್ಟು ಗಂಟೆ?"
+      q_en: "What time is it there now?"
+      keys: ["ಹನ್ನೆರಡು|hanneradu|12|ರಾತ್ರಿ|raatri"]
+      a: "ರಾತ್ರಿ ಹನ್ನೆರಡು ಗಂಟೆ."
+      a_en: "Midnight, twelve o'clock."
+    - q: "ವಿಡಿಯೋ ಕಾಲ್‌ಗೆ ಏನಾಯ್ತು?"
+      q_en: "What happened to the video call?"
+      keys: ["ಫ್ರೀಜ್|freeze|ಹೋಯ್ತು|hoytu|ನಿಂತು"]
+      a: "ಫ್ರೀಜ್ ಆಯ್ತು, ಆಮೇಲೆ ಹೋಯ್ತು."
+      a_en: "It froze, and then it was gone."
+    - q: "ಮದುವೆ ಆದ್ಮೇಲೆ ಶ್ವೇತಾ ಅಮೆರಿಕಾಗೆ ಹೋಗ್ಬೇಕಾ?"
+      q_en: "Should Shwetha go to America after marriage? (your opinion)"
+      keys: []
+      a: "ಅವಳಿಗೆ ಇಷ್ಟ ಇದ್ರೆ ಹೋಗಲಿ, ಇಲ್ಲಾಂದ್ರೆ ಬೇಡ."
+      a_en: "If she likes, let her go; otherwise no."
+  s-31:
+    - q: "ಕೇಸರಿಬಾತ್ ಯಾರು ಮಾಡಿದರು?"
+      q_en: "Who made the kesari bath?"
+      keys: ["ಶ್ವೇತಾ|shwetha"]
+      a: "ಶ್ವೇತಾ ಮಾಡಿದಳು."
+      a_en: "Shwetha made it."
+    - q: "ಮದುವೆ ಆದ್ಮೇಲೆ ಶ್ವೇತಾ ಕೆಲಸ ಬಿಡ್ತಾಳಾ?"
+      q_en: "Will Shwetha quit her job after the wedding?"
+      keys: ["ಇಲ್ಲ|illa|ಬಿಡಲ್ಲ|bidalla"]
+      a: "ಇಲ್ಲ, ಕೆಲಸ ಬಿಡಲ್ಲ. ಟ್ರಾನ್ಸ್‌ಫರ್ ಕೇಳ್ತಾಳೆ."
+      a_en: "No, she won't quit. She will ask for a transfer."
+    - q: "ಶ್ವೇತಾಗೆ ವರ್ಷಕ್ಕೆ ಎಷ್ಟು ಸಂಬಳ?"
+      q_en: "What is Shwetha's yearly salary?"
+      keys: ["ಮೂವತ್ತೆರಡು|moovatteradu|32"]
+      a: "ವರ್ಷಕ್ಕೆ ಮೂವತ್ತೆರಡು ಲಕ್ಷ."
+      a_en: "Thirty-two lakh a year."
+    - q: "ಹುಡುಗಿ ಸಂಬಳ ಕೇಳೋದು ಸರಿನಾ?"
+      q_en: "Is it right to ask a girl her salary? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಅದು ಸರಿ ಅಲ್ಲ. ಹುಡುಗನಿಗೂ ಕೇಳ್ಬೇಕು."
+      a_en: "No, it's not right. One must ask the boy too."
+  s-32:
+    - q: "ಹುಡುಗನ ಮನೆಯವರು ಏನೇನು ಕೇಳಿದರು?"
+      q_en: "What did the boy's family ask for?"
+      keys: ["ಚಿನ್ನ|chinna|gold", "ಛತ್ರ|chatra|hall", "ಕಾರು|kaaru|car"]
+      a: "ಚಿನ್ನ, ಛತ್ರ, ಕಾರು ಕೇಳಿದರು."
+      a_en: "They asked for gold, a hall and a car."
+    - q: "ಶ್ವೇತಾ ಅದಕ್ಕೆ ಏನು ಹೆಸರು ಹೇಳಿದಳು?"
+      q_en: "What name did Shwetha give it?"
+      keys: ["ವರದಕ್ಷಿಣೆ|varadakshine|dowry"]
+      a: "ಅದಕ್ಕೆ ಒಂದೇ ಹೆಸರು, ವರದಕ್ಷಿಣೆ."
+      a_en: "There is only one name for it: dowry."
+    - q: "ವರದಕ್ಷಿಣೆ ನಿಷೇಧ ಕಾಯ್ದೆ ಯಾವಾಗಿಂದ ಇದೆ?"
+      q_en: "Since when has the Dowry Prohibition Act existed?"
+      keys: ["ಅರವತ್ತೊಂದ|aravattonda|1961|ಸಾವಿರದ"]
+      a: "ಸಾವಿರದ ಒಂಬೈನೂರ ಅರವತ್ತೊಂದರಿಂದ ಇದೆ."
+      a_en: "Since 1961."
+    - q: "ಮದುವೆ ಅಂದ್ರೆ ನಿಮ್ ಪ್ರಕಾರ ಏನು?"
+      q_en: "What is marriage, in your view? (your opinion)"
+      keys: []
+      a: "ನನ್ ಪ್ರಕಾರ ಮದುವೆ ಅಂದ್ರೆ ಎರಡು ಮನಸ್ಸಿನ ಒಪ್ಪಂದ."
+      a_en: "In my view marriage is an agreement between two hearts."
+  s-33:
+    - q: "ಅಜ್ಜಿಯ ಅಕ್ಕ ಗೌರಿಗೆ ಏನಾಯ್ತು?"
+      q_en: "What happened to Ajji's sister Gauri?"
+      keys: ["ಬೆಂಕಿ|benki|fire"]
+      a: "ಅಡುಗೆ ಮನೇಲಿ ಬೆಂಕಿ ಬಿದ್ದು ಸತ್ತಳು."
+      a_en: "She died in a fire in the kitchen."
+    - q: "ಅಜ್ಜಿಯ ತಂದೆ ವರದಕ್ಷಿಣೆಗೆ ಏನು ಮಾರಿದರು?"
+      q_en: "What did Ajji's father sell for the dowry?"
+      keys: ["ಹೊಲ|hola|field"]
+      a: "ಹೊಲ ಮಾರಿದರು."
+      a_en: "He sold his field."
+    - q: "ಹುಡುಗ ಒಳ್ಳೆಯವನಾದ್ರೆ ಹೇಗೆ ಬರಲಿ ಅಂತ ಅಜ್ಜಿ ಹೇಳಿದರು?"
+      q_en: "How did Ajji say a good boy should come?"
+      keys: ["ಬರೀ ಕೈ|bari kai|ಬರಿ ಕೈ|empty"]
+      a: "ಬರೀ ಕೈಯಲ್ಲಿ ಬಂದು ಅವಳ ಕೈ ಹಿಡೀಲಿ ಅಂತ."
+      a_en: "Let him come empty-handed and take her hand."
+    - q: "ಅಜ್ಜಿ ಮಾತು ಕೇಳಿ ನಿಮಗೆ ಏನು ಅನ್ನಿಸ್ತು?"
+      q_en: "What did you feel hearing Ajji's words? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ತುಂಬಾ ಬೇಜಾರಾಯ್ತು, ಆದ್ರೆ ಅವರು ಧೈರ್ಯವಾಗಿ ಹೇಳಿದರು."
+      a_en: "I felt very sad, but she spoke bravely."
+  s-34:
+    - q: "ಹುಡುಗನ ಮನೆಯವರು ಹೊರಡುವಾಗ ಏನು ಹೇಳಿದರು?"
+      q_en: "What did the boy's family say as they left?"
+      keys: ["ಯೋಚನೆ|yochane|ತಿಳಿಸ್ತೀವಿ|tilisteevi"]
+      a: "ಯೋಚನೆ ಮಾಡಿ ತಿಳಿಸ್ತೀವಿ ಅಂತ ಹೇಳಿದರು."
+      a_en: "They said they would think it over and let them know."
+    - q: "ಅಮ್ಮ ಅವರಿಗೆ ಏನು ಕೊಡೋಕೆ ಹೋದರು?"
+      q_en: "What did Amma try to give them?"
+      keys: ["ಅರಿಶಿನ|arishina|ಕುಂಕುಮ|kumkuma"]
+      a: "ಅರಿಶಿನ ಕುಂಕುಮ ಕೊಡೋಕೆ ಹೋದರು."
+      a_en: "She tried to give them turmeric and kumkum."
+    - q: "ಅತಿಥಿಗಳು ಬೇಗ ಹೋದ್ರೆ ನಿಮಗೆ ಏನು ಅನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do you feel when guests leave early? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಸ್ವಲ್ಪ ಬೇಜಾರಾಗುತ್ತೆ, ಆದ್ರೆ ಪರವಾಗಿಲ್ಲ."
+      a_en: "I feel a little sad, but it is okay."
+  s-35:
+    - q: "ಅಮ್ಮಂಗೆ ಯಾವ ಭಯ?"
+      q_en: "What is Amma afraid of?"
+      keys: ["ಜನ|jana", "ಏನು ಅಂತಾರೆ|enu antaare|ಅಂತಾರೆ"]
+      a: "ಜನ ಏನು ಅಂತಾರೆ ಅನ್ನೋ ಭಯ."
+      a_en: "The fear of what people will say."
+    - q: "ಅಪ್ಪ ಏನು ತೀರ್ಮಾನ ಮಾಡಿದರು?"
+      q_en: "What did Appa decide?"
+      keys: ["ಒಂದು ರೂಪಾಯಿ|ondu rupaayi|ರೂಪಾಯಿ", "ಕೊಡಲ್ಲ|kodalla"]
+      a: "ಒಂದು ರೂಪಾಯಿನೂ ಕೊಡಲ್ಲ ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದರು."
+      a_en: "He decided not to give a single rupee."
+    - q: "ಶ್ವೇತಾ ಭಯದ ಬಗ್ಗೆ ಅಮ್ಮಂಗೆ ಏನು ಹೇಳಿದಳು?"
+      q_en: "What did Shwetha tell Amma about fear?"
+      keys: ["ಬದುಕು|baduku|ಮಾರಾಟ|maaraata"]
+      a: "ಭಯಕ್ಕೆ ಬೆಲೆ ಕೊಟ್ರೆ ಬದುಕೇ ಮಾರಾಟ ಆಗುತ್ತೆ ಅಂತ ಹೇಳಿದಳು."
+      a_en: "She said that giving in to fear sells your whole life."
+    - q: "ಅಪ್ಪ ಅಮ್ಮ ಅಜ್ಜಿ, ಇವರಲ್ಲಿ ನೀವು ಯಾರ ಜೊತೆ ಇದೀರಿ?"
+      q_en: "Whose side are you on, Appa, Amma or Ajji? (your opinion)"
+      keys: []
+      a: "ನಾನು ಶ್ವೇತಾ ಜೊತೆ ಇದೀನಿ, ಆದ್ರೆ ಅಮ್ಮನ ಭಯನೂ ಅರ್ಥ ಆಗುತ್ತೆ."
+      a_en: "I am with Shwetha, but I understand Amma's fear too."
+  s-36:
+    - q: "ಸ್ವಿಟ್ಜರ್ಲ್ಯಾಂಡಲ್ಲಿ ಜನ ಮದುವೆ ಪಾರ್ಟ್ನರ್‌ನ ಹೇಗೆ ಹುಡುಕ್ತಾರೆ?"
+      q_en: "How do people in Switzerland find a partner?"
+      keys: ["ಆ್ಯಪ್|app|ಫ್ರೆಂಡ್ಸ್|friends|ನಾವೇ|naave"]
+      a: "ಅಪ್ಪ ಅಮ್ಮ ಹುಡುಕಲ್ಲ, ಅವರೇ ಹುಡುಕ್ಕೋತಾರೆ, ಆ್ಯಪ್‌ನಲ್ಲಿ."
+      a_en: "Parents don't search; they find partners themselves, on apps."
+    - q: "ಮದುವೆ ಖರ್ಚನ್ನ ಅಲ್ಲಿ ಯಾರು ಕೊಡ್ತಾರೆ?"
+      q_en: "Who pays for the wedding there?"
+      keys: ["ಇಬ್ರೂ|ibru|ಇಬ್ಬರೂ|ಹಂಚ್ಕೋ|hanchko"]
+      a: "ಇಬ್ರೂ ಹಂಚ್ಕೋತಾರೆ."
+      a_en: "Both share it."
+    - q: "ಕಿರಣ್ 'ಜಾತಿ' ಕೇಳಿದಾಗ ಸ್ಯಾಮ್ ಏನು ಹೇಳಿದ?"
+      q_en: "When Kiran asked about caste, what did Sam say?"
+      keys: ["ಕ್ಯಾಂಟನ್|canton"]
+      a: "ಜಾತಿ ಇಲ್ಲ, ಆದ್ರೆ ಕ್ಯಾಂಟನ್ ಇದೆ ಅಂದ."
+      a_en: "He said there is no caste, but there are cantons."
+    - q: "ನಿಮ್ ದೇಶದ ಯಾವ ಪದ್ಧತಿ ನಿಮಗೆ ಇಷ್ಟ?"
+      q_en: "Which custom of your country do you like? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಜನ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಬರೋ ಪದ್ಧತಿ ಇಷ್ಟ."
+      a_en: "I like the custom of people coming on time."
+  s-37:
+    - q: "ಅಜ್ಜಿ ಶ್ವೇತಾಗೆ ಯಾರನ್ನ ಮದುವೆ ಆಗು ಅಂತ ಹೇಳಿದರು?"
+      q_en: "Whom did Ajji tell Shwetha to marry?"
+      keys: ["ಗೌರವ|gourava|ಗೌರವಿಸೋನ|gauravisona"]
+      a: "ನಿನ್ನನ್ನ ಗೌರವಿಸೋನನ್ನ ಮದುವೆ ಆಗು ಅಂತ."
+      a_en: "A man who respects you."
+    - q: "ಪ್ರದೀಪ್ ಮೆಸೇಜ್‌ನಲ್ಲಿ ಏನು ಬರೆದ?"
+      q_en: "What did Pradeep write in his message?"
+      keys: ["ಸಾರಿ|sorry|ಮಾತಾಡೋಣ|maataadona"]
+      a: "ಸಾರಿ ಅಂತ ಬರೆದ, ನಾವಿಬ್ರೇ ಮಾತಾಡೋಣ ಅಂದ."
+      a_en: "He wrote sorry, and said let the two of us talk."
+    - q: "ಶ್ವೇತಾ ಈಗ ಏನು ಮಾಡ್ಬೇಕು ಅಂತ ನಿಮ್ ಅಭಿಪ್ರಾಯ?"
+      q_en: "What do you think Shwetha should do now? (your opinion)"
+      keys: []
+      a: "ಅವಳು ಪ್ರದೀಪ್ ಜೊತೆ ಮಾತಾಡ್ಲಿ, ಆಮೇಲೆ ತೀರ್ಮಾನ ಮಾಡ್ಲಿ."
+      a_en: "She should talk to Pradeep, then decide."

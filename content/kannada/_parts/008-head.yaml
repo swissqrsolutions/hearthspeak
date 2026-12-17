@@ -1,0 +1,21 @@
+lang: kannada
+num: 8
+level: "C1+ · ~1 h 30 min · speaking at length"
+title:
+  t: "ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡೋಣ"
+  tr: "Manassu bicci mātāḍōṇa"
+  en: "Speak from the heart: a week of evenings"
+intro: "A retired headmaster from Sagara comes to his son's flat in Jayanagar, Bengaluru, after a fall (14-20 December 2026). Over seven days the family talks as families really do: telling what happened, describing the old house, explaining habits and health, handling a leaking ceiling and a neighbour, weighing money and a risky career decision, disagreeing, apologising, comforting, remembering, advising, and finally deciding together. Every chapter trains one kind of long speech, with the connectors, expressions and idioms that make spoken Kannada flow, and ends with a model monologue to shadow."
+speakers:
+  keshava: { name: "Keshava Hegde (Appa-ajja)", voice: kn-IN-GaganNeural, pitch: "-14Hz", rate: "-8%" }
+  prakash: { name: "Prakash", voice: kn-IN-GaganNeural, pitch: "-4Hz", rate: "+0%" }
+  latha: { name: "Latha", voice: kn-IN-SapnaNeural, pitch: "+0Hz", rate: "+2%" }
+  sushma: { name: "Sushma", voice: kn-IN-SapnaNeural, pitch: "-6Hz", rate: "-2%" }
+  vinay: { name: "Vinay", voice: kn-IN-GaganNeural, pitch: "+6Hz", rate: "+6%" }
+  ananya: { name: "Ananya", voice: kn-IN-SapnaNeural, pitch: "+8Hz", rate: "+4%" }
+  jayanthi: { name: "Jayanthi", voice: kn-IN-SapnaNeural, pitch: "-10Hz", rate: "-6%" }
+  raghavendra: { name: "Raghavendra Shetty", voice: kn-IN-GaganNeural, pitch: "-2Hz", rate: "+4%" }
+  mallesh: { name: "Mallesh", voice: kn-IN-GaganNeural, pitch: "+2Hz", rate: "+8%" }
+  revathi: { name: "Dr. Revathi", voice: kn-IN-SapnaNeural, pitch: "-2Hz", rate: "-2%" }
+  subbanna: { name: "Subbanna", voice: kn-IN-GaganNeural, pitch: "-10Hz", rate: "-6%" }
+  imran: { name: "Imran", voice: kn-IN-GaganNeural, pitch: "+8Hz", rate: "+4%" }

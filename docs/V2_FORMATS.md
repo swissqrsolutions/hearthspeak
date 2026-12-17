@@ -51,3 +51,19 @@ yourturn:                # 6–12 prompts to describe your own house the same wa
 ```
 Word meanings for video lines: content/kannada/gloss/video-<id>.tsv (form<TAB>gloss), same format as the lesson gloss files.
 Audio for "yourturn" model answers: site/kannada/videos/audio/<id>-yt<index>.mp3.
+
+## 4. Answer-the-question drill — content/kannada/questions/lNNN.yaml
+One file per lesson (NNN = lesson number, 3 digits). Questions are answerable from one scene only.
+```yaml
+scenes:
+  s-3:                       # scene id as in the lesson page (the Nth "section", 1-based)
+    - q: "ಶ್ವೇತಾ ಪ್ರದೀಪ್‌ಗೆ ಏನು ತೋರಿಸಿದಳು?"      # question in spoken Kannada
+      q_en: "What did Shwetha show Pradeep?"
+      keys: ["ಟೆಸ್ಟ್|test", "ಸ್ಟ್ರಿಪ್|strip"]       # 0–4 key words/stems a good answer must contain
+      a: "ಪ್ರೆಗ್ನೆನ್ಸಿ ಟೆಸ್ಟ್ ಸ್ಟ್ರಿಪ್ ತೋರಿಸಿದಳು."  # short model answer, spoken style (5–15 words)
+      a_en: "She showed him a pregnancy test strip."
+```
+- 2–4 questions per scene: what/who/where/why/how plus one "your opinion / what would you do" question (`keys: []`).
+- A key may list alternatives separated by `|` (Kannada stem, other spelling, Latin spelling the recogniser may return). Matching is done in Latin transliteration on the stem (final vowel dropped), so any ending matches.
+- Pass mark: >= 1 key for 1-2 keys, >= 2 keys for 3-4 keys; for `keys: []` any answer of >= 4 words counts.
+- Audio (tools/audio/questions.py, Sapna for the question, Gagan for the model answer, rate -10%): site/kannada/NNN/audio/q-<sceneId>-<n>.mp3 and a-<sceneId>-<n>.mp3, n = 1-based position in the scene's list.

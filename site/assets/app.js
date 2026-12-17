@@ -455,7 +455,7 @@
   $$('.line button.spk').forEach(b => b.onclick = async () => {
     const row = b.closest('.line'), i = +row.dataset.i;
     if (spkBusy === row) { HS.speak.stop(); return; }
-    stopAll(); stopDrill();
+    stopAll(); stopDrill(); stopQ();
     const box = HS.fbox(row), target = lineTarget(row);
     spkBusy = row; b.classList.add('active');
     HS.say(box, 'wait', '🎙 Say the line now…');
@@ -477,7 +477,7 @@
   }
   if (drillBtn) drillBtn.onclick = async () => {
     if (drilling) { stopDrill(); stopAll(); return; }
-    stopAll();
+    stopAll(); stopQ();
     if (!HS.speak.ok) { const r0 = $$(`.line[data-page="${page}"]`)[0]; if (r0) HS.say(HS.fbox(r0), 'bad', HS.micHelp({ err: 'unsupported' })); return; }
     drilling = true; drillBtn.classList.add('on'); drillBtn.querySelector('.lbl').textContent = '■ Stop the drill';
     const startPage = page;
@@ -505,6 +505,107 @@
     stopDrill();
   };
   HS.onStop(() => { /* a manual stop of audio does not end the drill by itself */ });
+
+
+  // ---------- 💬 Answer the question: hear a question about this scene, answer aloud, hear a model answer ----------
+  const qBtn = $('#qpage'), qBox = $('#qbox');
+  let qRun = 0, qCmd = null, qWake = null, qOn = false;
+  const latin = t => HS.translit(String(t || '')).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const keyStem = k => { const a = latin(k).replace(/ /g, ''); return a.length > 3 ? a.replace(/[aeiou]+$/, '') : a; };
+  // does what you said contain this key (any one of its "|" alternatives, any ending)?
+  const hasKey = (heardLatin, key) => {
+    const flat = heardLatin.replace(/ /g, ''), toks = heardLatin.split(' ').filter(Boolean);
+    return String(key).split('|').some(alt => {
+      const st = keyStem(alt); if (!st) return false;
+      if (flat.includes(st)) return true;
+      if (st.length < 4) return false;
+      return toks.some(t => HS.speak.similar(t.slice(0, st.length + 1), st) >= 0.8);
+    });
+  };
+  const judge = (q, text) => {
+    const h = latin(text); if (!h) return false;
+    const keys = q.keys || [];
+    if (!keys.length) return h.split(' ').length >= 4;
+    return keys.filter(k => hasKey(h, k)).length >= (keys.length <= 2 ? 1 : 2);
+  };
+  HS.judgeAnswer = judge;
+  function stopQ() {
+    if (!qOn) return;
+    qOn = false; qRun++; qCmd = 'stop'; HS.speak.stop(); if (qWake) qWake();
+    if (qBox) qBox.hidden = true;
+    if (qBtn) { qBtn.classList.remove('on'); qBtn.querySelector('.lbl').textContent = 'Answer questions'; }
+  }
+  async function askOne(card, q, i, n, my) {
+    const $c = s => card.querySelector(s), live = () => my === qRun && !qCmd;
+    $c('.qhead').textContent = `Question ${i + 1} of ${n}`;
+    $c('.qkn').textContent = q.q; $c('.qtr').textContent = HS.translit(q.q);
+    $c('.qen').textContent = q.qe; $c('.qen').hidden = true; $c('.qtogg').textContent = 'Show English';
+    $c('.qans').hidden = true; $c('.qshow').hidden = true;
+    HS.say(card, 'wait', '🔊 Listen to the question…');
+    if (q.qa) await play(q.qa);
+    if (!live()) return;
+    let res = 'manual', heard = '';
+    if (HS.speak.ok) {
+      HS.say(card, 'wait', '🎙 Answer in Kannada…');
+      let early = false;
+      const r = await HS.speak.listen(q.a, 15000, h => {
+        $c('.vcheard').textContent = 'Heard: ' + h.text;
+        if (!early && judge(q, h.text)) { early = true; setTimeout(() => HS.speak.stop(), 1000); }
+      });
+      if (!live()) return;
+      if (r.err) HS.say(card, 'bad', HS.micHelp(r));
+      else { heard = r.text; res = judge(q, r.text) ? 'good' : 'bad'; }
+    }
+    if (res === 'manual') {
+      HS.say(card, 'wait', 'Say your answer aloud, then tap “Show answer”.', heard);
+      $c('.qshow').hidden = false;
+      await new Promise(r => { qWake = r; }); qWake = null;
+      if (!live()) return;
+      $c('.qshow').hidden = true;
+      HS.say(card, 'wait', 'Here is one good answer.');
+    } else if (res === 'good') HS.say(card, 'good', '✓ Good answer', heard ? 'Heard: ' + heard : '');
+    else HS.say(card, 'bad', 'Not quite — here is one good answer', heard ? 'Heard: ' + heard : '');
+    $c('.qakn').textContent = q.a; $c('.qatr').textContent = HS.translit(q.a); $c('.qaen').textContent = q.ae; $c('.qans').hidden = false;
+    if (q.aa) await play(q.aa);
+    if (!live()) return;
+    await sleep(1800);
+  }
+  async function runQ() {
+    const sc = pagesArr[page] && pagesArr[page].sc, list = (sc && (L.questions || {})[sc.id]) || [];
+    if (!list.length) return;
+    stopAll(); stopDrill();
+    qOn = true; const my = ++qRun; qCmd = null;
+    qBtn.classList.add('on'); qBtn.querySelector('.lbl').textContent = '■ Stop questions';
+    qBox.innerHTML = `<div class="vcheck wait qcard"><div class="qhead small"></div><div class="script qkn" dir="ltr"></div><div class="tr qtr"></div>
+      <button class="qtogg qlink" type="button">Show English</button><div class="qen small" hidden></div>
+      <div class="vcmsg"></div><div class="vcheard small"></div>
+      <div class="qans" hidden><div class="small">One good answer</div><div class="script qakn" dir="ltr"></div><div class="tr qatr"></div><div class="qaen small"></div></div>
+      <div class="vcbtns"><button class="qshow" type="button" hidden>Show answer</button><button class="qagain" type="button">↻ Again</button><button class="qskip" type="button">Skip ▶</button><button class="qstop" type="button">■ Stop</button></div></div>`;
+    qBox.hidden = false;
+    const card = qBox.firstElementChild;
+    const cmd = c => () => { qCmd = c; stopAll(); HS.speak.stop(); if (qWake) qWake(); };
+    card.querySelector('.qtogg').onclick = e => { const en = card.querySelector('.qen'); en.hidden = !en.hidden; e.target.textContent = en.hidden ? 'Show English' : 'Hide English'; };
+    card.querySelector('.qshow').onclick = () => { if (qWake) qWake(); };
+    card.querySelector('.qagain').onclick = cmd('again');
+    card.querySelector('.qskip').onclick = cmd('skip');
+    card.querySelector('.qstop').onclick = () => stopQ();
+    qBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    for (let i = 0; i < list.length && my === qRun;) {
+      qCmd = null;
+      await askOne(card, list[i], i, list.length, my);
+      if (my !== qRun) return;
+      if (qCmd === 'again') continue;
+      i++;
+    }
+    if (my === qRun) {
+      qOn = false;
+      qBtn.classList.remove('on'); qBtn.querySelector('.lbl').textContent = 'Answer questions';
+      card.querySelector('.qans').hidden = true; card.querySelector('.vcbtns').hidden = true; card.querySelector('.qtogg').hidden = true; card.querySelector('.qen').hidden = true;
+      card.querySelector('.qkn').textContent = ''; card.querySelector('.qtr').textContent = ''; card.querySelector('.qhead').textContent = '';
+      HS.say(card, 'good', `✓ Done — ${list.length} questions. Tap “Answer questions” to go again.`);
+    }
+  }
+  if (qBtn) qBtn.onclick = () => { if (qOn) stopQ(); else runQ(); };
 
   // ---------- words on this page + the lesson vocabulary ----------
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -557,10 +658,11 @@
   const pkeyPage = 'scenepage:' + L.lang + L.num;
   function show(p, scroll) {
     page = Math.max(0, Math.min(pages - 1, p));
-    stopAll(); hideTip(); stopDrill();
+    stopAll(); hideTip(); stopDrill(); stopQ();
     const isVocab = page === vocabPage;
     for (const el of kids) el.hidden = isVocab || +el.dataset.page !== page;
     $('#lexpage').hidden = !isVocab;
+    { const qs = !isVocab && (L.questions || {})[pagesArr[page].sc.id]; if (qBtn) qBtn.hidden = !(qs && qs.length); }
     for (const id of ['playpage', 'drillpage', 'words', 'donebox']) $('#' + id).hidden = isVocab;
     if (isVocab) buildLex();
     const label = pageLabel(page);

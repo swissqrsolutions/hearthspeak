@@ -1,0 +1,1170 @@
+scenes:
+  s-1:
+    - q: "ರವಿಗೆ ತಿಂಗಳಿಗೆ ಎಷ್ಟು ಸಂಬಳ ಬರುತ್ತೆ?"
+      q_en: "How much salary does Ravi take home a month?"
+      keys: ["ತೊಂಬತ್ತೆಂಟು|tombattentu|98"]
+      a: "ತೊಂಬತ್ತೆಂಟು ಸಾವಿರ ಬರುತ್ತೆ."
+      a_en: "Ninety-eight thousand."
+    - q: "ಅವರು ಈಗ ಎಷ್ಟು ಉಳಿತಾಯ ಮಾಡಿದಾರೆ?"
+      q_en: "How much have they saved now?"
+      keys: ["ಹದಿನೆಂಟು|hadinentu|18"]
+      a: "ಹದಿನೆಂಟು ಲಕ್ಷ ಉಳಿತಾಯ ಮಾಡಿದಾರೆ."
+      a_en: "They have saved eighteen lakh."
+    - q: "ದೀಪಾ ಚಿನ್ನನ ಯಾಕೆ ಮುಟ್ಟೋದು ಬೇಡ ಅಂತ ರವಿ ಹೇಳಿದ?"
+      q_en: "Why did Ravi say not to touch Deepa's gold?"
+      keys: ["ಅಮ್ಮ|amma"]
+      a: "ಅದು ದೀಪಾ ಅಮ್ಮ ಕೊಟ್ಟಿದ್ದು, ಅದಕ್ಕೆ."
+      a_en: "Because her mother gave it to her."
+    - q: "ನೀವು ಹಣ ಉಳಿಸ್ತೀರಾ? ಹೇಗೆ?"
+      q_en: "Do you save money? How? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಾನು ಪ್ರತಿ ತಿಂಗಳು ಸ್ವಲ್ಪ ಉಳಿಸ್ತೀನಿ."
+      a_en: "Yes, I save a little every month."
+  s-2:
+    - q: "ರವಿ ಅಪ್ಪ ಎಷ್ಟು ವರ್ಷ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿಲಿ ಕೆಲಸ ಮಾಡಿದರು?"
+      q_en: "How many years did Ravi's father work at KSRTC?"
+      keys: ["ಮೂವತ್ತೆರಡು|moovatteradu|32"]
+      a: "ಮೂವತ್ತೆರಡು ವರ್ಷ ಕೆಲಸ ಮಾಡಿದರು."
+      a_en: "Thirty-two years."
+    - q: "ರವಿ ಅಮ್ಮ ಸೈಟು ಯಾವ ಕಡೆ ಮುಖ ಇರಬೇಕು ಅಂತ ಹೇಳಿದರು?"
+      q_en: "Which way did Ravi's mother say the plot should face?"
+      keys: ["ಪೂರ್ವ|poorva|east|ಈಸ್ಟ್"]
+      a: "ಪೂರ್ವಕ್ಕೆ ಮುಖ ಇರಬೇಕು ಅಂದರು."
+      a_en: "She said it should face east."
+    - q: "ಸಾಲ ಮಾಡಿ ಮನೆ ಕಟ್ಟೋದು ಸರಿನಾ?"
+      q_en: "Is it right to take a loan and build a house? (your opinion)"
+      keys: []
+      a: "ಬ್ಯಾಂಕ್ ಸಾಲ ಆದ್ರೆ ಪರವಾಗಿಲ್ಲ, ಆದ್ರೆ ಜಾಗ್ರತೆ ಬೇಕು."
+      a_en: "A bank loan is fine, but one must be careful."
+  s-3:
+    - q: "ಸೈಟಿಗೆ ಲೋನ್ ಯಾವ ಲೇಔಟ್‌ನಲ್ಲಿ ಮಾತ್ರ ಸಿಗುತ್ತೆ?"
+      q_en: "In which layouts only does a plot loan get given?"
+      keys: ["ಅಪ್ರೂವ್ಡ್|approved|ಅನುಮೋದನೆ"]
+      a: "ಅಪ್ರೂವ್ಡ್ ಲೇಔಟ್‌ನಲ್ಲಿ ಮಾತ್ರ."
+      a_en: "Only in approved layouts."
+    - q: "ಸೈಟಿನ ಬೆಲೆಯಲ್ಲಿ ಎಷ್ಟು ಪರ್ಸೆಂಟ್ ಲೋನ್ ಸಿಗುತ್ತೆ?"
+      q_en: "What percentage of the plot price can you borrow?"
+      keys: ["ಎಪ್ಪತ್ತು|70|ಎಪ್ಪತ್ತೈದು|75|seventy"]
+      a: "ಎಪ್ಪತ್ತರಿಂದ ಎಪ್ಪತ್ತೈದು ಪರ್ಸೆಂಟ್."
+      a_en: "Seventy to seventy-five percent."
+    - q: "ಲೋನ್‌ಗೆ ಬ್ಯಾಂಕ್ ಯಾವ ಸ್ಕೋರ್ ನೋಡುತ್ತೆ?"
+      q_en: "Which score does the bank look at for the loan?"
+      keys: ["ಸಿಬಿಲ್|cibil"]
+      a: "ಸಿಬಿಲ್ ಸ್ಕೋರ್ ನೋಡುತ್ತೆ, ಏಳುನೂರೈವತ್ತರ ಮೇಲೆ ಇದ್ರೆ ಒಳ್ಳೇದು."
+      a_en: "The CIBIL score; above 750 is good."
+    - q: "ನೀವು ದೊಡ್ಡ ಇಎಂಐ ಕಟ್ಟೋಕೆ ರೆಡಿನಾ?"
+      q_en: "Would you be ready to pay a big EMI? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಾನು ಆರಾಮಾಗಿ ಕಟ್ಟೋಷ್ಟೇ ಸಾಲ ತಗೊಳ್ತೀನಿ."
+      a_en: "No, I take only as much loan as I can pay comfortably."
+  s-4:
+    - q: "ಬ್ರೋಕರ್ ಹೆಸರೇನು?"
+      q_en: "What is the broker's name?"
+      keys: ["ಲೋಕೇಶ್|lokesh"]
+      a: "ಬ್ರೋಕರ್ ಹೆಸರು ಲೋಕೇಶ್."
+      a_en: "The broker's name is Lokesh."
+    - q: "ಬ್ರೋಕರ್ ಹತ್ರ ಯಾವ ಎರಡು ಸೈಟು ಇತ್ತು?"
+      q_en: "Which two plots did the broker have?"
+      keys: ["ಹೊಸಕೋಟೆ|hoskote", "ಕೆಂಗೇರಿ|kengeri"]
+      a: "ಒಂದು ಹೊಸಕೋಟೆ ಹತ್ರ, ಒಂದು ಕೆಂಗೇರಿ ಹತ್ರ."
+      a_en: "One near Hoskote, one near Kengeri."
+    - q: "ರವಿ ಬ್ರೋಕರ್‌ಗೆ ಏನು ತರೋಕೆ ಹೇಳಿದ?"
+      q_en: "What did Ravi ask the broker to bring?"
+      keys: ["ದಾಖಲೆ|daakhale|ಕಾಪಿ|copy"]
+      a: "ಎರಡೂ ಸೈಟಿನ ದಾಖಲೆಗಳ ಕಾಪಿ ತರೋಕೆ ಹೇಳಿದ."
+      a_en: "He asked him to bring copies of both plots' documents."
+    - q: "ಬ್ರೋಕರ್ ಮಾತು ನೀವು ನಂಬ್ತೀರಾ?"
+      q_en: "Do you trust a broker's word? (your opinion)"
+      keys: []
+      a: "ಪೂರ್ತಿ ನಂಬಲ್ಲ, ನಾನೇ ದಾಖಲೆ ನೋಡ್ತೀನಿ."
+      a_en: "Not fully; I check the documents myself."
+  s-5:
+    - q: "ಹೊಸಕೋಟೆ ಸೈಟಿಗೆ ಸ್ಕ್ವೇರ್ ಫೀಟ್ ರೇಟ್ ಎಷ್ಟು?"
+      q_en: "What is the per-square-foot rate of the Hoskote plot?"
+      keys: ["ಎರಡು ಸಾವಿರದ ಎಂಟುನೂರು|2800|ಎಂಟುನೂರು"]
+      a: "ಸ್ಕ್ವೇರ್ ಫೀಟ್‌ಗೆ ಎರಡು ಸಾವಿರದ ಎಂಟುನೂರು."
+      a_en: "Two thousand eight hundred a square foot."
+    - q: "ರವಿ ಯಾಕೆ ಆ ಸೈಟು ಬೇಡ ಅಂದ?"
+      q_en: "Why did Ravi say no to that plot?"
+      keys: ["ಅಪ್ರೂವಲ್|approval|ಅಪ್ರೂವ್|ಕನ್ವರ್ಷನ್|conversion|ಜಿಪಿಎ|gpa"]
+      a: "ಅಪ್ರೂವಲ್ ಇಲ್ಲ, ಕನ್ವರ್ಷನ್ ಆಗಿಲ್ಲ, ಜಿಪಿಎ ಮೇಲೆ ಮಾರಾಟ."
+      a_en: "No approval, no conversion, and the sale is on a GPA."
+    - q: "ದೀಪಾ ಅಪ್ಪ ಏನು ಹೇಳ್ತಾರೆ ಅಂತ ಹೇಳಿದಳು?"
+      q_en: "What did Deepa say her father-in-law always says?"
+      keys: ["ಅತಿ ಆಸೆ|ati aase|ಗತಿ ಕೇಡು|gati kedu|ಆಸೆ"]
+      a: "'ಅತಿ ಆಸೆ ಗತಿ ಕೇಡು' ಅಂತ ಹೇಳ್ತಾರೆ."
+      a_en: "'Too much greed leads to ruin.'"
+    - q: "ತುಂಬಾ ಕಮ್ಮಿ ಬೆಲೆಗೆ ಸಿಕ್ರೆ ನೀವು ಕೊಳ್ತೀರಾ?"
+      q_en: "If something is offered very cheap, would you buy it? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕಮ್ಮಿ ಬೆಲೆಗೆ ಏನೋ ಕಾರಣ ಇರುತ್ತೆ."
+      a_en: "No, a low price always has a reason."
+  s-6:
+    - q: "ಸೈಟಿನ ನಂಬರ್ ಎಷ್ಟು?"
+      q_en: "What is the site number?"
+      keys: ["ನಲವತ್ತೇಳು|nalavattelu|47"]
+      a: "ನಲವತ್ತೇಳನೇ ನಂಬರ್ ಸೈಟು."
+      a_en: "Site number forty-seven."
+    - q: "ಓನರ್ ಎಷ್ಟು ಲಕ್ಷ ಹೇಳ್ತಿದಾರೆ?"
+      q_en: "How many lakh is the owner asking?"
+      keys: ["ಐವತ್ತಾರು|aivattaru|56"]
+      a: "ಐವತ್ತಾರು ಲಕ್ಷ ಹೇಳ್ತಿದಾರೆ."
+      a_en: "Fifty-six lakh."
+    - q: "ರವಿ ಟೇಪ್ ಹಾಕಿ ಅಳತೆ ನೋಡಿದಾಗ ಏನು ಸಿಕ್ತು?"
+      q_en: "What did Ravi find when he measured with the tape?"
+      keys: ["ಅರ್ಧ ಅಡಿ|ardha adi|ಮೂವತ್ತೊಂಬತ್ತೂವರೆ|39.5|ಕಮ್ಮಿ"]
+      a: "ಒಂದು ಬದಿ ಅರ್ಧ ಅಡಿ ಕಮ್ಮಿ ಇತ್ತು."
+      a_en: "One side was half a foot short."
+    - q: "ಸೈಟು ಕೊಳ್ಳೋ ಮುಂಚೆ ನೀವು ಏನೇನು ನೋಡ್ತೀರಾ?"
+      q_en: "What would you check before buying a plot? (your opinion)"
+      keys: []
+      a: "ನಾನು ದಾಖಲೆ, ರೋಡು, ನೀರು ಎಲ್ಲಾ ನೋಡ್ತೀನಿ."
+      a_en: "I check the documents, road, water, everything."
+  s-7:
+    - q: "ಬ್ರೋಕರ್ ಕಮಿಷನ್ ಎಷ್ಟು ಪರ್ಸೆಂಟ್?"
+      q_en: "What percentage is the broker's commission?"
+      keys: ["ಒಂದು ಪರ್ಸೆಂಟ್|ondu percent|1|one"]
+      a: "ಒಂದು ಪರ್ಸೆಂಟ್."
+      a_en: "One percent."
+    - q: "ಬ್ರೋಕರ್ ಯಾವ ಐಡಿಯಾ ಕೊಟ್ಟ?"
+      q_en: "What idea did the broker suggest?"
+      keys: ["ಕ್ಯಾಶ್|cash", "ಗೈಡೆನ್ಸ್|guidance"]
+      a: "ಡೀಡ್‌ನಲ್ಲಿ ಗೈಡೆನ್ಸ್ ವ್ಯಾಲ್ಯೂ ತೋರಿಸಿ, ಉಳಿದಿದ್ದು ಕ್ಯಾಶ್ ಕೊಡೋಕೆ."
+      a_en: "Show only guidance value in the deed and pay the rest in cash."
+    - q: "ರವಿ ಕ್ಯಾಶ್ ಯಾಕೆ ಬೇಡ ಅಂದ?"
+      q_en: "Why did Ravi refuse cash?"
+      keys: ["ಲೋನ್|loan|ಕಮ್ಮಿ|kammi", "ದಾಖಲೆ|daakhale|document"]
+      a: "ಲೋನ್ ಕಮ್ಮಿ ಸಿಗುತ್ತೆ, ಕ್ಯಾಶ್‌ಗೆ ದಾಖಲೆ ಇರಲ್ಲ."
+      a_en: "The loan would be less, and there would be no record of cash."
+    - q: "ಕ್ಯಾಶ್ ಕೊಡಿ ಅಂದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಿ?"
+      q_en: "If someone asks for cash payment, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಬೇಡ ಅಂತೀನಿ, ಎಲ್ಲಾ ಬ್ಯಾಂಕ್ ಮೂಲಕ ಕೊಡ್ತೀನಿ."
+      a_en: "I say no; I pay everything through the bank."
+  s-8:
+    - q: "ಅನನ್ಯಾಗೆ ಯಾವ ರೂಮ್ ಬೇಕು?"
+      q_en: "What kind of room does Ananya want?"
+      keys: ["ಕಿಟಕಿ|kitaki|window", "ಸಪರೇಟ್|separate"]
+      a: "ಕಿಟಕಿ ಇರೋ ಸಪರೇಟ್ ರೂಮ್ ಬೇಕು."
+      a_en: "A separate room with a window."
+    - q: "ವಾಸ್ತು ಪ್ರಕಾರ ಸಂಪ್ ಎಲ್ಲಿ ಬರಬೇಕು?"
+      q_en: "According to Vastu, where should the sump go?"
+      keys: ["ಈಶಾನ್ಯ|eeshaanya|northeast"]
+      a: "ಈಶಾನ್ಯ ಮೂಲೇಲಿ ಬರಬೇಕು."
+      a_en: "In the northeast corner."
+    - q: "ರವಿ ಅಪ್ಪ ಯಾವ ಗಾದೆ ಹೇಳಿದರು?"
+      q_en: "Which proverb did Ravi's father say?"
+      keys: ["ಬೆಳ್ಳಗಿರೋದೆಲ್ಲಾ|bellagirodella|ಹಾಲಲ್ಲ|haalalla|ಹಾಲು"]
+      a: "'ಬೆಳ್ಳಗಿರೋದೆಲ್ಲಾ ಹಾಲಲ್ಲ' ಅಂತ ಹೇಳಿದರು."
+      a_en: "'All that is white isn't milk.'"
+    - q: "ಮನೆ ಕಟ್ಟೋವಾಗ ವಾಸ್ತು ಮುಖ್ಯನಾ, ಲೆಕ್ಕ ಮುಖ್ಯನಾ?"
+      q_en: "When building a house, is Vastu or budget more important? (your opinion)"
+      keys: []
+      a: "ನನ್ ಪ್ರಕಾರ ಲೆಕ್ಕ ಮುಖ್ಯ, ಆಮೇಲೆ ವಾಸ್ತು."
+      a_en: "In my opinion the budget is first, then Vastu."
+  s-9:
+    - q: "ಕೃಷ್ಣಪ್ಪ ಇಲ್ಲಿ ಎಷ್ಟು ವರ್ಷದಿಂದ ಇದಾರೆ?"
+      q_en: "How many years has Krishnappa lived here?"
+      keys: ["ಹದಿನೈದು|hadinaidu|15"]
+      a: "ಹದಿನೈದು ವರ್ಷದಿಂದ ಇದಾರೆ."
+      a_en: "For fifteen years."
+    - q: "ಇಲ್ಲಿನ ದೊಡ್ಡ ತೊಂದರೆ ಏನು?"
+      q_en: "What is the big problem here?"
+      keys: ["ನೀರು|neeru|water"]
+      a: "ನೀರು, ಬೋರ್‌ವೆಲ್ ಒಣಗಿ ಹೋಗುತ್ತೆ."
+      a_en: "Water; the borewell dries up."
+    - q: "ಕೃಷ್ಣಪ್ಪ ಯಾವ ಗುಟ್ಟು ಹೇಳಿದರು?"
+      q_en: "What secret did Krishnappa tell them?"
+      keys: ["ಗಡಿ|gadi", "ಜಗಳ|jagala"]
+      a: "ಹಳೇ ಗಡಿ ಜಗಳ ಇತ್ತು ಅಂತ ಹೇಳಿದರು."
+      a_en: "He said there was an old boundary dispute."
+    - q: "ಹೊಸ ನೆರೆಯವರು ಮೊದಲ ದಿನ ನಿಮಗೆ ಸತ್ಯ ಹೇಳಿದ್ರೆ ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would you feel if a new neighbour told you the truth on day one? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಖುಷಿ ಆಗುತ್ತೆ, ಅವರು ಒಳ್ಳೆಯವರು ಅಂತ ಗೊತ್ತಾಗುತ್ತೆ."
+      a_en: "I would be happy; I would know they are good people."
+  s-10:
+    - q: "ಕೊನೆಗೆ ಸೈಟಿನ ಬೆಲೆ ಎಷ್ಟಕ್ಕೆ ಒಪ್ಪಿದರು?"
+      q_en: "At what price did they finally agree?"
+      keys: ["ಐವತ್ಮೂರೂವರೆ|53.5|ಐವತ್ಮೂರು|ಐವತ್ತೂರೂವರೆ"]
+      a: "ಐವತ್ಮೂರೂವರೆ ಲಕ್ಷಕ್ಕೆ ಒಪ್ಪಿದರು."
+      a_en: "At fifty-three and a half lakh."
+    - q: "ಚಂದ್ರಶೇಖರ್ ಮೊದಲು ಏನು ಕೆಲಸ ಮಾಡ್ತಿದ್ದರು ಅಂತ ನಾಗರಾಜ್ ಹೇಳಿದರು?"
+      q_en: "What job did Nagaraj say he did for 32 years?"
+      keys: ["ಕಂಡಕ್ಟರ್|conductor"]
+      a: "ನಾಗರಾಜ್ ಮೂವತ್ತೆರಡು ವರ್ಷ ಕಂಡಕ್ಟರ್ ಆಗಿದ್ದರು."
+      a_en: "Nagaraj was a conductor for thirty-two years."
+    - q: "ರವಿಯ ಷರತ್ತು ಏನು?"
+      q_en: "What was Ravi's condition?"
+      keys: ["ಲಾಯರ್|lawyer|ವಕೀಲ", "ಬ್ಯಾಂಕ್|bank"]
+      a: "ಲಾಯರ್ ದಾಖಲೆ ಕ್ಲಿಯರ್ ಮಾಡ್ಬೇಕು, ಪೇಮೆಂಟ್ ಬ್ಯಾಂಕ್ ಮೂಲಕ."
+      a_en: "The lawyer must clear the documents, and payment through the bank."
+    - q: "ನಿಮ್ಮ ಸ್ವಂತ ಮನೆ ಕನಸು ಏನು?"
+      q_en: "What is your dream of your own house? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ತೋಟ ಇರೋ ಸಣ್ಣ ಮನೆ ಬೇಕು."
+      a_en: "I want a small house with a garden."
+  s-11:
+    - q: "ರವಿ ಯಾವ ವಕೀಲರ ಹತ್ರ ದಾಖಲೆ ತೋರಿಸ್ತಾನೆ?"
+      q_en: "Which lawyer will Ravi show the documents to?"
+      keys: ["ರಾಘವೇಂದ್ರ|raghavendra|ರಾವ್"]
+      a: "ರಾಘವೇಂದ್ರ ರಾವ್ ಅವರ ಹತ್ರ."
+      a_en: "To Raghavendra Rao."
+    - q: "ವಕೀಲರ ಫೀಸ್ ಎಷ್ಟು ಆಗ್ಬೋದು?"
+      q_en: "How much could the lawyer's fee be?"
+      keys: ["ಹದಿನೈದು|15|ಇಪ್ಪತ್ತು|20"]
+      a: "ಹದಿನೈದರಿಂದ ಇಪ್ಪತ್ತು ಸಾವಿರ."
+      a_en: "Fifteen to twenty thousand."
+    - q: "'ನಿಧಾನವೇ ಪ್ರಧಾನ' ಅಂದ್ರೆ ಏನು?"
+      q_en: "What does 'nidhaanave pradhaana' mean?"
+      keys: ["ನಿಧಾನ|nidhaana|slow"]
+      a: "ನಿಧಾನವಾಗಿ ಯೋಚನೆ ಮಾಡಿ ಮಾಡೋದು ಮುಖ್ಯ."
+      a_en: "Doing things slowly and carefully is what matters."
+  s-12:
+    - q: "ವಕೀಲರು ಎಷ್ಟು ವರ್ಷದ ದಾಖಲೆ ನೋಡ್ತಾರೆ?"
+      q_en: "How many years of records does the lawyer check?"
+      keys: ["ಮೂವತ್ತು|moovattu|30"]
+      a: "ಮೂವತ್ತು ವರ್ಷದ ದಾಖಲೆ ನೋಡ್ತಾರೆ."
+      a_en: "He checks thirty years of records."
+    - q: "ಇಸಿಯಲ್ಲಿ ವಕೀಲರಿಗೆ ಏನು ಕಾಣಿಸ್ತು?"
+      q_en: "What did the lawyer notice in the EC?"
+      keys: ["ಅಡಮಾನ|adamaana|mortgage|ಸಾಲ|saala"]
+      a: "ಸೈಟನ್ನ ಬ್ಯಾಂಕಲ್ಲಿ ಅಡಮಾನ ಇಟ್ಟು ಸಾಲ ತಗೊಂಡಿದ್ರು."
+      a_en: "The site had been mortgaged at a bank for a loan."
+    - q: "ಅದಕ್ಕೆ ಕೊನೆಗೆ ಏನು ಸಿಕ್ತು?"
+      q_en: "In the end, what document turned up for that?"
+      keys: ["ರಿಲೀಸ್|release|ಡೀಡ್|deed"]
+      a: "ರಿಲೀಸ್ ಡೀಡ್ ಸಿಕ್ತು, ಇಪ್ಪತ್ತೊಂದರಲ್ಲೇ ಸಾಲ ತೀರಿಸಿದ್ರು."
+      a_en: "The release deed turned up; the loan was cleared in 2021."
+    - q: "ಅವಸರ ಮಾಡಿ ಅಡ್ವಾನ್ಸ್ ಕೊಟ್ರೆ ಏನಾಗುತ್ತೆ?"
+      q_en: "What happens if you rush and pay the advance? (your opinion)"
+      keys: []
+      a: "ದಾಖಲೆ ನೋಡದೆ ಕೊಟ್ರೆ ಮೋಸ ಹೋಗ್ಬಹುದು."
+      a_en: "If you pay without checking documents you can be cheated."
+  s-13:
+    - q: "ಅಗ್ರಿಮೆಂಟ್‌ನಲ್ಲಿ ಸೈಟಿನ ಬೆಲೆ ಎಷ್ಟು?"
+      q_en: "What is the plot's price in the agreement?"
+      keys: ["ಐವತ್ಮೂರು|ಐವತ್ತಮೂರು|53"]
+      a: "ಐವತ್ಮೂರೂವರೆ ಲಕ್ಷ."
+      a_en: "Fifty-three and a half lakh."
+    - q: "ರವಿ ಮುಂಗಡ ಎಷ್ಟು ಕೊಟ್ಟ, ಹೇಗೆ ಕೊಟ್ಟ?"
+      q_en: "How much advance did Ravi pay, and how?"
+      keys: ["ಐದು ಲಕ್ಷ|5|ಆರ್‌ಟಿಜಿಎಸ್|rtgs|ಬ್ಯಾಂಕ್|bank"]
+      a: "ಐದು ಲಕ್ಷ ಆರ್‌ಟಿಜಿಎಸ್ ಮೂಲಕ ಕೊಟ್ಟ."
+      a_en: "Five lakh by RTGS."
+    - q: "ಲೋಕೇಶ್ ಏನು ಸಜೆಷನ್ ಕೊಟ್ಟ, ರವಿ ಏನು ಅಂದ?"
+      q_en: "What did Lokesh suggest, and what did Ravi say?"
+      keys: ["ಕ್ಯಾಶ್|cash", "ಪ್ರೂಫ್|proof|ಬ್ಯಾಂಕ್|bank"]
+      a: "ಕ್ಯಾಶ್ ಕೊಡೋಣ ಅಂದ, ರವಿ ಬೇಡ ಅಂದ, ಕ್ಯಾಶ್‌ಗೆ ಪ್ರೂಫ್ ಇರಲ್ಲ."
+      a_en: "He suggested cash; Ravi said no, cash has no proof."
+    - q: "ಬರೆದು ಸಹಿ ಹಾಕೋದು ಯಾಕೆ ಮುಖ್ಯ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತೆ?"
+      q_en: "Why do you think a written, signed agreement matters? (your opinion)"
+      keys: []
+      a: "ಬರೆದಿದ್ರೆ ಆಮೇಲೆ ಜಗಳ ಆಗಲ್ಲ, ಎಲ್ರಿಗೂ ಗೊತ್ತಿರುತ್ತೆ."
+      a_en: "If it is written there is no quarrel later; everyone knows."
+  s-14:
+    - q: "ಸೈಟಿಗೆ ಬ್ಯಾಂಕ್ ಎಷ್ಟು ಲೋನ್ ಕೊಡ್ತು?"
+      q_en: "How much loan did the bank give for the site?"
+      keys: ["ನಲವತ್ತು|40|forty"]
+      a: "ನಲವತ್ತು ಲಕ್ಷ."
+      a_en: "Forty lakh."
+    - q: "ಬಡ್ಡಿ ದರ ಫಿಕ್ಸ್ಡಾ, ಫ್ಲೋಟಿಂಗಾ?"
+      q_en: "Is the interest rate fixed or floating?"
+      keys: ["ಫ್ಲೋಟಿಂಗ್|floating"]
+      a: "ಫ್ಲೋಟಿಂಗ್, ಸುಮಾರು ಎಂಟೂವರೆ ಪರ್ಸೆಂಟ್."
+      a_en: "Floating, about eight and a half percent."
+    - q: "ಬ್ಯಾಂಕ್ ಯಾವುದಕ್ಕೆ ಸಾಲ ಕೊಡಲ್ಲ?"
+      q_en: "What does the bank not lend for?"
+      keys: ["ಸ್ಟ್ಯಾಂಪ್|stamp", "ರಿಜಿಸ್ಟ್ರೇಷನ್|registration"]
+      a: "ಸ್ಟ್ಯಾಂಪ್ ಡ್ಯೂಟಿ, ರಿಜಿಸ್ಟ್ರೇಷನ್ ಫೀಗೆ ಕೊಡಲ್ಲ."
+      a_en: "Not for stamp duty and registration fee."
+    - q: "ತುರ್ತು ಖರ್ಚಿಗೆ ನೀವು ಹಣ ಇಟ್ಟಿರ್ತೀರಾ?"
+      q_en: "Do you keep money aside for emergencies? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸ್ವಲ್ಪ ದುಡ್ಡು ಯಾವಾಗ್ಲೂ ಬೇರೆ ಇಟ್ಟಿರ್ತೀನಿ."
+      a_en: "Yes, I always keep a little money aside."
+  s-15:
+    - q: "ರಿಜಿಸ್ಟ್ರೇಷನ್‌ಗೆ ಸ್ಲಾಟ್ ಹೇಗೆ ಬುಕ್ ಮಾಡಿದ್ರು?"
+      q_en: "How did they book the registration slot?"
+      keys: ["ಆನ್‌ಲೈನ್|online"]
+      a: "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಬುಕ್ ಮಾಡಿದ್ರು."
+      a_en: "They booked it online."
+    - q: "ಗುಮಾಸ್ತ ಏನು ಕೇಳಿದ, ನಾಗರಾಜ್ ಏನು ಹೇಳಿದರು?"
+      q_en: "What did the clerk hint at, and what did they answer?"
+      keys: ["ಬೇಡ|beda", "ನಿಯಮ|niyama|ರಸೀದಿ|rasidi"]
+      a: "ಲಂಚ ಕೇಳಿದ, ಬೇಡ ಅಂದ್ರು, ನಿಯಮ ಪ್ರಕಾರ ಆಗ್ಲಿ ಅಂದ್ರು."
+      a_en: "The clerk hinted at a bribe; they said no, let it be by the rules."
+    - q: "ಮಾರಾಟಗಾರರ ಗುರುತಿಗೆ ಏನು ಬಳಸಿದ್ರು?"
+      q_en: "What was used to verify the seller's identity?"
+      keys: ["ಆಧಾರ್|aadhaar|ಬೆರಳಚ್ಚು|beralachchu|ಫೋಟೋ|photo"]
+      a: "ಆಧಾರ್ ಇ-ಕೆವೈಸಿ, ಬೆರಳಚ್ಚು, ಫೋಟೋ."
+      a_en: "Aadhaar e-KYC, fingerprint and photo."
+    - q: "ಸರ್ಕಾರಿ ಕಚೇರೀಲಿ ಲಂಚ ಕೇಳಿದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಿ?"
+      q_en: "If asked for a bribe at a government office, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಕೊಡಲ್ಲ, ಕಾಯ್ತೀನಿ, ನಿಯಮ ಪ್ರಕಾರ ಆಗ್ಬೇಕು."
+      a_en: "I won't give; I'll wait. It must be done by the rules."
+  s-16:
+    - q: "ಚಂದ್ರಶೇಖರ್ ಯಾಕೆ ಸೈಟು ಮಾರ್ತಿದ್ದಾರೆ?"
+      q_en: "Why is Chandrashekar selling the site?"
+      keys: ["ಮಗಳು|magalu|daughter", "ಆಸ್ಪತ್ರೆ|aaspatre|ಕಿಡ್ನಿ|kidney"]
+      a: "ಮಗಳಿಗೆ ಕಿಡ್ನಿ ಟ್ರಾನ್ಸ್‌ಪ್ಲಾಂಟ್ ಬೇಕು, ಆಸ್ಪತ್ರೆ ಖರ್ಚಿಗೆ."
+      a_en: "His daughter needs a kidney transplant, for hospital costs."
+    - q: "ಅವರ ಹೆಂಡತಿ ಈಗ ಎಲ್ಲಿ?"
+      q_en: "Where is his wife now?"
+      keys: ["ಹೋಗಿ|hogi|ತೀರಿ|teeri|ಇಲ್ಲ|illa"]
+      a: "ಅವರ ಹೆಂಡತಿ ಹೋಗಿ ಆರು ವರ್ಷ ಆಯ್ತು."
+      a_en: "His wife passed away six years ago."
+    - q: "ಚಂದ್ರಶೇಖರ್ ರವಿಗೆ ಏನು ಕೇಳಿದರು?"
+      q_en: "What did Chandrashekar ask Ravi for?"
+      keys: ["ಗೃಹಪ್ರವೇಶ|gruhapravesha|ಕರೀರಿ|kareeri"]
+      a: "ಗೃಹಪ್ರವೇಶಕ್ಕೆ ಕರೀರಿ ಅಂತ ಕೇಳಿದರು."
+      a_en: "He asked to be invited to the housewarming."
+  s-17:
+    - q: "ಖಾತಾ ವರ್ಗಾವಣೆ ಎಷ್ಟು ದಿನದಲ್ಲಿ ಆಯ್ತು?"
+      q_en: "In how many days was the khata transferred?"
+      keys: ["ಮೂರು ವಾರ|mooru vaara|ಮೂರು|three"]
+      a: "ಮೂರೇ ವಾರದಲ್ಲಿ ಆಯ್ತು."
+      a_en: "In just three weeks."
+    - q: "ಇ-ಖಾತಾದಲ್ಲಿ ಈಗ ಯಾರ ಹೆಸರು ಇದೆ?"
+      q_en: "Whose name is now on the e-khata?"
+      keys: ["ರವಿ|ravi"]
+      a: "ರವಿ ಹೆಸರು ಇದೆ."
+      a_en: "Ravi's name."
+    - q: "ಅನನ್ಯಾ ಏನು ಕೇಳಿದಳು?"
+      q_en: "What did Ananya ask?"
+      keys: ["ಟೇಬಲ್|table|ಓದೋಕೆ|odoke"]
+      a: "ಓದೋಕೆ ಒಂದು ಟೇಬಲ್ ಜಾಗ ಇರುತ್ತಾ ಅಂತ ಕೇಳಿದಳು."
+      a_en: "Whether there will be space for a study table."
+    - q: "ಸ್ವಂತ ಜಾಗ ಸಿಕ್ಕಿದಾಗ ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would you feel on getting your own land? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಖುಷಿ ಆಗುತ್ತೆ, ಆದ್ರೆ ಜವಾಬ್ದಾರಿನೂ ಜಾಸ್ತಿ."
+      a_en: "Very happy, but the responsibility is greater too."
+  s-18:
+    - q: "ಆರ್ಕಿಟೆಕ್ಟ್ ಸೈಟಲ್ಲಿ ಯಾವ ಮಹಡಿ ಪ್ಲಾನ್ ಹೇಳಿದರು?"
+      q_en: "What floor plan did the architect describe for the site?"
+      keys: ["ಸ್ಟಿಲ್ಟ್|stilt", "ಗ್ರೌಂಡ್|ground", "ಟು|two|ಎರಡು"]
+      a: "ಸ್ಟಿಲ್ಟ್ ಪ್ಲಸ್ ಗ್ರೌಂಡ್ ಪ್ಲಸ್ ಟು."
+      a_en: "Stilt plus ground plus two."
+    - q: "ಸೆಟ್‌ಬ್ಯಾಕ್ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is a setback?"
+      keys: ["ಖಾಲಿ|khaali|empty", "ಜಾಗ|jaaga"]
+      a: "ಸೈಟಿನ ಸುತ್ತ ಖಾಲಿ ಬಿಡೋ ಜಾಗ."
+      a_en: "The open space left around the site."
+    - q: "ರವಿ ಮತ್ತು ದೀಪಾ ಪ್ಲಾನ್ ಬಗ್ಗೆ ಏನು ತೀರ್ಮಾನ ಮಾಡಿದರು?"
+      q_en: "What did Ravi and Deepa decide about the plan?"
+      keys: ["ಪ್ಲಾನ್|plan", "ಏಳುನೂರು|700|ಅಷ್ಟೇ|ashte"]
+      a: "ಪ್ಲಾನ್ ಏನು ಹೇಳುತ್ತೋ ಅಷ್ಟೇ ಕಟ್ಟಿಸೋಣ ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದರು."
+      a_en: "They decided to build only what the plan says."
+    - q: "ನಿಯಮ ಮೀರಿ ಕಟ್ಟೋದು ಸರಿನಾ?"
+      q_en: "Is it right to build beyond the rules? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಆಮೇಲೆ ತೊಂದರೆ ಆಗುತ್ತೆ."
+      a_en: "No, it causes trouble later."
+  s-19:
+    - q: "ಸಂಪ್ ಎಲ್ಲಿ ಇರುತ್ತೆ, ಎಷ್ಟು ಲೀಟರ್?"
+      q_en: "Where will the sump be and how many litres?"
+      keys: ["ಈಶಾನ್ಯ|eeshaanya", "ಹತ್ತು ಸಾವಿರ|10000|10,000"]
+      a: "ಈಶಾನ್ಯದಲ್ಲಿ, ಹತ್ತು ಸಾವಿರ ಲೀಟರ್."
+      a_en: "In the north-east, ten thousand litres."
+    - q: "ದೀಪಾಗೆ ಅಡುಗೆ ಮನೆ ಬಗ್ಗೆ ಏನು ಚಿಂತೆ?"
+      q_en: "What was Deepa's worry about the kitchen?"
+      keys: ["ಫ್ರಿಜ್|fridge", "ಅಡುಗೆ ಮನೆ|aduge mane|ಚಿಕ್ಕ|chikka"]
+      a: "ಅಡುಗೆ ಮನೆ ಚಿಕ್ಕದಾದ್ರೆ ಫ್ರಿಜ್ ಎಲ್ಲಿಡೋದು ಅಂತ."
+      a_en: "If the kitchen is smaller, where will the fridge go?"
+    - q: "ಮಳೆನೀರು ಕೊಯ್ಲು ಕಡ್ಡಾಯನಾ?"
+      q_en: "Is rainwater harvesting compulsory?"
+      keys: ["ಹೌದು|houdu|ಕಡ್ಡಾಯ|kaddaaya"]
+      a: "ಹೌದು, ಕಾನೂನು ಪ್ರಕಾರ ಕಡ್ಡಾಯ."
+      a_en: "Yes, it is compulsory by law."
+    - q: "ನಿಮ್ ಮನೇಲಿ ನೀರು ಉಳಿಸೋಕೆ ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do at home to save water? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅನಾವಶ್ಯಕ ನೀರು ಬಳಸಲ್ಲ, ಟ್ಯಾಪ್ ಬಂದ್ ಮಾಡ್ತೀನಿ."
+      a_en: "I don't waste water; I close the tap."
+  s-20:
+    - q: "ಮನೆ ಕಟ್ಟೋ ಮುಂಚೆ ಯಾವ ಎರಡು ಕೆಲಸ ಮಾಡ್ಬೇಕು?"
+      q_en: "Which two things must be done before building?"
+      keys: ["ಮಣ್ಣು|mannu|soil", "ಎಂಜಿನಿಯರ್|engineer"]
+      a: "ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮಾಡಿಸ್ಬೇಕು, ಸ್ಟ್ರಕ್ಚರಲ್ ಎಂಜಿನಿಯರ್ ಬೇಕು."
+      a_en: "A soil test, and a structural engineer."
+    - q: "ಆರ್ಕಿಟೆಕ್ಟ್ ಯಾವ ದಾರೀಲಿ ಅಪ್ರೂವಲ್ ಹಾಕೋಣ ಅಂದರು?"
+      q_en: "In what way did the architect say to apply for approval?"
+      keys: ["ಸರಿಯಾದ|sariyaada|ಪೂರ್ತಿ|poorti"]
+      a: "ಪೂರ್ತಿ ಸರಿಯಾದ ಡ್ರಾಯಿಂಗ್ಸ್ ಹಾಕಿ, ಸರಿಯಾದ ದಾರಿಯಲ್ಲಿ."
+      a_en: "With fully correct drawings, the proper way."
+    - q: "ನೀವು ಮೊದಲೇ ಪೂರ್ತಿ ಖರ್ಚು ತಿಳ್ಕೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to know the full cost beforehand? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆಮೇಲೆ ಆಶ್ಚರ್ಯ ಆಗಲ್ಲ."
+      a_en: "Yes, then there are no surprises later."
+  s-21:
+    - q: "ರವಿ ಬಿಬಿಎಂಪಿ ಆಫೀಸ್‌ಗೆ ಯಾಕೆ ಹೋದ?"
+      q_en: "Why did Ravi go to the BBMP office?"
+      keys: ["ಪ್ಲಾನ್|plan", "ಅಪ್ರೂವಲ್|approval|ರಸೀದಿ|receipt"]
+      a: "ಪ್ಲಾನ್ ಅಪ್ರೂವಲ್‌ಗೆ, ಟ್ಯಾಕ್ಸ್ ರಸೀದಿ ಸಮಸ್ಯೆ ಇತ್ತು."
+      a_en: "For plan approval; there was a tax receipt problem."
+    - q: "ಅಧಿಕಾರಿ ಅಪ್ರೂವಲ್‌ಗೆ ಎಷ್ಟು ದಿನ ಅಂದರು?"
+      q_en: "How many days did the official say approval takes?"
+      keys: ["ಮೂವತ್ತು|30"]
+      a: "ಮೂವತ್ತು ಕೆಲಸದ ದಿನದೊಳಗೆ."
+      a_en: "Within thirty working days."
+    - q: "ಮೂರನೇ ಸಲ ಬರಬೇಕಾಗಬಾರದು ಅಂತ ರವಿ ಏನು ಕೇಳಿದ?"
+      q_en: "What did Ravi ask so he would not have to come a third time?"
+      keys: ["ಕಮ್ಮಿ|kammi|ಬೇರೆ|bere|ಇನ್ನೇನಾದ್ರೂ|innenaadroo"]
+      a: "ಇನ್ನೇನಾದ್ರೂ ಕಮ್ಮಿ ಇದ್ರೆ ಈಗಲೇ ಹೇಳಿ ಅಂತ ಕೇಳಿದ."
+      a_en: "He asked them to say now if anything else is missing."
+    - q: "ಸರ್ಕಾರಿ ಆಫೀಸ್‌ಗೆ ಹೋದ್ರೆ ನಿಮಗೆ ತಾಳ್ಮೆ ಇರುತ್ತಾ?"
+      q_en: "Do you stay patient at government offices? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಇರುತ್ತೆ, ಆದ್ರೆ ಕೆಲವೊಮ್ಮೆ ಕಷ್ಟ."
+      a_en: "A little, but sometimes it is hard."
+  s-22:
+    - q: "ಅಧಿಕಾರಿ ಯಾವುದಕ್ಕೆ ಅನುಮತಿ ಬೇರೆ ಬೇಕು ಅಂದರು?"
+      q_en: "What did the officer say needs a separate permission?"
+      keys: ["ಮರ|mara|tree"]
+      a: "ಮರ ಕಡಿಯೋಕೆ ಬೇರೆ ಅನುಮತಿ ಬೇಕು."
+      a_en: "Cutting a tree."
+    - q: "ಸ್ಯಾಂಕ್ಷನ್ ಆದ ಮೇಲೆ ಅಧಿಕಾರಿ ಏನು ಸಲಹೆ ಕೊಟ್ಟರು?"
+      q_en: "What advice did the officer give after sanction?"
+      keys: ["ಪ್ಲಾನ್|plan", "ಹಾಗೇ|haage|ಅದೇ|ade"]
+      a: "ಪ್ಲಾನ್ ಪ್ರಕಾರವೇ ಕಟ್ಟಿಸಿ ಅಂದರು."
+      a_en: "He said to build exactly as per the plan."
+    - q: "ಪ್ಲಾನ್‌ಗಿಂತ ಹೆಚ್ಚು ಕಟ್ಟಿದ್ರೆ ಏನು ತೊಂದರೆ?"
+      q_en: "What is the trouble if you build more than the plan?"
+      keys: ["ಓಸಿ|oc|ಕರೆಂಟ್|current|power"]
+      a: "ಓಸಿ ಸಿಗಲ್ಲ, ಕರೆಂಟ್ ಕನೆಕ್ಷನ್ ಸಿಗಲ್ಲ."
+      a_en: "No OC and no power connection."
+  s-23:
+    - q: "ಡಿಮ್ಯಾಂಡ್ ನೋಟಿಸ್ ಫೀ ಎಷ್ಟು?"
+      q_en: "How much was the demand-notice fee?"
+      keys: ["ಒಂದು ಲಕ್ಷ|1|ಹದಿನೆಂಟು|18"]
+      a: "ಒಂದು ಲಕ್ಷದ ಹದಿನೆಂಟು ಸಾವಿರ."
+      a_en: "One lakh eighteen thousand."
+    - q: "ಕೆಲಸ ಶುರು ಮಾಡೋ ಮುಂಚೆ ಯಾವುದು ಬೇಕು?"
+      q_en: "What is needed before work starts?"
+      keys: ["ಕರೆಂಟ್|current|ವಿದ್ಯುತ್|ಟೆಂಪರರಿ|temporary"]
+      a: "ಟೆಂಪರರಿ ಕರೆಂಟ್ ಬೇಕು."
+      a_en: "A temporary electricity connection."
+    - q: "ದಾರಿ ಉದ್ದ ಆದ್ರೂ ಸರಿಯಾದ ದಾರಿ ಅಂದ್ರೆ ನಿಮಗೆ ಏನು ಅನ್ನಿಸುತ್ತೆ?"
+      q_en: "'A long but right road': what does that mean to you? (your opinion)"
+      keys: []
+      a: "ಶಾರ್ಟ್‌ಕಟ್ ಬೇಡ, ನಿಧಾನವಾದ್ರೂ ಸರಿಯಾಗಿ ಮಾಡ್ಬೇಕು."
+      a_en: "No shortcuts; do it right even if it is slow."
+  s-24:
+    - q: "ಓಸಿ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is OC?"
+      keys: ["ಆಕ್ಯುಪೆನ್ಸಿ|occupancy|ವಾಸಯೋಗ್ಯ|vaasayogya"]
+      a: "ಆಕ್ಯುಪೆನ್ಸಿ ಸರ್ಟಿಫಿಕೇಟ್, ವಾಸಯೋಗ್ಯ ಪ್ರಮಾಣಪತ್ರ."
+      a_en: "Occupancy certificate, the fit-to-live-in certificate."
+    - q: "ಕೆಲಸಕ್ಕೆ ಕರೆಂಟ್ ಯಾಕೆ ಬೇಕು?"
+      q_en: "Why is power needed for the work?"
+      keys: ["ಮಿಕ್ಸರ್|mixer|ವೈಬ್ರೇಟರ್|vibrator|ಮೋಟಾರ್|motor|ಮೆಷೀನ್|machine"]
+      a: "ಮಿಕ್ಸರ್, ವೈಬ್ರೇಟರ್, ಮೋಟಾರ್ ನಡೆಸೋಕೆ."
+      a_en: "To run the mixer, vibrator and motor."
+    - q: "ಅಪ್ಪ ಯಾವ ಗಾದೆ ಹೇಳಿದರು?"
+      q_en: "Which proverb did Appa say?"
+      keys: ["ತಾಳಿದವನು|taalidavanu|ಬಾಳಿಯಾನು|baaliyaanu"]
+      a: "'ತಾಳಿದವನು ಬಾಳಿಯಾನು' ಅಂತ ಹೇಳಿದರು."
+      a_en: "'He who endures will prosper.'"
+  s-25:
+    - q: "ರವಿ ಸಬ್-ಡಿವಿಷನ್ ಆಫೀಸ್‌ಗೆ ಯಾಕೆ ಹೋದ?"
+      q_en: "Why did Ravi go to the sub-division office?"
+      keys: ["ಟೆಂಪರರಿ|temporary", "ಕನೆಕ್ಷನ್|connection|ಕರೆಂಟ್|current"]
+      a: "ಟೆಂಪರರಿ ಕರೆಂಟ್ ಕನೆಕ್ಷನ್ ಬೇಕಿತ್ತು."
+      a_en: "He wanted a temporary electricity connection."
+    - q: "ಕನ್‌ಸ್ಟ್ರಕ್ಷನ್‌ಗೆ ಯಾವ ಕನೆಕ್ಷನ್ ತಗೋಬೇಕು ಅಂತ ಅಧಿಕಾರಿ ಹೇಳಿದರು?"
+      q_en: "Which connection did the officer say to take for construction?"
+      keys: ["ತ್ರೀ-ಫೇಸ್|ತ್ರೀ ಫೇಸ್|three phase|three-phase"]
+      a: "ತ್ರೀ-ಫೇಸ್ ತಗೊಳ್ಳಿ ಅಂದರು."
+      a_en: "He said take three-phase."
+    - q: "ಸ್ಮಾರ್ಟ್ ಮೀಟರ್ ಬ್ಯಾಲೆನ್ಸ್ ಮುಗಿದ್ರೆ ಏನಾಗುತ್ತೆ?"
+      q_en: "What happens when the smart-meter balance runs out?"
+      keys: ["ಕಟ್|cut|ಕರೆಂಟ್|current"]
+      a: "ಕರೆಂಟ್ ತಾನಾಗೇ ಕಟ್ ಆಗುತ್ತೆ."
+      a_en: "The power cuts off by itself."
+    - q: "ಪ್ರಿಪೇಯ್ಡ್ ಕರೆಂಟ್ ಒಳ್ಳೇದಾ?"
+      q_en: "Is prepaid electricity a good idea? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಖರ್ಚು ಗೊತ್ತಾಗುತ್ತೆ, ಆದ್ರೆ ರೀಚಾರ್ಜ್ ಮರೆಯಬಾರದು."
+      a_en: "Yes, you know your spending, but you must not forget to recharge."
+  s-26:
+    - q: "ಪರ್ಮನೆಂಟ್ ಕರೆಂಟ್ ಕನೆಕ್ಷನ್ ಯಾಕೆ ಸಿಗ್ತಿಲ್ಲ?"
+      q_en: "Why are permanent connections not being given?"
+      keys: ["ಓಸಿ|oc|ಸುಪ್ರೀಂ|supreme"]
+      a: "ಓಸಿ ಇಲ್ಲದೆ ಕೊಡಬಾರದು ಅಂತ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಹೇಳಿದೆ."
+      a_en: "The Supreme Court said not to give without an OC."
+    - q: "ಮನೆ ಮುಗಿದ ಮೇಲೆ ರವಿ ಯಾರಿಂದ ಓಸಿ ತಗೋಬೇಕು?"
+      q_en: "From whom must Ravi get the OC after the house is finished?"
+      keys: ["ಬಿಬಿಎಂಪಿ|bbmp"]
+      a: "ಬಿಬಿಎಂಪಿಯಿಂದ ತಗೋಬೇಕು."
+      a_en: "From BBMP."
+    - q: "ಅಧಿಕಾರಿ ರವಿಗೆ ಯಾವ ಸಲಹೆ ಕೊಟ್ಟರು?"
+      q_en: "What advice did the officer give Ravi?"
+      keys: ["ಪ್ಲಾನ್|plan", "ಸುಳ್ಳು|sullu|ಭರವಸೆ|bharavase"]
+      a: "ಸುಳ್ಳು ಭರವಸೆ ಕೊಡಲ್ಲ, ಪ್ಲಾನ್ ಪ್ರಕಾರ ಕಟ್ಟಿ ಅಂದರು."
+      a_en: "He said he gives no false hope; build as per plan."
+  s-27:
+    - q: "ಮೀಟರ್ ಬೋರ್ಡ್ ಎಲ್ಲಿ ಇರಬೇಕು?"
+      q_en: "Where should the meter board be?"
+      keys: ["ಗೇಟ್|gate", "ಗ್ರೌಂಡ್|ground"]
+      a: "ಗ್ರೌಂಡ್ ಲೆವೆಲ್‌ನಲ್ಲಿ, ಗೇಟ್ ಹತ್ರ."
+      a_en: "At ground level, near the gate."
+    - q: "ರವಿಯ ಮನೆಗೆ ಎಷ್ಟು ಮೀಟರ್ ಬೇಕು?"
+      q_en: "How many meters does Ravi's house need?"
+      keys: ["ಮೂರು|mooru|3|three"]
+      a: "ಮೂರು ಯೂನಿಟ್‌ಗೆ ಮೂರು ಮೀಟರ್."
+      a_en: "Three meters for three units."
+    - q: "ಸೇಫ್ಟಿಗೆ ಏನೇನು ಬೇಕು?"
+      q_en: "What is needed for safety?"
+      keys: ["ಅರ್ಥಿಂಗ್|earthing", "ಆರ್‌ಸಿಸಿಬಿ|rccb"]
+      a: "ಅರ್ಥಿಂಗ್ ಪಿಟ್ ಮತ್ತೆ ಆರ್‌ಸಿಸಿಬಿ ಬೇಕು."
+      a_en: "An earthing pit and an RCCB."
+    - q: "ಮನೇಲಿ ಕರೆಂಟ್ ಸೇಫ್ಟಿ ಬಗ್ಗೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do about electrical safety at home? (your opinion)"
+      keys: []
+      a: "ನಾನು ಸ್ವಿಚ್ ಮುಟ್ಟೋ ಮುಂಚೆ ಕೈ ಒಣಗಿಸ್ತೀನಿ."
+      a_en: "I dry my hands before touching a switch."
+  s-28:
+    - q: "ಲೈನ್‌ಮ್ಯಾನ್ ಏನು ಕೇಳಿದ?"
+      q_en: "What did the lineman hint at?"
+      keys: ["ಟೀ|tea|ದುಡ್ಡು|duddu"]
+      a: "ಟೀಗೆ ದುಡ್ಡು ಕೇಳಿದ."
+      a_en: "He asked for tea money."
+    - q: "ರವಿ ಏನು ಮಾಡಿದ?"
+      q_en: "What did Ravi do?"
+      keys: ["ಕಾಯ್ತೀನಿ|kaayteeni|ಕಾಯ|wait", "ಟೀ|tea"]
+      a: "ದುಡ್ಡು ಕೊಡಲಿಲ್ಲ, ಟೀ ಕೊಡಿಸ್ತೀನಿ ಅಂದ, ಕಾಯ್ತೀನಿ ಅಂದ."
+      a_en: "He did not pay; he offered tea and said he would wait."
+    - q: "ಮೀಟರ್ ಚಾಲೂ ಆದಾಗ ರವಿ ಎಷ್ಟು ರೀಚಾರ್ಜ್ ಮಾಡಿದ?"
+      q_en: "How much did Ravi recharge when the meter was live?"
+      keys: ["ಐನೂರು|500|five hundred"]
+      a: "ಐನೂರು ರೂಪಾಯಿ."
+      a_en: "Five hundred rupees."
+    - q: "ಲಂಚ ಕೇಳಿದ್ರೆ ಟೀ ಕೊಡಿಸೋದು ಸರಿನಾ?"
+      q_en: "Is offering tea instead of money the right way? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಟೀ ಕೊಡಿಸ್ತೀನಿ, ಆದ್ರೆ ಲಂಚ ಕೊಡಲ್ಲ."
+      a_en: "Yes, I will buy tea but not give a bribe."
+  s-29:
+    - q: "ಇವತ್ತಿಂದ ಏನು ಶುರು ಆಯ್ತು?"
+      q_en: "What started from today?"
+      keys: ["ಬಿಲ್|bill"]
+      a: "ಮನೆಯ ಮೊದಲ ಕರೆಂಟ್ ಬಿಲ್ ಶುರು."
+      a_en: "The house's first electricity bill."
+    - q: "ದೀಪಾಗೆ ಯಾವ ಚಿಂತೆ?"
+      q_en: "What is Deepa worried about?"
+      keys: ["ಪರ್ಮನೆಂಟ್|permanent", "ಕನೆಕ್ಷನ್|connection"]
+      a: "ಒಂದು ವರ್ಷ ಆದ್ಮೇಲೆ ಪರ್ಮನೆಂಟ್ ಕನೆಕ್ಷನ್ ಸಿಗುತ್ತಾ ಅಂತ."
+      a_en: "Whether the permanent connection will come after a year."
+    - q: "ಚಿಂತೆ ಇದ್ದಾಗ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do when you are worried? (your opinion)"
+      keys: []
+      a: "ನಾನು ಸ್ವಲ್ಪ ನಡೆದಾಡ್ತೀನಿ, ಆಮೇಲೆ ಯೋಚನೆ ಮಾಡ್ತೀನಿ."
+      a_en: "I walk a little, then think."
+  s-30:
+    - q: "ರವಿ ಮತ್ತು ದೀಪಾ ಯಾವ ಎರಡು ಕನೆಕ್ಷನ್ ತಗೋಬೇಕು?"
+      q_en: "Which two connections must Ravi and Deepa take?"
+      keys: ["ಕಾವೇರಿ|cauvery|ನೀರು|neeru|water", "ಯುಜಿಡಿ|ugd|ಒಳಚರಂಡಿ|olacharandi"]
+      a: "ಕಾವೇರಿ ನೀರಿನ ಕನೆಕ್ಷನ್, ಮತ್ತೆ ಯುಜಿಡಿ ಕನೆಕ್ಷನ್."
+      a_en: "A Cauvery water connection and a UGD connection."
+    - q: "ಫೀಸ್‌ನ ದೊಡ್ಡ ಭಾಗ ಯಾವುದು?"
+      q_en: "What is the biggest part of the fees?"
+      keys: ["ಪ್ರೋ-ರೇಟಾ|pro-rata|ಪ್ರೋ ರೇಟಾ|prorata"]
+      a: "ಪ್ರೋ-ರೇಟಾ ಚಾರ್ಜ್."
+      a_en: "The pro-rata charge."
+    - q: "ಒಟ್ಟಿಗೆ ಕಟ್ಟೋಕೆ ಕಷ್ಟ ಆದ್ರೆ ಏನು ಆಯ್ಕೆ ಇದೆ?"
+      q_en: "If it is hard to pay all at once, what option is there?"
+      keys: ["ಹನ್ನೆರಡು|12|ಇಎಂಐ|emi|ಕಂತು"]
+      a: "ಹನ್ನೆರಡು ತಿಂಗಳ ಇಎಂಐ ಆಯ್ಕೆ ಇದೆ."
+      a_en: "A twelve-month EMI option."
+    - q: "ಮನೆ ಮುಗಿಯೋ ಮುಂಚೆ ಎಲ್ಲಾ ಕನೆಕ್ಷನ್ ಬಗ್ಗೆ ತಿಳ್ಕೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to learn about all connections before the house is done? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮುಂಚೆ ತಿಳ್ಕೊಂಡ್ರೆ ಓಡಾಟ ಕಮ್ಮಿ ಆಗುತ್ತೆ."
+      a_en: "Yes, knowing early means less running around."
+  s-31:
+    - q: "ಮಳೆನೀರು ಕೊಯ್ಲು ಯಾವ ಸೈಟಿಗೆ ಕಡ್ಡಾಯ?"
+      q_en: "For which sites is rainwater harvesting compulsory?"
+      keys: ["ಸಾವಿರದ ಇನ್ನೂರು|1200|ಇನ್ನೂರು"]
+      a: "ಸಾವಿರದ ಇನ್ನೂರು ಚದರಡಿ ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡ ಸೈಟಿಗೆ."
+      a_en: "For sites of 1,200 sq ft or bigger."
+    - q: "ಮಳೆನೀರು ಕೊಯ್ಲು ಇಲ್ಲದಿದ್ರೆ ದಂಡ ಎಷ್ಟು?"
+      q_en: "What is the penalty without rainwater harvesting?"
+      keys: ["ನೂರು ಪರ್ಸೆಂಟ್|100|ಡಬಲ್|double|ಬಿಲ್|bill"]
+      a: "ನೂರು ಪರ್ಸೆಂಟ್, ಬಿಲ್ ಡಬಲ್ ಆಗುತ್ತೆ."
+      a_en: "A hundred percent: the bill doubles."
+    - q: "ಮಳೆನೀರು ಕೊಯ್ಲಿನ ಬಗ್ಗೆ ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ಏನು?"
+      q_en: "What is your opinion on rainwater harvesting? (your opinion)"
+      keys: []
+      a: "ಒಳ್ಳೇದು, ನೀರು ಉಳಿಯುತ್ತೆ, ಬೋರ್‌ವೆಲ್‌ಗೂ ಒಳ್ಳೇದು."
+      a_en: "Good; it saves water and helps the borewell too."
+  s-32:
+    - q: "ಬೋರ್‌ವೆಲ್ ಕೊರೆಸೋಕೆ ಯಾರ ಅನುಮತಿ ಬೇಕು?"
+      q_en: "Whose permission is needed to drill a borewell?"
+      keys: ["ಅಂತರ್ಜಲ|antarjala|ಪ್ರಾಧಿಕಾರ|praadhikaara|authority"]
+      a: "ಕರ್ನಾಟಕ ಅಂತರ್ಜಲ ಪ್ರಾಧಿಕಾರದ ಅನುಮತಿ."
+      a_en: "The Karnataka Ground Water Authority's permission."
+    - q: "ಕನ್‌ಸ್ಟ್ರಕ್ಷನ್‌ಗೆ ನೀರು ಹೇಗೆ ತರಿಸ್ಬೇಕು?"
+      q_en: "How must water be brought for construction?"
+      keys: ["ಟ್ಯಾಂಕರ್|tanker"]
+      a: "ಟ್ಯಾಂಕರ್‌ನಲ್ಲಿ ತರಿಸ್ಬೇಕು."
+      a_en: "By tanker."
+    - q: "ಮನೆ ಕಟ್ಟೋವಾಗ ನೀರು ಹೇಗೆ ಉಳಿಸ್ತೀರಾ?"
+      q_en: "How would you save water while building? (your opinion)"
+      keys: []
+      a: "ನಾನು ಕ್ಯೂರಿಂಗ್‌ಗೆ ಬೇಕಾದಷ್ಟೇ ನೀರು ಬಳಸ್ತೀನಿ."
+      a_en: "I use only as much water as curing needs."
+  s-33:
+    - q: "ಕೃಷ್ಣಪ್ಪ ಈ ವಾರ ಎಷ್ಟು ಟ್ಯಾಂಕರ್ ತರಿಸಿದರು?"
+      q_en: "How many tankers did Krishnappa order this week?"
+      keys: ["ಎರಡು|2|two|ಎರಡನೇ"]
+      a: "ಈ ವಾರ ಎರಡು ಟ್ಯಾಂಕರ್."
+      a_en: "Two tankers this week."
+    - q: "ಕಾವೇರಿ ನೀರು ಈಗ ಹೇಗೆ ಬರ್ತಿದೆ?"
+      q_en: "How is Cauvery water coming now?"
+      keys: ["ದಿನ ಬಿಟ್ಟು ದಿನ|dina bittu dina|ಒಂದು ದಿನ"]
+      a: "ಏಪ್ರಿಲ್‌ನಿಂದ ದಿನ ಬಿಟ್ಟು ದಿನ ಬರ್ತಿದೆ."
+      a_en: "Every other day since April."
+    - q: "ಕೃಷ್ಣಪ್ಪ ರವಿಗೆ ಯಾವ ಮನವಿ ಮಾಡಿದರು?"
+      q_en: "What request did Krishnappa make to Ravi?"
+      keys: ["ಗೇಟ್|gate", "ಪಾರ್ಕ್|park|ನಿಲ್ಲಿಸ|nillisa"]
+      a: "ಟ್ಯಾಂಕರ್ ಲಾರಿ ನನ್ನ ಗೇಟ್ ಮುಂದೆ ನಿಲ್ಲಿಸಬೇಡಿ ಅಂದರು."
+      a_en: "Do not park tankers and lorries in front of my gate."
+  s-34:
+    - q: "ದೀಪಾ ನೀರಿಗೆ ಏನು ಮಾಡಿದಳು?"
+      q_en: "What did Deepa do for water?"
+      keys: ["ಕಾಲಂ|column|ಬೇರೆ|bere"]
+      a: "ಬಜೆಟ್‌ನಲ್ಲಿ ನೀರಿಗೆ ಒಂದು ಬೇರೆ ಕಾಲಂ ಮಾಡಿದಳು."
+      a_en: "She made a separate column for water in the budget."
+    - q: "ಬೋರ್‌ವೆಲ್ ಬಗ್ಗೆ ದೀಪಾ ಅಭಿಪ್ರಾಯ ಏನು?"
+      q_en: "What is Deepa's view on the borewell?"
+      keys: ["ಬೇಡ|beda"]
+      a: "ಸದ್ಯಕ್ಕೆ ಬೇಡ ಅಂತ."
+      a_en: "Not for now."
+    - q: "ಮನೆ ಕಟ್ಟಿಸೋಕೆ ಯಾವ ತೀರ್ಮಾನ ಕಷ್ಟ?"
+      q_en: "Which decision is harder next?"
+      keys: ["ಟರ್ನ್‌ಕೀ|turnkey|ಲೇಬರ್|labour"]
+      a: "ಟರ್ನ್‌ಕೀನಾ, ಲೇಬರ್ ಕಾಂಟ್ರಾಕ್ಟಾ ಅಂತ."
+      a_en: "Turnkey or labour contract."
+  s-35:
+    - q: "ಟರ್ನ್‌ಕೀ ಮತ್ತು ಲೇಬರ್ ಕಾಂಟ್ರಾಕ್ಟ್ ಬೆಲೆ ವ್ಯತ್ಯಾಸ ಎಷ್ಟು?"
+      q_en: "What is the price difference between turnkey and labour contract?"
+      keys: ["ಹನ್ನೊಂದು|11|eleven"]
+      a: "ಸುಮಾರು ಹನ್ನೊಂದು ಲಕ್ಷ ವ್ಯತ್ಯಾಸ."
+      a_en: "About eleven lakh."
+    - q: "ರವಿ ಕೊನೆಗೆ ಯಾವುದನ್ನ ಆರಿಸಿದ?"
+      q_en: "Which did Ravi choose in the end?"
+      keys: ["ಲೇಬರ್|labour"]
+      a: "ಲೇಬರ್ ಕಾಂಟ್ರಾಕ್ಟ್ ಆರಿಸಿದ."
+      a_en: "The labour contract."
+    - q: "ಟರ್ನ್‌ಕೀ ಒಳ್ಳೇದಾ, ನೀವೇ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is turnkey better, or supervising yourself? (your opinion)"
+      keys: []
+      a: "ನಾನು ಟರ್ನ್‌ಕೀ ಆರಿಸ್ತೀನಿ, ನಂಗೆ ಟೈಮ್ ಇಲ್ಲ."
+      a_en: "I would choose turnkey; I have no time."
+  s-36:
+    - q: "ಹಣ ಎಷ್ಟು ಕಡಿಮೆ ಇತ್ತು?"
+      q_en: "How much money was short?"
+      keys: ["ಹದಿನಾಲ್ಕು|14|fourteen"]
+      a: "ಹದಿನಾಲ್ಕು ಲಕ್ಷ ಕಡಿಮೆ ಇತ್ತು."
+      a_en: "Fourteen lakh was short."
+    - q: "ಅಪ್ಪ ರವಿಗೆ ಎಷ್ಟು ಕೊಟ್ಟರು?"
+      q_en: "How much did Appa give Ravi?"
+      keys: ["ಹತ್ತು|10|ten"]
+      a: "ಹತ್ತು ಲಕ್ಷ ಕೊಟ್ಟರು."
+      a_en: "Ten lakh."
+    - q: "ರವಿ ಯಾವ ಷರತ್ತು ಹಾಕಿದ?"
+      q_en: "What condition did Ravi set?"
+      keys: ["ಬಾಡಿಗೆ|baadige|rent", "ವಾಪಸ್|vaapas|back"]
+      a: "ಬಾಡಿಗೆ ಬಂದ ಮೇಲೆ ಸ್ವಲ್ಪ ವಾಪಸ್ ಹಾಕ್ತೀನಿ ಅಂದ."
+      a_en: "Once rent comes, he will put some back."
+    - q: "ಮನೆಯವರ ಹತ್ರ ಹಣ ಸಹಾಯ ತಗೊಳ್ಳೋದು ಸರಿನಾ?"
+      q_en: "Is it right to take money help from family? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆದ್ರೆ ವಾಪಸ್ ಕೊಡೋ ಯೋಜನೆ ಇರಬೇಕು."
+      a_en: "Yes, but there must be a plan to repay."
+  s-37:
+    - q: "ಲೇಬರ್ ಕಾಂಟ್ರಾಕ್ಟ್ ಯಾರ ಜೊತೆ, ಎಷ್ಟಕ್ಕೆ?"
+      q_en: "Labour contract with whom, at what rate?"
+      keys: ["ಶಿವಕುಮಾರ್|shivakumar", "ಆರುನೂರೈವತ್ತು|650"]
+      a: "ಶಿವಕುಮಾರ್ ಜೊತೆ, ಚದರಡಿಗೆ ಆರುನೂರೈವತ್ತು."
+      a_en: "With Shivakumar, six hundred and fifty a square foot."
+    - q: "ದೀಪಾ ಪೇಮೆಂಟ್‌ನಲ್ಲಿ ಏನು ಬದಲಾವಣೆ ಕೇಳಿದಳು?"
+      q_en: "What change did Deepa ask in the payments?"
+      keys: ["ಐದು ಪರ್ಸೆಂಟ್|5|ಮೂರು ತಿಂಗಳು|three months"]
+      a: "ಕೊನೆಯ ಹದಿನೈದರಲ್ಲಿ ಐದು ಪರ್ಸೆಂಟ್ ಮೂರು ತಿಂಗಳು ನಮ್ಮ ಹತ್ರ ಇರಲಿ ಅಂತ."
+      a_en: "That five percent of the last instalment stay with them for three months."
+    - q: "ಟೈಮ್‌ಲೈನ್ ಎಷ್ಟು?"
+      q_en: "What is the timeline?"
+      keys: ["ಹನ್ನೊಂದು|11|eleven"]
+      a: "ಹನ್ನೊಂದು ತಿಂಗಳು."
+      a_en: "Eleven months."
+    - q: "ಎಲ್ಲಾ ಒಪ್ಪಂದ ಬರೆದಿಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like having every agreement in writing? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಬರೆದಿದ್ರೆ ಜಗಳ ಇರಲ್ಲ."
+      a_en: "Yes, if it is written there are no fights."
+  s-38:
+    - q: "ಮೇಸ್ತ್ರಿ ಹೆಸರೇನು, ಎಲ್ಲಿಂದ ಬಂದಿದ್ದಾರೆ?"
+      q_en: "What is the mestri's name and where is he from?"
+      keys: ["ಬಸವರಾಜ|basavaraja|ಬಾಗಲಕೋಟೆ|bagalkot"]
+      a: "ಬಸವರಾಜ, ಬಾಗಲಕೋಟೆ ಕಡೆಯಿಂದ."
+      a_en: "Basavaraj, from the Bagalkot side."
+    - q: "ಅವರ ಟೀಮ್‌ನಲ್ಲಿ ಎಷ್ಟು ಜನ ಇದಾರೆ?"
+      q_en: "How many people are in his team?"
+      keys: ["ಹನ್ನೆರಡು|12|twelve"]
+      a: "ಹನ್ನೆರಡು ಜನ."
+      a_en: "Twelve people."
+    - q: "ಸ್ಲ್ಯಾಬ್‌ಗೆ ಯಾವ ಸಿಮೆಂಟ್ ಒಳ್ಳೇದು?"
+      q_en: "Which cement is good for slabs?"
+      keys: ["ಐವತ್ಮೂರು|53"]
+      a: "ಐವತ್ಮೂರು ಗ್ರೇಡ್ ಸಿಮೆಂಟ್."
+      a_en: "53-grade cement."
+    - q: "ಬೇರೆ ಭಾಷೆಯ ಉಪಭಾಷೆ ಕಲಿಯೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like learning local dialects? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಪ್ರತಿ ಊರಲ್ಲಿ ಮಾತು ಬೇರೆ, ಅದು ಮಜಾ."
+      a_en: "Yes, speech differs in every place; it is fun."
+  s-39:
+    - q: "ಭೂಮಿ ಪೂಜೆಗೆ ಮುಹೂರ್ತ ಯಾವಾಗ?"
+      q_en: "When is the muhurta for the bhoomi puja?"
+      keys: ["ಏಳು|ezu|7|seven|ಆರೂ ಮುಕ್ಕಾಲು|ಮುಕ್ಕಾಲು"]
+      a: "ಆರೂ ಮುಕ್ಕಾಲಿಂದ ಏಳೂಕಾಲರವರೆಗೆ."
+      a_en: "From a quarter to seven to a quarter past seven."
+    - q: "ಅಗ್ರಿಮೆಂಟ್ ಸೈನ್ ಮಾಡಿದ ಮೇಲೆ ರವಿ ಏನು ಟ್ರಾನ್ಸ್‌ಫರ್ ಮಾಡಿದ?"
+      q_en: "After the agreement was signed, what did Ravi transfer?"
+      keys: ["ಅಡ್ವಾನ್ಸ್|advance|ಹತ್ತು ಪರ್ಸೆಂಟ್|ten"]
+      a: "ಹತ್ತು ಪರ್ಸೆಂಟ್ ಅಡ್ವಾನ್ಸ್ ಟ್ರಾನ್ಸ್‌ಫರ್ ಮಾಡಿದ."
+      a_en: "The ten percent advance."
+    - q: "ಹೊಸ ಕೆಲಸ ಶುರು ಮಾಡೋ ಮುಂಚೆ ನೀವು ಪೂಜೆ ಮಾಡ್ತೀರಾ?"
+      q_en: "Do you do a puja or ritual before starting something new? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಆದ್ರೆ ನಾನು ಮನೇಲಿ ಎಲ್ಲರಿಗೂ ಹೇಳ್ತೀನಿ."
+      a_en: "No, but I tell everyone at home."
+  s-40:
+    - q: "ಮೊದಲ ಗುದ್ದಲಿ ಎಲ್ಲಿ ಬಿತ್ತು?"
+      q_en: "Where did the first pickaxe stroke fall?"
+      keys: ["ಈಶಾನ್ಯ|eeshaanya"]
+      a: "ಈಶಾನ್ಯ ಮೂಲೇಲಿ."
+      a_en: "In the north-east corner."
+    - q: "ಅಪ್ಪ ರವಿಗೆ ಏನು ಸಲಹೆ ಕೊಟ್ಟರು?"
+      q_en: "What advice did Appa give Ravi?"
+      keys: ["ಸೈಟು|site|ನೋಡು|nodu|ಬಂದು"]
+      a: "ಕೆಲಸಕ್ಕೆ ಹೋಗೋ ಮುಂಚೆ ಸೈಟು ನೋಡಿ ಹೋಗು ಅಂದರು."
+      a_en: "To look at the site before going to work."
+    - q: "ದೀಪಾ ನೀರಿಗೆ ಏನು ಏರ್ಪಾಡು ಮಾಡಿದಳು?"
+      q_en: "What arrangement did Deepa make for water?"
+      keys: ["ಟ್ಯಾಂಕರ್|tanker", "ವಾರಕ್ಕೆ|vaarake|ಎರಡು|two"]
+      a: "ವಾರಕ್ಕೆ ಎರಡು ಸಲ ಟ್ಯಾಂಕರ್ ಬುಕ್ ಮಾಡಿದಳು."
+      a_en: "She booked a tanker twice a week."
+  s-41:
+    - q: "ಗಟ್ಟಿ ನೆಲ ಎಷ್ಟು ಅಡಿ ಕೆಳಗೆ ಸಿಗುತ್ತೆ?"
+      q_en: "How deep down is the hard ground?"
+      keys: ["ಐದು|5|five"]
+      a: "ಐದು ಅಡಿ ಕೆಳಗೆ."
+      a_en: "Five feet down."
+    - q: "ಪಿಸಿಸಿ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is PCC?"
+      keys: ["ಕಾಂಕ್ರೀಟ್|concrete", "ಕಂಬಿ ಇಲ್ಲದ|kambi illada|ಸಿಮೆಂಟ್|cement"]
+      a: "ಕಂಬಿ ಇಲ್ಲದ ಪ್ಲೇನ್ ಸಿಮೆಂಟ್ ಕಾಂಕ್ರೀಟ್."
+      a_en: "Plain cement concrete, without steel."
+    - q: "ಹೆಚ್ಚುವರಿ ಖರ್ಚು ಬಗ್ಗೆ ರವಿ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Ravi say about extra costs?"
+      keys: ["ಮೊದಲೇ|modale|ಮುಂಚೆ|munche"]
+      a: "ಖರ್ಚು ಜಾಸ್ತಿ ಆದ್ರೆ ಮೊದಲೇ ಹೇಳಿ ಅಂದ."
+      a_en: "He said to tell him beforehand if the cost goes up."
+  s-42:
+    - q: "ಕೃಷ್ಣಪ್ಪ ಯಾಕೆ ಬೇಜಾರು ಮಾಡ್ಕೊಂಡರು?"
+      q_en: "Why was Krishnappa upset?"
+      keys: ["ಗೇಟ್|gate", "ಮಣ್ಣು|mannu|ಜಲ್ಲಿ|jalli"]
+      a: "ಮಣ್ಣು, ಜಲ್ಲಿ ಅವರ ಗೇಟ್ ಮುಂದೆ ಹಾಕಿದ್ರು."
+      a_en: "Mud and gravel were dumped in front of his gate."
+    - q: "ರವಿ ಏನು ತೀರ್ಮಾನ ಮಾಡಿದ?"
+      q_en: "What did Ravi decide?"
+      keys: ["ಮಧ್ಯಾಹ್ನ|madhyaahna|noon", "ಸೈಟ್|site|ಒಳಗೆ|olage"]
+      a: "ಮಧ್ಯಾಹ್ನದೊಳಗೆ ರಾಶಿನ ಸೈಟಿನ ಒಳಗೆ ಹಾಕಿಸ್ತೀನಿ ಅಂದ."
+      a_en: "He would have the heap moved inside the site by noon."
+    - q: "ನೆರೆಯವರಿಗೆ ತೊಂದರೆ ಆದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಿ?"
+      q_en: "If you disturbed your neighbours, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಕ್ಷಮೆ ಕೇಳ್ತೀನಿ, ಆಮೇಲೆ ಸರಿ ಮಾಡ್ತೀನಿ."
+      a_en: "I would apologise and then fix it."
+  s-43:
+    - q: "ಇಂಜಿನಿಯರ್ ಕಾಲಂ ಕಂಬಿಯಲ್ಲಿ ಏನು ತಪ್ಪು ಕಂಡರು?"
+      q_en: "What mistake did the engineer spot in the column steel?"
+      keys: ["ರಿಂಗ್|ring|ಅಂತರ|antara|spacing|ಜಾಸ್ತಿ"]
+      a: "ರಿಂಗ್‌ಗಳ ನಡುವೆ ಅಂತರ ಜಾಸ್ತಿ ಇತ್ತು."
+      a_en: "The spacing between the rings was too wide."
+    - q: "ಬಸವರಾಜ ಏನು ಮಾಡ್ತೀನಿ ಅಂದರು?"
+      q_en: "What did Basavaraj say he would do?"
+      keys: ["ಬಿಚ್ಚಿ|bichchi|ಮತ್ತೆ|matte|ಕಟ್ಟಿ|katti"]
+      a: "ಬಿಚ್ಚಿ ಇವತ್ತೇ ಮತ್ತೆ ಕಟ್ಟಿಸ್ತೀನಿ ಅಂದರು."
+      a_en: "He would have them undone and re-tied today."
+    - q: "ಕಾಂಕ್ರೀಟ್ ಹಾಕೋ ಮುಂಚೆ ಪರೀಕ್ಷೆ ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is checking before concrete important? (your opinion)"
+      keys: []
+      a: "ಒಮ್ಮೆ ಹಾಕಿದ ಮೇಲೆ ತಪ್ಪು ಸರಿ ಮಾಡೋದು ಕಷ್ಟ."
+      a_en: "Once poured, a mistake is hard to fix."
+  s-44:
+    - q: "ಮಳೆ ಎಷ್ಟು ದಿನದಿಂದ ನಿಂತಿಲ್ಲ?"
+      q_en: "For how many days has the rain not stopped?"
+      keys: ["ಮೂರು|3|three"]
+      a: "ಮೂರು ದಿನದಿಂದ."
+      a_en: "For three days."
+    - q: "ಹುಡುಗರಿಗೆ ದೀಪಾ ಏನು ಕೊಡ್ತೀನಿ ಅಂದಳು?"
+      q_en: "What did Deepa say she would give the workers?"
+      keys: ["ಅಡ್ವಾನ್ಸ್|advance|ಅಕ್ಕಿ|akki|ಬೇಳೆ|bele"]
+      a: "ಅಕ್ಕಿ, ಬೇಳೆಗೆ ಸ್ವಲ್ಪ ಅಡ್ವಾನ್ಸ್ ಕೊಡ್ತೀನಿ ಅಂದಳು."
+      a_en: "A small advance for rice and dal."
+    - q: "ರವಿ ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ನಲ್ಲಿ ಎಷ್ಟು ದಿನ ಡಿಲೇ ಹಾಕಿದ?"
+      q_en: "How much delay did he note in the spreadsheet?"
+      keys: ["ಎರಡು ವಾರ|two weeks|2"]
+      a: "ಎರಡು ವಾರ ಡಿಲೇ ಹಾಕಿದ."
+      a_en: "A two-week delay."
+  s-45:
+    - q: "ಹೊಸ ನಿಯಮದ ಒಳ್ಳೇ ಸುದ್ದಿ ಏನು?"
+      q_en: "What is the good news in the new rule?"
+      keys: ["ಓಸಿ|oc", "ಬೇಡ|beda"]
+      a: "ಸಾವಿರದ ಇನ್ನೂರು ಚದರಡಿ ಸೈಟಿಗೆ ಓಸಿ ಬೇಕಾಗಲ್ಲ."
+      a_en: "Sites up to 1,200 sq ft do not need an OC."
+    - q: "ಜಿಬಿಎ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is GBA?"
+      keys: ["ಗ್ರೇಟರ್|greater|ಬೆಂಗಳೂರು|bengaluru|ಪ್ರಾಧಿಕಾರ"]
+      a: "ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ."
+      a_en: "Greater Bengaluru Authority."
+    - q: "ಹೊಸ ಸುದ್ದಿ ಕೇಳಿದಾಗ ಅಮ್ಮ ಏನು ಮಾಡಿದರು?"
+      q_en: "What did the mother do on hearing the news?"
+      keys: ["ದೀಪ|deepa|ದೇವರಿಗೆ|devarige"]
+      a: "ದೇವರಿಗೆ ದೀಪ ಹಚ್ಚಿದರು."
+      a_en: "She lit a lamp for God."
+  s-46:
+    - q: "ಎಂಜಿನಿಯರ್ ರಿಪೋರ್ಟ್‌ನಲ್ಲಿ ಏನು ಬರೆದಿದ್ದಾರೆ?"
+      q_en: "What does the engineer's report say?"
+      keys: ["ಪ್ಲಾನ್|plan|ಸರಿ|sari"]
+      a: "ಪ್ಲಿಂತ್, ಕಾಲಂ ಪ್ಲಾನ್ ಪ್ರಕಾರ ಸರಿ ಇದೆ."
+      a_en: "The plinth and columns are as per the plan."
+    - q: "ಇವತ್ತಿನಿಂದ ಏನು ಶುರು?"
+      q_en: "What starts from today?"
+      keys: ["ಬಡ್ಡಿ|baddi|interest"]
+      a: "ಈ ಎಂಟು ಲಕ್ಷಕ್ಕೆ ಬಡ್ಡಿ ಶುರು."
+      a_en: "Interest starts on these eight lakh."
+    - q: "ಸಾಲದ ಬಗ್ಗೆ ನಿಮ್ ಅಭಿಪ್ರಾಯ ಏನು?"
+      q_en: "What is your view on taking loans? (your opinion)"
+      keys: []
+      a: "ಸಾಲ ಬೇಕಾದಷ್ಟೇ ತಗೋಬೇಕು, ಬೇಗ ತೀರಿಸ್ಬೇಕು."
+      a_en: "Take only what you need and repay quickly."
+  s-47:
+    - q: "ಸ್ಲ್ಯಾಬ್‌ಗೆ ಯಾವ ಕಾಂಕ್ರೀಟ್ ಬಳಸಿದ್ರು?"
+      q_en: "What concrete did they use for the slab?"
+      keys: ["ರೆಡಿ|ready|ಮಿಕ್ಸ್|mix"]
+      a: "ರೆಡಿ-ಮಿಕ್ಸ್ ಕಾಂಕ್ರೀಟ್."
+      a_en: "Ready-mix concrete."
+    - q: "ದೀಪಾ ಹುಡುಗರಿಗೆ ಊಟಕ್ಕೆ ಏನು ಮಾಡಿದಳು?"
+      q_en: "What did Deepa make for the workers' lunch?"
+      keys: ["ಬಿಸಿಬೇಳೆ|bisibele", "ಮೊಸರನ್ನ|mosaranna"]
+      a: "ಬಿಸಿಬೇಳೆಬಾತ್, ಮೊಸರನ್ನ ಮಾಡಿದಳು."
+      a_en: "Bisibele bath and curd rice."
+    - q: "ಸ್ಲ್ಯಾಬ್ ಆದ ಮೇಲೆ ಮುಖ್ಯ ಕೆಲಸ ಯಾವುದು?"
+      q_en: "What is the main job after the slab?"
+      keys: ["ಕ್ಯೂರಿಂಗ್|curing|ನೀರು|neeru"]
+      a: "ಕ್ಯೂರಿಂಗ್, ಸ್ಲ್ಯಾಬ್ ಮೇಲೆ ನೀರು ನಿಲ್ಲಿಸೋದು."
+      a_en: "Curing: keeping water standing on the slab."
+  s-48:
+    - q: "ಬಸವರಾಜ ಯಾಕೆ ಊರಿಗೆ ಹೋದರು?"
+      q_en: "Why did Basavaraj go home?"
+      keys: ["ದಸರಾ|dasara"]
+      a: "ದಸರಾಕ್ಕೆ, ಅವರ ತಾಯಿ ಕಾಯ್ತಿದ್ದಾರೆ."
+      a_en: "For Dasara; his mother is waiting."
+    - q: "ಕ್ಯೂರಿಂಗ್ ಯಾರು ನೋಡ್ಕೊಳ್ತಾರೆ?"
+      q_en: "Who will look after the curing?"
+      keys: ["ಮಂಜು|manju"]
+      a: "ಹುಡುಗ ಮಂಜು ದಿನಾ ನೀರು ಹಾಕ್ತಾನೆ."
+      a_en: "The boy Manju waters it daily."
+    - q: "ಹಬ್ಬಕ್ಕೆ ನಿಮ್ಮ ಊರಿಗೆ ಹೋಗ್ತೀರಾ?"
+      q_en: "Do you go to your hometown for festivals? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಪ್ರತಿ ವರ್ಷ ಹೋಗ್ತೀನಿ, ಕುಟುಂಬ ಸಿಗುತ್ತೆ."
+      a_en: "Yes, every year; I meet the family."
+  s-49:
+    - q: "ಸ್ಟೀಲ್ ಬೆಲೆ ಕೇಜಿಗೆ ಎಷ್ಟಾಯ್ತು?"
+      q_en: "What did steel go up to per kilo?"
+      keys: ["ಎಪ್ಪತ್ತೊಂದು|71"]
+      a: "ಅರವತ್ತೆರಡರಿಂದ ಎಪ್ಪತ್ತೊಂದು ರೂಪಾಯಿ ಆಯ್ತು."
+      a_en: "From sixty-two to seventy-one rupees."
+    - q: "ರವಿ ಏನು ಬಿಲ್ ಬೇಕು ಅಂದ?"
+      q_en: "What kind of bill did Ravi insist on?"
+      keys: ["ಜಿಎಸ್‌ಟಿ|gst|ಪಕ್ಕಾ|pakka"]
+      a: "ಜಿಎಸ್‌ಟಿ ಜೊತೆ ಪಕ್ಕಾ ಬಿಲ್ ಬೇಕು ಅಂದ."
+      a_en: "A proper bill with GST."
+    - q: "ಬೆಲೆ ಏರಿದಾಗ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "When prices go up, what do you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಖರ್ಚು ಕಮ್ಮಿ ಮಾಡ್ತೀನಿ, ಬೇಕಾದದ್ದು ಮಾತ್ರ ತಗೊಳ್ತೀನಿ."
+      a_en: "I cut spending and buy only what I need."
+  s-50:
+    - q: "ಹನುಮಂತಗೆ ಏನಾಯ್ತು?"
+      q_en: "What happened to Hanumantha?"
+      keys: ["ಕೈ|kai", "ಮಷೀನ್|machine|ಕಟ್|cut"]
+      a: "ಕಟ್ಟಿಂಗ್ ಮಷೀನ್‌ನಲ್ಲಿ ಕೈ ಕಟ್ ಆಯ್ತು."
+      a_en: "His hand was cut in the cutting machine."
+    - q: "ಆಸ್ಪತ್ರೆ ಬಿಲ್ ಯಾರು ಕಟ್ಟಿದರು?"
+      q_en: "Who paid the hospital bill?"
+      keys: ["ರವಿ|ravi"]
+      a: "ರವಿ ತಾನೇ ಕಟ್ಟಿದ."
+      a_en: "Ravi paid it himself."
+    - q: "ರವಿ ಏನು ಕಡ್ಡಾಯ ಮಾಡಿದ?"
+      q_en: "What did Ravi make compulsory?"
+      keys: ["ಗ್ಲೌವ್ಸ್|gloves"]
+      a: "ನಾಳೆಯಿಂದ ಗ್ಲೌವ್ಸ್ ಕಡ್ಡಾಯ."
+      a_en: "Gloves from tomorrow."
+    - q: "ಕೆಲಸಗಾರರಿಗೆ ಅಪಘಾತ ಆದ್ರೆ ಯಾರ ಜವಾಬ್ದಾರಿ?"
+      q_en: "If a worker is hurt, whose responsibility is it? (your opinion)"
+      keys: []
+      a: "ಮಾಲೀಕ, ಗುತ್ತಿಗೆದಾರ ಇಬ್ಬರದ್ದೂ ಜವಾಬ್ದಾರಿ."
+      a_en: "Both the owner's and the contractor's."
+  s-51:
+    - q: "ಬಜೆಟ್ ಎಷ್ಟು ಜಾಸ್ತಿ ಆಯ್ತು?"
+      q_en: "By how much did the budget go over?"
+      keys: ["ಎಂಟು|8|eight|ಹದಿನೈದು|15"]
+      a: "ಎಂಟು ಲಕ್ಷ ಜಾಸ್ತಿ, ಸುಮಾರು ಹದಿನೈದು ಪರ್ಸೆಂಟ್."
+      a_en: "Eight lakh more, about fifteen percent."
+    - q: "ರವಿ ಎಷ್ಟು ಲಕ್ಷ ಹೆಚ್ಚುವರಿ ಸಾಲ ತಗೊಂಡ?"
+      q_en: "How much extra loan did Ravi take?"
+      keys: ["ಆರು|6|six"]
+      a: "ಆರು ಲಕ್ಷ."
+      a_en: "Six lakh."
+    - q: "ಉಳಿದ ಎರಡು ಲಕ್ಷಕ್ಕೆ ದೀಪಾ ಏನು ಮಾಡ್ತೀನಿ ಅಂದಳು?"
+      q_en: "What did Deepa say she would do for the last two lakh?"
+      keys: ["ಚಿನ್ನ|chinna|gold|ಬಳೆ|bale"]
+      a: "ಬಳೆ ಇಟ್ಟು ಗೋಲ್ಡ್ ಲೋನ್ ತಗೊಳ್ತೀನಿ ಅಂದಳು."
+      a_en: "She would take a gold loan against her bangles."
+    - q: "ಬಜೆಟ್ ಮೀರಿದಾಗ ನೀವು ಏನು ಮಾಡ್ತೀರಿ?"
+      q_en: "When you go over budget, what do you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅನಗತ್ಯ ಖರ್ಚು ಬಿಡ್ತೀನಿ, ಸಾಲ ಕೊನೆಯ ದಾರಿ."
+      a_en: "I drop unnecessary costs; a loan is the last resort."
+  s-52:
+    - q: "ಟೈಲ್ಸ್ ಮುಂಚೆ ಏನು ಮಾಡ್ಬೇಕು?"
+      q_en: "What must be done before the tiles?"
+      keys: ["ವಾಟರ್‌ಪ್ರೂಫಿಂಗ್|waterproofing|ವಾಟರ್ ಪ್ರೂಫ್"]
+      a: "ಬಾತ್‌ರೂಮ್, ಟೆರೇಸ್‌ಗೆ ವಾಟರ್‌ಪ್ರೂಫಿಂಗ್."
+      a_en: "Waterproofing for the bathrooms and terrace."
+    - q: "ವಾಟರ್‌ಪ್ರೂಫಿಂಗ್ ಟೆಸ್ಟ್ ಹೇಗೆ?"
+      q_en: "How is the waterproofing tested?"
+      keys: ["ಇಪ್ಪತ್ನಾಲ್ಕು|24|ಗಂಟೆ|ghante|hours"]
+      a: "ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆ ನೀರು ನಿಲ್ಲಿಸಿ ನೋಡ್ತಾರೆ."
+      a_en: "Water is kept standing for twenty-four hours."
+    - q: "ಮನೆ ಒಳಗೆ ನಿಮಗೆ ಯಾವ ಬಣ್ಣ ಇಷ್ಟ?"
+      q_en: "Which colour do you like inside a house? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಬಿಳಿ ಮತ್ತೆ ತಿಳಿ ಬಣ್ಣ ಇಷ್ಟ."
+      a_en: "I like white and light colours."
+  s-53:
+    - q: "ಗೃಹಪ್ರವೇಶದಲ್ಲಿ ಹಾಲು ಯಾವ ಕಡೆ ಉಕ್ಕಿತು?"
+      q_en: "Which way did the milk boil over at the housewarming?"
+      keys: ["ಪೂರ್ವ|poorva|east"]
+      a: "ಪೂರ್ವದ ಕಡೆ ಉಕ್ಕಿತು."
+      a_en: "Towards the east."
+    - q: "ರವಿ ಮೊದಲ ಆಮಂತ್ರಣ ಯಾರಿಗೆ ಕೊಟ್ಟ?"
+      q_en: "To whom did Ravi give the first invitation?"
+      keys: ["ಚಂದ್ರಶೇಖರ್|chandrashekar"]
+      a: "ಚಂದ್ರಶೇಖರ್ ಅವರಿಗೆ."
+      a_en: "To Chandrashekar."
+    - q: "ಬಸವರಾಜರಿಗೆ ರವಿ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Ravi tell Basavaraj?"
+      keys: ["ನೂರು ವರ್ಷ|100|hundred", "ಗೋಡೆ|gode|wall"]
+      a: "ನೀವು ಕಟ್ಟಿದ ಗೋಡೆ ನೂರು ವರ್ಷ ನಿಲ್ಲುತ್ತೆ ಅಂದ."
+      a_en: "The walls you built will stand a hundred years."
+    - q: "ಗೃಹಪ್ರವೇಶಕ್ಕೆ ಯಾರನ್ನ ಕರೀತೀರಾ?"
+      q_en: "Whom would you invite to your housewarming? (your opinion)"
+      keys: []
+      a: "ನಾನು ಕುಟುಂಬ, ನೆರೆಯವರು, ಕೆಲಸ ಮಾಡಿದವರನ್ನ ಕರೀತೀನಿ."
+      a_en: "Family, neighbours and those who worked on it."
+  s-54:
+    - q: "ಬೆಸ್ಕಾಂ ಅಧಿಕಾರಿ ಎಷ್ಟು ಪರ್ಮನೆಂಟ್ ಕನೆಕ್ಷನ್ ಬಗ್ಗೆ ಕೇಳಿದರು?"
+      q_en: "How many permanent connections did the BESCOM officer ask about?"
+      keys: ["ಮೂರು|3|three"]
+      a: "ಮೂರು ಪರ್ಮನೆಂಟ್ ಕನೆಕ್ಷನ್."
+      a_en: "Three permanent connections."
+    - q: "ಅಧಿಕಾರಿ ಫೋಟೋ ಯಾಕೆ ತೆಗೀತಾರೆ?"
+      q_en: "Why does the officer take photos?"
+      keys: ["ಪ್ಲಾನ್|plan", "ಫ್ಲೋರ್|floor|ಜಾಸ್ತಿ"]
+      a: "ಪ್ಲಾನ್‌ಗಿಂತ ಜಾಸ್ತಿ ಕಟ್ಟಿದ್ದಾರಾ ಅಂತ ನೋಡೋಕೆ."
+      a_en: "To check if anyone built more than the plan."
+    - q: "ರವಿ ಮನೆಗೆ ಎಷ್ಟು ಕಿಲೋವ್ಯಾಟ್ ಲೋಡ್ ಸಿಗುತ್ತೆ?"
+      q_en: "How many kilowatts of load will Ravi's home get?"
+      keys: ["ಐದು|5|five"]
+      a: "ಐದು ಕಿಲೋವ್ಯಾಟ್."
+      a_en: "Five kilowatts."
+  s-55:
+    - q: "ರವಿ ಬಿಡಬ್ಲ್ಯೂಎಸ್‌ಎಸ್‌ಬಿಗೆ ಯಾವ ಶುಲ್ಕ ಕಟ್ಟಿದ?"
+      q_en: "Which fee did Ravi pay to BWSSB?"
+      keys: ["ಪ್ರೊ-ರೇಟಾ|pro-rata|ಪ್ರೋ-ರೇಟಾ"]
+      a: "ಪ್ರೊ-ರೇಟಾ ಶುಲ್ಕ ಕಟ್ಟಿದ."
+      a_en: "The pro-rata fee."
+    - q: "ರೋಡ್ ಕಟಿಂಗ್ ಅನುಮತಿ ಸಿಗೋಕೆ ಎಷ್ಟು ಸಮಯ ಆಗಬಹುದು?"
+      q_en: "How long can the road-cutting permission take?"
+      keys: ["ಎರಡು|2|ಮೂರು|3|ವಾರ|vaara"]
+      a: "ಎರಡು ಮೂರು ವಾರ ಆಗಬಹುದು."
+      a_en: "Two or three weeks."
+    - q: "ಟ್ಯಾಂಕರ್ ಬೇಡ ಅಂದ್ರೆ ಯಾಕೆ?"
+      q_en: "Why will tankers no longer be needed?"
+      keys: ["ಸಂಪ್|sump", "ಮಳೆನೀರು|maleneeru|ಕಾವೇರಿ|cauvery"]
+      a: "ಹತ್ತು ಸಾವಿರ ಲೀಟರ್ ಸಂಪ್, ಮಳೆನೀರು, ಕಾವೇರಿ ನೀರು ಇದೆ."
+      a_en: "There is a 10,000-litre sump, rainwater and Cauvery water."
+  s-56:
+    - q: "ಲೈಟ್ ಯಾರು ಒಟ್ಟಿಗೆ ಹಾಕಿದರು?"
+      q_en: "Who switched on the lights together?"
+      keys: ["ಅನನ್ಯಾ|ananya", "ರವಿ|ravi|ದೀಪಾ|deepa"]
+      a: "ರವಿ ಮತ್ತು ಅನನ್ಯಾ ಒಟ್ಟಿಗೆ ಹಾಕಿದರು."
+      a_en: "Ravi and Ananya together."
+    - q: "ಅಪ್ಪ ಯಾವ ಗಾದೆ ಹೇಳಿದ್ದರು, ಅದು ನಿಜ ಆಯ್ತಾ?"
+      q_en: "Which proverb had Appa said, and did it come true?"
+      keys: ["ತಾಳಿದವನು|taalidavanu|ಬಾಳಿಯಾನು"]
+      a: "'ತಾಳಿದವನು ಬಾಳಿಯಾನು', ಅದು ನಿಜ ಆಯ್ತು."
+      a_en: "'He who endures will prosper'; it came true."
+    - q: "ತಾಳ್ಮೆ ಬಗ್ಗೆ ನಿಮ್ಮ ಅನುಭವ ಏನು?"
+      q_en: "What is your experience with patience? (your opinion)"
+      keys: []
+      a: "ತಾಳ್ಮೆ ಕಷ್ಟ, ಆದ್ರೆ ಕೊನೆಗೆ ಫಲ ಸಿಗುತ್ತೆ."
+      a_en: "Patience is hard, but it pays off in the end."
+  s-57:
+    - q: "ಮೊದಲ ಮಹಡಿ ಬಾಡಿಗೆ ಎಷ್ಟು?"
+      q_en: "What is the rent for the first floor?"
+      keys: ["ಹದಿನೆಂಟು|18"]
+      a: "ಹದಿನೆಂಟು ಸಾವಿರ."
+      a_en: "Eighteen thousand."
+    - q: "ಬ್ರೋಕರ್ ಯಾಕೆ ಬೇಡ ಅಂದ್ರು?"
+      q_en: "Why did they not want a broker?"
+      keys: ["ಕಮಿಷನ್|commission|ಬಾಡಿಗೆ|baadige"]
+      a: "ಒಂದು ತಿಂಗಳ ಬಾಡಿಗೆ ಕಮಿಷನ್ ಉಳಿಯುತ್ತೆ."
+      a_en: "It saves a month's rent in commission."
+    - q: "ಬಾಡಿಗೆ ಮನೆ ಹುಡುಕೋವಾಗ ನಿಮಗೆ ಏನು ಮುಖ್ಯ?"
+      q_en: "What matters to you when looking for a rental home? (your opinion)"
+      keys: []
+      a: "ಬಾಡಿಗೆ ಕಮ್ಮಿ, ನೀರು, ಆಫೀಸ್‌ಗೆ ಹತ್ರ."
+      a_en: "Low rent, water, and close to the office."
+  s-58:
+    - q: "ಅಮ್ಮ ಏನು ಸೇರಿಸಿ ಅಂದರು?"
+      q_en: "What did Amma ask to be added?"
+      keys: ["ಸಸ್ಯಾಹಾರಿ|sasyaahaari|vegetarian"]
+      a: "'ಸಸ್ಯಾಹಾರಿಗಳಿಗೆ ಮಾತ್ರ' ಅಂತ ಸೇರಿಸಿ ಅಂದರು."
+      a_en: "'Vegetarians only'."
+    - q: "ರವಿ ಮತ್ತು ದೀಪಾ ಯಾಕೆ ಒಪ್ಪಲಿಲ್ಲ?"
+      q_en: "Why did Ravi and Deepa not agree?"
+      keys: ["ತಾರತಮ್ಯ|taaratamya|ಸರಿ ಅನ್ನಿಸಲ್ಲ|ನ್ಯಾಯ|nyaaya"]
+      a: "ತಿನ್ನೋದನ್ನ ನೋಡಿ ಜನರನ್ನ ದೂರ ಇಡೋದು ಸರಿ ಅಲ್ಲ."
+      a_en: "Keeping people out because of what they eat is not right."
+    - q: "ಬಾಡಿಗೆದಾರರಿಗೆ ನೀವು ಯಾವ ನಿಯಮ ಹಾಕ್ತೀರಾ?"
+      q_en: "What rules would you set for tenants? (your opinion)"
+      keys: []
+      a: "ಸ್ವಚ್ಛತೆ, ಶಬ್ದ ಕಮ್ಮಿ, ಬಾಡಿಗೆ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ."
+      a_en: "Cleanliness, low noise, rent on time."
+  s-59:
+    - q: "ಟೂ ಬಿಎಚ್‌ಕೆ ಬಗ್ಗೆ ಕರೆ ಮಾಡಿದ ನಾಲ್ಕು ಸ್ನೇಹಿತರಿಗೆ ರವಿ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Ravi tell the four friends who called?"
+      keys: ["ಚಿಕ್ಕದು|chikkadu|ಸಣ್ಣ|sanna|ಸಾಕಾಗಲ್ಲ"]
+      a: "ಅದು ಟೂ ಬೆಡ್‌ರೂಮ್ ಮನೆ, ನಾಲ್ಕು ಜನಕ್ಕೆ ಚಿಕ್ಕದು."
+      a_en: "It is a two-bedroom home, too small for four."
+    - q: "ಡೆಪಾಸಿಟ್ ಎಷ್ಟು ತಿಂಗಳು ಅಂತ ರವಿ ಹೇಳಿದ?"
+      q_en: "How many months' deposit did Ravi say?"
+      keys: ["ಆರು|6|six"]
+      a: "ಆರು ತಿಂಗಳ ಡೆಪಾಸಿಟ್."
+      a_en: "Six months' deposit."
+    - q: "ಅರ್ಜುನ್ ಯಾವ ದಿನ ಬರಬೇಕು?"
+      q_en: "Which day should Arjun come?"
+      keys: ["ಶನಿವಾರ|shanivaara|saturday"]
+      a: "ಶನಿವಾರ ಬೆಳಿಗ್ಗೆ ಹತ್ತಕ್ಕೆ."
+      a_en: "Saturday at ten in the morning."
+  s-60:
+    - q: "ಸ್ನೇಹಾ ಏನು ಕೆಲಸ ಮಾಡ್ತಾಳೆ?"
+      q_en: "What work does Sneha do?"
+      keys: ["ನರ್ಸ್|nurse"]
+      a: "ಸ್ನೇಹಾ ನರ್ಸ್, ಆಸ್ಪತ್ರೇಲಿ ಕೆಲಸ ಮಾಡ್ತಾಳೆ."
+      a_en: "Sneha is a nurse working in a hospital."
+    - q: "ಕೊನೆಗೆ ಡೆಪಾಸಿಟ್ ಎಷ್ಟು ತಿಂಗಳು, ಎಷ್ಟು ಹಣ?"
+      q_en: "In the end, how many months' deposit and how much money?"
+      keys: ["ಐದು|5|five", "ತೊಂಬತ್ತು|90"]
+      a: "ಐದು ತಿಂಗಳು, ತೊಂಬತ್ತು ಸಾವಿರ."
+      a_en: "Five months, ninety thousand."
+    - q: "ಡೆಪಾಸಿಟ್ ಬಗ್ಗೆ ಮೊದಲೇ ಬರೆದಿಡೋದು ಯಾಕೆ ಒಳ್ಳೇದು?"
+      q_en: "Why is it good to write deposit terms in advance? (your opinion)"
+      keys: []
+      a: "ಆಮೇಲೆ ಜಗಳ ಆಗಲ್ಲ, ಎರಡೂ ಕಡೆಗೆ ಗೊತ್ತಿರುತ್ತೆ."
+      a_en: "There is no quarrel later; both sides know."
+  s-61:
+    - q: "ಫಾರೂಕ್ ಏನು ಕೆಲಸ ಮಾಡ್ತಾರೆ?"
+      q_en: "What work does Farooq do?"
+      keys: ["ಅಂಗಡಿ|angadi|shop|ಮೊಬೈಲ್|mobile"]
+      a: "ಕೆಂಗೇರಿಲಿ ಮೊಬೈಲ್ ರಿಪೇರಿ ಅಂಗಡಿ ಇದೆ."
+      a_en: "He has a mobile repair shop in Kengeri."
+    - q: "ಫಾರೂಕ್ ನೇರವಾಗಿ ಏನು ಕೇಳಿದರು?"
+      q_en: "What did Farooq ask directly?"
+      keys: ["ಹೆಸರು|hesaru|name|ಮುಸ್ಲಿಂ|muslim"]
+      a: "ಮೂರು ಕಡೆ ಹೆಸರು ಕೇಳಿ ಮನೆ ಇಲ್ಲ ಅಂದ್ರು, ಇಲ್ಲಿ ಹಾಗಾಗಲ್ಲ ತಾನೇ ಅಂತ."
+      a_en: "In three places they refused on hearing his name; he asked if it would be different here."
+    - q: "ರವಿ ಏನು ಉತ್ತರ ಕೊಟ್ಟ?"
+      q_en: "What did Ravi answer?"
+      keys: ["ನಿಯಮ|niyama|rules|ಎಲ್ಲರಿಗೂ|ellarigoo"]
+      a: "ಈ ಮನೇಲಿ ನಿಯಮ ಎಲ್ರಿಗೂ ಒಂದೇ."
+      a_en: "In this house the rules are the same for everyone."
+    - q: "ಬಾಡಿಗೆಗೆ ಮನೆ ಕೊಡುವಾಗ ಧರ್ಮ ನೋಡೋದು ಸರಿನಾ?"
+      q_en: "Is it right to consider religion when renting out? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಒಳ್ಳೆಯ ಜನ ಅಂತ ಮಾತ್ರ ನೋಡ್ಬೇಕು."
+      a_en: "No, one should only see whether they are good people."
+  s-62:
+    - q: "ಬಾಡಿಗೆ ಕರಾರು ಎಷ್ಟು ತಿಂಗಳದು?"
+      q_en: "For how many months is the rental agreement?"
+      keys: ["ಹನ್ನೊಂದು|11|eleven"]
+      a: "ಹನ್ನೊಂದು ತಿಂಗಳದು."
+      a_en: "Eleven months."
+    - q: "ಬಾಡಿಗೆ ಎಷ್ಟನೇ ತಾರೀಖಿನೊಳಗೆ ಕೊಡಬೇಕು?"
+      q_en: "By which date of the month must rent be paid?"
+      keys: ["ಐದನೇ|5|fifth"]
+      a: "ಪ್ರತಿ ತಿಂಗಳ ಐದನೇ ತಾರೀಖಿನೊಳಗೆ."
+      a_en: "By the fifth of every month."
+    - q: "ರಿಪೇರಿ ಬಂದ್ರೆ ಯಾರಿಗೆ ಹೇಳಬೇಕು?"
+      q_en: "Whom should tenants tell about a repair?"
+      keys: ["ರವಿ|ravi|ದೀಪಾ|deepa|ನೇರವಾಗಿ|neraavaagi"]
+      a: "ನೇರವಾಗಿ ರವಿಗೆ ಅಥವಾ ದೀಪಾಗೆ."
+      a_en: "Directly to Ravi or Deepa."
+  s-63:
+    - q: "ರವಿ ಬಾಡಿಗೆದಾರರಿಗೆ ಯಾವ ಕೀಗಳು ಕೊಟ್ಟ?"
+      q_en: "Which keys did Ravi give the tenants?"
+      keys: ["ಬಾಗಿಲು|baagilu|door|ಗೇಟ್|gate|ಟೆರೇಸ್|terrace"]
+      a: "ಮುಖ್ಯ ಬಾಗಿಲು, ಗೇಟ್, ಟೆರೇಸ್ ಕೀಗಳು."
+      a_en: "Main door, gate and terrace keys."
+    - q: "ಹೊಸ ಮನೇಲಿ ಮೊದಲು ಏನು ಮಾಡ್ತಾರೆ?"
+      q_en: "What is done first in a new home?"
+      keys: ["ಹಾಲು|haalu|milk"]
+      a: "ಮೊದಲು ಹಾಲು ಉಕ್ಕಿಸ್ತಾರೆ."
+      a_en: "First they boil milk."
+    - q: "ಪೊಲೀಸ್ ವೆರಿಫಿಕೇಶನ್ ಏನಾಯ್ತು?"
+      q_en: "What happened with the police verification?"
+      keys: ["ಮುಗೀತು|mugitu|ಪೂರ್ಣ|poorna|complete"]
+      a: "ಎರಡೂ ಕುಟುಂಬದ ವೆರಿಫಿಕೇಶನ್ ಮುಗೀತು."
+      a_en: "The verification of both families is complete."
+  s-64:
+    - q: "ಇನ್ನೂ ಎಷ್ಟು ವರ್ಷ ಇಎಂಐ ಇದೆ?"
+      q_en: "How many more years of EMI are left?"
+      keys: ["ಹದಿನೆಂಟು|18|eighteen"]
+      a: "ಇನ್ನೂ ಹದಿನೆಂಟು ವರ್ಷ ಇದೆ."
+      a_en: "Eighteen more years."
+    - q: "ರವಿ ಮೊದಲು ಯಾವ ಮಾತು ಉಳಿಸ್ಕೊಳ್ಳಬೇಕು?"
+      q_en: "Which promise must Ravi keep first?"
+      keys: ["ಬಳೆ|bale|bangles"]
+      a: "ದೀಪಾಳ ಬಳೆಗಳನ್ನ ಬ್ಯಾಂಕ್‌ನಿಂದ ವಾಪಸ್ ತರೋದು."
+      a_en: "Getting Deepa's bangles back from the bank."
+    - q: "ಅಪ್ಪ 'ಮನೆ ಅಂದ್ರೆ' ಏನು ಅಂದರು?"
+      q_en: "What did Appa say a home is?"
+      keys: ["ಗೋಡೆ|gode|ಜನ|jana|ಕುಟುಂಬ|kutumba|ಲೈಟ್|light"]
+      a: "ಮನೆ ಅಂದ್ರೆ ಗೋಡೆ, ಸ್ಲ್ಯಾಬ್ ಅಲ್ಲ, ಅದರಲ್ಲಿ ಇರೋ ಕುಟುಂಬಗಳು."
+      a_en: "A home isn't walls and slabs, it is the families in it."
+    - q: "ನಿಮ್ಮ ಪ್ರಕಾರ ಮನೆ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is a home, in your view? (your opinion)"
+      keys: []
+      a: "ನನ್ ಪ್ರಕಾರ ಮನೆ ಅಂದ್ರೆ ನೆಮ್ಮದಿ ಮತ್ತೆ ನಮ್ಮ ಜನ."
+      a_en: "To me a home is peace and our people."

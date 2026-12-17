@@ -180,19 +180,30 @@ function buildLesson(langKey, file) {
     </div>`;
   }
 
+  // 'Answer the question' drill: content/kannada/questions/lNNN.yaml (+ q-/a- audio per question)
+  const qfile = path.join(path.dirname(file), 'questions', `l${pad(L.num)}.yaml`);
+  const questions = {};
+  if (exists(qfile)) {
+    const qd = yaml.load(fs.readFileSync(qfile, 'utf8')) || {};
+    for (const [sid, list] of Object.entries(qd.scenes || {})) {
+      questions[sid] = (list || []).map((q, i) => ({ q: q.q, qe: q.q_en, a: q.a, ae: q.a_en, keys: q.keys || [], qa: a(`q-${sid}-${i + 1}.mp3`), aa: a(`a-${sid}-${i + 1}.mp3`) }));
+    }
+  }
   const cast = Object.entries(L.speakers).map(([k, s]) => `<span class="castm c-${k}">${esc(s.name)}</span>`).join('');
   const ep = a('episode.mp3');
-  return { langKey, num: L.num, title: L.title, level: L.level, scenes, html, spoken, speakers: L.speakers, intro: L.intro, cast, ep, dir, next: L.next, out: path.join(outDir, 'index.html') };
+  return { questions, langKey, num: L.num, title: L.title, level: L.level, scenes, html, spoken, speakers: L.speakers, intro: L.intro, cast, ep, dir, next: L.next, out: path.join(outDir, 'index.html') };
 }
 
 function lessonPage(x, prev, next) {
   const href = l => l ? `../${pad(l.num)}/index.html` : '';
-  const data = { lang: x.langKey, num: x.num, speakers: x.speakers, lines: x.spoken, scenes: x.scenes, prev: href(prev), next: href(next), nextTitle: next ? next.title.en : '' };
+  const data = { lang: x.langKey, num: x.num, speakers: x.speakers, lines: x.spoken, scenes: x.scenes, questions: x.questions, prev: href(prev), next: href(next), nextTitle: next ? next.title.en : '' };
   const main = `
 <button id="where" class="where" type="button" aria-expanded="false" aria-controls="sheet"><span id="whereTxt">Scene 1 · Page 1 of 1</span><span class="chev" aria-hidden="true"></span></button>
 <div id="scenetitle" class="scenetitle"></div>
 <button id="playpage" class="playpage" type="button">${ICON.play}${ICON.stop}<span class="lbl">Play whole page</span></button>
 <button id="drillpage" class="playpage drillbtn" type="button"><span class="lbl">Say it from English</span></button>
+<button id="qpage" class="playpage drillbtn qbtn" type="button" hidden><span class="lbl">Answer questions</span></button>
+<section id="qbox" class="qbox" hidden></section>
 <section class="card listen">
   ${x.html}
 </section>

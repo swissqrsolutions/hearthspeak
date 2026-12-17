@@ -1,0 +1,689 @@
+lines:
+  - chapter: "Chapter 5 — Vinay explains"
+  - section: "Dinner, and a request to speak without interruption"
+    learn: "asking for the floor: svalpa tāḷi, nānu hēḷi mugistīni (wait a little, let me finish) · viṣaya ēnaṃdre… (the thing is…) · modalaneyadāgi… eraḍaneyadāgi… mūraneyadāgi… (firstly… secondly… thirdly…) · kāraṇa ēnaṃdre… (the reason is…) · kelasa biḍu (to quit a job) · hejje iḍu (to take a step) · mātu kattarisu (to cut someone off)"
+  - scene: "Thursday, 17 December 2026, a little after eight in the evening. The dining table in Prakash's flat: rice, sambar, beans palya, curd. Prakash was home at six, as he promised. Keshava eats slowly with a spoon in his left hand, his right arm in the sling; Latha has put his plate where he can reach it. Sushma, who came on Tuesday evening, sits beside her father; Ananya sits across. Vinay arrived half an hour ago and has hardly touched his food."
+  - who: latha
+    t: "ವಿನಯ್, ಊಟ ಮಾಡು. ನೀನು ಬಂದಾಗಿಂದ ಒಂದು ತುತ್ತೂ ತಿಂದಿಲ್ಲ. ಸಾಂಬಾರ್ ತಣ್ಣಗಾಗ್ತಿದೆ."
+    tr: "Vinay, ūṭa māḍu. Nīnu baṃdāgiṃda oṃdu tuttū tiṃdilla. Sāṃbār taṇṇagāgtide."
+    en: "Vinay, eat. You haven't had even one mouthful since you came. The sambar is getting cold."
+  - who: vinay
+    t: "ತಿಂತೀನಿ ಅತ್ತಿಗೆ. ಆದ್ರೆ ಮೊದಲು ಒಂದು ವಿಷಯ ಹೇಳಬೇಕು. ಎಲ್ಲರೂ ಒಟ್ಟಿಗೇ ಇದ್ದೀರಿ, ಅದಕ್ಕೇ ಈಗಲೇ ಹೇಳ್ತೀನಿ."
+    tr: "Tiṃtīni attige. Ādre modalu oṃdu viṣaya hēḷabēku. Ellarū oṭṭigē iddīri, adakkē īgalē hēḷtīni."
+    en: "I will, Athige. But first I have to tell you something. All of you are together, so I'll say it now."
+  - who: prakash
+    t: "ಹೇಳು ವಿನಯ್. ನಿನ್ನೆ ಫೋನಲ್ಲಿ ಹೇಳೋಕೆ ಆಗಲ್ಲ ಅಂದೆ. ಏನು ವಿಷಯ?"
+    tr: "Hēḷu Vinay. Ninne phōnalli hēḷōke āgalla aṃde. Ēnu viṣaya?"
+    en: "Tell us, Vinay. Yesterday you said you couldn't say it on the phone. What is it?"
+  - who: vinay
+    t: "ಸ್ವಲ್ಪ ತಾಳಿ ಅಣ್ಣ, ನಾನು ಹೇಳಿ ಮುಗಿಸ್ತೀನಿ. ಇದನ್ನ ಒಂದು ತಿಂಗಳಿಂದ ಮನಸ್ಸಲ್ಲೇ ಹೇಳ್ಕೊಂಡು ಬಂದಿದ್ದೀನಿ. ಮಧ್ಯದಲ್ಲಿ ಪ್ರಶ್ನೆ ಬಂದ್ರೆ ನನಗೆ ದಾರಿ ತಪ್ಪುತ್ತೆ. ಎಲ್ಲಾ ಆದ ಮೇಲೆ ಏನು ಬೇಕಾದ್ರೂ ಕೇಳಿ, ಮುಚ್ಚುಮರೆ ಇಲ್ಲದೆ ಉತ್ತರ ಕೊಡ್ತೀನಿ."
+    tr: "Svalpa tāḷi aṇṇa, nānu hēḷi mugistīni. Idanna oṃdu tiṃgaḷiṃda manassallē hēḷkoṃḍu baṃdiddīni. Madhyadalli praśne baṃdre nanage dāri tapputte. Ellā āda mēle ēnu bēkādrū kēḷi, muchchumare illade uttara koḍtīni."
+    en: "Please wait, Anna, let me finish. I have been saying this to myself for a month. If a question comes in the middle I lose my way. When I have finished, ask whatever you like; I'll answer without hiding anything."
+  - who: keshava
+    t: "ಹೇಳು ವಿನಯ್. ಈ ಮೇಜಿನ ಹತ್ತಿರ ಯಾರೂ ನಿನ್ನ ಮಾತು ಕತ್ತರಿಸಲ್ಲ."
+    tr: "Hēḷu Vinay. Ī mējina hattira yārū ninna mātu kattarisalla."
+    en: "Speak, Vinay. No one at this table will cut you off."
+  - who: sushma
+    t: "ಅಪ್ಪ ಹೇಳಿದ್ರಲ್ಲ, ನಾವು ಕೇಳ್ತೀವಿ. ಹೇಳು."
+    tr: "Appa hēḷidralla, nāvu kēḷtīvi. Hēḷu."
+    en: "Appa has said it, so we will listen. Go on."
+  - who: ananya
+    t: "ಚಿಕ್ಕಪ್ಪ, ಮೊದಲು ಸ್ವಲ್ಪ ನೀರು ಕುಡೀರಿ."
+    tr: "Chikkappa, modalu svalpa nīru kuḍīri."
+    en: "Chikkappa, drink a little water first."
+  - who: vinay
+    t: "ಧನ್ಯವಾದ ಅನನ್ಯಾ. ಇನ್ನು ಶುರು ಮಾಡ್ತೀನಿ."
+    tr: "Dhanyavāda ananyā. Innu śuru māḍtīni."
+    en: "Thank you, Ananya. Now I'll begin."
+  - who: latha
+    t: "ಹೇಳು ವಿನಯ್. ಚಹಾ ಆಮೇಲೆ ಮಾಡ್ತೀನಿ."
+    tr: "Hēḷu Vinay. Chahā āmēle māḍtīni."
+    en: "Speak, Vinay. I'll make the tea later."
+  - section: "Why: the reasons in order"
+    learn: "giving reasons in order: viṣaya ēnaṃdre… · modalaneyadāgi… eraḍaneyadāgi… mūraneyadāgi… · kāraṇa ēnaṃdre… · adakkiṃta mukhya… (more important than that…) · nija hēḷabēkaṃdre… (to tell the truth…) · reported intention: biḍtīni aṃta nirdhariside (I decided I would leave)"
+  - scene: "Vinay puts his hands flat on the table. Prakash stops eating. Keshava lays down his spoon and looks at his younger son, not at the plate."
+  - who: vinay
+    t: "ವಿಷಯ ಏನಂದ್ರೆ, ನಾನು ಕೆಲಸ ಬಿಡ್ತಿದ್ದೀನಿ. ಸೋಮವಾರ ರಾಜೀನಾಮೆ ಪತ್ರ ಕೊಟ್ಟಾಗಿದೆ, ನೋಟಿಸ್ ಅವಧಿ ಮುಗಿದ ಮೇಲೆ ಅಲ್ಲಿಂದ ಹೊರಡ್ತೀನಿ. ಇದು ಒಂದು ದಿನದ ತೀರ್ಮಾನ ಅಲ್ಲ. ಮೊದಲನೆಯದಾಗಿ, ಹತ್ತು ವರ್ಷದಿಂದ ಒಂದೇ ತರಹದ ಕೆಲಸ ಮಾಡ್ತಿದ್ದೀನಿ, ಈಗ ಅದರಲ್ಲಿ ನನಗೆ ಯಾವ ಅರ್ಥವೂ ಕಾಣ್ತಿಲ್ಲ. ಎರಡನೆಯದಾಗಿ, ಕಳೆದ ವರ್ಷ ಸಾಗರದ ಹತ್ತಿರದ ಒಂದು ಸರ್ಕಾರಿ ಶಾಲೆಗೆ ಹೋಗಿದ್ದೆ; ಅಲ್ಲಿ ಶಿಕ್ಷಕರು ಒಂದು ಸಾಮಾನ್ಯ ಕೆಲಸಕ್ಕೆ ಎಷ್ಟು ಕಷ್ಟ ಪಡ್ತಾರೆ ಅಂತ ಕಣ್ಣಾರೆ ನೋಡಿದೆ. ಮೂರನೆಯದಾಗಿ, ನನಗೆ ಮೂವತ್ತೊಂದು ವರ್ಷ; ಈಗಲೇ ಹೆಜ್ಜೆ ಇಡದಿದ್ರೆ ಇನ್ನೂ ಹತ್ತು ವರ್ಷ ಹೀಗೇ ಹೋಗುತ್ತೆ. ಕಾರಣ ಏನಂದ್ರೆ, ಸಂಬಳ ಬರ್ತಿದೆ, ಆದ್ರೆ ರಾತ್ರಿ ಮನೆಗೆ ಬಂದಾಗ ಇವತ್ತು ನಾನು ಯಾರಿಗೆ ಏನು ಉಪಯೋಗ ಮಾಡಿದೆ ಅಂತ ಕೇಳ್ಕೊಂಡ್ರೆ ನನ್ನ ಹತ್ತಿರ ಉತ್ತರ ಇಲ್ಲ."
+    tr: "Viṣaya ēnaṃdre, nānu kelasa biḍtiddīni. Sōmavāra rājīnāme patra koṭṭāgide, nōṭis avadhi mugida mēle alliṃda horaḍtīni. Idu oṃdu dinada tīrmāna alla. Modalaneyadāgi, hattu varṣadiṃda oṃdē tarahada kelasa māḍtiddīni, īga adaralli nanage yāva arthavū kāṇtilla. Eraḍaneyadāgi, kaḷeda varṣa Sāgarada hattirada oṃdu sarkāri śālege hōgidde; alli śikṣakaru oṃdu sāmānya kelasakke eṣṭu kaṣṭa paḍtāre aṃta kaṇṇāre nōḍide. Mūraneyadāgi, nanage mūvattoṃdu varṣa; īgalē hejje iḍadidre innū hattu varṣa hīgē hōgutte. Kāraṇa ēnaṃdre, saṃbaḷa bartide, ādre rātri manege baṃdāga ivattu nānu yārige ēnu upayōga māḍide aṃta kēḷkoṃḍre nanna hattira uttara illa."
+    en: "The thing is, I am quitting my job. I gave my resignation letter on Monday, and when the notice period ends I will leave. This is not a one-day decision. Firstly, I have done the same kind of work for ten years, and now I can see no meaning in it. Secondly, last year I went to a government school near Sagara, and I saw with my own eyes how much trouble the teachers take over one ordinary task. Thirdly, I am thirty-one; if I don't take the step now, another ten years will go by like this. The reason is that the salary comes, but when I reach home at night and ask myself whom I was of use to today, I have no answer."
+  - who: keshava
+    t: "ಹೂಂ. ಮುಂದೆ ಹೇಳು."
+    tr: "Hūṃ. Muṃde hēḷu."
+    en: "Hmm. Go on."
+  - who: prakash
+    t: "ಹೂಂ. ಮುಂದೆ ಹೇಳು ವಿನಯ್, ನಾನು ಮಧ್ಯೆ ಮಾತಾಡಲ್ಲ."
+    tr: "Hūṃ. Muṃde hēḷu Vinay, nānu madhye mātāḍalla."
+    en: "Hmm. Go on, Vinay; I won't speak in between."
+  - who: vinay
+    t: "ಅದಕ್ಕಿಂತ ಮುಖ್ಯ ಒಂದು ವಿಷಯ ಇದೆ ಅಪ್ಪ. ನಿಜ ಹೇಳಬೇಕಂದ್ರೆ ಇದು ನನಗೆ ಇವತ್ತು ಹುಟ್ಟಿದ ಯೋಚನೆ ಅಲ್ಲ. ಆ ಶಾಲೆಯಲ್ಲಿ ಒಬ್ಬ ಶಿಕ್ಷಕಿ ಮಕ್ಕಳ ಹಾಜರಾತಿ, ಪಾಠದ ಪ್ರಗತಿ, ಅಭ್ಯಾಸ ಪುಸ್ತಕದ ಅಂಕ, ಎಲ್ಲವನ್ನೂ ಬೇರೆ ಬೇರೆ ಪುಸ್ತಕದಲ್ಲಿ ಎರಡೆರಡು ಸಲ ಬರೀತಿದ್ರು. ಸಂಜೆ ಶಾಲೆ ಮುಗಿದ ಮೇಲೆ ಅದೇ ಅವರಿಗೆ ಎರಡು ಗಂಟೆಯ ಕೆಲಸ. ನಾನು ಅವರ ಪಕ್ಕ ಕೂತು ಒಂದು ಸಣ್ಣ ಮೊಬೈಲ್ ಆ್ಯಪ್ ತೋರಿಸಿದೆ, ಅವರು ಅದನ್ನ ಹತ್ತೇ ನಿಮಿಷದಲ್ಲಿ ಕಲಿತ್ರು. ಅವತ್ತು ರಾತ್ರಿ ಬಸ್ಸಲ್ಲಿ ಬರುವಾಗ ನನಗೆ ಅನ್ನಿಸ್ತು, ನಾನು ಮಾಡ್ತಿರೋ ಕೆಲಸಕ್ಕಿಂತ ಇದು ಹೆಚ್ಚು ಉಪಯೋಗ ಅಂತ. ಆ ದಿನ ನಾನು ಬಿಡ್ತೀನಿ ಅಂತ ನಿರ್ಧರಿಸಿದೆ, ಆದ್ರೆ ಹೇಳೋ ಧೈರ್ಯ ಇರಲಿಲ್ಲ."
+    tr: "Adakkiṃta mukhya oṃdu viṣaya ide appa. Nija hēḷabēkaṃdre idu nanage ivattu huṭṭida yōchane alla. Ā śāleyalli obba śikṣaki makkaḷa hājarāti, pāṭhada pragati, abhyāsa pustakada aṃka, ellavannū bēre bēre pustakadalli eraḍeraḍu sala barītidru. Saṃje śāle mugida mēle adē avarige eraḍu gaṃṭeya kelasa. Nānu avara pakka kūtu oṃdu saṇṇa mobail æp tōriside, avaru adanna hattē nimiṣadalli kalitru. Avattu rātri bassalli baruvāga nanage annistu, nānu māḍtirō kelasakkiṃta idu hechchu upayōga aṃta. Ā dina nānu biḍtīni aṃta nirdhariside, ādre hēḷō dhairya iralilla."
+    en: "There is something more important than that, Appa. To tell the truth, this is not an idea that was born today. In that school one woman teacher was writing the children's attendance, lesson progress and workbook marks, everything, twice over in different books. After school in the evening that was two hours of work for her. I sat beside her and showed her a small mobile app, and she learnt it in just ten minutes. That night in the bus I felt that this was more useful than the work I was doing. That day I decided I would quit, but I did not have the courage to say it."
+  - who: sushma
+    t: "ನೀನು ಆ ಶಾಲೆಗೆ ಹೋಗಿದ್ದು ನಮ್ಮ ಯಾರಿಗೂ ಗೊತ್ತಿರಲಿಲ್ಲ. ಹೇಳಿದ್ರೆ ಏನಾಗ್ತಿತ್ತು ವಿನಯ್?"
+    tr: "Nīnu ā śālege hōgiddu namma yārigū gottiralilla. Hēḷidre ēnāgtittu Vinay?"
+    en: "None of us knew you had gone to that school. What would have happened if you had told us, Vinay?"
+  - who: vinay
+    t: "ಅಕ್ಕ, ಹೇಳಿದ್ರೆ ನೀವೆಲ್ಲ ಆಗಲೇ ತಲೆ ಕೆಡಿಸ್ಕೊಳ್ತಿದ್ರಿ, ನನಗೆ ಯೋಚಿಸೋಕೆ ಜಾಗ ಸಿಗ್ತಿರಲಿಲ್ಲ. ನನಗೇ ಇನ್ನೂ ಸ್ಪಷ್ಟ ಇರಲಿಲ್ಲ, ಹಾಗಾಗಿ ಸ್ಪಷ್ಟ ಆದ ಮೇಲೆ ಹೇಳೋಣ ಅಂತ ಸುಮ್ಮನಿದ್ದೆ."
+    tr: "Akka, hēḷidre nīvella āgalē tale keḍiskoḷtidri, nanage yōchisōke jāga sigtiralilla. Nanagē innū spaṣṭa iralilla, hāgāgi spaṣṭa āda mēle hēḷōṇa aṃta summanidde."
+    en: "Akka, if I had told you, you would all have started to worry then and there, and I would have had no room to think. It was not clear even to me, so I kept quiet until it became clear."
+  - section: "What: the plan, the people, the first six months"
+    learn: "describing a plan: īga nānu ēnu māḍtīni aṃta hēḷtīni (now I'll say what I will do) · śikṣakarige saraḷa mobail upakaraṇa mattu tarabēti (simple mobile tools and training for teachers) · modala āru tiṃgaḷu (the first six months) · prāyōgika haṃta (pilot stage) · aṣṭaroḷage … āgirutte (by then it will have…) · tūgi nōḍu (to weigh up)"
+  - scene: "Vinay takes a sip of water. Sushma reaches over and moves the dish of curd closer to her father without a word."
+  - who: vinay
+    t: "ಈಗ ನಾನು ಏನು ಮಾಡ್ತೀನಿ ಅಂತ ಹೇಳ್ತೀನಿ. ಇಮ್ರಾನ್ ಮತ್ತು ನಾನು ಸೇರಿ ಒಂದು ಚಿಕ್ಕ ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಶುರು ಮಾಡ್ತಿದ್ದೀವಿ. ಸರ್ಕಾರಿ ಶಾಲೆಯ ಶಿಕ್ಷಕರಿಗೆ ಸರಳ ಮೊಬೈಲ್ ಉಪಕರಣ ಮತ್ತು ತರಬೇತಿ ಕೊಡೋದು ನಮ್ಮ ಕೆಲಸ. ಮೊದಲ ಆರು ತಿಂಗಳು ನಾವು ಮಾದರಿ ತಯಾರಿಸ್ತೀವಿ, ಆಮೇಲೆ ಮೂರು ಶಾಲೆಗೆ ಹೋಗಿ ಶಿಕ್ಷಕರ ಮುಂದೆ ತೋರಿಸ್ತೀವಿ. ಅಲ್ಲಿ ಪ್ರಾಯೋಗಿಕ ಹಂತ ಚೆನ್ನಾಗಿ ನಡೆದ್ರೆ ಮಾತ್ರ ಮುಂದಿನ ಹೆಜ್ಜೆ ಇಡ್ತೀವಿ. ಆ ಮೂರೂ ಶಾಲೆಯ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಈಗಾಗಲೇ ಒಪ್ಪಿಗೆ ಪತ್ರ ಕೊಟ್ಟಿದ್ದಾರೆ. ಆರು ತಿಂಗಳ ಅಷ್ಟರೊಳಗೆ ಮಾದರಿ ಸಿದ್ಧ ಆಗಿರುತ್ತೆ, ಒಂದು ವರ್ಷ ಆಗೋ ಹೊತ್ತಿಗೆ ನಮಗೆ ಲೆಕ್ಕ ಸಿಕ್ಕಿರುತ್ತೆ: ಇದನ್ನ ಮುಂದುವರಿಸಬೇಕಾ, ಬೇಡ್ವಾ ಅಂತ."
+    tr: "Īga nānu ēnu māḍtīni aṃta hēḷtīni. Imrān mattu nānu sēri oṃdu chikka sṭārṭ-ap śuru māḍtiddīvi. Sarkāri śāleya śikṣakarige saraḷa mobail upakaraṇa mattu tarabēti koḍōdu namma kelasa. Modala āru tiṃgaḷu nāvu mādari tayāristīvi, āmēle mūru śālege hōgi śikṣakara muṃde tōristīvi. Alli prāyōgika haṃta chennāgi naḍedre mātra muṃdina hejje iḍtīvi. Ā mūrū śāleya mukhyōpādhyāyaru īgāgalē oppige patra koṭṭiddāre. Āru tiṃgaḷa aṣṭaroḷage mādari siddha āgirutte, oṃdu varṣa āgō hottige namage lekka sikkirutte: idanna muṃduvarisabēkā, bēḍvā aṃta."
+    en: "Now I'll tell you what I will do. Imran and I are starting a small startup together. Our work is to give government-school teachers simple mobile tools and training. For the first six months we build a prototype, and then we go to three schools and show it to the teachers. Only if the pilot stage goes well there will we take the next step. The headmasters of those three schools have already given letters of consent. By the end of those six months the prototype will be ready, and by the time a year has passed we will have our answer: whether to go on or not."
+  - who: sushma
+    t: "ಇಮ್ರಾನ್ ಅಂದ್ರೆ ನಿನ್ನ ಜೊತೆ ಕಾಲೇಜಲ್ಲಿ ಇದ್ದನಲ್ಲ, ಅವನೇ?"
+    tr: "Imrān aṃdre ninna jote kālējalli iddanalla, avanē?"
+    en: "Imran is the one who was with you in college, isn't he?"
+  - who: vinay
+    t: "ಹೌದು ಅಕ್ಕ, ಅವನೇ. ಅವನು ನನಗಿಂತ ಹೆಚ್ಚು ಲೆಕ್ಕ ಹಾಕ್ತಾನೆ, ಅದಕ್ಕೇ ನಾನು ಅವನನ್ನ ಸಹ ಸಂಸ್ಥಾಪಕ ಮಾಡ್ಕೊಂಡೆ."
+    tr: "Haudu akka, avanē. Avanu nanagiṃta hechchu lekka hāktāne, adakkē nānu avananna saha saṃsthāpaka māḍkoṃḍe."
+    en: "Yes, Akka, that's the one. He calculates more carefully than I do, and that is why I made him my co-founder."
+  - who: keshava
+    t: "ಅವನ ಮನೆಯಲ್ಲಿ ಅವನ ತೀರ್ಮಾನಕ್ಕೆ ಒಪ್ಪಿಗೆ ಇದೆಯಾ?"
+    tr: "Avana maneyalli avana tīrmānakke oppige ideyā?"
+    en: "Does his family agree with his decision?"
+  - who: vinay
+    t: "ಇದೆ ಅಪ್ಪ. ಅವನ ತಂದೆ ಕೂಡ ಒಂದು ಕಾಲದಲ್ಲಿ ಸ್ವಂತ ಕೆಲಸ ಮಾಡಿದವರು, ಅದಕ್ಕೇ ಅವರಿಗೆ ಹೆಚ್ಚು ಹೆದರಿಕೆ ಇಲ್ಲ."
+    tr: "Ide appa. Avana taṃde kūḍa oṃdu kāladalli svaṃta kelasa māḍidavaru, adakkē avarige hechchu hedarike illa."
+    en: "They do, Appa. His father too once did work of his own, so he is not very frightened."
+  - who: latha
+    t: "ನಿಮ್ಮ ಆ್ಯಪ್ ಅಂದ್ರೆ ಏನು ಅಂತ ಒಂದು ಉದಾಹರಣೆ ಹೇಳ್ತೀಯಾ ವಿನಯ್? ನನಗೆ ಇನ್ನೂ ಸರಿಯಾಗಿ ಕಲ್ಪನೆ ಬರ್ತಿಲ್ಲ."
+    tr: "Nimma æp aṃdre ēnu aṃta oṃdu udāharaṇe hēḷtīyā Vinay? Nanage innū sariyāgi kalpane bartilla."
+    en: "Could you give an example of what your app is, Vinay? I still cannot picture it properly."
+  - who: vinay
+    t: "ಹೇಳ್ತೀನಿ ಅತ್ತಿಗೆ. ಒಬ್ಬ ಶಿಕ್ಷಕರು ಬೆಳಿಗ್ಗೆ ಕ್ಲಾಸಿಗೆ ಹೋಗ್ತಾರೆ, ಮೊಬೈಲ್ ತೆಗೆದು ಮಕ್ಕಳ ಹೆಸರಿನ ಮೇಲೆ ಒಂದೊಂದಾಗಿ ಒತ್ತಿದ್ರೆ ಹಾಜರಾತಿ ಮುಗಿಯುತ್ತೆ. ಅಭ್ಯಾಸ ಪುಸ್ತಕ ತಿದ್ದಿದ ಮೇಲೆ ಅಂಕ ಹಾಕಿದ್ರೆ, ವಾರದ ಕೊನೆಗೆ ಯಾವ ಮಕ್ಕಳು ಪಾಠ ತಪ್ಪಿಸಿದ್ದಾರೆ ಅಂತ ಅದೇ ಒಂದು ಪಟ್ಟಿ ಮಾಡಿ ಕೊಡುತ್ತೆ. ಅದು ಕನ್ನಡದಲ್ಲೇ ಇರುತ್ತೆ, ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದಿದ್ರೂ ಕೆಲಸ ಮಾಡುತ್ತೆ, ಯಾಕಂದ್ರೆ ಹಳ್ಳಿಯ ಶಾಲೆಯಲ್ಲಿ ಯಾವಾಗಲೂ ಇಂಟರ್ನೆಟ್ ಇರಲ್ಲ. ತರಬೇತಿ ಅಂದ್ರೆ ಯಾವುದೇ ದೊಡ್ಡ ಕೋರ್ಸ್ ಅಲ್ಲ, ನಾವು ಶಾಲೆಗೇ ಹೋಗಿ ಶಿಕ್ಷಕರ ಪಕ್ಕ ಕೂತು ಒಂದೇ ದಿನದಲ್ಲಿ ಕಲಿಸ್ತೀವಿ. ಅವರು ಒಂದು ವಾರ ಬಳಸಿ ನೋಡಿ, ಬೇಡ ಅನ್ನಿಸಿದ್ರೆ ನಮಗೆ ಹೇಳ್ತಾರೆ."
+    tr: "Hēḷtīni attige. Obba śikṣakaru beḷigge klāsige hōgtāre, mobail tegedu makkaḷa hesarina mēle oṃdoṃdāgi ottidre hājarāti mugiyutte. Abhyāsa pustaka tiddida mēle aṃka hākidre, vārada konege yāva makkaḷu pāṭha tappisiddāre aṃta adē oṃdu paṭṭi māḍi koḍutte. Adu kannaḍadallē irutte, iṃṭarneṭ illadidrū kelasa māḍutte, yākaṃdre haḷḷiya śāleyalli yāvāgalū iṃṭarneṭ iralla. Tarabēti aṃdre yāvudē doḍḍa kōrs alla, nāvu śālegē hōgi śikṣakara pakka kūtu oṃdē dinadalli kalistīvi. Avaru oṃdu vāra baḷasi nōḍi, bēḍa annisidre namage hēḷtāre."
+    en: "I'll tell you, Athige. A teacher goes to class in the morning, takes out the phone, and taps the children's names one by one, and the attendance is done. After correcting the workbooks, if the teacher enters the marks, at the end of the week it makes a list by itself of which children have missed lessons. It is in Kannada, it works even without the internet, because a village school does not always have internet. Training does not mean a big course; we go to the school itself, sit beside the teachers and teach them in a single day. They use it for a week and see, and if they feel they don't want it, they tell us."
+  - who: ananya
+    t: "ಅದನ್ನ ಯಾರು ಕಲಿಸ್ತಾರೆ ಚಿಕ್ಕಪ್ಪ?"
+    tr: "Adanna yāru kalistāre chikkappa?"
+    en: "Who will teach it, Chikkappa?"
+  - who: vinay
+    t: "ಮೊದಲ ವರ್ಷ ನಾವಿಬ್ಬರೇ ಅನನ್ಯಾ. ಬೇರೆ ಯಾರನ್ನೂ ಕೆಲಸಕ್ಕೆ ಇಟ್ಕೊಳ್ಳೋ ಹಣ ನಮ್ಮ ಹತ್ತಿರ ಇಲ್ಲ."
+    tr: "Modala varṣa nāvibbarē ananyā. Bēre yārannū kelasakke iṭkoḷḷō haṇa namma hattira illa."
+    en: "The two of us alone in the first year, Ananya. We don't have money to hire anyone else."
+  - who: vinay
+    t: "ಇನ್ನೊಂದು ವಿಷಯ ಇಮ್ರಾನ್ ಬಗ್ಗೆ ಹೇಳ್ತೀನಿ. ನಾನು ಕೋಡ್ ಬರೆಯೋದರಲ್ಲಿ ಚೆನ್ನಾಗಿದ್ದೀನಿ, ಆದ್ರೆ ಶಾಲೆಗೆ ಹೋಗಿ ಶಿಕ್ಷಕರ ಜೊತೆ ಮಾತಾಡೋದು, ಅವರ ಕಷ್ಟ ಕೇಳೋದು ಇಮ್ರಾನ್ ನನಗಿಂತ ಚೆನ್ನಾಗಿ ಮಾಡ್ತಾನೆ. ಅವನ ತಾಯಿ ಒಂದು ಕಾಲದಲ್ಲಿ ಶಿಕ್ಷಕಿ ಆಗಿದ್ರು, ಅದಕ್ಕೇ ಶಿಕ್ಷಕರ ಮಾತು ಅವನಿಗೆ ಬೇಗ ಅರ್ಥ ಆಗುತ್ತೆ. ಇಬ್ಬರ ಕೆಲಸ ಬೇರೆ ಬೇರೆ, ಹಾಗಾಗಿ ಒಬ್ಬರ ಕೊರತೆಯನ್ನ ಇನ್ನೊಬ್ಬರು ತುಂಬ್ತೀವಿ. ಆದ್ರೂ ಅನುಭವ ಸಾಲದು ಅಂತ ನನಗೆ ಗೊತ್ತು, ವ್ಯಾಪಾರ ನಡೆಸೋದು ನಮಗೆ ಹೊಸದು. ಅದಕ್ಕೇ ನಾನು ಅವನನ್ನ ಭಾಗೀದಾರ ಅಂತ ಕರೀತೀನಿ, ಹೊಣೆ ಅರ್ಧ ಅವನದ್ದು, ಅರ್ಧ ನನ್ನದು."
+    tr: "Innoṃdu viṣaya imrān bagge hēḷtīni. Nānu kōḍ bareyōdaralli chennāgiddīni, ādre śālege hōgi śikṣakara jote mātāḍōdu, avara kaṣṭa kēḷōdu imrān nanagiṃta chennāgi māḍtāne. Avana tāyi oṃdu kāladalli śikṣaki āgidru, adakkē śikṣakara mātu avanige bēga artha āgutte. Ibbara kelasa bēre bēre, hāgāgi obbara korateyanna innobbaru tuṃbtīvi. Ādrū anubhava sāladu aṃta nanage gottu, vyāpāra naḍesōdu namage hosadu. Adakkē nānu avananna bhāgīdāra aṃta karītīni, hoṇe ardha avanaddu, ardha nannadu."
+    en: "Let me tell you one more thing about Imran. I am good at writing code, but going to a school, talking to the teachers and listening to their difficulties, Imran does better than I do. His mother was once a teacher, so teachers' words become clear to him quickly. Our two kinds of work are different, so each fills the other's gap. Still, I know our experience falls short; running a business is new to us. That is why I call him my partner: the responsibility is half his and half mine."
+  - who: prakash
+    t: "ಮನೆ ಸಾಲ ಇನ್ನೂ ಎಷ್ಟು ವರ್ಷ ಇದೆ ವಿನಯ್?"
+    tr: "Mane sāla innū eṣṭu varṣa ide Vinay?"
+    en: "How many more years does the home loan have, Vinay?"
+  - who: vinay
+    t: "ಇನ್ನೂ ಹನ್ನೆರಡು ವರ್ಷ ಅಣ್ಣ. ಸಂಬಳ ಬರ್ತಿದ್ದಾಗ ಕಂತು ಕಟ್ಟೋದು ಸುಲಭ ಇತ್ತು, ಆದಾಯ ಇಲ್ಲದ ಮೊದಲ ವರ್ಷ ಅದೇ ನನ್ನ ದೊಡ್ಡ ಸಾಲದ ಹೊರೆ ಅಂತ ನನಗೆ ಗೊತ್ತು."
+    tr: "Innū hanneraḍu varṣa aṇṇa. Saṃbaḷa bartiddāga kaṃtu kaṭṭōdu sulabha ittu, ādāya illada modala varṣa adē nanna doḍḍa sālada hore aṃta nanage gottu."
+    en: "Twelve more years, Anna. While the salary was coming, paying the instalment was easy; I know that in the first year without income it will be my biggest burden of debt."
+  - who: sushma
+    t: "ವಿನಯ್, ಈಗಿರೋ ಕೆಲಸದಲ್ಲೇ ಇದ್ದುಕೊಂಡು ಶನಿವಾರ ಭಾನುವಾರ ಇದನ್ನ ಮಾಡಬಹುದಲ್ವಾ? ಸಂಬಳನೂ ಬರುತ್ತೆ, ನಿನ್ನ ಕೆಲಸನೂ ನಡೆಯುತ್ತೆ."
+    tr: "Vinay, īgirō kelasadallē iddukoṃḍu śanivāra bhānuvāra idanna māḍabahudalvā? Saṃbaḷanū barutte, ninna kelasanū naḍeyutte."
+    en: "Vinay, can't you stay in your present job and do this on Saturdays and Sundays? The salary comes and your work goes on too."
+  - who: vinay
+    t: "ಅಕ್ಕ, ಕಳೆದ ಆರು ತಿಂಗಳು ನಾನು ಅದನ್ನೇ ಮಾಡಿದ್ದೀನಿ. ಒಂದು ಕಡೆ ಸೋಮವಾರದಿಂದ ಶುಕ್ರವಾರದ ತನಕ ಬೆಳಿಗ್ಗೆ ಒಂಬತ್ತರಿಂದ ರಾತ್ರಿ ಎಂಟರ ತನಕ ಕಂಪನಿ ಕೆಲಸ, ಇನ್ನೊಂದು ಕಡೆ ಶನಿವಾರ ಶಾಲೆಗಳಿಗೆ ಹೋಗೋದು, ಭಾನುವಾರ ರಾತ್ರಿ ಲೆಕ್ಕ ಬರೆಯೋದು. ಹಾಗೆ ಮಾಡಿದ್ರೆ ಯಾವ ಕೆಲಸಕ್ಕೂ ನನ್ನ ಪೂರ್ಣ ಮನಸ್ಸು ಇರಲ್ಲ, ಶಿಕ್ಷಕರಿಗೂ ನಾನು ಸಿಗೋದು ಒಂದು ದಿನ ಮಾತ್ರ. ಅಷ್ಟೇ ಅಲ್ಲ, ಶಾಲೆಗಳಿಗೆ ವಾರದ ದಿನಗಳಲ್ಲೂ ಹೋಗಬೇಕು, ಆಗ ಮಾತ್ರ ನಿಜವಾದ ತರಗತಿ ಹೇಗೆ ನಡೆಯುತ್ತೆ ಅಂತ ಕಾಣುತ್ತೆ. ಅರ್ಧ ಮನಸ್ಸಿಂದ ಮಾಡೋ ಕೆಲಸಕ್ಕೆ ಅರ್ಥ ಇಲ್ಲ ಅಂತ ನನಗೆ ಅನ್ನಿಸ್ತು."
+    tr: "Akka, kaḷeda āru tiṃgaḷu nānu adannē māḍiddīni. Oṃdu kaḍe sōmavāradiṃda śukravārada tanaka beḷigge oṃbattariṃda rātri eṃṭara tanaka kaṃpani kelasa, innoṃdu kaḍe śanivāra śālegaḷige hōgōdu, bhānuvāra rātri lekka bareyōdu. Hāge māḍidre yāva kelasakkū nanna pūrṇa manassu iralla, śikṣakarigū nānu sigōdu oṃdu dina mātra. Aṣṭē alla, śālegaḷige vārada dinagaḷallū hōgabēku, āga mātra nijavāda taragati hēge naḍeyutte aṃta kāṇutte. Ardha manassiṃda māḍō kelasakke artha illa aṃta nanage annistu."
+    en: "Akka, I have been doing exactly that for the last six months. On one side, Monday to Friday, company work from nine in the morning to eight at night; on the other, Saturday going to the schools and Sunday night writing up the numbers. Done like that, my whole mind is not in either work, and the teachers get me for only one day. Not only that, I must go to the schools on weekdays too; only then can I see how a real class runs. So I felt that doing this with half a mind has no meaning."
+  - who: prakash
+    t: "ಅರ್ಥ ಆಯ್ತು ವಿನಯ್. ಇನ್ನೂ ಕೇಳ್ತೀನಿ."
+    tr: "Artha āytu Vinay. Innū kēḷtīni."
+    en: "I understand, Vinay. Let me listen further."
+  - section: "How: the money, the notice period and what if it fails"
+    learn: "explaining money plans and risks: oṃdu varṣada kharchu (a year's expenses) · anagatya kharchu kaḍime māḍu (to cut unnecessary spending) · kai bigi hiḍi (to hold the purse tight) · aṣṭaroḷage … āgirutte · ēnū āgadidre… (if nothing works…) · oṃdu kaḍe bhadrate, innoṃdu kaḍe… (on one side security, on the other…)"
+  - scene: "Latha has put down her glass. She works in a bank, and she has been listening the way she listens to a customer: without moving her face."
+  - who: vinay
+    t: "ಇನ್ನು ಹಣದ ವಿಷಯ. ಮೂರು ವರ್ಷದಿಂದ ನಾನು ಅನಗತ್ಯ ಖರ್ಚು ಕಡಿಮೆ ಮಾಡಿದ್ದೀನಿ, ಕೈ ಬಿಗಿ ಹಿಡಿದು ಮಿತವಾಗಿ ಬದುಕಿದ್ದೀನಿ. ಈಗ ಉಳಿತಾಯ ಖಾತೆ ಮತ್ತು ನಿಶ್ಚಿತ ಠೇವಣಿಯಲ್ಲಿ ಹನ್ನೆರಡು ತಿಂಗಳ ಖರ್ಚು ಇದೆ. ಮನೆ ಸಾಲದ ಕಂತು, ಊಟ, ಫೋನ್, ಓಡಾಟ, ಎಲ್ಲ ಸೇರಿ ನನ್ನ ತಿಂಗಳ ಖರ್ಚು ಎಷ್ಟು ಅಂತ ಲೆಕ್ಕ ಹಾಕಿ ಅದನ್ನ ಹನ್ನೆರಡರಿಂದ ಗುಣಿಸಿದ್ದೀನಿ. ಅಂದ್ರೆ ಒಂದು ವರ್ಷ ಒಂದು ರೂಪಾಯಿ ಆದಾಯ ಬರದಿದ್ರೂ ನಾನು ಬದುಕಬಲ್ಲೆ. ಒಂದು ವೇಳೆ ಎಲ್ಲಾ ವಿಫಲ ಆದ್ರೆ, ನಾನು ಹೊಸ ಕೆಲಸ ಹುಡುಕ್ತೀನಿ; ನನಗೆ ಬೇರೆ ಕಡೆ ಕೆಲಸ ಸಿಗುತ್ತೆ ಅಂತ ನನ್ನ ಅನುಭವ ಹೇಳುತ್ತೆ. ಒಂದು ಕಡೆ ಭದ್ರತೆ ಇದೆ, ಇನ್ನೊಂದು ಕಡೆ ನನ್ನ ಮನಸ್ಸಿಗೆ ಬೇಕಾದ ಕೆಲಸ ಇದೆ; ಎರಡನ್ನೂ ತೂಗಿ ನೋಡಿದ ಮೇಲೆ ತೀರ್ಮಾನ ಮಾಡಿದೆ."
+    tr: "Innu haṇada viṣaya. Mūru varṣadiṃda nānu anagatya kharchu kaḍime māḍiddīni, kai bigi hiḍidu mitavāgi badukiddīni. Īga uḷitāya khāte mattu niśchita ṭhēvaṇiyalli hanneraḍu tiṃgaḷa kharchu ide. Mane sālada kaṃtu, ūṭa, phōn, ōḍāṭa, ella sēri nanna tiṃgaḷa kharchu eṣṭu aṃta lekka hāki adanna hanneraḍariṃda guṇisiddīni. Aṃdre oṃdu varṣa oṃdu rūpāyi ādāya baradidrū nānu badukaballe. Oṃdu vēḷe ellā viphala ādre, nānu hosa kelasa huḍuktīni; nanage bēre kaḍe kelasa sigutte aṃta nanna anubhava hēḷutte. Oṃdu kaḍe bhadrate ide, innoṃdu kaḍe nanna manassige bēkāda kelasa ide; eraḍannū tūgi nōḍida mēle tīrmāna māḍide."
+    en: "Now the money matter. For three years I have cut unnecessary spending, held my purse tight and lived sparingly. Now in my savings account and fixed deposit I have twelve months' expenses. I calculated what my monthly expenses come to, with the home loan instalment, food, phone and travel together, and multiplied it by twelve. That means even if not one rupee of income comes for a year, I can live. If everything fails, I will look for a new job; my experience says I will get one somewhere else. On one side there is security, on the other there is the work my heart wants; after weighing both I made my decision."
+  - who: prakash
+    t: "ಇಷ್ಟು ಹೇಳಿ ಆಯ್ತಾ?"
+    tr: "Iṣṭu hēḷi āytā?"
+    en: "Have you finished saying it?"
+  - who: vinay
+    t: "ಇಲ್ಲ ಅಣ್ಣ, ಇನ್ನೊಂದೇ ಮಾತು. ಇದನ್ನ ನಿಮ್ಮ ಒಪ್ಪಿಗೆ ಕೇಳೋಕೆ ಹೇಳ್ತಿಲ್ಲ, ನಿಮ್ಮ ಮುಂದೆ ಮುಚ್ಚಿಡಬಾರದು ಅಂತ ಹೇಳ್ತಿದ್ದೀನಿ. ಆದ್ರೂ ನಿಮ್ಮ ಆಶೀರ್ವಾದ ಬೇಕು."
+    tr: "Illa aṇṇa, innoṃdē mātu. Idanna nimma oppige kēḷōke hēḷtilla, nimma muṃde muchchiḍabāradu aṃta hēḷtiddīni. Ādrū nimma āśīrvāda bēku."
+    en: "No, Anna, just one more thing. I am not saying this to ask for your permission; I am saying it because I should not hide it from you. Still, I want your blessing."
+  - section: "Latha asks about money, Ananya asks about fear"
+    learn: "asking and answering money questions: tappu tiḷiyabēḍa, lekkada viṣaya kēḷtīni (don't misunderstand, I'm asking about the numbers) · mane sālada kaṃtu (home loan instalment) · ārōgya vime (health cover) · kai sāla (a personal loan from someone) · bhaya āgtilvā? (aren't you afraid?) · nija hēḷabēkaṃdre bhaya ide, ādre… (to tell the truth I am afraid, but…)"
+  - scene: "Nobody speaks for a few seconds. The fan turns. Then Latha folds her napkin and speaks quietly, as she would to a customer she respects."
+  - who: latha
+    t: "ವಿನಯ್, ತಪ್ಪು ತಿಳಿಯಬೇಡ, ನಾನು ಬ್ಯಾಂಕಲ್ಲಿ ಕೆಲಸ ಮಾಡೋಳು, ಹಾಗಾಗಿ ಲೆಕ್ಕದ ವಿಷಯ ಕೇಳ್ತೀನಿ. ನಿನ್ನ ಲೆಕ್ಕದಲ್ಲಿ ಮನೆ ಸಾಲದ ಕಂತು ಸೇರಿದೆ, ಒಳ್ಳೆಯದು. ಆದ್ರೆ ಒಂದು ವರ್ಷದ ಖರ್ಚು ಅಂದ್ರೆ ಇಂದಿನ ಖರ್ಚು ಅಷ್ಟೇ; ಇಮ್ರಾನ್ ಜೊತೆ ಹೊಸ ಕೆಲಸಕ್ಕೆ ಹೂಡಿಕೆ ಮಾಡಬೇಕಲ್ಲ, ಆ ಹಣ ಎಲ್ಲಿಂದ ಬರುತ್ತೆ? ಅನಿರೀಕ್ಷಿತ ಖರ್ಚು ಬಂದ್ರೆ, ಅಂದ್ರೆ ಆಸ್ಪತ್ರೆ ಅಥವಾ ಮನೆಯಲ್ಲಿ ಏನಾದ್ರೂ ದುರಸ್ತಿ ಬಂದ್ರೆ, ತುರ್ತು ನಿಧಿ ಅಂತ ಬೇರೆ ಏನಾದ್ರೂ ಇಟ್ಟಿದ್ದೀಯಾ? ಆರೋಗ್ಯ ವಿಮೆ ಈಗ ಕಂಪನಿ ಕೊಡ್ತಿದೆ, ನೀನು ಬಿಟ್ಟ ಮೇಲೆ ಅದು ಇರಲ್ಲ ಅಲ್ವಾ? ಅಷ್ಟೇ ಅಲ್ಲ, ಅಪ್ಪನಿಗೆ ಪಿಂಚಣಿ ಬರ್ತಿದೆ, ಅಣ್ಣನಿಗೆ ಸ್ಥಿರ ಆದಾಯ ಇದೆ; ನಿನಗೆ ಅಂಥದ್ದು ಏನೂ ಇರಲ್ಲ, ಅದೇ ನನಗೆ ತಲೆ ಬಿಸಿ."
+    tr: "Vinay, tappu tiḷiyabēḍa, nānu byāṃkalli kelasa māḍōḷu, hāgāgi lekkada viṣaya kēḷtīni. Ninna lekkadalli mane sālada kaṃtu sēride, oḷḷeyadu. Ādre oṃdu varṣada kharchu aṃdre iṃdina kharchu aṣṭē; imrān jote hosa kelasakke hūḍike māḍabēkalla, ā haṇa elliṃda barutte? Anirīkṣita kharchu baṃdre, aṃdre āspatre athavā maneyalli ēnādrū durasti baṃdre, turtu nidhi aṃta bēre ēnādrū iṭṭiddīyā? Ārōgya vime īga kaṃpani koḍtide, nīnu biṭṭa mēle adu iralla alvā? Aṣṭē alla, appanige piṃchaṇi bartide, aṇṇanige sthira ādāya ide; ninage aṃthaddu ēnū iralla, adē nanage tale bisi."
+    en: "Vinay, don't misunderstand, I work in a bank, so I am asking about the numbers. Your calculation includes the home loan instalment, which is good. But a year's expenses means only today's expenses; you also have to invest in the new work with Imran, so where will that money come from? If an unexpected expense comes, a hospital or some repair in the house, have you kept a separate emergency fund? The health cover the company gives now will not be there once you leave, will it? Not only that, Appa gets a pension and Anna has a steady income; you will have nothing like that, and that is what worries me."
+  - who: vinay
+    t: "ಒಳ್ಳೆಯ ಪ್ರಶ್ನೆ ಅತ್ತಿಗೆ, ಒಂದೊಂದಾಗಿ ಹೇಳ್ತೀನಿ. ಹೂಡಿಕೆಗೆ ನಾವಿಬ್ಬರೂ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಹಣ ಹಾಕ್ತೀವಿ, ನಾನು ಯಾರ ಹತ್ತಿರವೂ ಕೈ ಸಾಲ ಕೇಳಲ್ಲ, ಯಾರಿಗೂ ಜಾಮೀನು ಕೊಡೋಕೂ ಹೇಳಲ್ಲ. ತುರ್ತು ನಿಧಿ ಪ್ರತ್ಯೇಕ ಇದೆ, ಅದನ್ನ ಈ ಹನ್ನೆರಡು ತಿಂಗಳ ಲೆಕ್ಕದಲ್ಲಿ ಸೇರಿಸಿಲ್ಲ. ಆರೋಗ್ಯ ವಿಮೆ ಈ ವಾರವೇ ಸ್ವಂತವಾಗಿ ತಗೊಂಡಿದ್ದೀನಿ, ನೋಟಿಸ್ ಮುಗಿಯೋಕಿಂತ ಮೊದಲೇ. ಆದ್ರೆ ನೀವು ಹೇಳಿದ ಮಾತು ನಿಜ: ಮೊದಲ ಆರು ತಿಂಗಳು ನನಗೆ ಸಂಬಳ ಇರಲ್ಲ, ಆದಾಯ ಇರಲ್ಲ. ಅದನ್ನ ನಾನು ಮುಚ್ಚಿಡ್ತಿಲ್ಲ."
+    tr: "Oḷḷeya praśne attige, oṃdoṃdāgi hēḷtīni. Hūḍikege nāvibbarū svalpa svalpa haṇa hāktīvi, nānu yāra hattiravū kai sāla kēḷalla, yārigū jāmīnu koḍōkū hēḷalla. Turtu nidhi pratyēka ide, adanna ī hanneraḍu tiṃgaḷa lekkadalli sērisilla. Ārōgya vime ī vāravē svaṃtavāgi tagoṃḍiddīni, nōṭis mugiyōkiṃta modalē. Ādre nīvu hēḷida mātu nija: modala āru tiṃgaḷu nanage saṃbaḷa iralla, ādāya iralla. Adanna nānu muchchiḍtilla."
+    en: "A good question, Athige; I'll answer one by one. For the investment, both of us will put in a little each, and I will not ask anyone for a personal loan or ask anyone to stand guarantee. The emergency fund is separate, and I have not counted it in these twelve months. I bought a health cover of my own this very week, before the notice period ends. But what you said is true: for the first six months I will have no salary and no income. I am not hiding that."
+  - who: latha
+    t: "ಅದನ್ನ ಮುಚ್ಚಿಡ್ತಿಲ್ಲ ಅಂತ ಹೇಳಿದ್ದು ನನಗೆ ಇಷ್ಟ ಆಯ್ತು. ಆದ್ರೆ ಇನ್ನೊಂದು ಪ್ರಶ್ನೆ: ಹನ್ನೆರಡು ತಿಂಗಳ ಹಣ ಮುಗಿದ ಮೇಲೆ ಏನು? ಅಷ್ಟರೊಳಗೆ ಏನೂ ಆಗದಿದ್ರೆ ನೀನು ಹಿಂದೆ ಬರ್ತೀಯಾ, ಅಥವಾ ಹಟ ಹಿಡೀತೀಯಾ?"
+    tr: "Adanna muchchiḍtilla aṃta hēḷiddu nanage iṣṭa āytu. Ādre innoṃdu praśne: hanneraḍu tiṃgaḷa haṇa mugida mēle ēnu? Aṣṭaroḷage ēnū āgadidre nīnu hiṃde bartīyā, athavā haṭa hiḍītīyā?"
+    en: "I liked that you said you are not hiding it. But another question: what after the twelve months' money is finished? If nothing has worked by then, will you come back, or will you dig in your heels?"
+  - who: vinay
+    t: "ಹಿಂದೆ ಬರ್ತೀನಿ ಅತ್ತಿಗೆ. ಹನ್ನೆರಡನೇ ತಿಂಗಳಿಗೆ ಮೊದಲೇ ಒಂದು ದಿನ ಇಟ್ಕೊಂಡಿದ್ದೀನಿ; ಆ ದಿನಕ್ಕೆ ಲೆಕ್ಕ ಕೆಟ್ಟಿದ್ರೆ ಹೊಸ ಕೆಲಸ ಹುಡುಕ್ತೀನಿ. ಹಟ ಹಿಡಿಯೋಕೂ ತಪ್ಪು ಲೆಕ್ಕ ಹಾಕೋಕೂ ನನಗೆ ಅವಕಾಶ ಇಲ್ಲ ಅಂತ ನನಗೆ ಗೊತ್ತು."
+    tr: "Hiṃde bartīni attige. Hanneraḍanē tiṃgaḷige modalē oṃdu dina iṭkoṃḍiddīni; ā dinakke lekka keṭṭidre hosa kelasa huḍuktīni. Haṭa hiḍiyōkū tappu lekka hākōkū nanage avakāśa illa aṃta nanage gottu."
+    en: "I'll come back, Athige. I have fixed a day before the twelfth month; if the numbers have gone bad by that day, I'll look for a new job. I know I have no room either to dig in my heels or to calculate wrongly."
+  - who: prakash
+    t: "ಬೇರೆ ಕಡೆ ಕೆಲಸ ಸಿಗುತ್ತೆ ಅಂತ ಅಷ್ಟು ಖಾತ್ರಿ ಹೇಗೆ ವಿನಯ್?"
+    tr: "Bēre kaḍe kelasa sigutte aṃta aṣṭu khātri hēge Vinay?"
+    en: "How can you be so sure of getting a job elsewhere, Vinay?"
+  - who: vinay
+    t: "ಖಾತ್ರಿ ಅಲ್ಲ ಅಣ್ಣ, ಅನುಭವ ಅಷ್ಟೇ. ಒಂದು ವರ್ಷದ ನಂತರ ಹೇಗೆ ಇರುತ್ತೆ ಅಂತ ಯಾರಿಗೂ ಗೊತ್ತಿಲ್ಲ, ನನಗೂ ಇಲ್ಲ. ಅದಕ್ಕೇ ಅಷ್ಟು ಅಂತರ ಇಟ್ಟಿದ್ದೀನಿ."
+    tr: "Khātri alla aṇṇa, anubhava aṣṭē. Oṃdu varṣada naṃtara hēge irutte aṃta yārigū gottilla, nanagū illa. Adakkē aṣṭu aṃtara iṭṭiddīni."
+    en: "Not sure, Anna, only experience. Nobody knows how things will be after a year, and neither do I. That is why I have kept that much gap."
+  - who: sushma
+    t: "ವಿನಯ್, ಹಾಗಾದ್ರೆ ಮನೆ ಸಾಲದ ಕಂತು ತಿಂಗಳ ಕೊನೆಗೆ ಕಟ್ಟೋಕೆ ಹಣ ಉಳಿಸ್ಕೊಂಡಿದ್ದೀಯಾ, ಅಥವಾ ಇನ್ನೂ ಲೆಕ್ಕದಲ್ಲೇ ಇದ್ಯಾ?"
+    tr: "Vinay, hāgādre mane sālada kaṃtu tiṃgaḷa konege kaṭṭōke haṇa uḷiskoṃḍiddīyā, athavā innū lekkadallē idyā?"
+    en: "Vinay, so have you actually kept the money aside to pay the loan instalment at the end of each month, or is it still only on paper?"
+  - who: vinay
+    t: "ಉಳಿಸಿದ್ದೀನಿ ಅಕ್ಕ. ಆ ಹಣ ಬೇರೆ ಖಾತೆಯಲ್ಲಿ ಇದೆ, ಅಲ್ಲಿಂದ ಸ್ವಯಂ ಆಗಿ ಕಟ್ ಆಗುತ್ತೆ."
+    tr: "Uḷisiddīni akka. Ā haṇa bēre khāteyalli ide, alliṃda svayaṃ āgi kaṭ āgutte."
+    en: "I have, Akka. That money is in a separate account, and it gets deducted from there automatically."
+  - who: latha
+    t: "ಅಷ್ಟು ಸುರಕ್ಷಿತ ಅಲ್ಲ ಅಂತ ನಿನಗೇ ಗೊತ್ತಲ್ವಾ ವಿನಯ್?"
+    tr: "Aṣṭu surakṣita alla aṃta ninagē gottalvā Vinay?"
+    en: "You yourself know it is not that safe, don't you, Vinay?"
+  - who: vinay
+    t: "ಗೊತ್ತು ಅತ್ತಿಗೆ. ಹೆಚ್ಚು ಅಪಾಯ ಇಲ್ಲ ಅಂತ ನಾನು ಯಾವತ್ತೂ ಹೇಳಲ್ಲ."
+    tr: "Gottu attige. Hechchu apāya illa aṃta nānu yāvattū hēḷalla."
+    en: "I know, Athige. I will never say there isn't much risk."
+  - who: keshava
+    t: "ನೀನು ಶಿಕ್ಷಕರ ಕೆಲಸಕ್ಕೆ ಹೊಣೆ ತಗೊಳ್ತಿದ್ದೀಯ ಅಂದ್ರೆ, ನಿನ್ನ ತಪ್ಪಿನಿಂದ ಅವರ ಒಂದು ದಿನ ಹಾಳಾದ್ರೆ ಆ ಹೊಣೆ ನಿನ್ನದು. ಅದು ನಿನಗೆ ಅರ್ಥ ಆಗಿದೆಯಾ?"
+    tr: "Nīnu śikṣakara kelasakke hoṇe tagoḷtiddīya aṃdre, ninna tappiniṃda avara oṃdu dina hāḷādre ā hoṇe ninnadu. Adu ninage artha āgideyā?"
+    en: "If you are taking responsibility for teachers' work, then if a day of theirs is spoiled by your mistake, that accountability is yours. Have you understood that?"
+  - who: vinay
+    t: "ಅರ್ಥ ಆಗಿದೆ ಅಪ್ಪ. ಅದಕ್ಕೇ ಮೊದಲು ಒಂದು ಸಣ್ಣ ಪ್ರಾಯೋಗಿಕ ಹಂತ ಮಾಡ್ತಿದ್ದೀವಿ, ಮೂರು ಶಾಲೆ ಮಾತ್ರ. ಜವಾಬ್ದಾರಿ ಹೆಚ್ಚು ಅಂತ ನನಗೆ ಗೊತ್ತು, ಅನುಭವ ಸಾಲದು ಅಂತಲೂ ಗೊತ್ತು; ಆದ್ರೆ ನನ್ನ ಆತ್ಮವಿಶ್ವಾಸ ಅನುಭವದಿಂದ ಬಂದಿದ್ದಲ್ಲ, ಶಿಕ್ಷಕರ ಜೊತೆ ಕೂತು ಕಲಿತಿದ್ದರಿಂದ ಬಂದಿದ್ದು."
+    tr: "Artha āgide appa. Adakkē modalu oṃdu saṇṇa prāyōgika haṃta māḍtiddīvi, mūru śāle mātra. Javābdāri hechchu aṃta nanage gottu, anubhava sāladu aṃtalū gottu; ādre nanna ātmaviśvāsa anubhavadiṃda baṃdiddalla, śikṣakara jote kūtu kalitiddariṃda baṃdiddu."
+    en: "I understand, Appa. That is why we are first doing one small pilot stage, only three schools. I know the responsibility is greater, and I know our experience falls short; but my self-confidence has not come from experience, it has come from sitting and learning with the teachers."
+  - who: ananya
+    t: "ಚಿಕ್ಕಪ್ಪ, ನನಗೆ ಒಂದು ಪ್ರಶ್ನೆ ಇದೆ, ಲೆಕ್ಕದ್ದಲ್ಲ. ನಿಮಗೆ ಭಯ ಆಗ್ತಿಲ್ವಾ?"
+    tr: "Chikkappa, nanage oṃdu praśne ide, lekkaddalla. Nimage bhaya āgtilvā?"
+    en: "Chikkappa, I have a question, and it is not about numbers. Aren't you afraid?"
+  - who: vinay
+    t: "ಹೂಂ. ನಿಜ ಹೇಳಬೇಕಂದ್ರೆ ಭಯ ಇದೆ ಅನನ್ಯಾ, ತುಂಬಾ ಇದೆ. ಸರಿಯಾಗಿ ನಿದ್ರೆ ಬರ್ತಿಲ್ಲ, ರಾತ್ರಿ ಎರಡು ಗಂಟೆಗೆ ಎದ್ದು ಲೆಕ್ಕ ನೋಡ್ತೀನಿ. ಆದ್ರೆ ಭಯ ಇದೆ ಅಂತ ಹಿಂದೇಟು ಹಾಕಿದ್ರೆ, ಇನ್ನೊಂದು ಹತ್ತು ವರ್ಷ ಕೂಡ ಇದೇ ಭಯ ಇರುತ್ತೆ ಅಂತ ಅನ್ನಿಸ್ತು. ಹಾಗಾಗಿ ಹಿಂಜರಿಕೆಯನ್ನ ಜೊತೆಗೇ ಇಟ್ಕೊಂಡು ಹೆಜ್ಜೆ ಇಡೋದು ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದೆ."
+    tr: "Hūṃ. Nija hēḷabēkaṃdre bhaya ide ananyā, tuṃbā ide. Sariyāgi nidre bartilla, rātri eraḍu gaṃṭege eddu lekka nōḍtīni. Ādre bhaya ide aṃta hiṃdēṭu hākidre, innoṃdu hattu varṣa kūḍa idē bhaya irutte aṃta annistu. Hāgāgi hiṃjarikeyanna jotegē iṭkoṃḍu hejje iḍōdu aṃta tīrmāna māḍide."
+    en: "Hmm. To tell the truth, I am afraid, Ananya, very much. I don't sleep properly; at two in the night I get up and look at the numbers. But I felt that if I backed off because of the fear, the same fear would be there another ten years too. So I decided to keep the hesitation with me and still take the step."
+  - who: prakash
+    t: "ಇದನ್ನೆಲ್ಲ ಯಾರ ಹತ್ತಿರ ಮೊದಲು ಹೇಳಿದೆ?"
+    tr: "Idannella yāra hattira modalu hēḷide?"
+    en: "Whom did you tell all this first?"
+  - who: vinay
+    t: "ಇಮ್ರಾನ್ ಹತ್ತಿರ, ಆಮೇಲೆ ನನ್ನ ಕಂಪನಿಯ ಮ್ಯಾನೇಜರ್ ಹತ್ತಿರ. ಮನೆಯವರಿಗೆ ಕೊನೆಗೆ ಹೇಳ್ತಿದ್ದೀನಿ, ಇದು ನನ್ನ ತಪ್ಪು ಅಂತ ನನಗೇ ಗೊತ್ತು."
+    tr: "Imrān hattira, āmēle nanna kaṃpaniya myānējar hattira. Maneyavarige konege hēḷtiddīni, idu nanna tappu aṃta nanagē gottu."
+    en: "To Imran, and then to my manager at the company. I am telling the family last; I know myself that this is my mistake."
+  - who: latha
+    t: "ಭಯ ಇದೆ ಅಂತ ಒಪ್ಕೊಂಡಿದ್ದು ನನಗೆ ಧೈರ್ಯ ಕೊಟ್ಟಿತು ವಿನಯ್. ಭಯ ಇಲ್ಲ ಅನ್ನೋರ ಮಾತಿಗಿಂತ ಇದ್ದೂ ಹೇಳೋರ ಮಾತು ನಂಬೋಕೆ ಸುಲಭ."
+    tr: "Bhaya ide aṃta opkoṃḍiddu nanage dhairya koṭṭitu Vinay. Bhaya illa annōra mātigiṃta iddū hēḷōra mātu naṃbōke sulabha."
+    en: "It gave me some courage that you admitted you are afraid, Vinay. A person who says he is afraid is easier to believe than one who says there is no fear."
+  - who: ananya
+    t: "ಅಜ್ಜ, ಭಯ ಇದ್ದೂ ಮಾಡೋದೇ ಧೈರ್ಯ ಅಲ್ವಾ?"
+    tr: "Ajja, bhaya iddū māḍōdē dhairya alvā?"
+    en: "Ajja, isn't doing something in spite of fear exactly what courage is?"
+  - who: keshava
+    t: "ಹೂಂ ಮಗಳೇ. ಹಾಗಂತ ಭಯ ಇದ್ದೂ ಕಣ್ಣು ಮುಚ್ಕೊಂಡು ಹಾರೋದು ಧೈರ್ಯ ಅಲ್ಲ. ಈಗ ಇರ್ಲಿ, ವಿನಯ್ ಮುಗಿಸಲಿ."
+    tr: "Hūṃ magaḷē. Hāgaṃta bhaya iddū kaṇṇu muchkoṃḍu hārōdu dhairya alla. Īga irli, Vinay mugisali."
+    en: "Hmm, child. But jumping with your eyes shut despite the fear is not courage. Let it be for now; let Vinay finish."
+  - section: "Regret and timing: what I should have done earlier"
+    learn: "regret and wishes: eraḍu varṣa hiṃdeyē māḍabēkittu (I should have done it two years ago) · māḍiddidre… āgtittu (if I had done it… it would have been) · taḍa māḍide (I delayed) · īgalē māḍadidre… (if not now…) · paśchāttāpa paḍu (to regret) · adū nija (that is also true)"
+  - scene: "Vinay pushes his plate a little away. His voice has dropped; he is no longer reciting."
+  - who: latha
+    t: "ಮನೆಯವರಿಗೆ ಕೊನೆಗೆ ಯಾಕೆ ವಿನಯ್?"
+    tr: "Maneyavarige konege yāke Vinay?"
+    en: "Why the family last, Vinay?"
+  - who: vinay
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳಿ. ಎರಡು ವರ್ಷ ಹಿಂದೆಯೇ ಮಾಡಬೇಕಿತ್ತು, ಇಮ್ರಾನ್ ಅವತ್ತೇ ಕೇಳಿದ್ದ. ಆಗ ನಾನು ಹೆದರಿಕೆಯಿಂದ ಇನ್ನೊಂದು ವರ್ಷ ನೋಡೋಣ ಅಂತ ತಡ ಮಾಡಿದೆ, ಆಮೇಲೆ ಇನ್ನೊಂದು ವರ್ಷ, ಅಷ್ಟರಲ್ಲಿ ಎರಡು ವರ್ಷ ಹೋಗಿಬಿಡ್ತು. ಎರಡು ವರ್ಷ ಹಿಂದೆಯೇ ಹೆಜ್ಜೆ ಇಟ್ಟಿದ್ರೆ ಈ ಹೊತ್ತಿಗೆ ನಮ್ಮ ಮಾದರಿ ತಯಾರಾಗಿರ್ತಿತ್ತು, ಶಾಲೆಗಳಲ್ಲಿ ಪ್ರಯೋಗ ಶುರು ಆಗಿರ್ತಿತ್ತು, ನಿಮ್ಮ ಮುಂದೆ ಇಷ್ಟು ಅಳುಕಿ ನಿಲ್ಲೋ ಅಗತ್ಯ ಇರ್ತಿರಲಿಲ್ಲ. ಈಗ ನಾನು ಪಶ್ಚಾತ್ತಾಪ ಪಡ್ತಿರೋದು ಹೋದ ಸಮಯಕ್ಕೆ. ಇನ್ನೂ ತಡ ಮಾಡಿದ್ರೆ ಮುಂದೆ ಇನ್ನೊಂದು ಪಶ್ಚಾತ್ತಾಪ ಬರುತ್ತೆ, ಹಾಗಾಗಿ ಈಗಲೇ ಮಾಡದಿದ್ರೆ ಯಾವತ್ತೂ ಆಗಲ್ಲ ಅನ್ನಿಸ್ತು."
+    tr: "Hēḷtīni kēḷi. Eraḍu varṣa hiṃdeyē māḍabēkittu, imrān avattē kēḷidda. Āga nānu hedarikeyiṃda innoṃdu varṣa nōḍōṇa aṃta taḍa māḍide, āmēle innoṃdu varṣa, aṣṭaralli eraḍu varṣa hōgibiḍtu. Eraḍu varṣa hiṃdeyē hejje iṭṭidre ī hottige namma mādari tayārāgirtittu, śālegaḷalli prayōga śuru āgirtittu, nimma muṃde iṣṭu aḷuki nillō agatya irtiralilla. Īga nānu paśchāttāpa paḍtirōdu hōda samayakke. Innū taḍa māḍidre muṃde innoṃdu paśchāttāpa barutte, hāgāgi īgalē māḍadidre yāvattū āgalla annistu."
+    en: "Let me tell you. I should have done this two years ago; Imran asked me that very day. Then, out of fear, I delayed and said let's see one more year, then one more year, and in that time two years went. If I had taken the step two years ago, by now our prototype would have been ready, the trial in the schools would have begun, and I would not need to stand before you so nervous. What I regret now is the time that has gone. If I delay more, another regret will come later; so I felt that if I did not do it now, it would never happen."
+  - who: keshava
+    t: "ಎರಡು ವರ್ಷ ಹಿಂದೆ ಅಂದ್ರೆ ನಿಮ್ಮ ಅಮ್ಮ ಇನ್ನೂ ಹಾಸಿಗೆಯಲ್ಲಿ ಇದ್ದ ಕಾಲ. ನೀನು ಆಗ ಯಾವ ಧೈರ್ಯದಲ್ಲಿ ಈ ಯೋಚನೆ ಮಾಡ್ತಿದ್ದೆ ಅಂತ ನಾನು ಅರ್ಥ ಮಾಡ್ಕೊಳ್ಳಬಲ್ಲೆ. ಮುಂದೆ ಹೇಳು."
+    tr: "Eraḍu varṣa hiṃde aṃdre nimma amma innū hāsigeyalli idda kāla. Nīnu āga yāva dhairyadalli ī yōchane māḍtidde aṃta nānu artha māḍkoḷḷaballe. Muṃde hēḷu."
+    en: "Two years ago was the time when your mother was still in bed. I can understand with what feeling you were thinking this then. Go on."
+  - who: vinay
+    t: "ಅದೂ ನಿಜ ಅಪ್ಪ, ಅದೂ ಒಂದು ಕಾರಣ ಆಗಿತ್ತು. ಮನೆಯಲ್ಲಿ ಅಷ್ಟು ದುಃಖ ಇರುವಾಗ ಹೊಸ ವಿಷಯ ಹೇಳೋಕೆ ನನಗೆ ನಾಲಿಗೆ ಹೊರಳಲಿಲ್ಲ."
+    tr: "Adū nija appa, adū oṃdu kāraṇa āgittu. Maneyalli aṣṭu duḥkha iruvāga hosa viṣaya hēḷōke nanage nālige horaḷalilla."
+    en: "That is also true, Appa; that was one reason as well. With so much sorrow in the house, my tongue would not turn to say something new."
+  - who: sushma
+    t: "ವಿನಯ್, ನೇರವಾಗಿ ಕೇಳ್ತೀನಿ. ಶುಕ್ರವಾರ ಅಪ್ಪ ಬಿದ್ರು, ಸೋಮವಾರ ನೀನು ರಾಜೀನಾಮೆ ಕೊಟ್ಟೆ. ಇವೆರಡಕ್ಕೂ ಸಂಬಂಧ ಇದ್ಯಾ?"
+    tr: "Vinay, nēravāgi kēḷtīni. Śukravāra appa bidru, sōmavāra nīnu rājīnāme koṭṭe. Iveraḍakkū saṃbaṃdha idyā?"
+    en: "Vinay, I'll ask you straight. Appa fell on Friday and on Monday you handed in your resignation. Is there a connection between the two?"
+  - who: vinay
+    t: "ಹೌದು ಅಕ್ಕ, ಇದೆ. ಶುಕ್ರವಾರ ರಾತ್ರಿ ಅಣ್ಣ ಫೋನ್ ಮಾಡಿ ಅಪ್ಪ ಬಿದ್ದರು ಅಂದಾಗ ನನ್ನ ಜೀವ ಬಾಯಿಗೆ ಬಂತು. ನಾನು ಅಷ್ಟು ದೂರದಲ್ಲಿ ಇದ್ದೇನೆ ಅನ್ನೋದಕ್ಕಿಂತ, ಜೀವನದಲ್ಲಿ ಯಾವಾಗ ಏನಾಗುತ್ತೆ ಅಂತ ಯಾರಿಗೂ ಗೊತ್ತಿಲ್ಲ ಅಂತ ಆಗ ನನಗೆ ಮೊದಲ ಬಾರಿ ಕಣ್ಣಿಗೆ ಕಟ್ಟಿದ ಹಾಗೆ ಅನ್ನಿಸ್ತು. ಭಾನುವಾರ ರಾತ್ರಿ ಇಮ್ರಾನ್ ಜೊತೆ ಕೂತು ಲೆಕ್ಕ ಮತ್ತೊಮ್ಮೆ ನೋಡಿದೆ, ಸೋಮವಾರ ಬೆಳಿಗ್ಗೆ ಪತ್ರ ಕೊಟ್ಟೆ. ಆದ್ರೆ ಅಪ್ಪ ಬಿದ್ದ ವಾರವೇ ಇದನ್ನ ನಿಮ್ಮ ಮುಂದೆ ಇಡೋದು ಸರಿಯಲ್ಲ ಅಂತ ನನಗೆ ಗೊತ್ತು, ಕ್ಷಮಿಸಿ. ಆದ್ರೆ ಕಾದಿದ್ರೆ ನಾನು ಇನ್ನೊಂದು ಸಲ ತಡ ಮಾಡ್ತಿದ್ದೆ."
+    tr: "Haudu akka, ide. Śukravāra rātri aṇṇa phōn māḍi appa biddaru aṃdāga nanna jīva bāyige baṃtu. Nānu aṣṭu dūradalli iddēne annōdakkiṃta, jīvanadalli yāvāga ēnāgutte aṃta yārigū gottilla aṃta āga nanage modala bāri kaṇṇige kaṭṭida hāge annistu. Bhānuvāra rātri imrān jote kūtu lekka mattomme nōḍide, sōmavāra beḷigge patra koṭṭe. Ādre appa bidda vāravē idanna nimma muṃde iḍōdu sariyalla aṃta nanage gottu, kṣamisi. Ādre kādidre nānu innoṃdu sala taḍa māḍtidde."
+    en: "Yes, Akka, there is. On Friday night when Anna phoned and said Appa had fallen, my heart came into my mouth. More than the fact that I was so far away, it was then that for the first time I felt, as if I could see it, that nobody knows what will happen in life, and when. On Sunday night I sat with Imran and checked the numbers once more, and on Monday morning I gave the letter. But I know it is not right to put this before you in the very week Appa fell; forgive me. But if I had waited, I would have delayed one more time."
+  - who: keshava
+    t: "ವಿನಯ್, ನಾನು ಬಿದ್ದಿದ್ದು ನನ್ನ ತಪ್ಪು, ನಿನ್ನ ಜವಾಬ್ದಾರಿ ಅಲ್ಲ. ಅದನ್ನ ನಿನ್ನ ತಲೆ ಮೇಲೆ ಹಾಕ್ಕೊಳ್ಳಬೇಡ."
+    tr: "Vinay, nānu biddiddu nanna tappu, ninna javābdāri alla. Adanna ninna tale mēle hākkoḷḷabēḍa."
+    en: "Vinay, my falling was my own fault, not your responsibility. Don't load it on your head."
+  - who: ananya
+    t: "ಚಿಕ್ಕಪ್ಪ, ಈಗ ಹೇಳಿದ ಮೇಲೆ ಮನಸ್ಸು ಹಗುರ ಆಯ್ತಾ?"
+    tr: "Chikkappa, īga hēḷida mēle manassu hagura āytā?"
+    en: "Chikkappa, now that you have said it, does your heart feel lighter?"
+  - who: vinay
+    t: "ಸ್ವಲ್ಪ ಹಗುರ ಆಯ್ತು ಅನನ್ಯಾ. ಆದ್ರೆ ಅಣ್ಣನ ಮುಖ ನೋಡಿದ್ರೆ ಪೂರ್ತಿ ಹಗುರ ಆಗಿಲ್ಲ ಅಂತ ಗೊತ್ತಾಗುತ್ತೆ."
+    tr: "Svalpa hagura āytu ananyā. Ādre aṇṇana mukha nōḍidre pūrti hagura āgilla aṃta gottāgutte."
+    en: "A little lighter, Ananya. But when I look at Anna's face, I can tell it has not become fully light."
+  - who: latha
+    t: "ವಿನಯ್, ನಿನ್ನ ಲೆಕ್ಕ ನಾಳೆ ಕಾಗದದಲ್ಲಿ ಬರೆದು ತೋರಿಸು. ನಾನು ಬ್ಯಾಂಕಿನಿಂದ ಬಂದ ಮೇಲೆ ಒಟ್ಟಿಗೆ ಕೂತು ನೋಡೋಣ."
+    tr: "Vinay, ninna lekka nāḷe kāgadadalli baredu tōrisu. Nānu byāṃkiniṃda baṃda mēle oṭṭige kūtu nōḍōṇa."
+    en: "Vinay, write your calculation on paper tomorrow and show it. After I come back from the bank we'll sit and look at it together."
+  - who: vinay
+    t: "ಆಯ್ತು ಅತ್ತಿಗೆ. ಲೆಕ್ಕ ತೋರಿಸೋಕೆ ನನಗೆ ಹಿಂಜರಿಕೆ ಇಲ್ಲ."
+    tr: "Āytu attige. Lekka tōrisōke nanage hiṃjarike illa."
+    en: "All right, Athige. I have no hesitation in showing the numbers."
+  - section: "Imran at the door, and the headmaster's one question"
+    learn: "answering a challenge with evidence: idu yāke bēku, idu bēku aṃta ninage hēge gottu? (why is this needed, how do you know it is needed?) · kaṇṇāre nōḍide (I saw with my own eyes) · nānu idanna oppōlla, ādre mātāḍōṇa (I don't accept this, but let's talk) · aṣṭē alla… · svalpa tāḷu (wait a little)"
+  - scene: "The doorbell rings. It is Imran Pasha, Vinay's friend: a tall young man in a plain shirt, carrying a cardboard folder under his arm. He stops at the door and does not take another step inside."
+  - who: imran
+    t: "ಕ್ಷಮಿಸಿ, ಊಟದ ಸಮಯದಲ್ಲಿ ತೊಂದರೆ ಕೊಡ್ತಿದ್ದೀನಿ. ನಮಸ್ಕಾರ ಸರ್, ನಮಸ್ಕಾರ ಮೇಡಂ. ವಿನಯ್ ಈ ಫೋಲ್ಡರ್ ತಗೊಂಡು ಹೋಗೋಕೆ ಮರೆತ, ಅದಕ್ಕೇ ನಾನೇ ತಂದೆ."
+    tr: "Kṣamisi, ūṭada samayadalli toṃdare koḍtiddīni. Namaskāra sar, namaskāra mēḍaṃ. Vinay ī phōlḍar tagoṃḍu hōgōke mareta, adakkē nānē taṃde."
+    en: "Sorry, I am disturbing you at dinner time. Namaskara, sir; namaskara, madam. Vinay forgot to take this folder, so I brought it myself."
+  - who: latha
+    t: "ಬನ್ನಿ ಇಮ್ರಾನ್, ಒಂದು ತುತ್ತು ಊಟ ಮಾಡಿ ಹೋಗಿ."
+    tr: "Banni imrān, oṃdu tuttu ūṭa māḍi hōgi."
+    en: "Come, Imran; have a mouthful of food before you go."
+  - who: imran
+    t: "ಇಲ್ಲ ಮೇಡಂ, ಮನೆಯಲ್ಲಿ ಕಾಯ್ತಿದ್ದಾರೆ. ಸರ್, ಇದು ಮೂರು ಶಾಲೆಗಳ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರ ಒಪ್ಪಿಗೆ ಪತ್ರ. ನಾವು ಅವರಿಗೆ ಮಾದರಿ ತೋರಿಸಿದ ಮೇಲೆ ಅವರೇ ಬರೆದುಕೊಟ್ಟರು. ಇದು ನಮ್ಮ ಕಲ್ಪನೆ ಮಾತ್ರ ಅಲ್ಲ ಅಂತ ತೋರಿಸೋಕೆ ಇದನ್ನ ಕೊಡ್ತಿದ್ದೀನಿ. ಒಂದು ಮಾತು ಹೇಳ್ತೀನಿ ಸರ್: ವಿನಯ್ ಈ ಯೋಜನೆಗೆ ತನ್ನ ಅರ್ಧ ವರ್ಷದ ಸಮಯ ಈಗಾಗಲೇ ಕೊಟ್ಟಿದ್ದಾನೆ, ರಾತ್ರಿ ಹನ್ನೆರಡಕ್ಕೂ ಕೆಲಸ ಮಾಡ್ತಾನೆ."
+    tr: "Illa mēḍaṃ, maneyalli kāytiddāre. Sar, idu mūru śālegaḷa mukhyōpādhyāyara oppige patra. Nāvu avarige mādari tōrisida mēle avarē baredukoṭṭaru. Idu namma kalpane mātra alla aṃta tōrisōke idanna koḍtiddīni. Oṃdu mātu hēḷtīni sar: Vinay ī yōjanege tanna ardha varṣada samaya īgāgalē koṭṭiddāne, rātri hanneraḍakkū kelasa māḍtāne."
+    en: "No, madam, they are waiting at home. Sir, this is the letter of consent from the headmasters of three schools. They wrote it themselves after we showed them the prototype. I am giving it to show that this is not only our imagination. Let me say one thing, sir: Vinay has already given half a year of his time to this plan; he works even at twelve at night."
+  - who: prakash
+    t: "ಇಮ್ರಾನ್, ಫೋಲ್ಡರ್ ಇಲ್ಲಿ ಇಡಿ, ನಾನು ಆಮೇಲೆ ನೋಡ್ತೀನಿ."
+    tr: "Imrān, phōlḍar illi iḍi, nānu āmēle nōḍtīni."
+    en: "Imran, leave the folder here; I'll look at it later."
+  - who: keshava
+    t: "ನಿಲ್ಲಿ ಇಮ್ರಾನ್, ಒಂದು ನಿಮಿಷ. ವಿನಯ್, ನನ್ನದು ಒಂದೇ ಪ್ರಶ್ನೆ. ಸರ್ಕಾರಿ ಶಾಲೆಯ ಶಿಕ್ಷಕರಿಗೆ ಇದು ಯಾಕೆ ಬೇಕು? ಬೇಕು ಅಂತ ನಿನಗೆ ಹೇಗೆ ಗೊತ್ತು?"
+    tr: "Nilli imrān, oṃdu nimiṣa. Vinay, nannadu oṃdē praśne. Sarkāri śāleya śikṣakarige idu yāke bēku? Bēku aṃta ninage hēge gottu?"
+    en: "Wait, Imran, one minute. Vinay, I have only one question. Why do government-school teachers need this? How do you know they need it?"
+  - who: vinay
+    t: "ಅಪ್ಪ, ಇದು ನೀವೇ ಕೇಳಬೇಕಾದ ಪ್ರಶ್ನೆ. ಇದಕ್ಕೆ ನನ್ನ ಉತ್ತರ ಇಷ್ಟು: ಒಂದು ಸಲ ನಾನು ಅಲ್ಲಿ ನೋಡಿದ ಅಂತ ಅಲ್ಲ, ಕಳೆದ ಆರು ತಿಂಗಳು ಪ್ರತಿ ಶನಿವಾರ ನಾನು ಮತ್ತು ಇಮ್ರಾನ್ ಮೂರು ಶಾಲೆಗೆ ಹೋಗಿ ಶಿಕ್ಷಕರ ಜೊತೆ ಕೂತಿದ್ದೀವಿ. ಅವರು ಹೇಳಿದ್ದು ಒಂದೇ: ನಮಗೆ ಬೋಧನೆಗೆ ಸಮಯ ಇದೆ, ಆದ್ರೆ ಬರೆದಿಡೋ ಕೆಲಸಕ್ಕೆ ಇಲ್ಲ. ನಾನು ಅವರನ್ನ ಕೇಳಿದ್ದೇ ಹೊರತು ನನ್ನ ಕಲ್ಪನೆ ಹೇರಿಲ್ಲ. ಅಪ್ಪ, ನೀವು ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಾಗಿದ್ದಾಗ ನೀವೇ ಅದೇ ರಿಜಿಸ್ಟರ್ ಬರೆದಿರ್ತೀರಿ; ಆ ಕೆಲಸ ಎಷ್ಟು ಹೊತ್ತು ತಗೊಳ್ಳೋದು ಅಂತ ನಿಮಗೆ ನನಗಿಂತ ಚೆನ್ನಾಗಿ ಗೊತ್ತು."
+    tr: "Appa, idu nīvē kēḷabēkāda praśne. Idakke nanna uttara iṣṭu: oṃdu sala nānu alli nōḍida aṃta alla, kaḷeda āru tiṃgaḷu prati śanivāra nānu mattu imrān mūru śālege hōgi śikṣakara jote kūtiddīvi. Avaru hēḷiddu oṃdē: namage bōdhanege samaya ide, ādre barediḍō kelasakke illa. Nānu avaranna kēḷiddē horatu nanna kalpane hērilla. Appa, nīvu mukhyōpādhyāyarāgiddāga nīvē adē rijisṭar baredirtīri; ā kelasa eṣṭu hottu tagoḷḷōdu aṃta nimage nanagiṃta chennāgi gottu."
+    en: "Appa, this is a question only you should ask. My answer is this: it is not that I saw it once there; for the last six months, every Saturday, Imran and I have gone to three schools and sat with the teachers. They said only one thing: we have time for teaching, but not for the writing-down work. I asked them; I did not push my own idea on them. Appa, when you were a headmaster you must have written those same registers yourself; you know better than I how much time that work takes."
+  - who: ananya
+    t: "ಇಮ್ರಾನ್ ಅಣ್ಣ, ನೀವು ಈ ಕೆಲಸ ಬಿಟ್ಟು ಹೋಗಲ್ವಾ ಒಂದು ವರ್ಷದ ನಂತರ? ಹೇಗೆ ಅಷ್ಟು ನಂಬ್ತೀರಿ?"
+    tr: "Imrān aṇṇa, nīvu ī kelasa biṭṭu hōgalvā oṃdu varṣada naṃtara? Hēge aṣṭu naṃbtīri?"
+    en: "Imran Anna, won't you leave this work and go after a year? How can you trust it so much?"
+  - who: imran
+    t: "ನಂಬಿಕೆ ಇಟ್ಟಿರೋದು ಯೋಜನೆ ಮೇಲೆ ಮಾತ್ರ ಅಲ್ಲ ಅನನ್ಯಾ, ವಿನಯ್ ಮೇಲೂ. ಅವನು ಹೇಳಿದ ದಿನಕ್ಕೆ ಹೇಳಿದ ಕೆಲಸ ಮಾಡ್ತಾನೆ, ಅದು ನನಗೆ ಗೊತ್ತು."
+    tr: "Naṃbike iṭṭirōdu yōjane mēle mātra alla ananyā, Vinay mēlū. Avanu hēḷida dinakke hēḷida kelasa māḍtāne, adu nanage gottu."
+    en: "My trust is not only in the plan, Ananya, but in Vinay. He does the work he says on the day he says; that I know."
+  - who: keshava
+    t: "ಹೂಂ. ಬರೆದಿದ್ದೀನಿ. ಒಂದು ದಿನ ಸಂಜೆ ರಿಜಿಸ್ಟರ್ ಬರೀತಾ ಕೂತು ಕಣ್ಣು ಮಂಜಾಗಿದ್ದು ನನಗೆ ಇನ್ನೂ ನೆನಪಿದೆ. ಇಮ್ರಾನ್, ನೀವು ಹೋಗಿ ಬನ್ನಿ."
+    tr: "Hūṃ. Barediddīni. Oṃdu dina saṃje rijisṭar barītā kūtu kaṇṇu maṃjāgiddu nanage innū nenapide. Imrān, nīvu hōgi banni."
+    en: "Hmm. I have written them. I still remember sitting one evening writing a register until my eyes blurred. Imran, you may go now."
+  - who: imran
+    t: "ಸರಿ ಸರ್. ಬರ್ತೀನಿ. ವಿನಯ್, ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಫೋನ್ ಮಾಡು."
+    tr: "Sari sar. Bartīni. Vinay, nāḷe beḷigge phōn māḍu."
+    en: "Alright, sir. I'll come again. Vinay, phone me tomorrow morning."
+  - who: prakash
+    t: "ವಿನಯ್, ನೀನು ಹೇಳಿದ್ದು ಎಲ್ಲಾ ಕೇಳಿದೆ. ನಾನು ಇದನ್ನ ಒಪ್ಪೋಲ್ಲ, ಆದ್ರೆ ಮಾತಾಡೋಣ. ನಿನ್ನ ಲೆಕ್ಕ ಚೆನ್ನಾಗಿದೆ, ಆದ್ರೆ ಈ ವಾರ ನಮ್ಮ ಮನೆಯಲ್ಲಿ ಇನ್ನೊಂದು ದೊಡ್ಡ ವಿಷಯ ಇದೆ. ಇವತ್ತು ಈ ಮೇಜಿನ ಹತ್ತಿರ ಅಲ್ಲ."
+    tr: "Vinay, nīnu hēḷiddu ellā kēḷide. Nānu idanna oppōlla, ādre mātāḍōṇa. Ninna lekka chennāgide, ādre ī vāra namma maneyalli innoṃdu doḍḍa viṣaya ide. Ivattu ī mējina hattira alla."
+    en: "Vinay, I have heard all that you said. I don't accept this, but let us talk. Your calculation is good, but this week there is another big matter in our house. Not at this table today."
+  - who: vinay
+    t: "ಸರಿ ಅಣ್ಣ. ನಾನು ಒಪ್ಪಿಗೆ ಕೇಳ್ತಿಲ್ಲ, ಆದ್ರೆ ನೀನು ಕೇಳ್ತೀಯಾ ಅಂತ ನನಗೆ ಗೊತ್ತು."
+    tr: "Sari aṇṇa. Nānu oppige kēḷtilla, ādre nīnu kēḷtīyā aṃta nanage gottu."
+    en: "Alright, Anna. I am not asking for consent, but I know you will listen."
+  - who: sushma
+    t: "ಅಪ್ಪ, ನೀವು ಒಂದೂ ಮಾತಾಡಲಿಲ್ಲ. ನಿಮಗೆ ಏನನ್ನಿಸ್ತು?"
+    tr: "Appa, nīvu oṃdū mātāḍalilla. Nimage ēnannistu?"
+    en: "Appa, you did not say a word. What do you feel?"
+  - who: keshava
+    t: "ನಾನೂ ಒಂದು ಮಾತು ಹೇಳಬೇಕು, ನಾಳೆ. ಈಗ ಊಟ ಮಾಡಿ ಎಲ್ಲರೂ."
+    tr: "Nānū oṃdu mātu hēḷabēku, nāḷe. Īga ūṭa māḍi ellarū."
+    en: "I too have a word to say, tomorrow. Now let everyone finish eating."
+  - section: "Model retelling: Vinay tells Imran his decision"
+    learn: "MODEL RETELLING — shadow this. Explaining a decision in order: modalaneyadāgi… eraḍaneyadāgi… mūraneyadāgi… · kāraṇa ēnaṃdre… · nija hēḷabēkaṃdre bhaya ide, ādre… · oṃdu kaḍe bhadrate, innoṃdu kaḍe… · hāgāgi tīrmāna māḍide"
+  - scene: "Model retelling — shadow this. Later that night, on the balcony. Vinay stands in the cold air with the phone to his ear, speaking to Imran in a low, steady voice."
+  - who: vinay
+    t: "ಇಮ್ರಾನ್, ಮನೆಯವರಿಗೆ ಹೇಳಿ ಮುಗಿಸಿದೆ. ನಾನು ಕೆಲಸ ಬಿಡೋಕೆ ಮೂರು ಕಾರಣ ಹೇಳಿದೆ. ಮೊದಲನೆಯದಾಗಿ, ಹತ್ತು ವರ್ಷದಿಂದ ಮಾಡ್ತಿರೋ ಕೆಲಸದಲ್ಲಿ ನನಗೆ ಅರ್ಥ ಕಾಣ್ತಿಲ್ಲ. ಎರಡನೆಯದಾಗಿ, ಸರ್ಕಾರಿ ಶಾಲೆಯ ಶಿಕ್ಷಕರಿಗೆ ನಾವು ಕೊಡೋ ಸರಳ ಉಪಕರಣ ನಿಜವಾಗಿ ಬೇಕಾಗಿದೆ ಅಂತ ನಾನು ಕಣ್ಣಾರೆ ನೋಡಿದೆ. ಮೂರನೆಯದಾಗಿ, ಈಗಲೇ ಹೆಜ್ಜೆ ಇಡದಿದ್ರೆ ಇನ್ನೂ ತಡ ಆಗುತ್ತೆ. ಕಾರಣ ಏನಂದ್ರೆ, ಎರಡು ವರ್ಷ ಹಿಂದೆಯೇ ಮಾಡಬೇಕಿತ್ತು ಅಂತ ಈಗಲೂ ನನಗೆ ಪಶ್ಚಾತ್ತಾಪ ಇದೆ."
+    tr: "Imrān, maneyavarige hēḷi mugiside. Nānu kelasa biḍōke mūru kāraṇa hēḷide. Modalaneyadāgi, hattu varṣadiṃda māḍtirō kelasadalli nanage artha kāṇtilla. Eraḍaneyadāgi, sarkāri śāleya śikṣakarige nāvu koḍō saraḷa upakaraṇa nijavāgi bēkāgide aṃta nānu kaṇṇāre nōḍide. Mūraneyadāgi, īgalē hejje iḍadidre innū taḍa āgutte. Kāraṇa ēnaṃdre, eraḍu varṣa hiṃdeyē māḍabēkittu aṃta īgalū nanage paśchāttāpa ide."
+    en: "Imran, I have finished telling the family. I gave three reasons for quitting. Firstly, in the work I have done for ten years I cannot find meaning. Secondly, I saw with my own eyes that the simple tool we give to government-school teachers is truly needed. Thirdly, if I don't take the step now, it will be even later. The reason is that I still regret that I should have done it two years ago."
+  - who: vinay
+    t: "ಯೋಜನೆ ನಾವು ಮಾತಾಡಿದ ಹಾಗೇ ಹೇಳಿದೆ: ಮೊದಲ ಆರು ತಿಂಗಳು ಮಾದರಿ ತಯಾರಿಸೋದು, ಆಮೇಲೆ ಮೂರು ಶಾಲೆಗಳಲ್ಲಿ ಪ್ರಾಯೋಗಿಕ ಹಂತ, ಒಂದು ವರ್ಷ ಆಗೋ ಹೊತ್ತಿಗೆ ನಮಗೆ ಲೆಕ್ಕ ಸಿಗುತ್ತೆ. ನನ್ನ ಹತ್ತಿರ ಹನ್ನೆರಡು ತಿಂಗಳ ಖರ್ಚು ಉಳಿತಾಯ ಇದೆ ಅಂತ ಹೇಳಿದೆ, ತುರ್ತು ನಿಧಿ ಬೇರೆ ಇದೆ, ಆರೋಗ್ಯ ವಿಮೆ ಸ್ವಂತವಾಗಿ ತಗೊಂಡಿದ್ದೀನಿ. ಯಾರ ಹತ್ತಿರವೂ ಕೈ ಸಾಲ ಕೇಳಲ್ಲ ಅಂತ ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಿದೆ. ಅತ್ತಿಗೆ ಲೆಕ್ಕದ ಪ್ರಶ್ನೆ ಕೇಳಿದ್ರು, ಅನನ್ಯ ಭಯದ ಪ್ರಶ್ನೆ ಕೇಳಿದ್ಲು."
+    tr: "Yōjane nāvu mātāḍida hāgē hēḷide: modala āru tiṃgaḷu mādari tayārisōdu, āmēle mūru śālegaḷalli prāyōgika haṃta, oṃdu varṣa āgō hottige namage lekka sigutte. Nanna hattira hanneraḍu tiṃgaḷa kharchu uḷitāya ide aṃta hēḷide, turtu nidhi bēre ide, ārōgya vime svaṃtavāgi tagoṃḍiddīni. Yāra hattiravū kai sāla kēḷalla aṃta spaṣṭavāgi hēḷide. Attige lekkada praśne kēḷidru, Ananya bhayada praśne kēḷidlu."
+    en: "I told them the plan just as we discussed it: the first six months to build the prototype, then the pilot stage in three schools, and by the time one year is over we will have our answer. I said I have twelve months' expenses in savings, that the emergency fund is separate, and that I have bought a health cover of my own. I stated clearly that I will not ask anyone for a personal loan. Athige asked the question about the numbers, and Ananya asked the question about fear."
+  - who: vinay
+    t: "ನಿಜ ಹೇಳಬೇಕಂದ್ರೆ ಭಯ ಇದೆ, ಆದ್ರೆ ಭಯಕ್ಕೆ ಹೆದರಿ ಹಿಂದೇಟು ಹಾಕಿದ್ರೆ ಹತ್ತು ವರ್ಷ ಆದ್ರೂ ಅದೇ ಭಯ ಇರುತ್ತೆ. ಒಂದು ಕಡೆ ಭದ್ರತೆ ಇದೆ, ಇನ್ನೊಂದು ಕಡೆ ನನ್ನ ಮನಸ್ಸಿಗೆ ಬೇಕಾದ ಕೆಲಸ ಇದೆ; ಎರಡನ್ನೂ ತೂಗಿ ನೋಡಿ, ಹಾಗಾಗಿ ತೀರ್ಮಾನ ಮಾಡಿದೆ. ಅಣ್ಣ ಒಪ್ಪಲಿಲ್ಲ, ಆದ್ರೆ ಮಾತಾಡೋಣ ಅಂದ್ರು; ಅಪ್ಪ ಒಂದೇ ಪ್ರಶ್ನೆ ಕೇಳಿದ್ರು, ನಾಳೆ ತಾವೂ ಒಂದು ಮಾತು ಹೇಳ್ತೀನಿ ಅಂದ್ರು."
+    tr: "Nija hēḷabēkaṃdre bhaya ide, ādre bhayakke hedari hiṃdēṭu hākidre hattu varṣa ādrū adē bhaya irutte. Oṃdu kaḍe bhadrate ide, innoṃdu kaḍe nanna manassige bēkāda kelasa ide; eraḍannū tūgi nōḍi, hāgāgi tīrmāna māḍide. Aṇṇa oppalilla, ādre mātāḍōṇa aṃdru; appa oṃdē praśne kēḷidru, nāḷe tāvū oṃdu mātu hēḷtīni aṃdru."
+    en: "To tell the truth, I am afraid, but if I back off out of fear, the same fear will be there even after ten years. On one side there is security, on the other the work my heart wants; I weighed both, and so I made the decision. Anna did not accept it, but he said let us talk; Appa asked only one question and said that tomorrow he would also say a word."
+  - who: vinay
+    t: "ಇಮ್ರಾನ್, ನಿನ್ನ ಹತ್ತಿರ ನನ್ನದು ಒಂದು ಕೋರಿಕೆ. ಮುಂದಿನ ಒಂದು ವಾರ ಮನೆಯಲ್ಲಿ ಇನ್ನೂ ಮಾತು ನಡೆಯುತ್ತೆ, ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡು. ಅಣ್ಣನಿಗೆ ಲೆಕ್ಕ ತೋರಿಸಿ, ಒಪ್ಪಿಗೆ ಪತ್ರಗಳನ್ನೂ ತೋರಿಸ್ತೀನಿ. ನಾನು ಮತ್ತೆ ಹೇಳ್ತೀನಿ, ನಿನ್ನ ಜೊತೆ ಮುಂದುವರಿಯೋ ತೀರ್ಮಾನದಿಂದ ನಾನು ಹಿಂದೆ ಸರಿಯೋದಿಲ್ಲ; ಆದ್ರೆ ಮನೆಯವರನ್ನ ಒಪ್ಪಿಸದೇ ಹೋಗೋಕೆ ನನಗೆ ಮನಸ್ಸಿಲ್ಲ. ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಹತ್ತಕ್ಕೆ ಫೋನ್ ಮಾಡ್ತೀನಿ."
+    tr: "Imrān, ninna hattira nannadu oṃdu kōrike. Muṃdina oṃdu vāra maneyalli innū mātu naḍeyutte, nanage svalpa samaya koḍu. Aṇṇanige lekka tōrisi, oppige patragaḷannū tōristīni. Nānu matte hēḷtīni, ninna jote muṃduvariyō tīrmānadiṃda nānu hiṃde sariyōdilla; ādre maneyavaranna oppisadē hōgōke nanage manassilla. Nāḷe beḷigge hattakke phōn māḍtīni."
+    en: "Imran, I have one request of you. The talking at home will go on for another week; please give me a little time. I'll show Anna the numbers and the consent letters as well. I say it again: I will not step back from my decision to go ahead with you, but I have no heart to leave without winning my family over. I'll phone you tomorrow at ten in the morning."
+  - chapter: "Chapter 6 — Two sides of the same table"
+  - section: "Prakash's case: facts, risks and a request"
+    learn: "disagreeing with respect: nanna mātu tappu tiḷiyabēḍa (don't misunderstand me) · nīnu hēḷōdu nija, ādre… (what you say is true, but…) · nanna prakāra… (according to me…) · hāgaṃta nānu hēḷtilla (that is not to say…) · oṃdu vēḷe… (in case…) · innū āru tiṃgaḷu kāyabāradē? (couldn't you wait six more months?) · hēḷi mugisali (let him finish)"
+  - scene: "Thursday night, a quarter to eleven. The living room of Prakash's flat. Keshava's door (Ananya's room) is shut and the light behind it is out. Latha has brought a flask of tea and four cups; Sushma sits by the window with her shawl over her shoulders; Ananya sits on the arm of the sofa with her laptop closed on her knee. Vinay, who should have left an hour ago, has not picked up his bag. They talk in low voices so as not to wake the old man."
+  - who: prakash
+    t: "ವಿನಯ್, ಸ್ವಲ್ಪ ತಾಳು, ನಾನು ಹೇಳಿ ಮುಗಿಸ್ತೀನಿ. ಮೇಜಿನ ಹತ್ತಿರ ಹೇಳಲಿಲ್ಲ, ಯಾಕಂದ್ರೆ ಅಪ್ಪ ಅಲ್ಲಿದ್ರು."
+    tr: "Vinay, svalpa tāḷu, nānu hēḷi mugistīni. Mējina hattira hēḷalilla, yākaṃdre appa allidru."
+    en: "Vinay, wait a little, let me finish what I say. I did not say it at the table, because Appa was there."
+  - who: vinay
+    t: "ಹೇಳಿ ಅಣ್ಣ. ನಾನು ಕೇಳ್ತೀನಿ."
+    tr: "Hēḷi aṇṇa. Nānu kēḷtīni."
+    en: "Say it, Anna. I'll listen."
+  - who: sushma
+    t: "ಮೆಲ್ಲಗೆ ಮಾತಾಡಿ ಇಬ್ಬರೂ. ಅಪ್ಪ ಇನ್ನೂ ಮಲಗಿರೋದಿಲ್ಲ."
+    tr: "Mellage mātāḍi ibbarū. Appa innū malagirōdilla."
+    en: "Both of you, speak softly. Appa won't be asleep yet."
+  - who: prakash
+    t: "ನನ್ನ ಮಾತು ತಪ್ಪು ತಿಳಿಯಬೇಡ ವಿನಯ್. ನೀನು ಹೇಳೋದು ನಿಜ, ನಿನ್ನ ಲೆಕ್ಕ ಚೆನ್ನಾಗಿದೆ, ಯೋಚನೆ ಒಳ್ಳೆಯದು, ಅದನ್ನ ನಾನು ಮೊದಲೇ ಒಪ್ಪಿಕೊಳ್ತೀನಿ. ಆದ್ರೆ ನನ್ನ ಪ್ರಕಾರ ಈ ಸಮಯ ಸರಿ ಇಲ್ಲ. ಮೊದಲನೆಯದಾಗಿ ಅಪ್ಪನ ವಿಷಯ ನಮ್ಮ ಮುಂದೆ ಇದೆ; ಅವರು ಒಬ್ಬರೇ ಇರಬಾರದು ಅಂತ ವೈದ್ಯರೇ ಹೇಳಿದ್ದಾರೆ. ಎರಡನೆಯದಾಗಿ ನಿನ್ನ ಮನೆ ಸಾಲ ಇನ್ನೂ ಹನ್ನೆರಡು ವರ್ಷ ಇದೆ, ಆದಾಯ ನಿಂತ್ರೆ ಅದು ನಿಜವಾದ ಹೊರೆ ಆಗುತ್ತೆ. ಮೂರನೆಯದಾಗಿ, ಒಂದು ವೇಳೆ ಅಪ್ಪ ಇಲ್ಲೇ ಬಂದು ಇರೋ ಹಾಗಾದ್ರೆ ವೈದ್ಯಕೀಯ ವೆಚ್ಚ ಹೆಚ್ಚಾಗುತ್ತೆ, ಆಗ ಕುಟುಂಬದಲ್ಲಿ ಸ್ಥಿರ ಆದಾಯ ಇರೋರು ಒಬ್ಬರಲ್ಲ ಇಬ್ಬರು ಬೇಕು."
+    tr: "Nanna mātu tappu tiḷiyabēḍa Vinay. Nīnu hēḷōdu nija, ninna lekka chennāgide, yōchane oḷḷeyadu, adanna nānu modalē oppikoḷtīni. Ādre nanna prakāra ī samaya sari illa. Modalaneyadāgi appana viṣaya namma muṃde ide; avaru obbarē irabāradu aṃta vaidyarē hēḷiddāre. Eraḍaneyadāgi ninna mane sāla innū hanneraḍu varṣa ide, ādāya niṃtre adu nijavāda hore āgutte. Mūraneyadāgi, oṃdu vēḷe appa illē baṃdu irō hāgādre vaidyakīya vechcha hechchāgutte, āga kuṭuṃbadalli sthira ādāya irōru obbaralla ibbaru bēku."
+    en: "Don't misunderstand me, Vinay. What you say is true, your calculation is good, and your idea is good; I accept that right at the start. But according to me this is not the right time. Firstly, Appa's matter is in front of us; the doctor herself has said he should not stay alone. Secondly, your home loan still has twelve years, and if the income stops it becomes a real burden. Thirdly, in case Appa comes and stays here, the medical expenses will rise, and then the family needs not one but two people with a steady income."
+  - who: vinay
+    t: "ಹೂಂ."
+    tr: "Hūṃ."
+    en: "Hmm."
+  - who: prakash
+    t: "ನಿನ್ನ ಯೋಜನೆ ಬೇಡ ಅಂತ ನಾನು ಹೇಳ್ತಿಲ್ಲ, ಹಾಗಂತ ನನ್ನ ಅರ್ಥ ಅಲ್ಲ. ನನ್ನ ಕೋರಿಕೆ ಇಷ್ಟೇ: ಸಾಧ್ಯ ಇದ್ರೆ ಇನ್ನೂ ಆರು ತಿಂಗಳು ಕೆಲಸದಲ್ಲೇ ಇರು, ಅಪ್ಪನ ವಿಷಯ ಒಂದು ತೀರ್ಮಾನಕ್ಕೆ ಬರಲಿ, ಆಮೇಲೆ ನಾನೇ ನಿನ್ನ ಜೊತೆ ಕೂತು ಲೆಕ್ಕ ನೋಡ್ತೀನಿ. ಇನ್ನೂ ಆರು ತಿಂಗಳು ಕಾಯಬಾರದೇ? ನಾನು ಕೇಳ್ತಿರೋದು ಹಟದಿಂದ ಅಲ್ಲ, ಭಯದಿಂದ. ಅಪ್ಪ ಬಿದ್ದ ರಾತ್ರಿ ನಾನು ಇಲ್ಲಿದ್ದೆ, ಅವರು ಅಲ್ಲಿ ಒಬ್ಬರೇ ಇದ್ರು. ಇನ್ನೊಂದು ಸಲ ಹಾಗಾಗೋದನ್ನ ಸಹಿಸೋಕೆ ನನ್ನಿಂದ ಆಗಲ್ಲ. ನಿನ್ನ ಕನಸನ್ನ ಬೇಡ ಅನ್ನೋ ಅಧಿಕಾರ ನನಗಿಲ್ಲ, ಆದ್ರೆ ಅದರ ಜೊತೆ ಅಪ್ಪನ ಜೀವವನ್ನ ಒಂದೇ ತಕ್ಕಡಿಯಲ್ಲಿ ತೂಗೋಕೆ ನನಗೆ ಧೈರ್ಯ ಇಲ್ಲ."
+    tr: "Ninna yōjane bēḍa aṃta nānu hēḷtilla, hāgaṃta nanna artha alla. Nanna kōrike iṣṭē: sādhya idre innū āru tiṃgaḷu kelasadallē iru, appana viṣaya oṃdu tīrmānakke barali, āmēle nānē ninna jote kūtu lekka nōḍtīni. Innū āru tiṃgaḷu kāyabāradē? Nānu kēḷtirōdu haṭadiṃda alla, bhayadiṃda. Appa bidda rātri nānu illidde, avaru alli obbarē idru. Innoṃdu sala hāgāgōdanna sahisōke nanniṃda āgalla. Ninna kanasanna bēḍa annō adhikāra nanagilla, ādre adara jote appana jīvavanna oṃdē takkaḍiyalli tūgōke nanage dhairya illa."
+    en: "I am not saying your plan is not wanted; that is not what I mean. My request is only this: if it is possible, stay in the job for six more months, let Appa's matter come to a decision, and then I myself will sit with you and go through the numbers. Couldn't you wait six more months? I am asking not out of stubbornness but out of fear. On the night Appa fell I was here and he was there, alone. I cannot bear it if that happens once more. I have no right to say no to your dream, but I do not have the courage to weigh it and Appa's life on the same scale."
+  - who: vinay
+    t: "ಅಣ್ಣ, ಈಗ ನನಗೆ ಒಂದು ಪ್ರಶ್ನೆ. ಅಪ್ಪ ಇಲ್ಲೇ ಬಂದು ಇರ್ತಾರೆ ಅಂತ ನೀನು ಹೇಳಿದೆ. ಅದು ತೀರ್ಮಾನ ಆಗಿದೆಯಾ? ಅಪ್ಪ ಒಪ್ಪಿದ್ದಾರಾ?"
+    tr: "Aṇṇa, īga nanage oṃdu praśne. Appa illē baṃdu irtāre aṃta nīnu hēḷide. Adu tīrmāna āgideyā? Appa oppiddārā?"
+    en: "Anna, now I have a question. You said Appa will come and stay here. Has that been decided? Has Appa agreed?"
+  - who: prakash
+    t: "ಇಲ್ಲ ವಿನಯ್, ತೀರ್ಮಾನ ಆಗಿಲ್ಲ. ಸುಷ್ಮಾ ಮತ್ತು ನಾನು ಯೋಚಿಸ್ತಿದ್ದೀವಿ, ಅಪ್ಪನ ಹತ್ತಿರ ಇನ್ನೂ ಪೂರ್ತಿ ಕೇಳಿಲ್ಲ. ಸಾಗರದ ಮನೆಯ ಬಗ್ಗೆ ಅವರು ಏನು ಹೇಳ್ತಾರೋ ನಮಗೇ ಗೊತ್ತಿಲ್ಲ. ಅದಕ್ಕೇ ಮೊದಲು ಅವರ ಮನಸ್ಸು ಕೇಳಬೇಕು, ಆಮೇಲೆ ಲೆಕ್ಕ."
+    tr: "Illa Vinay, tīrmāna āgilla. Suṣmā mattu nānu yōchistiddīvi, appana hattira innū pūrti kēḷilla. Sāgarada maneya bagge avaru ēnu hēḷtārō namagē gottilla. Adakkē modalu avara manassu kēḷabēku, āmēle lekka."
+    en: "No, Vinay, it has not been decided. Sushma and I are thinking about it; we have not yet asked Appa fully. We ourselves don't know what he will say about the house in Sagara. That is why we must first ask his mind, and then do the sums."
+  - who: sushma
+    t: "ಅದಕ್ಕೇ ಇಬ್ಬರೂ ಒಂದು ವಿಷಯ ನೆನಪಿಡಿ: ಅಪ್ಪ ಒಬ್ಬ ದೊಡ್ಡವರು, ಅವರ ಅಭಿಪ್ರಾಯ ಕೇಳದೆ ನಾವು ಏನೂ ತೀರ್ಮಾನ ಮಾಡಲ್ಲ."
+    tr: "Adakkē ibbarū oṃdu viṣaya nenapiḍi: appa obba doḍḍavaru, avara abhiprāya kēḷade nāvu ēnū tīrmāna māḍalla."
+    en: "That is why both of you remember one thing: Appa is a grown man, and we will not decide anything without hearing his opinion."
+  - who: latha
+    t: "ಪ್ರಕಾಶ್, ಚಹಾ ತಗೊಳ್ಳಿ. ವಿನಯ್, ನೀನೂ ತಗೊ."
+    tr: "Prakāś, chahā tagoḷḷi. Vinay, nīnū tago."
+    en: "Prakash, take your tea. Vinay, you take some too."
+  - who: vinay
+    t: "ಬೇಡ ಅತ್ತಿಗೆ. ಮೊದಲು ಅಣ್ಣನಿಗೆ ಉತ್ತರ ಕೊಡ್ತೀನಿ."
+    tr: "Bēḍa attige. Modalu aṇṇanige uttara koḍtīni."
+    en: "No, Athige. First I'll answer Anna."
+  - who: sushma
+    t: "ಅಣ್ಣ, ಮೊದಲು ಒಂದು ವಿಷಯ. ವೈದ್ಯರು ಏನು ಹೇಳಿದ್ರು ಅಂತ ನೀನು ವಿನಯ್‌ಗೆ ಹೇಳಿದ್ದೀಯಾ? ಅವನಿಗೆ ಗೊತ್ತಿದ್ರೆ ಮಾತು ಬೇರೆ ಆಗ್ತಿತ್ತು."
+    tr: "Aṇṇa, modalu oṃdu viṣaya. Vaidyaru ēnu hēḷidru aṃta nīnu Vinay-ge hēḷiddīyā? Avanige gottidre mātu bēre āgtittu."
+    en: "Anna, one thing first. Have you told Vinay what the doctor said? If he knew, the talk would be different."
+  - who: prakash
+    t: "ಇಲ್ಲ, ಹೇಳಿಲ್ಲ. ವಿನಯ್, ವೈದ್ಯರು ಹೇಳಿದ್ದು ಇಷ್ಟು: ಅಪ್ಪನ ರಕ್ತದೊತ್ತಡ ಸ್ವಲ್ಪ ಹೆಚ್ಚಿದೆ, ರಕ್ತ ಪರೀಕ್ಷೆ ಮಾಡಿಸಬೇಕು, ಉಪ್ಪು ಕಡಿಮೆ ತಿನ್ನಬೇಕು, ಮಾತ್ರೆ ತಪ್ಪದೆ ತಗೋಬೇಕು, ಮೆಟ್ಟಿಲು ಹತ್ತಬಾರದು. ಪ್ಲಾಸ್ಟರ್ ತೆಗೆದ ಮೇಲೆ ಫಿಸಿಯೋ ಬೇಕು. ಅದಕ್ಕಿಂತ ಮುಖ್ಯ, ಪ್ರತಿ ದಿನ ಯಾರಾದರೂ ನೋಡಲಿ ಅಂತ ಹೇಳಿದ್ರು."
+    tr: "Illa, hēḷilla. Vinay, vaidyaru hēḷiddu iṣṭu: appana raktadottaḍa svalpa hechchide, rakta parīkṣe māḍisabēku, uppu kaḍime tinnabēku, mātre tappade tagōbēku, meṭṭilu hattabāradu. Plāsṭar tegeda mēle phisiyō bēku. Adakkiṃta mukhya, prati dina yārādarū nōḍali aṃta hēḷidru."
+    en: "No, I haven't. Vinay, this is what the doctor said: Appa's blood pressure is a little high, a blood test has to be done, he should eat less salt, take his tablets without fail, and not climb stairs. Physiotherapy is needed after the plaster comes off. More important than that, she said someone should look in on him every day."
+  - who: vinay
+    t: "ಇದನ್ನ ನನಗೆ ಯಾಕೆ ಮೊದಲೇ ಹೇಳಲಿಲ್ಲ ಅಣ್ಣ? ಹೇಳಿದ್ರೆ ನಾನು ಇವತ್ತು ಈ ಮಾತು ಹೇಳೋ ರೀತಿ ಬೇರೆ ಆಗಿರ್ತಿತ್ತು."
+    tr: "Idanna nanage yāke modalē hēḷalilla aṇṇa? Hēḷidre nānu ivattu ī mātu hēḷō rīti bēre āgirtittu."
+    en: "Why did you not tell me this earlier, Anna? If you had, the way I said this today would have been different."
+  - who: prakash
+    t: "ನಿಜ. ತಪ್ಪು ನನ್ನದು. ಈಗ ಹೇಳಿದ್ದೀನಿ."
+    tr: "Nija. Tappu nannadu. Īga hēḷiddīni."
+    en: "True. The fault is mine. I have told you now."
+  - section: "Vinay's reply: the facts are right, the conclusion is not"
+    learn: "disagreeing with the conclusion: nīnu hēḷiddu artha āytu, ādre… (I understood what you said, but…) · oṃdu kaḍe… innoṃdu kaḍe… (on one side… on the other…) · mēlnōṭakke… (on the surface…) · aṣṭē alla… (not only that…) · kāyōkū oṃdu bele ide (waiting also has a price) · nominalised clause: biḍōdu tappu aṃta alla, ādre īga biḍōdu… · oṃdu avakāśa koḍu (give one chance)"
+  - scene: "Vinay sets his cup down and sits forward, elbows on his knees. He speaks evenly; he has clearly thought about how to answer."
+  - who: vinay
+    t: "ನೀನು ಹೇಳಿದ್ದು ಅರ್ಥ ಆಯ್ತು ಅಣ್ಣ, ಮೇಲ್ನೋಟಕ್ಕೆ ನಿನ್ನ ತರ್ಕ ಸರಿ ಅನ್ನಿಸುತ್ತೆ. ಅಪ್ಪನ ವಿಷಯ ದೊಡ್ಡದು, ಅದನ್ನ ನಾನು ಯಾವತ್ತೂ ಚಿಕ್ಕದು ಅನ್ನಲ್ಲ. ಆದ್ರೆ ನನ್ನ ಪ್ರಕಾರ ಕಾಯೋಕೂ ಒಂದು ಬೆಲೆ ಇದೆ. ಒಂದು ಕಡೆ, ಆರು ತಿಂಗಳು ಕಾದ್ರೆ ನನಗೆ ಭದ್ರತೆ ಉಳಿಯುತ್ತೆ; ಇನ್ನೊಂದು ಕಡೆ, ಮೂರು ಶಾಲೆಯ ಶಿಕ್ಷಕರು ಈಗಾಗಲೇ ಕಾದು ಕೂತಿದ್ದಾರೆ, ಇಮ್ರಾನ್ ತನ್ನ ಬೇರೆ ಅವಕಾಶ ಬಿಟ್ಟು ನನಗಾಗಿ ಕಾಯ್ತಿದ್ದಾನೆ. ಅಷ್ಟೇ ಅಲ್ಲ, ಒಂದು ಸಲ ತಡ ಮಾಡಿದ್ರೆ ನನ್ನ ಧೈರ್ಯ ಮತ್ತೆ ಮೊದಲಿನ ಹಾಗೇ ಕರಗಿಬಿಡುತ್ತೆ ಅಂತ ನನಗೆ ಗೊತ್ತು; ಎರಡು ವರ್ಷ ಹಾಗೇ ಕರಗಿದೆ."
+    tr: "Nīnu hēḷiddu artha āytu aṇṇa, mēlnōṭakke ninna tarka sari annisutte. Appana viṣaya doḍḍadu, adanna nānu yāvattū chikkadu annalla. Ādre nanna prakāra kāyōkū oṃdu bele ide. Oṃdu kaḍe, āru tiṃgaḷu kādre nanage bhadrate uḷiyutte; innoṃdu kaḍe, mūru śāleya śikṣakaru īgāgalē kādu kūtiddāre, imrān tanna bēre avakāśa biṭṭu nanagāgi kāytiddāne. Aṣṭē alla, oṃdu sala taḍa māḍidre nanna dhairya matte modalina hāgē karagibiḍutte aṃta nanage gottu; eraḍu varṣa hāgē karagide."
+    en: "I understood what you said, Anna; on the surface your logic seems right. Appa's matter is big, and I will never call it small. But according to me, waiting also has a price. On one side, if I wait six months my security stays; on the other, the teachers in three schools are already sitting waiting, and Imran is leaving his other opportunity to wait for me. Not only that, I know that if I delay once more my courage will melt away again as before; for two years it has melted like that."
+  - who: prakash
+    t: "ಬೆಲೆ ಅಂದ್ರೆ ನಿಜವಾಗಿ ಏನು ವಿನಯ್? ಒಂದು ತಿಂಗಳು ತಡ ಆದ್ರೆ ಆ ಶಿಕ್ಷಕರಿಗೆ ಏನು ನಷ್ಟ?"
+    tr: "Bele aṃdre nijavāgi ēnu Vinay? Oṃdu tiṃgaḷu taḍa ādre ā śikṣakarige ēnu naṣṭa?"
+    en: "What exactly is the price, Vinay? If it is a month's delay, what loss is it to those teachers?"
+  - who: vinay
+    t: "ಹೇಳ್ತೀನಿ ಕೇಳು ಅಣ್ಣ. ಶಾಲೆಯ ವರ್ಷ ಒಂದು ಸಲ ನಡೆದುಹೋದ್ರೆ ಮತ್ತೆ ಹಿಂದೆ ಬರಲ್ಲ. ಈಗ ನಾವು ಮಾದರಿ ತಯಾರಿಸಿದ್ರೆ ಈ ವರ್ಷದ ಕೊನೆಯ ತಿಂಗಳುಗಳಲ್ಲೇ ಶಿಕ್ಷಕರ ಮುಂದೆ ತೋರಿಸಿ ಪ್ರಯೋಗ ನಡೆಸಬಹುದು. ಆರು ತಿಂಗಳು ಕಾದ್ರೆ ಅದು ಮುಂದಿನ ವರ್ಷಕ್ಕೇ ಹೋಗುತ್ತೆ, ಅಂದ್ರೆ ಇನ್ನೊಂದು ಪೂರ್ತಿ ವರ್ಷ ಆ ಶಿಕ್ಷಕರು ಅದೇ ಕೈಬರಹದ ಕೆಲಸ ಮಾಡ್ತಾರೆ. ಇದಲ್ಲದೆ ಈ ಹಣ, ಈ ಸಮಯ, ಇಮ್ರಾನ್ ಕೊಟ್ಟ ಮಾತು, ಎಲ್ಲಾ ಇವತ್ತಿನ ದಿನಕ್ಕೆ ಹೊಂದಿಕೊಂಡಿದೆ. ನಾನು ಮಾತು ಕೊಟ್ಟಿದ್ದೀನಿ ಅಣ್ಣ, ಬರೀ ಲೆಕ್ಕ ಹಾಕಿಲ್ಲ."
+    tr: "Hēḷtīni kēḷu aṇṇa. Śāleya varṣa oṃdu sala naḍeduhōdre matte hiṃde baralla. Īga nāvu mādari tayārisidre ī varṣada koneya tiṃgaḷugaḷallē śikṣakara muṃde tōrisi prayōga naḍesabahudu. Āru tiṃgaḷu kādre adu muṃdina varṣakkē hōgutte, aṃdre innoṃdu pūrti varṣa ā śikṣakaru adē kaibarahada kelasa māḍtāre. Idallade ī haṇa, ī samaya, imrān koṭṭa mātu, ellā ivattina dinakke hoṃdikoṃḍide. Nānu mātu koṭṭiddīni aṇṇa, barī lekka hākilla."
+    en: "Let me tell you, Anna, listen. Once a school year has gone by, it does not come back. If we build the prototype now, we can show it to the teachers and run a trial in the last months of this very year. If we wait six months, it goes to next year, which means that for another whole year those teachers will do the same handwritten work. Besides, this money, this time and the word Imran has given all depend on today. I have given my word, Anna; I have not only done a calculation."
+  - who: prakash
+    t: "ನೋಡು ವಿನಯ್, ನೀನು ಬಿಡೋದು ತಪ್ಪು ಅಂತ ನಾನು ಹೇಳ್ತಿಲ್ಲ. ಆದ್ರೆ ಈಗ ಬಿಡೋದು ತಪ್ಪು ಅಂತ ನನ್ನ ಅಭಿಪ್ರಾಯ."
+    tr: "Nōḍu Vinay, nīnu biḍōdu tappu aṃta nānu hēḷtilla. Ādre īga biḍōdu tappu aṃta nanna abhiprāya."
+    en: "Look, Vinay, I am not saying that your leaving is wrong. But my opinion is that leaving now is wrong."
+  - who: vinay
+    t: "ಹಾಗಾದ್ರೆ ಯಾವಾಗ ಸರಿ ಅಣ್ಣ? ಆರು ತಿಂಗಳ ನಂತರ ಅಪ್ಪನ ವಿಷಯ ಮುಗಿದಿರುತ್ತೆ ಅಂತ ಯಾರು ಹೇಳ್ತಾರೆ?"
+    tr: "Hāgādre yāvāga sari aṇṇa? Āru tiṃgaḷa naṃtara appana viṣaya mugidirutte aṃta yāru hēḷtāre?"
+    en: "Then when is it right, Anna? Who says that after six months Appa's matter will have been settled?"
+  - who: prakash
+    t: "ಯಾರೂ ಹೇಳಲ್ಲ. ಆದ್ರೆ ಆರು ತಿಂಗಳ ಅಷ್ಟರೊಳಗೆ ಅಪ್ಪ ಇಲ್ಲಿರ್ತಾರಾ ಅಥವಾ ಸಾಗರದಲ್ಲಿರ್ತಾರಾ ಅನ್ನೋದು ಸ್ಪಷ್ಟ ಆಗಿರುತ್ತೆ."
+    tr: "Yārū hēḷalla. Ādre āru tiṃgaḷa aṣṭaroḷage appa illirtārā athavā Sāgaradallirtārā annōdu spaṣṭa āgirutte."
+    en: "No one says so. But by those six months it will have become clear whether Appa will be here or in Sagara."
+  - who: vinay
+    t: "ಒಂದು ವೇಳೆ ಸ್ಪಷ್ಟ ಆಗದಿದ್ರೆ ಅಣ್ಣ? ಮತ್ತೆ ಇನ್ನೂ ಆರು ತಿಂಗಳು ಕಾಯಬೇಕಾ? ಒಂದು ಅವಕಾಶ ಕೊಡು, ನನ್ನ ಮೇಲೆ ನಂಬಿಕೆ ಇಡು. ನಾನು ಹಟ ಹಿಡೀತಿಲ್ಲ."
+    tr: "Oṃdu vēḷe spaṣṭa āgadidre aṇṇa? Matte innū āru tiṃgaḷu kāyabēkā? Oṃdu avakāśa koḍu, nanna mēle naṃbike iḍu. Nānu haṭa hiḍītilla."
+    en: "And if it doesn't become clear, Anna? Must I wait another six months again? Give me one chance, put your trust in me. I am not digging in my heels."
+  - who: prakash
+    t: "ನೀನು ಹಟ ಹಿಡೀತಿದ್ದೀಯ ಅಂತ ನಾನು ಹೇಳಿಲ್ಲ. ಆದ್ರೆ ನಾನು ಹೇಳೋದನ್ನ ಕೇಳು, ನಂಬಿಕೆ ಬೇರೆ, ಭದ್ರತೆ ಬೇರೆ."
+    tr: "Nīnu haṭa hiḍītiddīya aṃta nānu hēḷilla. Ādre nānu hēḷōdanna kēḷu, naṃbike bēre, bhadrate bēre."
+    en: "I did not say you are digging in your heels. But listen to what I say: trust is one thing, security is another."
+  - who: vinay
+    t: "ಅಣ್ಣ, ಇದನ್ನ ಕೇಳಿದ ಮೇಲೆ ನನ್ನ ಮಾತು ಇನ್ನೂ ಸ್ಪಷ್ಟ ಆಗ್ತಿದೆ. ಅಪ್ಪನನ್ನ ಪ್ರತಿ ದಿನ ನೋಡೋಕೆ ಒಬ್ಬರು ಬೇಕಲ್ವಾ? ನೀನು ಬೆಳಿಗ್ಗೆ ಏಳಕ್ಕೆ ಫ್ಯಾಕ್ಟರಿಗೆ ಹೋದ್ರೆ ಸಂಜೆ ಆರಕ್ಕೆ ಬರ್ತೀಯ, ಅತ್ತಿಗೆ ಬ್ಯಾಂಕಿಗೆ ಹೋಗ್ತಾರೆ. ನಾನು ನನ್ನ ಕೆಲಸ ಬಿಟ್ಟ ಮೇಲೆ ಹಗಲೆಲ್ಲ ಮನೆಯಲ್ಲೇ ಕೂತು ಕೆಲಸ ಮಾಡಬಹುದು. ಅಪ್ಪನ ಜೊತೆ ಇರೋಕೆ ನಿನಗಿಂತ ನನಗೇ ಹೆಚ್ಚು ಸಮಯ ಸಿಗುತ್ತೆ. ನಾನು ಹೇಳೋದು ಅಪ್ಪನ ವಿಷಯದಲ್ಲಿ ನಾನು ಜವಾಬ್ದಾರಿ ಬಿಟ್ಟು ಹೋಗ್ತೀನಿ ಅಂತ ಅಲ್ಲ, ಅದರ ಒಂದು ಪಾಲು ತಗೊಳ್ತೀನಿ ಅಂತ."
+    tr: "Aṇṇa, idanna kēḷida mēle nanna mātu innū spaṣṭa āgtide. Appananna prati dina nōḍōke obbaru bēkalvā? Nīnu beḷigge ēḷakke phyākṭarige hōdre saṃje ārakke bartīya, attige byāṃkige hōgtāre. Nānu nanna kelasa biṭṭa mēle hagalella maneyallē kūtu kelasa māḍabahudu. Appana jote irōke ninagiṃta nanagē hechchu samaya sigutte. Nānu hēḷōdu appana viṣayadalli nānu javābdāri biṭṭu hōgtīni aṃta alla, adara oṃdu pālu tagoḷtīni aṃta."
+    en: "Anna, after hearing this, my point is becoming even clearer. Somebody is needed to look in on Appa every day, isn't that so? If you leave for the factory at seven in the morning you come back at six in the evening, and Athige goes to the bank. After I leave my job, I can sit at home all day and work. I will get more time to be with Appa than you do. What I am saying is not that I will abandon the responsibility for Appa, but that I will take a share of it."
+  - who: prakash
+    t: "ಅದು ಪ್ರೀತಿಯಿಂದ ಹೇಳಿದ ಮಾತು, ವಿನಯ್, ಅದು ನನಗೂ ಗೊತ್ತು. ಆದ್ರೆ ನೀನು ಶಾಲೆಗಳಿಗೆ ಹೋಗ್ತೀಯಾ, ಇಮ್ರಾನ್ ಜೊತೆ ಕೂರ್ತೀಯಾ; ಹಗಲೆಲ್ಲ ಮನೆಯಲ್ಲಿ ಇರ್ತೀಯ ಅನ್ನೋದು ಲೆಕ್ಕಕ್ಕೆ ಸರಿ, ನಿಜಕ್ಕೆ ಕಷ್ಟ. ಅದೂ ನಿಜ ಅಂತ ನೀನೇ ಒಪ್ತೀಯ ಅಂದುಕೊಂಡಿದ್ದೀನಿ."
+    tr: "Adu prītiyiṃda hēḷida mātu, Vinay, adu nanagū gottu. Ādre nīnu śālegaḷige hōgtīyā, imrān jote kūrtīyā; hagalella maneyalli irtīya annōdu lekkakke sari, nijakke kaṣṭa. Adū nija aṃta nīnē optīya aṃdukoṃḍiddīni."
+    en: "That was said out of love, Vinay, and I know that. But you will go to the schools and sit with Imran; that you will be at home all day is right on paper, but hard in fact. I thought you yourself would admit that is also true."
+  - who: vinay
+    t: "ಕಷ್ಟ ಅಂತ ಒಪ್ಕೊಳ್ತೀನಿ. ಆದ್ರೆ ನನ್ನ ಕೆಲಸ ನನಗೆ ಹೇಳಿದ ಹೊತ್ತಿಗೆ ಮಾಡೋದಕ್ಕೆ ಸಾಧ್ಯ, ಈಗಿನ ಕೆಲಸ ಹಾಗಲ್ಲ."
+    tr: "Kaṣṭa aṃta opkoḷtīni. Ādre nanna kelasa nanage hēḷida hottige māḍōdakke sādhya, īgina kelasa hāgalla."
+    en: "I accept that it is hard. But my own work I can do at the times I choose; my present job is not like that."
+  - who: prakash
+    t: "ಹಿಂದೆ ಮುಂದೆ ನೋಡಿ ಹೆಜ್ಜೆ ಇಡು ಅಂತ ಅಪ್ಪ ನಮಗೆ ಯಾವಾಗಲೂ ಹೇಳ್ತಿದ್ರು, ನೆನಪಿದೆಯಾ? ನಾನು ಅದನ್ನೇ ಹೇಳ್ತಿರೋದು."
+    tr: "Hiṃde muṃde nōḍi hejje iḍu aṃta appa namage yāvāgalū hēḷtidru, nenapideyā? Nānu adannē hēḷtirōdu."
+    en: "Appa always told us to look before and behind and then take a step; do you remember? That is exactly what I am saying."
+  - who: vinay
+    t: "ನೆನಪಿದೆ ಅಣ್ಣ. ನಾನು ಹಿಂದೆ ಮುಂದೆ ನೋಡಿದ್ದೀನಿ, ಎರಡು ವರ್ಷ ನೋಡಿದ್ದೀನಿ. ಈಗ ಹೆಜ್ಜೆ ಇಡೋ ಸರದಿ."
+    tr: "Nenapide aṇṇa. Nānu hiṃde muṃde nōḍiddīni, eraḍu varṣa nōḍiddīni. Īga hejje iḍō saradi."
+    en: "I remember, Anna. I have looked before and behind, for two years. Now it is the turn to step."
+  - who: prakash
+    t: "ಇಮ್ರಾನ್ ಹಿಂದೆ ಸರಿದ್ರೆ ನೀನು ಏನು ಮಾಡ್ತೀಯ? ಒಬ್ಬನೇ ಇದನ್ನ ನಡೆಸೋಕೆ ಆಗುತ್ತಾ?"
+    tr: "Imrān hiṃde saridre nīnu ēnu māḍtīya? Obbanē idanna naḍesōke āguttā?"
+    en: "If Imran steps back, what will you do? Can you run this alone?"
+  - who: vinay
+    t: "ಒಬ್ಬನೇ ಕಷ್ಟ ಅಣ್ಣ, ಆದ್ರೆ ಇಮ್ರಾನ್ ಹಿಂದೆ ಸರಿಯಲ್ಲ. ಒಂದು ವೇಳೆ ಸರಿದ್ರೂ, ಮೊದಲ ಆರು ತಿಂಗಳಲ್ಲಿ ಲೆಕ್ಕ ನೋಡಿ ನಾನೇ ತೀರ್ಮಾನ ಮಾಡ್ತೀನಿ."
+    tr: "Obbanē kaṣṭa aṇṇa, ādre imrān hiṃde sariyalla. Oṃdu vēḷe saridrū, modala āru tiṃgaḷalli lekka nōḍi nānē tīrmāna māḍtīni."
+    en: "Alone it is hard, Anna, but Imran will not step back. Even if he did, I would look at the numbers within the first six months and decide myself."
+  - section: "A third view and a blunter one"
+    learn: "giving a balanced view: eraḍū kaḍe nyāya ide (there is justice on both sides) · idanna bēre dṛṣṭiyiṃda nōḍu (look at this from another angle) · madhyama mārga (a middle path) · hēḷi mugisali (let him finish) · oṃdu vēḷe… · tag questions: alvā? haudalvā? · aṇṇa tamma (brothers)"
+  - scene: "Latha sets down the flask. Sushma, who has been quiet for a long while, turns from the window."
+  - who: latha
+    t: "ನಾನು ಒಂದು ಮಾತು ಹೇಳಬಹುದಾ? ನಾನು ಯಾರ ಪರವಾಗಿಯೂ ಮಾತಾಡ್ತಿಲ್ಲ. ಇದನ್ನ ಬೇರೆ ದೃಷ್ಟಿಯಿಂದ ನೋಡಿ: ಎರಡೂ ಕಡೆ ನ್ಯಾಯ ಇದೆ. ಪ್ರಕಾಶ್ ಹೇಳ್ತಿರೋದು ಕುಟುಂಬದ ಹೊಣೆ, ವಿನಯ್ ಹೇಳ್ತಿರೋದು ತನ್ನ ಜೀವನದ ಹೊಣೆ, ಎರಡೂ ಹೊಣೆಗಳೇ. ಅದರಿಂದಾಗಿ ಇಬ್ಬರೂ ಒಂದೇ ವಿಷಯಕ್ಕೆ ಹೆದರ್ತಿದ್ದೀರಿ: ತಪ್ಪು ತೀರ್ಮಾನ ಮಾಡಿ ಯಾರಿಗೋ ನಷ್ಟ ಮಾಡ್ತೀವೇನೋ ಅಂತ. ಒಂದು ಮಧ್ಯಮ ಮಾರ್ಗ ಇದ್ಯಾ ಅಂತ ನೋಡೋಣ: ಉದಾಹರಣೆಗೆ ಮೂರು ತಿಂಗಳು ನೋಟಿಸ್ ಅವಧಿ ಮುಗಿಯೋವರೆಗೂ ಏನೂ ತೀರ್ಮಾನ ಆಗದೇ ಇರಲಿ, ಅಷ್ಟರಲ್ಲಿ ಅಪ್ಪನ ವಿಷಯ ಸ್ವಲ್ಪ ಸ್ಪಷ್ಟ ಆಗಲಿ."
+    tr: "Nānu oṃdu mātu hēḷabahudā? Nānu yāra paravāgiyū mātāḍtilla. Idanna bēre dṛṣṭiyiṃda nōḍi: eraḍū kaḍe nyāya ide. Prakāś hēḷtirōdu kuṭuṃbada hoṇe, Vinay hēḷtirōdu tanna jīvanada hoṇe, eraḍū hoṇegaḷē. Adariṃdāgi ibbarū oṃdē viṣayakke hedartiddīri: tappu tīrmāna māḍi yārigō naṣṭa māḍtīvēnō aṃta. Oṃdu madhyama mārga idyā aṃta nōḍōṇa: udāharaṇege mūru tiṃgaḷu nōṭis avadhi mugiyōvaregū ēnū tīrmāna āgadē irali, aṣṭaralli appana viṣaya svalpa spaṣṭa āgali."
+    en: "May I say one thing? I am not speaking on anybody's behalf. Look at this from another angle: there is justice on both sides. What Prakash is saying is a responsibility to the family, what Vinay is saying is a responsibility to his own life, and both are responsibilities. That is why both of you are afraid of the same thing: that you may make the wrong decision and cause someone a loss. Let us see whether there is a middle path: for instance, let nothing be decided until the notice period ends, and by then let Appa's matter become somewhat clearer."
+  - who: prakash
+    t: "ಲತಾ, ನೀವು ಹೇಳಿದ ಮಧ್ಯಮ ಮಾರ್ಗ ನನಗೆ ಹಿಡಿಸಿತು. ಆದ್ರೆ ನೋಟಿಸ್ ಅವಧಿ ಮುಗಿಯೋ ತನಕ ಅಪ್ಪನ ವಿಷಯ ಇತ್ಯರ್ಥ ಆಗೋಕೆ ಸಾಧ್ಯನಾ ಅಂತ ನನಗೆ ಅನುಮಾನ ಇದೆ. ಹಾಗಂತ ನಿಮ್ಮ ಸಲಹೆಯನ್ನ ನಾನು ತಳ್ಳಿ ಹಾಕ್ತಿಲ್ಲ, ಒಂದು ತಿಂಗಳು ಕೊಡೋಣ, ಆಮೇಲೆ ನೋಡೋಣ."
+    tr: "Latā, nīvu hēḷida madhyama mārga nanage hiḍisitu. Ādre nōṭis avadhi mugiyō tanaka appana viṣaya ityartha āgōke sādhyanā aṃta nanage anumāna ide. Hāgaṃta nimma salaheyanna nānu taḷḷi hāktilla, oṃdu tiṃgaḷu koḍōṇa, āmēle nōḍōṇa."
+    en: "Latha, the middle path you spoke of appealed to me. But I doubt whether Appa's matter can be settled before the notice period ends. That does not mean I reject your suggestion; let us give it a month and then see."
+  - who: sushma
+    t: "ಅತ್ತಿಗೆ ಹೇಳಿದ್ದು ಸರಿ, ಆದ್ರೆ ನಾನು ನೇರವಾಗಿ ಹೇಳ್ತೀನಿ, ನನಗೆ ಇಬ್ಬರ ಮೇಲೂ ಸ್ವಲ್ಪ ಸಿಟ್ಟು ಬರ್ತಿದೆ. ಅಣ್ಣ, ನೀನು ಅಪ್ಪನ ವಿಷಯವನ್ನ ಮುಂದೆ ಇಟ್ಟು ವಿನಯ್‌ನ ಕೈ ಕಟ್ಟಿ ಹಾಕ್ತಿದ್ದೀಯ ಅನ್ನಿಸ್ತಿದೆ. ವಿನಯ್, ನೀನು ಕೂಡ ಅಪ್ಪ ಬಿದ್ದ ವಾರವೇ ಹೇಳಿ ಎಲ್ಲರನ್ನ ಒಂದು ಮೂಲೆಗೆ ತಳ್ಳಿದ್ದೀಯ. ಅಪ್ಪನನ್ನ ನಾನು ಎರಡು ವರ್ಷದಿಂದ ಫೋನಲ್ಲಿ ಕೇಳ್ತಿದ್ದೀನಿ, ಅವರ ಧ್ವನಿ ಸಣ್ಣದಾಗ್ತಿದೆ, ಹಾಗಾಗಿ ನನಗೆ ಇಬ್ಬರ ಮಾತೂ ಕೇಳೋ ತಾಳ್ಮೆ ಇಲ್ಲ."
+    tr: "Attige hēḷiddu sari, ādre nānu nēravāgi hēḷtīni, nanage ibbara mēlū svalpa siṭṭu bartide. Aṇṇa, nīnu appana viṣayavanna muṃde iṭṭu Vinay-na kai kaṭṭi hāktiddīya annistide. Vinay, nīnu kūḍa appa bidda vāravē hēḷi ellaranna oṃdu mūlege taḷḷiddīya. Appananna nānu eraḍu varṣadiṃda phōnalli kēḷtiddīni, avara dhvani saṇṇadāgtide, hāgāgi nanage ibbara mātū kēḷō tāḷme illa."
+    en: "What Athige said is right, but I'll say it straight: I am a little angry with both of you. Anna, I feel you are tying Vinay's hands by putting Appa's matter in front. Vinay, you too have pushed everyone into a corner by saying it in the very week Appa fell. For two years I have been listening to Appa on the phone, his voice is getting smaller, and so I have no patience to hear both of you."
+  - who: prakash
+    t: "ಸುಷ್ಮಾ, ಅಪ್ಪ ಬಿದ್ದದ್ದು ಇವನ ತಪ್ಪಲ್ಲ, ಇವನ ಕೆಲಸ ಬಿಡೋ ಯೋಚನೆಗೂ ಅದಕ್ಕೂ ಸಂಬಂಧ ಇಲ್ಲ ಅಂತ ನಾನೂ ಒಪ್ಕೊಳ್ತೀನಿ."
+    tr: "Suṣmā, appa biddaddu ivana tappalla, ivana kelasa biḍō yōchanegū adakkū saṃbaṃdha illa aṃta nānū opkoḷtīni."
+    en: "Sushma, Appa's falling is not his fault, and I too accept that there is no connection between it and his idea of leaving his job."
+  - who: sushma
+    t: "ಹಾಗಾದ್ರೆ ಅಣ್ಣ, ಇಬ್ಬರೂ ಅಪ್ಪನ ಹೆಸರು ಹೇಳಿ ಜಗಳ ಆಡ್ತಿಲ್ಲ ಅಲ್ವಾ? ಅವರು ಈ ಮಾತು ಕೇಳಿದ್ರೆ ಏನನ್ನಿಸುತ್ತೆ ಅಂತ ಯೋಚಿಸಿ."
+    tr: "Hāgādre aṇṇa, ibbarū appana hesaru hēḷi jagaḷa āḍtilla alvā? Avaru ī mātu kēḷidre ēnannisutte aṃta yōchisi."
+    en: "Then, Anna, neither of you is quarrelling in Appa's name, are you? Think what he would feel if he heard this."
+  - who: vinay
+    t: "ಅಕ್ಕ, ನೀನು ಹೇಳಿದ್ದರಲ್ಲಿ ಸತ್ಯ ಇದೆ. ಅಪ್ಪ ಬಿದ್ದ ವಾರ ಹೇಳೋದು ಸುಲಭ ಅಲ್ಲ ಅಂತ ನನಗೂ ಗೊತ್ತು. ಆದ್ರೆ ಇನ್ನೊಂದು ವಾರ ಕಾದಿದ್ರೆ ನಾನು ಬಾಯಿ ತೆರೆಯೋ ಧೈರ್ಯವನ್ನೇ ಕಳ್ಕೊಳ್ತಿದ್ದೆ. ಅದನ್ನ ನೀನು ಹೇಳ್ಬೇಕಾಗಿರಲಿಲ್ಲ, ಆದ್ರೂ ಕೇಳಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದ."
+    tr: "Akka, nīnu hēḷiddaralli satya ide. Appa bidda vāra hēḷōdu sulabha alla aṃta nanagū gottu. Ādre innoṃdu vāra kādidre nānu bāyi tereyō dhairyavannē kaḷkoḷtidde. Adanna nīnu hēḷbēkāgiralilla, ādrū kēḷiddakke dhanyavāda."
+    en: "There is truth in what you said, Akka. I too know it is not easy to say this in the week Appa fell. But if I had waited another week I would have lost the courage to open my mouth at all. You did not have to ask, but thank you for asking."
+  - who: latha
+    t: "ಅಣ್ಣ ತಮ್ಮ ಇಬ್ಬರೂ ಒಂದೇ ಮನೆಯಲ್ಲಿ ಬೆಳೆದವರು. ಪ್ರಕಾಶ್ ಹೇಳಿದ್ದನ್ನ ವಿನಯ್ ಕೇಳಲಿ, ವಿನಯ್ ಹೇಳಿದ್ದನ್ನ ಪ್ರಕಾಶ್ ಕೇಳಲಿ. ಇಬ್ಬರೂ ಹೇಳಿ ಮುಗಿಸಲಿ, ಆಮೇಲೆ ಉತ್ತರ ಕೊಡೋಣ. ಜಗಳ ಗೆಲ್ಲೋದು ನಮ್ಮ ಉದ್ದೇಶ ಅಲ್ಲ, ಅಪ್ಪನಿಗೆ ಯಾವುದು ಒಳ್ಳೇದು ಅಂತ ತಿಳ್ಕೊಳ್ಳೋದು."
+    tr: "Aṇṇa tamma ibbarū oṃdē maneyalli beḷedavaru. Prakāś hēḷiddanna Vinay kēḷali, Vinay hēḷiddanna Prakāś kēḷali. Ibbarū hēḷi mugisali, āmēle uttara koḍōṇa. Jagaḷa gellōdu namma uddēśa alla, appanige yāvudu oḷḷēdu aṃta tiḷkoḷḷōdu."
+    en: "You are brothers, both raised in the same house. Let Vinay listen to what Prakash has said, and let Prakash listen to what Vinay has said. Let each finish speaking, and then let us answer. Winning a quarrel is not our aim; it is to find out what is good for Appa."
+  - who: sushma
+    t: "ವಿನಯ್, ಇನ್ನೊಂದು ಮಾತು ನಿನಗೆ. ನಾನು ಧಾರವಾಡದಲ್ಲಿ ಶಿಕ್ಷಕಿ, ಹಾಜರಾತಿ ಬರೆಯೋದು ಎಷ್ಟು ಬೇಸರದ ಕೆಲಸ ಅಂತ ನನಗೂ ಗೊತ್ತು. ನಿನ್ನ ಯೋಚನೆ ಒಳ್ಳೆಯದು ಅಂತ ನಾನು ಹೇಳ್ತೀನಿ. ಆದ್ರೆ ನೀನು ಒಂದು ಆ್ಯಪ್ ಕೊಟ್ಟು ಹೋದ್ರೆ ನಮ್ಮ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಒಪ್ಪಲ್ಲ, ಶಿಕ್ಷಕರೂ ಒಪ್ಪಲ್ಲ. ಒಪ್ಪಿಸೋಕೆ, ಮನವೊಲಿಸೋಕೆ ತುಂಬಾ ತಾಳ್ಮೆ ಬೇಕು, ಒಂದೇ ವರ್ಷ ಸಾಲದು. ಅದಕ್ಕೆ ಹಣದ ಹಿಡಿತ ಮಾತ್ರ ಅಲ್ಲ, ಮನಸ್ಸಿನ ಹಿಡಿತ ಬೇಕು. ನಾನು ಇದನ್ನ ನಿನ್ನ ಮೇಲೆ ಅನುಮಾನ ಇರೋದ್ರಿಂದ ಹೇಳ್ತಿಲ್ಲ, ಹೇಳೋದು ಪ್ರೀತಿಯಿಂದ, ಯಾಕಂದ್ರೆ ಒಂದು ಶಾಲೆಯ ನಂಬಿಕೆ ಒಂದೆರಡು ತಿಂಗಳಲ್ಲಿ ಸಿಗೋದಿಲ್ಲ."
+    tr: "Vinay, innoṃdu mātu ninage. Nānu Dhāravāḍadalli śikṣaki, hājarāti bareyōdu eṣṭu bēsarada kelasa aṃta nanagū gottu. Ninna yōchane oḷḷeyadu aṃta nānu hēḷtīni. Ādre nīnu oṃdu æp koṭṭu hōdre namma mukhyōpādhyāyaru oppalla, śikṣakarū oppalla. Oppisōke, manavolisōke tuṃbā tāḷme bēku, oṃdē varṣa sāladu. Adakke haṇada hiḍita mātra alla, manassina hiḍita bēku. Nānu idanna ninna mēle anumāna irōdriṃda hēḷtilla, hēḷōdu prītiyiṃda, yākaṃdre oṃdu śāleya naṃbike oṃderaḍu tiṃgaḷalli sigōdilla."
+    en: "Vinay, one more word to you. I am a teacher in Dharwad, and I too know how tiresome writing attendance is. I say your idea is good. But if you give an app and go away, our headmaster will not accept it, and the teachers will not either. To win them over, to persuade them, a lot of patience is needed, and one year is not enough. For that you need not just a hold on the money but a hold on your own mind. I am not saying this out of doubt about you but out of affection, because a school's trust is not won in a month or two."
+  - who: prakash
+    t: "ಇದೇ ನಾನು ಹೇಳ್ತಿರೋದು ವಿನಯ್. ಸುಷ್ಮಾನೇ ಹೇಳ್ತಿದ್ದಾಳೆ, ಇದು ತಾಳ್ಮೆಯ ಕೆಲಸ. ತಾಳಿದವನು ಬಾಳಿಯಾನು ಅಂತ ಅಪ್ಪ ಹೇಳ್ತಿದ್ರು."
+    tr: "Idē nānu hēḷtirōdu Vinay. Suṣmānē hēḷtiddāḷe, idu tāḷmeya kelasa. Tāḷidavanu bāḷiyānu aṃta appa hēḷtidru."
+    en: "This is just what I am saying, Vinay. Even Sushma says it: it is work that needs patience. Appa used to say, he who waits will live well."
+  - who: vinay
+    t: "ತಾಳ್ಮೆ ಬೇರೆ ಅಣ್ಣ, ಕಾಯೋದು ಬೇರೆ. ತಾಳ್ಮೆ ಅಂದ್ರೆ ಶಾಲೆಯಲ್ಲಿ ಶಿಕ್ಷಕರ ಜೊತೆ ಕೂತು ಒಂದೊಂದೇ ಹೆಜ್ಜೆ ಇಡೋದು; ಕಾಯೋದು ಅಂದ್ರೆ ಆರು ತಿಂಗಳು ಏನೂ ಮಾಡದೇ ಕೂರೋದು. ನನ್ನ ಬಗ್ಗೆ ಸುಷ್ಮಾ ಅಕ್ಕ ಹೇಳಿದ್ದನ್ನ ನಾನು ಒಪ್ಕೊಳ್ತೀನಿ, ಆದ್ರೆ ಆ ತಾಳ್ಮೆಯನ್ನ ಆ ಕೆಲಸದಲ್ಲೇ ಕಲಿಯೋಕೆ ಸಾಧ್ಯ. ಕಾಯ್ತಾ ಕೂತ್ರೆ ಯಾರೂ ತಾಳ್ಮೆ ಕಲಿಯಲ್ಲ ಅಣ್ಣ, ಕೆಲಸ ಮಾಡ್ತಾ ಮಾಡ್ತಾನೇ ಕಲೀತಾರೆ. ಅದಲ್ಲದೆ ಆ ಶಿಕ್ಷಕರ ನಂಬಿಕೆ ಇಂದು ಬಂದ್ರೆ ನಾಳೆಗೆ ಉಳಿಯುತ್ತೆ, ಆರು ತಿಂಗಳು ನಾನು ಕಾಣದೆ ಹೋದ್ರೆ ಅದು ಮತ್ತೆ ಮೊದಲಿನಿಂದ ಶುರು ಆಗಬೇಕು."
+    tr: "Tāḷme bēre aṇṇa, kāyōdu bēre. Tāḷme aṃdre śāleyalli śikṣakara jote kūtu oṃdoṃdē hejje iḍōdu; kāyōdu aṃdre āru tiṃgaḷu ēnū māḍadē kūrōdu. Nanna bagge Suṣmā akka hēḷiddanna nānu opkoḷtīni, ādre ā tāḷmeyanna ā kelasadallē kaliyōke sādhya. Kāytā kūtre yārū tāḷme kaliyalla aṇṇa, kelasa māḍtā māḍtānē kalītāre. Adallade ā śikṣakara naṃbike iṃdu baṃdre nāḷege uḷiyutte, āru tiṃgaḷu nānu kāṇade hōdre adu matte modaliniṃda śuru āgabēku."
+    en: "Patience is one thing, Anna, waiting is another. Patience is sitting with the teachers in school and taking one step at a time; waiting is sitting six months doing nothing. What Sushma Akka said about me I accept, but that patience can be learnt only in that work itself. Nobody learns patience by sitting and waiting, Anna; one learns it while working. Besides, if those teachers' trust comes today it will last until tomorrow; if I vanish for six months it has to start again from the beginning."
+  - who: latha
+    t: "ಪ್ರಕಾಶ್, ನಿಮಗೆ ಒಂದು ಪ್ರಶ್ನೆ, ವಿನಯ್‌ಗೂ ಒಂದು. ನೀವು ಏನನ್ನ ಬಿಟ್ಟುಕೊಡೋಕೆ ತಯಾರು? ಏನನ್ನ ಬಿಡಲ್ಲ?"
+    tr: "Prakāś, nimage oṃdu praśne, Vinay-gū oṃdu. Nīvu ēnanna biṭṭukoḍōke tayāru? Ēnanna biḍalla?"
+    en: "Prakash, one question for you, and one for Vinay. What are you each ready to give up? What will you not give up?"
+  - who: prakash
+    t: "ನಾನು ವಿನಯ್‌ನ ಲೆಕ್ಕ ಪೂರ್ತಿ ನೋಡೋಕೆ ತಯಾರು, ಇಮ್ರಾನ್ ಜೊತೆ ಮಾತಾಡೋಕೂ ತಯಾರು. ಆದ್ರೆ ಅಪ್ಪನ ವಿಷಯ ತೀರ್ಮಾನ ಆಗೋ ಮೊದಲು ನಾನು ಒಪ್ಪಿಗೆ ಕೊಡಲ್ಲ; ಅದನ್ನ ಬಿಡಲ್ಲ. ಈ ಒಂದು ಮಾತಿಗೆ ನೀನು ಬೇಜಾರು ಮಾಡಿಕೊಳ್ಳಬೇಡ, ಇದು ನನ್ನ ನಿಜವಾದ ಅಭಿಪ್ರಾಯ."
+    tr: "Nānu Vinay-na lekka pūrti nōḍōke tayāru, imrān jote mātāḍōkū tayāru. Ādre appana viṣaya tīrmāna āgō modalu nānu oppige koḍalla; adanna biḍalla. Ī oṃdu mātige nīnu bējāru māḍikoḷḷabēḍa, idu nanna nijavāda abhiprāya."
+    en: "I am ready to look at Vinay's calculation fully, and ready to talk to Imran as well. But I will not give consent before Appa's matter is settled; that I will not give up. Don't feel upset about this one thing; it is my honest opinion."
+  - who: vinay
+    t: "ನಾನು ಪ್ರತಿ ತಿಂಗಳು ಲೆಕ್ಕ ತೋರಿಸ್ತೀನಿ ಅಣ್ಣ, ಮನೆಗೆ ಯಾವ ಹೊರೆಯೂ ಹಾಕಲ್ಲ ಅಂತ ಮಾತು ಕೊಡ್ತೀನಿ, ಅಪ್ಪನ ವಿಷಯದಲ್ಲಿ ನನ್ನ ಪಾಲಿಗೆ ಏನು ಹೇಳಿದ್ರೂ ಮಾಡ್ತೀನಿ. ಆದ್ರೆ ನನ್ನ ತೀರ್ಮಾನ ನನ್ನದು; ಅದನ್ನ ಒಪ್ಪಿಗೆ ಕೇಳಿ ಮಾಡಿದ್ರೆ ಅದು ಸ್ವಂತ ನಿರ್ಧಾರ ಆಗಲ್ಲ."
+    tr: "Nānu prati tiṃgaḷu lekka tōristīni aṇṇa, manege yāva horeyū hākalla aṃta mātu koḍtīni, appana viṣayadalli nanna pālige ēnu hēḷidrū māḍtīni. Ādre nanna tīrmāna nannadu; adanna oppige kēḷi māḍidre adu svaṃta nirdhāra āgalla."
+    en: "I will show the numbers every month, Anna; I give my word that I will put no burden on the house, and for my share in Appa's matter I will do whatever you say. But my decision is mine; if I made it by asking for consent, it would not be my own decision."
+  - who: prakash
+    t: "ಮುಂದಿನ ತಿಂಗಳು ನೋಡೋಣ ಅಂದ್ರೆ ನಾನು ಒಪ್ಪುತ್ತೀನಿ. ಆದ್ರೆ ಅಲ್ಲಿ ತನಕ ಇಮ್ರಾನ್ ಜೊತೆ ಯಾವುದೇ ಹೊಸ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಬೇಡ."
+    tr: "Muṃdina tiṃgaḷu nōḍōṇa aṃdre nānu opputtīni. Ādre alli tanaka imrān jote yāvudē hosa oppaṃdakke sahi hākabēḍa."
+    en: "If it is let's see next month, I agree. But until then don't sign any new agreement with Imran."
+  - who: vinay
+    t: "ಒಪ್ಪಂದ ಏನೂ ಇಲ್ಲ ಅಣ್ಣ, ಪತ್ರ ಮಾತ್ರ. ಸಹಿ ಹಾಕೋ ಮೊದಲು ನಿನಗೆ ಹೇಳ್ತೀನಿ."
+    tr: "Oppaṃda ēnū illa aṇṇa, patra mātra. Sahi hākō modalu ninage hēḷtīni."
+    en: "There is no agreement, Anna, only letters. I'll tell you before I sign anything."
+  - who: latha
+    t: "ಒಳ್ಳೆಯದು. ಇದನ್ನ ಬರೆದಿಡೋಣ: ಲೆಕ್ಕ ಪ್ರತಿ ತಿಂಗಳು, ಸಹಿ ಹಾಕೋ ಮೊದಲು ಹೇಳೋದು."
+    tr: "Oḷḷeyadu. Idanna barediḍōṇa: lekka prati tiṃgaḷu, sahi hākō modalu hēḷōdu."
+    en: "Good. Let us write it down: the numbers every month, and telling before signing."
+  - who: prakash
+    t: "ಇವತ್ತು ಬೇಡ ಲತಾ. ಅಪ್ಪ ಹೇಳಿದ್ರಲ್ಲ, ಕೋಪದಲ್ಲಿ ಬರೆಯಬೇಡ ಅಂತ. ನಾಳೆ ಶಾಂತವಾಗಿ ಬರೆಯೋಣ."
+    tr: "Ivattu bēḍa Latā. Appa hēḷidralla, kōpadalli bareyabēḍa aṃta. Nāḷe śāṃtavāgi bareyōṇa."
+    en: "Not today, Latha. Appa said it, didn't he: don't write in anger. Let's write it calmly tomorrow."
+  - section: "The sharp moment: the unfair sentence, the silence"
+    learn: "speaking with care when it hurts: mātige mātu beḷesōdu bēḍa (let's not let word breed word) · dhvani ettarisu (to raise one's voice) · kaṭuvāgi (harshly) · tappu tiḷuvaḷike (misunderstanding) · mauna muri (to break the silence) · nanna mātu tappu tiḷiyabēḍa"
+  - who: prakash
+    t: "ನೀನು ಯಾವಾಗಲೂ ಹೀಗೇ ವಿನಯ್, ಒಂದು ಸಲ ಮನಸ್ಸಲ್ಲಿ ಹಿಡಿದ್ರೆ ಯಾರ ಮಾತೂ ಕೇಳಲ್ಲ."
+    tr: "Nīnu yāvāgalū hīgē Vinay, oṃdu sala manassalli hiḍidre yāra mātū kēḷalla."
+    en: "You are always like this, Vinay; once something takes hold in your mind, you don't listen to anyone."
+  - who: vinay
+    t: "ಮತ್ತೆ ನೀನು ಅಣ್ಣ? ನಾನು ಏನು ಹೇಳಿದ್ರೂ ನೀನು ನನ್ನನ್ನ ಇನ್ನೂ ಚಿಕ್ಕ ಹುಡುಗ ಅಂತಲೇ ನೋಡ್ತೀಯ."
+    tr: "Matte nīnu aṇṇa? Nānu ēnu hēḷidrū nīnu nannanna innū chikka huḍuga aṃtalē nōḍtīya."
+    en: "And you, Anna? Whatever I say, you still look at me as a little boy."
+  - who: prakash
+    t: "ನಾನು ಹಾಗೆ ನೋಡಿಲ್ಲ ವಿನಯ್."
+    tr: "Nānu hāge nōḍilla Vinay."
+    en: "I have not looked at you like that, Vinay."
+  - who: vinay
+    t: "ನೋಡ್ತೀಯ ಅಣ್ಣ, ಇಷ್ಟು ವರ್ಷದಿಂದ ನೋಡ್ತಿದ್ದೀಯ."
+    tr: "Nōḍtīya aṇṇa, iṣṭu varṣadiṃda nōḍtiddīya."
+    en: "You do, Anna; you have been doing it all these years."
+  - who: latha
+    t: "ಇಬ್ಬರೂ ಸ್ವಲ್ಪ ಮೆಲ್ಲಗೆ. ಧ್ವನಿ ಎತ್ತರಿಸಬೇಡಿ, ಅಪ್ಪ ಕೇಳಿಸ್ಕೊಳ್ತಾರೆ."
+    tr: "Ibbarū svalpa mellage. Dhvani ettarisabēḍi, appa kēḷiskoḷtāre."
+    en: "Both of you, a little softer. Don't raise your voices; Appa will hear."
+  - scene: "Vinay has been looking at the floor. He lifts his head, and when he speaks his voice has hardened. The words come out faster than he planned them."
+  - who: vinay
+    t: "ಅಣ್ಣ, ನಿನ್ನ ಮಾತಲ್ಲಿ ಲೆಕ್ಕ ಇದೆ, ಆದ್ರೆ ಅದರ ಹಿಂದೆ ಇರೋದು ಏನು ಅಂತ ನನಗೆ ಗೊತ್ತು. ನೀನು ಯಾವಾಗಲೂ ಸುರಕ್ಷಿತ ದಾರಿಯನ್ನೇ ಆರಿಸಿದೆ. ಇಂಜಿನಿಯರ್ ಆದೆ, ಸ್ಥಿರ ಕೆಲಸ ತಗೊಂಡೆ, ಅಪ್ಪ ಹೇಳಿದ ಹಾಗೇ ನಡೆದೆ. ನೀನು ಯಾವತ್ತಾದ್ರೂ ನಿನ್ನ ಮನಸ್ಸು ಹೇಳಿದ ಕೆಲಸ ಮಾಡಿದ್ದೀಯಾ? ಜವಾಬ್ದಾರಿ ಅಂತ ನೀನು ಹೇಳೋದು ಭಯಕ್ಕೆ ಇನ್ನೊಂದು ಹೆಸರು ಅಷ್ಟೇ. ನಾನು ನೀನಲ್ಲ."
+    tr: "Aṇṇa, ninna mātalli lekka ide, ādre adara hiṃde irōdu ēnu aṃta nanage gottu. Nīnu yāvāgalū surakṣita dāriyannē āriside. Iṃjiniyar āde, sthira kelasa tagoṃḍe, appa hēḷida hāgē naḍede. Nīnu yāvattādrū ninna manassu hēḷida kelasa māḍiddīyā? Javābdāri aṃta nīnu hēḷōdu bhayakke innoṃdu hesaru aṣṭē. Nānu nīnalla."
+    en: "Anna, there are numbers in what you say, but I know what is behind it. You have always chosen the safe road. You became an engineer, took a steady job, and walked as Appa said. Have you ever done a work that your own heart told you to do? What you call responsibility is only another name for fear. I am not you."
+  - scene: "Nobody moves. The tea has gone cold in the cups. Prakash looks at his brother for a long moment, then at his hands. He does not raise his voice."
+  - who: prakash
+    t: "ಮಾತಿಗೆ ಮಾತು ಬೆಳೆಸೋದು ಬೇಡ ವಿನಯ್. ನೀನು ಹೇಳಿದ್ದರಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಜ ಇದೆ ಅಂತ ನನಗೇ ಗೊತ್ತು; ಅದಕ್ಕೇ ನೋವಾಗಿದೆ."
+    tr: "Mātige mātu beḷesōdu bēḍa Vinay. Nīnu hēḷiddaralli svalpa nija ide aṃta nanagē gottu; adakkē nōvāgide."
+    en: "Let's not let word breed word, Vinay. I know myself that there is a little truth in what you said; that is why it hurts."
+  - who: ananya
+    t: "ಚಿಕ್ಕಪ್ಪ, ಈಗ ಏನಾಯ್ತು ಅಂತ ನಾನು ಹೇಳಲಾ? ನೀವು ಲೆಕ್ಕದ ಮಾತು ಬಿಟ್ಟು ಅಪ್ಪನ ಬದುಕಿನ ಬಗ್ಗೆ ಮಾತಾಡಿದ್ರಿ. ಅಪ್ಪ ಕಟುವಾಗಿ ಉತ್ತರ ಕೊಡಲಿಲ್ಲ, ಆದ್ರೆ ನೋವಾಗಿದೆ ಅಂತ ಅವರೇ ಹೇಳಿದ್ರು. ಇದು ತಪ್ಪು ತಿಳುವಳಿಕೆ ಅಲ್ಲ, ಇದು ನೋವು, ಅದನ್ನ ಮುಚ್ಚಿಟ್ಟು ಮುಂದೆ ಹೋಗೋದು ಬೇಡ ಅಂತ ನನ್ನ ಅನಿಸಿಕೆ."
+    tr: "Chikkappa, īga ēnāytu aṃta nānu hēḷalā? Nīvu lekkada mātu biṭṭu appana badukina bagge mātāḍidri. Appa kaṭuvāgi uttara koḍalilla, ādre nōvāgide aṃta avarē hēḷidru. Idu tappu tiḷuvaḷike alla, idu nōvu, adanna muchchiṭṭu muṃde hōgōdu bēḍa aṃta nanna anisike."
+    en: "Chikkappa, shall I say what just happened? You left the talk about numbers and spoke about Appa's life. Appa did not answer harshly, but he himself said it hurt. This is not a misunderstanding; it is pain, and in my feeling we should not cover it up and move on."
+  - who: sushma
+    t: "ವಿನಯ್!"
+    tr: "Vinay!"
+    en: "Vinay!"
+  - who: vinay
+    t: "ನನಗೆ ಈಗ ನಾಲಿಗೆ ಹೊರಳ್ತಿಲ್ಲ. ಹೇಳಿದ್ದು ಹೆಚ್ಚಾಯ್ತು ಅಂತ ಮನಸ್ಸಲ್ಲಿ ಗೊತ್ತಾಗ್ತಿದೆ, ಆದ್ರೆ ಅದಕ್ಕೆ ಸರಿಯಾದ ಮಾತು ಈಗ ಸಿಗ್ತಿಲ್ಲ."
+    tr: "Nanage īga nālige horaḷtilla. Hēḷiddu hechchāytu aṃta manassalli gottāgtide, ādre adakke sariyāda mātu īga sigtilla."
+    en: "My tongue will not turn now. In my mind I know that what I said was too much, but I cannot find the right words for it just now."
+  - who: prakash
+    t: "ಸರಿ, ಬೇಡ ವಿನಯ್. ಇವತ್ತು ಇರಲಿ."
+    tr: "Sari, bēḍa Vinay. Ivattu irali."
+    en: "All right, Vinay, never mind. Let it be for today."
+  - who: latha
+    t: "ಸ್ವಲ್ಪ ತಾಳಿ. ಈಗ ಯಾರೂ ಏನೂ ಹೇಳೋದು ಬೇಡ. ಒಂದು ನಿಮಿಷ ಮೌನ."
+    tr: "Svalpa tāḷi. Īga yārū ēnū hēḷōdu bēḍa. Oṃdu nimiṣa mauna."
+    en: "Wait a little. Nobody should say anything now. One minute of silence."
+  - section: "Ananya's turn: two men I love"
+    learn: "a young person's view: nānu ibbarannū nōḍtā beḷede (I grew up watching both) · hēge hēḷōdō gottilla, ādre… (I don't know how to say it, but…) · oṃdu kaḍe… innoṃdu kaḍe… · aṣṭē alla… · artha māḍikoḷḷu (to understand someone) · kivigoḍu (to lend an ear)"
+  - scene: "Ananya, who has been twisting the strap of her laptop bag, speaks into the silence. She keeps her voice low and steady."
+  - who: ananya
+    t: "ಹೇಗೆ ಹೇಳೋದೋ ಗೊತ್ತಿಲ್ಲ, ಆದ್ರೆ ಹೇಳ್ತೀನಿ. ನಾನು ಇಬ್ಬರನ್ನೂ ನೋಡ್ತಾ ಬೆಳೆದೆ. ನನ್ನ ಪರೀಕ್ಷೆ ಟೈಮಲ್ಲಿ ಅಪ್ಪ ರಾತ್ರಿ ಎರಡು ಗಂಟೆ ತನಕ ನನ್ನ ಪಕ್ಕ ಕೂತಿರ್ತಿದ್ರು, ಏನೂ ಹೇಳದೆ. ಚಿಕ್ಕಪ್ಪ ನನಗೆ ಮೊದಲ ಕಂಪ್ಯೂಟರ್ ತಂದುಕೊಟ್ಟು ಒಂದು ದಿನ ಪೂರ್ತಿ ನನ್ನ ಜೊತೆ ಕೂತು ಕಲಿಸಿದ್ರು. ಒಂದು ಕಡೆ ಅಪ್ಪ ನಮ್ಮ ಮನೆಯನ್ನ ಕಟ್ಟಿಕೊಂಡು ಬಂದವರು, ಇನ್ನೊಂದು ಕಡೆ ಚಿಕ್ಕಪ್ಪ ನನಗೆ ಧೈರ್ಯ ತುಂಬಿದವರು. ಅಷ್ಟೇ ಅಲ್ಲ, ನನಗೆ ಅನ್ನಿಸೋದು ಏನಂದ್ರೆ ಇಬ್ಬರೂ ಅಜ್ಜನ ಮಕ್ಕಳು: ಅಪ್ಪ ಅಜ್ಜನ ಜವಾಬ್ದಾರಿಯನ್ನ ತಗೊಂಡಿದ್ದಾರೆ, ಚಿಕ್ಕಪ್ಪ ಅಜ್ಜನ ಧೈರ್ಯವನ್ನ ತಗೊಂಡಿದ್ದಾರೆ."
+    tr: "Hēge hēḷōdō gottilla, ādre hēḷtīni. Nānu ibbarannū nōḍtā beḷede. Nanna parīkṣe ṭaimalli appa rātri eraḍu gaṃṭe tanaka nanna pakka kūtirtidru, ēnū hēḷade. Chikkappa nanage modala kaṃpyūṭar taṃdukoṭṭu oṃdu dina pūrti nanna jote kūtu kalisidru. Oṃdu kaḍe appa namma maneyanna kaṭṭikoṃḍu baṃdavaru, innoṃdu kaḍe chikkappa nanage dhairya tuṃbidavaru. Aṣṭē alla, nanage annisōdu ēnaṃdre ibbarū ajjana makkaḷu: appa ajjana javābdāriyanna tagoṃḍiddāre, chikkappa ajjana dhairyavanna tagoṃḍiddāre."
+    en: "I don't know how to say it, but I'll say it. I grew up watching both of you. At my exam time Appa used to sit beside me until two at night, without saying anything. Chikkappa bought me my first computer and sat with me a whole day teaching me. On one side, Appa is the one who built up our house; on the other, Chikkappa is the one who gave me courage. Not only that, what I feel is that you are both Ajja's sons: Appa took Ajja's sense of responsibility, Chikkappa took Ajja's courage."
+  - who: sushma
+    t: "ಅನನ್ಯಾ, ಅದು ನಿಜ ಅನ್ನಿಸುತ್ತೆ. ಅಪ್ಪನ ಹತ್ತಿರ ಜವಾಬ್ದಾರಿಯ ಮಾತೂ ಇತ್ತು, ಧೈರ್ಯದ ಮಾತೂ ಇತ್ತು. ನಾನು ಇಬ್ಬರನ್ನೂ ಅವರಲ್ಲಿ ನೋಡ್ತೀನಿ."
+    tr: "Ananyā, adu nija annisutte. Appana hattira javābdāriya mātū ittu, dhairyada mātū ittu. Nānu ibbarannū avaralli nōḍtīni."
+    en: "Ananya, that feels true. Our father had words of responsibility and words of courage both. I see both of you in him."
+  - who: ananya
+    t: "ಅಪ್ಪ, ನೀವು ಚಿಕ್ಕಪ್ಪನ ಲೆಕ್ಕ ಇನ್ನೂ ನೋಡಿಲ್ಲ, ಆದ್ರೂ ಈಗಲೇ ಬೇಡ ಅಂತಿದ್ದೀರಿ. ಚಿಕ್ಕಪ್ಪ, ನೀವು ಅಪ್ಪ ಏನು ಭಯಪಡ್ತಿದ್ದಾರೆ ಅಂತ ಕೇಳದೆ ಈಗಲೇ ಬಿಡ್ತೀನಿ ಅಂತಿದ್ದೀರಿ. ಇಬ್ಬರೂ ಒಬ್ಬರಿಗೊಬ್ಬರಿಗೆ ಕಿವಿಗೊಡದೆ ಹೇಳ್ತಿದ್ದೀರಿ. ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳೋದು ಒಪ್ಪಿಕೊಳ್ಳೋದಕ್ಕೆ ಸಮಾನ ಅಲ್ಲ, ಆದ್ರೆ ಅದರ ಮೊದಲ ಹೆಜ್ಜೆ."
+    tr: "Appa, nīvu chikkappana lekka innū nōḍilla, ādrū īgalē bēḍa aṃtiddīri. Chikkappa, nīvu appa ēnu bhayapaḍtiddāre aṃta kēḷade īgalē biḍtīni aṃtiddīri. Ibbarū obbarigobbarige kivigoḍade hēḷtiddīri. Artha māḍikoḷḷōdu oppikoḷḷōdakke samāna alla, ādre adara modala hejje."
+    en: "Appa, you haven't yet looked at Chikkappa's numbers, yet you already say no. Chikkappa, you haven't asked what Appa is afraid of, yet you already say you will leave. Both of you are speaking without lending an ear to each other. To understand is not the same as to agree, but it is the first step."
+  - who: prakash
+    t: "ಅನನ್ಯಾ, ನೀನು ಹೇಳಿದ್ದು ನನಗೆ ತಟ್ಟಿತು."
+    tr: "Ananyā, nīnu hēḷiddu nanage taṭṭitu."
+    en: "Ananya, what you said touched me."
+  - who: vinay
+    t: "ಅನನ್ಯಾ ಹೇಳಿದ್ದು ಸರಿ. ಅಣ್ಣ ಏನು ಭಯಪಡ್ತಿದ್ದಾರೆ ಅಂತ ನಾನು ಕೇಳಲೇ ಇಲ್ಲ, ಉತ್ತರ ಕೊಡೋದರಲ್ಲೇ ಇದ್ದೆ."
+    tr: "Ananyā hēḷiddu sari. Aṇṇa ēnu bhayapaḍtiddāre aṃta nānu kēḷalē illa, uttara koḍōdarallē idde."
+    en: "What Ananya said is right. I never asked what Anna is afraid of; I was busy only giving answers."
+  - who: sushma
+    t: "ಅಣ್ಣ, ನೀನೂ ಕೇಳಿದ್ಯಾ ವಿನಯ್‌ಗೆ ಯಾವ ಭಯ ಇದೆ ಅಂತ?"
+    tr: "Aṇṇa, nīnū kēḷidyā Vinay-ge yāva bhaya ide aṃta?"
+    en: "Anna, did you ask Vinay what fear he has?"
+  - who: prakash
+    t: "ಇಲ್ಲ ಸುಷ್ಮಾ, ಕೇಳಿಲ್ಲ. ಕೇಳ್ತೀನಿ."
+    tr: "Illa Suṣmā, kēḷilla. Kēḷtīni."
+    en: "No, Sushma, I did not. I will ask."
+  - who: latha
+    t: "ಅನನ್ಯಾ, ನೀನು ಇಷ್ಟೆಲ್ಲ ಯಾವಾಗ ಯೋಚನೆ ಮಾಡಿದೆ?"
+    tr: "Ananyā, nīnu iṣṭella yāvāga yōchane māḍide?"
+    en: "Ananya, when did you think about all this?"
+  - who: ananya
+    t: "ಇವತ್ತು ಸಂಜೆಯಿಂದ ಅಮ್ಮ. ವಾರಕ್ಕೊಂದು ವಾಯ್ಸ್ ನೋಟ್ ಕಳಿಸ್ತೀನಿ ನನ್ನ ಗೆಳತಿಗೆ, ಇವತ್ತು ಹೇಳೋಕೆ ನನಗೆ ಮಾತೇ ಸಿಗಲಿಲ್ಲ, ಹಾಗಾಗಿ ಈಗ ಇಲ್ಲಿ ಹೇಳಿದೆ."
+    tr: "Ivattu saṃjeyiṃda amma. Vārakkoṃdu vāys nōṭ kaḷistīni nanna geḷatige, ivattu hēḷōke nanage mātē sigalilla, hāgāgi īga illi hēḷide."
+    en: "Since this evening, Amma. I send my friend a voice note once a week; today I could not find words to say it, so I said it here."
+  - section: "No decision; a voice through the door"
+    learn: "closing without deciding: nāḷe mātāḍōṇa (let's talk tomorrow) · ātura bēḍa (no haste) · muṃdina tiṃgaḷu nōḍōṇa (let's see next month) · aṃtima nirdhāra (final decision) · ellarū malagi (everyone go to sleep)"
+  - scene: "Latha has begun to stack the cups. In the stillness a board creaks behind Ananya's door, and then the old man's voice, low and quite clear."
+  - who: vinay
+    t: "ಅಣ್ಣ, ನಾನು ಈಗ ಹೋಗ್ತೀನಿ. ಯಾವುದೇ ಅಂತಿಮ ನಿರ್ಧಾರ ಇವತ್ತು ಬೇಡ."
+    tr: "Aṇṇa, nānu īga hōgtīni. Yāvudē aṃtima nirdhāra ivattu bēḍa."
+    en: "Anna, I'll go now. Let there be no final decision today."
+  - who: latha
+    t: "ವಿನಯ್, ಈ ರಾತ್ರಿ ಈ ಹೊತ್ತಲ್ಲಿ ಇಂದಿರಾನಗರಕ್ಕೆ ಹೋಗೋದು ಬೇಡ. ಸ್ಟಡಿ ರೂಮಲ್ಲಿ ಹಾಸಿಗೆ ಹಾಕ್ತೀನಿ."
+    tr: "Vinay, ī rātri ī hottalli iṃdirānagarakke hōgōdu bēḍa. Sṭaḍi rūmalli hāsige hāktīni."
+    en: "Vinay, don't go to Indiranagar at this hour tonight. I'll make up a bed in the study."
+  - who: prakash
+    t: "ಆತುರ ಬೇಡ ಲತಾ. ವಿನಯ್, ನಾಳೆ ಮಾತಾಡೋಣ. ಲೆಕ್ಕ ತೋರಿಸು, ನಾನು ನೋಡ್ತೀನಿ."
+    tr: "Ātura bēḍa Latā. Vinay, nāḷe mātāḍōṇa. Lekka tōrisu, nānu nōḍtīni."
+    en: "No haste, Latha. Vinay, let's talk tomorrow. Show me the numbers, I'll look at them."
+  - who: ananya
+    t: "ಅಜ್ಜನಿಗೆ ಬಹುಶಃ ಎಲ್ಲಾ ಕೇಳಿಸಿರಬೇಕು."
+    tr: "Ajjanige bahuśaḥ ellā kēḷisirabēku."
+    en: "Ajja has probably heard everything."
+  - who: prakash
+    t: "ಇರಬಹುದು. ಅವರು ನಾಳೆ ಒಂದು ಮಾತು ಹೇಳ್ತೀನಿ ಅಂದಿದ್ರು, ಕೇಳೋಣ."
+    tr: "Irabahudu. Avaru nāḷe oṃdu mātu hēḷtīni aṃdidru, kēḷōṇa."
+    en: "Maybe. He said he'd say one thing tomorrow; let us hear it."
+  - who: vinay
+    t: "ಸರಿ ಅಣ್ಣ. ಆದ್ರೆ ಬೆಳಿಗ್ಗೆ ಅಪ್ಪನ ಮುಖ ನೋಡೋಕೆ ನನಗೆ ಸ್ವಲ್ಪ ಹಿಂಜರಿಕೆ ಆಗ್ತಿದೆ. ಅವರು ಎಲ್ಲಾ ಕೇಳಿಸ್ಕೊಂಡಿದ್ರೆ?"
+    tr: "Sari aṇṇa. Ādre beḷigge appana mukha nōḍōke nanage svalpa hiṃjarike āgtide. Avaru ellā kēḷiskoṃḍidre?"
+    en: "All right, Anna. But I feel a little hesitant to face Appa in the morning. What if he heard everything?"
+  - who: keshava
+    t: "ಎಲ್ಲರೂ ಮಲಗಿ. ಬೆಳಗ್ಗೆ ಮಾತಾಡೋಣ."
+    tr: "Ellarū malagi. Beḷagge mātāḍōṇa."
+    en: "Everyone go to sleep. We'll talk in the morning."
+  - section: "Model retelling: Latha restates both positions fairly"
+    learn: "MODEL RETELLING — shadow this. A balanced summary of a disagreement: nīnu hēḷōdu nija, ādre… · nanna prakāra… · oṃdu kaḍe… innoṃdu kaḍe… · hāgaṃta… · aṣṭē alla… · idanna bēre dṛṣṭiyiṃda nōḍu · oṃdu vēḷe… · svalpa tāḷu"
+  - scene: "Model retelling — shadow this. Later, past midnight, in the kitchen. Latha washes the cups; Sushma dries them. Everyone else has gone to bed. Latha speaks quietly, as if thinking aloud."
+  - who: latha
+    t: "ಸುಷ್ಮಾ, ನನ್ನ ಪ್ರಕಾರ ಇಬ್ಬರ ಮಾತಲ್ಲೂ ಸತ್ಯ ಇದೆ. ಒಂದು ಕಡೆ ಪ್ರಕಾಶ್ ಹೇಳೋದು ನಿಜ: ಮನೆಯಲ್ಲಿ ಒಬ್ಬ ಹಿರಿಯರು ಇದ್ದಾರೆ, ಅವರ ಆರೋಗ್ಯ ಹೀಗಿದೆ, ಮನೆ ಸಾಲ ಇದೆ, ಈ ಹೊತ್ತಲ್ಲಿ ಸ್ಥಿರ ಆದಾಯ ಬೇಕು. ಹಾಗಂತ ಅವನು ವಿನಯ್‌ನ ಯೋಜನೆ ಕೆಟ್ಟದು ಅಂತ ಹೇಳ್ತಿಲ್ಲ, ಅವನಿಗೆ ಭಯ ಇದೆ, ಅಪ್ಪ ಬಿದ್ದ ರಾತ್ರಿ ತಾನು ಅವರ ಹತ್ತಿರ ಇರಲಿಲ್ಲ ಅನ್ನೋ ಭಾರ ಅವನ ಮನಸ್ಸಲ್ಲಿದೆ."
+    tr: "Suṣmā, nanna prakāra ibbara mātallū satya ide. Oṃdu kaḍe Prakāś hēḷōdu nija: maneyalli obba hiriyaru iddāre, avara ārōgya hīgide, mane sāla ide, ī hottalli sthira ādāya bēku. Hāgaṃta avanu Vinay-na yōjane keṭṭadu aṃta hēḷtilla, avanige bhaya ide, appa bidda rātri tānu avara hattira iralilla annō bhāra avana manassallide."
+    en: "Sushma, according to me there is truth in both their words. On one side, what Prakash says is true: there is an elder in the house, his health is like this, there is a home loan, and at this time a steady income is needed. But that does not mean he is saying Vinay's plan is bad; he is afraid, and the weight that he was not near Appa on the night he fell is in his mind."
+  - who: latha
+    t: "ಇನ್ನೊಂದು ಕಡೆ ವಿನಯ್ ಹೇಳೋದೂ ನಿಜ: ಮೂರು ಶಾಲೆಯ ಶಿಕ್ಷಕರು ಕಾಯ್ತಿದ್ದಾರೆ, ತಡ ಮಾಡಿದ್ರೆ ಅವನ ಧೈರ್ಯ ಕರಗುತ್ತೆ, ಹನ್ನೆರಡು ತಿಂಗಳ ಖರ್ಚು ಉಳಿಸಿದ್ದಾನೆ, ಲೆಕ್ಕ ತೋರಿಸೋಕೆ ಹಿಂಜರಿಯೋದಿಲ್ಲ. ಅಷ್ಟೇ ಅಲ್ಲ, ಅವನು ಯಾರ ಹತ್ತಿರವೂ ಕೈ ಸಾಲ ಕೇಳ್ತಿಲ್ಲ. ಆದ್ರೆ ಇವತ್ತು ರಾತ್ರಿ ಅವನು ಅಣ್ಣನ ಬದುಕಿನ ಬಗ್ಗೆ ಹೇಳಿದ ಮಾತು ಅನ್ಯಾಯ ಅಂತ ನನಗೆ ಅನ್ನಿಸ್ತು; ಅದು ಅವನ ಭಯ ಮಾತಾಡಿದ್ದು, ಅವನ ಮನಸ್ಸು ಅಲ್ಲ ಅಂತ ನಂಬ್ತೀನಿ."
+    tr: "Innoṃdu kaḍe Vinay hēḷōdū nija: mūru śāleya śikṣakaru kāytiddāre, taḍa māḍidre avana dhairya karagutte, hanneraḍu tiṃgaḷa kharchu uḷisiddāne, lekka tōrisōke hiṃjariyōdilla. Aṣṭē alla, avanu yāra hattiravū kai sāla kēḷtilla. Ādre ivattu rātri avanu aṇṇana badukina bagge hēḷida mātu anyāya aṃta nanage annistu; adu avana bhaya mātāḍiddu, avana manassu alla aṃta naṃbtīni."
+    en: "On the other side what Vinay says is also true: teachers in three schools are waiting, if he delays his courage will melt, he has saved twelve months' expenses, and he does not hesitate to show the numbers. Not only that, he is not asking anyone for a personal loan. But the words he said tonight about his brother's life seemed unjust to me; I believe it was his fear speaking, not his heart."
+  - who: latha
+    t: "ಇದನ್ನ ಬೇರೆ ದೃಷ್ಟಿಯಿಂದ ನೋಡಿದ್ರೆ ಇಬ್ಬರೂ ಒಂದೇ ವಿಷಯಕ್ಕೆ ಹೆದರ್ತಿದ್ದಾರೆ: ತಪ್ಪು ತೀರ್ಮಾನ ಮಾಡಿ ಯಾರಿಗೋ ನಷ್ಟ ಮಾಡ್ತೀವೇನೋ ಅಂತ. ಒಂದು ವೇಳೆ ಇವತ್ತೇ ತೀರ್ಮಾನ ಮಾಡಿದ್ರೆ ಯಾರಿಗೂ ಸಮಾಧಾನ ಆಗ್ತಿರಲಿಲ್ಲ, ಅದಕ್ಕೇ ಅಪ್ಪ ಹೇಳಿದ ಹಾಗೆ ಮಲಗಿದ್ದು ಒಳ್ಳೆಯದೇ ಆಯ್ತು. ಮಧ್ಯೆ ಮಾತು ಬೆಳೆದು ಬೆಳೆದು ನೋವಾಯ್ತು ನಿಜ, ಆದ್ರೆ ಯಾರೂ ಕೂಗಲಿಲ್ಲ, ಯಾರೂ ಎದ್ದು ಹೋಗಲಿಲ್ಲ."
+    tr: "Idanna bēre dṛṣṭiyiṃda nōḍidre ibbarū oṃdē viṣayakke hedartiddāre: tappu tīrmāna māḍi yārigō naṣṭa māḍtīvēnō aṃta. Oṃdu vēḷe ivattē tīrmāna māḍidre yārigū samādhāna āgtiralilla, adakkē appa hēḷida hāge malagiddu oḷḷeyadē āytu. Madhye mātu beḷedu beḷedu nōvāytu nija, ādre yārū kūgalilla, yārū eddu hōgalilla."
+    en: "Looked at from another angle, both are afraid of the same thing: that they may make a wrong decision and cause someone a loss. If a decision had been made today, no one would have been at peace; so it was good that we went to bed as Appa said. It is true that the talk grew and grew and hurt, but nobody shouted and nobody got up and left."
+  - who: latha
+    t: "ಇನ್ನು ನನಗೆ ತೋರೋದು ಇಷ್ಟೇ: ಸ್ವಲ್ಪ ತಾಳು. ವಿನಯ್ ಲೆಕ್ಕ ತೋರಿಸಲಿ, ಪ್ರಕಾಶ್ ಅದನ್ನ ಪೂರ್ತಿ ನೋಡಲಿ, ಅಪ್ಪ ತಮ್ಮ ಮಾತು ಹೇಳಲಿ, ಆಮೇಲೆ ಮತ್ತೆ ಮಾತಾಡೋಣ. ಇಬ್ಬರೂ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಅರ್ಥ ಮಾಡಿಕೊಳ್ಳೋದು ಒಪ್ಪಿಕೊಳ್ಳೋದಕ್ಕಿಂತ ಮೊದಲು ಬೇಕು. ಎರಡೂ ಕಡೆ ನ್ಯಾಯ ಇದೆ ಅಂತ ಇಬ್ಬರಿಗೂ ಹೇಳಬೇಕು, ಆದ್ರೆ ಸರಿಯಾದ ಹೊತ್ತಿನಲ್ಲಿ, ಮನಸ್ಸು ತಣ್ಣಗಾದ ಮೇಲೆ."
+    tr: "Innu nanage tōrōdu iṣṭē: svalpa tāḷu. Vinay lekka tōrisali, Prakāś adanna pūrti nōḍali, appa tamma mātu hēḷali, āmēle matte mātāḍōṇa. Ibbarū obbarannobbaru artha māḍikoḷḷōdu oppikoḷḷōdakkiṃta modalu bēku. Eraḍū kaḍe nyāya ide aṃta ibbarigū hēḷabēku, ādre sariyāda hottinalli, manassu taṇṇagāda mēle."
+    en: "What I see now is only this: wait a little. Let Vinay show the numbers, let Prakash look at them fully, let Appa say his word, and then let us talk again. Understanding each other must come before agreeing. We must tell both of them that there is justice on both sides, but at the right time, when their minds have cooled."
