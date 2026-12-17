@@ -149,12 +149,26 @@
   // ---------- speaking check (Chrome speech recognition, kn-IN): how close is what you said to the line? ----------
   HS.speak = (() => {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    const norm = t => HS.translit(String(t)).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
-    const similar = (a, b) => {
-      a = norm(a); b = norm(b); if (!a || !b) return 0;
+    // Sound-based comparison, forgiving about spelling: long/short vowels, aspirates, double letters,
+    // and English words that Chrome writes in Latin letters ("gym") while the line writes them in Kannada (ಜಿಮ್).
+    const sound = w => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+      .replace(/chh|ch/g, 'c').replace(/sh/g, 's').replace(/([kgtdpbj])h/g, '$1').replace(/ph|f/g, 'p').replace(/w/g, 'v').replace(/z/g, 'j').replace(/q/g, 'k').replace(/x/g, 'ks')
+      .replace(/ee|ii/g, 'i').replace(/oo|uu/g, 'u').replace(/aa/g, 'a').replace(/ai|ay/g, 'e').replace(/au|ow/g, 'o').replace(/y/g, 'i')
+      .replace(/[^a-z0-9]/g, '').replace(/(.)\1+/g, '$1');
+    const words = t => HS.translit(String(t)).split(/\s+/).map(sound).filter(w => w.length > 0);
+    const charSim = (a, b) => {
+      if (!a || !b) return 0;
       const m = a.length, n = b.length; let prev = Array.from({ length: n + 1 }, (_, j) => j);
       for (let i = 1; i <= m; i++) { const cur = [i]; for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; }
       return Math.max(0, 1 - prev[n] / Math.max(m, n));
+    };
+    // score = the better of: whole-line sound match, or the share of the line's words you said (each word ~ 70 % alike)
+    const similar = (heard, target) => {
+      const hw = words(heard), tw = words(target);
+      if (!hw.length || !tw.length) return 0;
+      const whole = charSim(hw.join(''), tw.join(''));
+      let hit = 0; for (const w of tw) if (hw.some(h => charSim(h, w) >= 0.7)) hit++;
+      return Math.max(whole, hit / tw.length);
     };
     // Keeps listening while you speak: it ends only after ~2 s of silence once you have started,
     // when you reach 80 % (after a short grace), when you tap Done/stop, or at the time limit.
