@@ -26,7 +26,9 @@
   pager.innerHTML = '<button type="button" class="bigbtn" id="vback">◀ Back</button><span class="vpinfo small" id="vpinfo"></span><button type="button" class="bigbtn primary" id="vnext">Continue ▶</button>';
   $('.vlines').after(pager);
   const top = document.createElement('div'); top.className = 'vptop small'; $('.vlines').before(top);
-  const dkey = 'vdone:' + location.pathname, doneSet = new Set(get(dkey, []));
+  const dkey = 'vdone:' + location.pathname, oldKey = 'vdone:' + location.pathname.replace('/kannada-learning/', '/hearthspeak/');
+  if (get(dkey, null) === null && get(oldKey, null) !== null) put(dkey, get(oldKey, []));   // keep progress from the old address
+  const doneSet = new Set(get(dkey, []));
   const markDone = i => { doneSet.add(i); put(dkey, [...doneSet]); rows[i].classList.add('spoken'); paintDone(); };
   rows.forEach((r, i) => r.classList.toggle('spoken', doneSet.has(i)));
   const firstOpen = () => { for (let i = 0; i < rows.length; i++) if (!doneSet.has(i)) return i; return 0; };

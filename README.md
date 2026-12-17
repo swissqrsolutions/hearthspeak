@@ -1,4 +1,4 @@
-# 🔥 Hearthspeak — *speak like family*
+# Kannada Learning (formerly Hearthspeak)
 
 A free, offline, audio-first speaking course for **Kannada**, **Swiss German (Zürich)** and **Levantine Arabic** (with a Quran Bridge), taught from English.
 

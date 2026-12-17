@@ -231,7 +231,7 @@ ${x.next ? `<section class="card next" hidden>${md(x.next)}</section>` : ''}
   <button id="tgEn" type="button" title="English: shown / tap to reveal / hidden">EN</button>
   <button id="tgTr" type="button" title="Show/hide Latin letters">Aa</button>
 </div>`;
-  return shell({ title: `Hearthspeak · Kannada ${x.num} · ${x.title.en}`, root: '../../', kroot: '../', tab: 'lessons', head, main, scripts: [jsTag('../../', 'app.js', ASSETV.js)], pageClass: 'lessonpage' });
+  return shell({ title: `Kannada Learning · Kannada ${x.num} · ${x.title.en}`, root: '../../', kroot: '../', tab: 'lessons', head, main, scripts: [jsTag('../../', 'app.js', ASSETV.js)], pageClass: 'lessonpage' });
 }
 
 // ---- Lessons tab: the list of lessons
@@ -250,7 +250,7 @@ function lessonsIndex(built) {
   <button id="offline" class="btn ghost" type="button">Save all lessons for offline use</button>
   <div id="offlineMsg" class="small"></div>
 </section>`;
-  return shell({ title: 'Hearthspeak · Kannada', root: '../', kroot: './', tab: 'lessons', head: topbar('Lessons'), main, scripts: [jsTag('../', 'app.js', ASSETV.js)], pageClass: 'listpage' });
+  return shell({ title: 'Kannada Learning · Kannada', root: '../', kroot: './', tab: 'lessons', head: topbar('Lessons'), main, scripts: [jsTag('../', 'app.js', ASSETV.js)], pageClass: 'listpage' });
 }
 
 // ================= vocab =================
@@ -283,7 +283,7 @@ function buildVocab() {
   <div id="vmore" class="vmore"></div>
 </div>
 <noscript><p class="small">This page needs JavaScript.</p></noscript>`;
-  write(path.join(kdir, 'index.html'), shell({ title: 'Hearthspeak · Vocab', root: '../../', kroot: '../', tab: 'vocab', head: topbar('Vocab'), main, scripts: [jsTag('../../', 'app.js', ASSETV.js), jsTag('../../', 'vocab.js', ASSETV.vocab)], pageClass: 'listpage vocabpage' }));
+  write(path.join(kdir, 'index.html'), shell({ title: 'Kannada Learning · Vocab', root: '../../', kroot: '../', tab: 'vocab', head: topbar('Vocab'), main, scripts: [jsTag('../../', 'app.js', ASSETV.js), jsTag('../../', 'vocab.js', ASSETV.vocab)], pageClass: 'listpage vocabpage' }));
   return note || 'no core.tsv (placeholder page)';
 }
 
@@ -295,7 +295,7 @@ function buildGrammar() {
   const idxMain = topics.length
     ? `<p class="small lead">Short guides to the patterns that keep coming back. Tap one to open it.</p><ol class="toplist">${topics.map(t => `<li><a class="topcard" href="${slug(t.id)}/index.html"><span class="toptitle">${md(t.title)}</span>${t.intro ? `<span class="topintro small">${md(String(t.intro).split(/(?<=[.!?])\s/)[0])}</span>` : ''}<span class="chev2" aria-hidden="true"></span></a></li>`).join('')}</ol>`
     : soon('The grammar guide', 'Short topics with tables, examples and tips will appear here.');
-  write(path.join(kdir, 'index.html'), shell({ title: 'Hearthspeak · Grammar', root: '../../', kroot: '../', tab: 'grammar', head: topbar('Grammar'), main: idxMain, scripts: [jsTag('../../', 'app.js', ASSETV.js)], pageClass: 'listpage' }));
+  write(path.join(kdir, 'index.html'), shell({ title: 'Kannada Learning · Grammar', root: '../../', kroot: '../', tab: 'grammar', head: topbar('Grammar'), main: idxMain, scripts: [jsTag('../../', 'app.js', ASSETV.js)], pageClass: 'listpage' }));
   topics.forEach((t, ti) => {
     const audioFor = (pi, ei) => { const f = `${slug(t.id)}-${pi}-${ei}.mp3`, p = path.join(kdir, 'audio', f); return exists(p) ? `../audio/${f}?v=${ver(p)}` : ''; };
     const ex = (e, pi, ei) => { const au = audioFor(pi, ei); return `<li class="ex"><div class="exkn script" dir="ltr">${esc(e.kn)}</div><div class="tr">${esc(translitKn(e.kn))}</div><div class="exen">${esc(e.en)}${e.from ? ` <small class="from">(${esc(e.from)})</small>` : ''}</div>${au ? `<button class="aplay" type="button" data-src="${au}" aria-label="Play">${ICON.play}${ICON.stop}</button>` : ''}</li>`; };
@@ -313,7 +313,7 @@ function buildGrammar() {
       ${t.intro ? `<div class="gintro">${mdBlock(t.intro)}</div>` : ''}
       ${points}${tips}
       <div class="stepper">${prev ? `<a class="bigbtn" href="../${slug(prev.id)}/index.html">◀ Back</a>` : '<span></span>'}${next ? `<a class="bigbtn primary" href="../${slug(next.id)}/index.html">Next topic ▶</a>` : '<span></span>'}</div>`;
-    write(path.join(kdir, slug(t.id), 'index.html'), shell({ title: `Hearthspeak · ${noEmoji(String(t.title).replace(/[*_`]/g, ''))}`, root: '../../../', kroot: '../../', tab: 'grammar', head: topbar('Grammar'), main, scripts: [jsTag('../../../', 'app.js', ASSETV.js)], pageClass: 'grammarpage' }));
+    write(path.join(kdir, slug(t.id), 'index.html'), shell({ title: `Kannada Learning · ${noEmoji(String(t.title).replace(/[*_`]/g, ''))}`, root: '../../../', kroot: '../../', tab: 'grammar', head: topbar('Grammar'), main, scripts: [jsTag('../../../', 'app.js', ASSETV.js)], pageClass: 'grammarpage' }));
   });
   return `${topics.length} topic(s)`;
 }
@@ -327,7 +327,7 @@ function buildVideos(lessonGloss) {
   const idxMain = vids.length
     ? `<p class="small lead">Real Kannada from real people. Videos need the internet.</p><ol class="toplist">${vids.map(v => { const end = Math.max(0, ...(v.lines || []).map(l => +l.end || 0)); return `<li><a class="topcard" href="${slug(v.id)}/index.html"><span class="toptitle">${esc(v.title)}</span>${v.about ? `<span class="topintro small">${md(v.about)}</span>` : ''}<span class="small">${(v.lines || []).length} lines${end ? ' · ' + fmt(end) : ''}</span><span class="chev2" aria-hidden="true"></span></a></li>`; }).join('')}</ol>`
     : soon('The video lessons', 'Short Kannada videos with line-by-line help will appear here.');
-  write(path.join(kdir, 'index.html'), shell({ title: 'Hearthspeak · Videos', root: '../../', kroot: '../', tab: 'videos', head: topbar('Videos'), main: idxMain, scripts: [jsTag('../../', 'app.js', ASSETV.js)], pageClass: 'listpage' }));
+  write(path.join(kdir, 'index.html'), shell({ title: 'Kannada Learning · Videos', root: '../../', kroot: '../', tab: 'videos', head: topbar('Videos'), main: idxMain, scripts: [jsTag('../../', 'app.js', ASSETV.js)], pageClass: 'listpage' }));
   for (const v of vids) {
     const g = new Map(), gf = path.join(CONTENT, 'kannada', 'gloss', `video-${v.id}.tsv`);
     if (exists(gf)) readGloss(gf, g);
@@ -355,7 +355,7 @@ ${v.about ? `<div class="gintro">${mdBlock(v.about)}</div>` : ''}
 <div id="vnet" class="vnet small" hidden>Videos need the internet. You are offline, so the video cannot play, but you can still read the lines below.</div>
 <section class="vlines">${lines}</section>
 ${turns ? `<section class="yourturn"><h2>Your turn</h2><p class="small">Say each one out loud in Kannada about your own house. Tap to check the model answer.</p><ol class="turns">${turns}</ol></section>` : ''}`;
-    write(path.join(kdir, slug(v.id), 'index.html'), shell({ title: `Hearthspeak · ${v.title}`, root: '../../../', kroot: '../../', tab: 'videos', head: topbar('Videos'), main, scripts: [jsTag('../../../', 'app.js', ASSETV.js), jsTag('../../../', 'video.js', ASSETV.video)], pageClass: 'videopage', bodyAttrs: `data-vid="${esc(v.id)}"` }));
+    write(path.join(kdir, slug(v.id), 'index.html'), shell({ title: `Kannada Learning · ${v.title}`, root: '../../../', kroot: '../../', tab: 'videos', head: topbar('Videos'), main, scripts: [jsTag('../../../', 'app.js', ASSETV.js), jsTag('../../../', 'video.js', ASSETV.video)], pageClass: 'videopage', bodyAttrs: `data-vid="${esc(v.id)}"` }));
   }
   return `${vids.length} video(s)`;
 }
@@ -375,9 +375,9 @@ const vnote = buildVocab(), gnote = buildGrammar(), videoNote = buildVideos(glos
 // ---- the start page opens the Lessons tab
 write(path.join(SITE, 'index.html'), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hearthspeak</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg?v=door" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-192.png?v=door">
+<title>Kannada Learning</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg?v=door" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icon-192.png?v=door">
 <meta http-equiv="refresh" content="0;url=kannada/index.html">
-<script>location.replace('kannada/index.html');</script></head><body><a href="kannada/index.html">Open Hearthspeak</a></body></html>`);
+<script>location.replace('kannada/index.html');</script></head><body><a href="kannada/index.html">Open Kannada Learning</a></body></html>`);
 
 const files = [];
 (function walk(d) {
