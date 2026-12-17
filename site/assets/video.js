@@ -96,47 +96,17 @@
   HS.onStop(() => { if (seg) stopSeg(false); });
 
   // ---------- speech check: how close is what you said to the line? ----------
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  const norm = s => HS.translit(String(s)).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const similar = (a, b) => {
-    a = norm(a); b = norm(b); if (!a || !b) return 0;
-    const m = a.length, n = b.length; let prev = Array.from({ length: n + 1 }, (_, j) => j);
-    for (let i = 1; i <= m; i++) {
-      const cur = [i];
-      for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-      prev = cur;
-    }
-    return Math.max(0, 1 - prev[n] / Math.max(m, n));
-  };
-  let rec = null;
-  const listen = (target, ms) => new Promise(res => {
-    let best = { text: '', score: 0 }, done = false;
-    const finish = err => { if (done) return; done = true; clearTimeout(t); try { rec.abort(); } catch {} rec = null; res(err ? { err } : best); };
-    try {
-      rec = new SR(); rec.lang = 'kn-IN'; rec.interimResults = true; rec.maxAlternatives = 3; rec.continuous = false;
-    } catch { return res({ err: 'unsupported' }); }
-    rec.onresult = e => {
-      let text = '';
-      for (let i = 0; i < e.results.length; i++) text += e.results[i][0].transcript + ' ';
-      const alts = [text];
-      const last = e.results[e.results.length - 1]; for (let k = 1; k < last.length; k++) alts.push(text.replace(last[0].transcript, last[k].transcript));
-      for (const a of alts) { const s = similar(a, target); if (s >= best.score) best = { text: a.trim(), score: s }; }
-      onHeard(best);
-    };
-    rec.onerror = e => { if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') finish(e.error); };
-    rec.onend = () => finish();
-    const t = setTimeout(() => finish(), ms);
-    try { rec.start(); } catch { finish('unsupported'); }
-  });
+  const SR = HS.speak.ok;
   let onHeard = () => {};
 
   // the feedback box shown under the line during shadow mode
   const box2 = document.createElement('div'); box2.className = 'vcheck'; box2.hidden = true;
-  box2.innerHTML = '<div class="vcmsg"></div><div class="vcheard small"></div><div class="vcbtns"><button type="button" class="vcagain">↻ Again</button><button type="button" class="vcskip">Skip ▶</button></div>';
+  box2.innerHTML = '<div class="vcmsg"></div><div class="vcheard small"></div><div class="vcbtns"><button type="button" class="vcdone">✓ Done</button><button type="button" class="vcagain">↻ Again</button><button type="button" class="vcskip">Skip ▶</button></div>';
   const msg = $('.vcmsg', box2), heard = $('.vcheard', box2);
   let userAct = null;   // 'again' | 'skip'
-  $('.vcagain', box2).onclick = () => { userAct = 'again'; if (rec) try { rec.stop(); } catch {} };
-  $('.vcskip', box2).onclick = () => { userAct = 'skip'; if (rec) try { rec.stop(); } catch {} };
+  $('.vcagain', box2).onclick = () => { userAct = 'again'; HS.speak.stop(); };
+  $('.vcskip', box2).onclick = () => { userAct = 'skip'; HS.speak.stop(); };
+  $('.vcdone', box2).onclick = () => HS.speak.stop();
   const say = (cls, text, h = '') => { box2.className = 'vcheck ' + cls; msg.textContent = text; heard.textContent = h; };
 
   // ---------- speed and shadow mode ----------
@@ -150,7 +120,7 @@
   const shBtn = $('.vshadow', ctl);
   function stopShadow() {
     shadowing = false; shBtn.classList.remove('active'); shBtn.textContent = 'Shadow mode';
-    if (rec) try { rec.abort(); } catch {}
+    HS.speak.stop();
     box2.hidden = true; rows.forEach(r => r.classList.remove('yourturnnow'));
   }
   function stopAllV() { stopShadow(); if (seg) stopSeg(); }
@@ -183,7 +153,7 @@
         }
         say('wait', '🎙 Your turn: say it now…');
         onHeard = b => { heard.textContent = 'Heard: ' + b.text + '  (' + Math.round(b.score * 100) + ' %)'; };
-        const r = await listen(ln.row.querySelector('.vkn').textContent, Math.max(5000, dur * 1000 * 2.5 / rate + 2500));
+        const r = await HS.speak.listen(ln.row.querySelector('.vkn').textContent, Math.max(9000, dur * 1000 * 3 / rate + 5000), b => onHeard(b));
         if (!shadowing) break;
         if (r.err) { micOk = false; say('wait', 'Microphone not available, so I cannot check you.', 'Allow the microphone for this site to get checked. For now: speak in the pause, then tap Skip ▶.'); await sleep(1500); continue; }
         if (userAct === 'skip') { passed = true; break; }

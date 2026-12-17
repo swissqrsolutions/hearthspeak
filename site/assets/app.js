@@ -156,25 +156,46 @@
       for (let i = 1; i <= m; i++) { const cur = [i]; for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; }
       return Math.max(0, 1 - prev[n] / Math.max(m, n));
     };
-    let rec = null;
+    // Keeps listening while you speak: it ends only after ~2 s of silence once you have started,
+    // when you reach 80 % (after a short grace), when you tap Done/stop, or at the time limit.
+    let cur = null;
     const listen = (target, ms, onHeard) => new Promise(res => {
-      let best = { text: '', score: 0 }, done = false, t = 0;
-      const finish = err => { if (done) return; done = true; clearTimeout(t); try { rec && rec.abort(); } catch {} rec = null; res(err ? { err } : best); };
       if (!SR) return res({ err: 'unsupported' });
-      try { rec = new SR(); rec.lang = 'kn-IN'; rec.interimResults = true; rec.maxAlternatives = 3; rec.continuous = false; } catch { return res({ err: 'unsupported' }); }
-      rec.onresult = e => {
-        let text = ''; for (let i = 0; i < e.results.length; i++) text += e.results[i][0].transcript + ' ';
-        const alts = [text], last = e.results[e.results.length - 1];
-        for (let k = 1; k < last.length; k++) alts.push(text.replace(last[0].transcript, last[k].transcript));
-        for (const a of alts) { const sc = similar(a, target); if (sc >= best.score) best = { text: a.trim(), score: sc }; }
-        onHeard && onHeard(best);
+      const st = { done: false, finalText: '', live: '', best: { text: '', score: 0 }, rec: null, quiet: 0, cap: 0, grace: 0, heard: false };
+      const finish = err => {
+        if (st.done) return; st.done = true; cur = null;
+        clearTimeout(st.quiet); clearTimeout(st.cap); clearTimeout(st.grace);
+        try { st.rec && st.rec.abort(); } catch {}
+        res(err ? { err } : st.best);
       };
-      rec.onerror = e => { if (/not-allowed|service-not-allowed|audio-capture/.test(e.error)) finish(e.error); };
-      rec.onend = () => finish();
-      t = setTimeout(() => finish(), ms);
-      try { rec.start(); } catch { finish('unsupported'); }
+      st.finish = finish; cur = st;
+      const rescore = () => {
+        const text = (st.finalText + ' ' + st.live).trim();
+        const sc = similar(text, target);
+        st.best = { text, score: sc };
+        onHeard && onHeard(st.best);
+        clearTimeout(st.quiet); st.quiet = setTimeout(() => finish(), 2200);    // 2.2 s of silence = you are done
+        clearTimeout(st.grace); if (sc >= 0.8) st.grace = setTimeout(() => finish(), 900);
+      };
+      const start = () => {
+        if (st.done) return;
+        let r; try { r = new SR(); } catch { return finish('unsupported'); }
+        st.rec = r; r.lang = 'kn-IN'; r.interimResults = true; r.continuous = true; r.maxAlternatives = 1;
+        r.onresult = e => {
+          let live = '';
+          for (let k = e.resultIndex; k < e.results.length; k++) {
+            if (e.results[k].isFinal) st.finalText += ' ' + e.results[k][0].transcript; else live += ' ' + e.results[k][0].transcript;
+          }
+          st.live = live; st.heard = true; rescore();
+        };
+        r.onerror = e => { if (/not-allowed|service-not-allowed|audio-capture/.test(e.error)) finish(e.error); };
+        r.onend = () => { if (!st.done) { st.finalText += ' ' + st.live; st.live = ''; setTimeout(start, 120); } };   // Android stops early: start again
+        try { r.start(); } catch { finish('unsupported'); }
+      };
+      st.cap = setTimeout(() => finish(), ms);
+      start();
     });
-    const stop = () => { try { rec && rec.stop(); } catch {} };
+    const stop = () => { if (cur) cur.finish(); };
     return { ok: !!SR, similar, listen, stop };
   })();
   // feedback box under a line
