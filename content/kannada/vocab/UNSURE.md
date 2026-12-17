@@ -20,3 +20,11 @@ Checked against alar.ink (V. Krishna, open licence) where in doubt; most basic w
 - ಉಡು (to wear a saree/dhoti), ಬೀಸು, ಒತ್ತು, ಬಾಚು, ಕಳೆ, ಹೇರು: sense chosen is the most everyday one; alar.ink lists other primary senses.
 - Food words (ಮುದ್ದೆ, ಹೋಳಿಗೆ, ಪಾನಕ, ಕೋಸಂಬರಿ, ಸಂಡಿಗೆ, ಬಜ್ಜಿ, ಬೋಂಡಾ) and kitchen vessels (ಹಂಡೆ, ತಂಬಿಗೆ, ಚೆಂಬು, ಬಿಂದಿಗೆ, ಹೂಜಿ, ಮೊರ, ಒರಳು): names and shapes vary regionally.
 - Formal/Sanskritised words (ಸಲುವಾಗಿ, ಮುಖಾಂತರ, ತಕ್ಕಂತೆ, ಪ್ರತಿಷ್ಠಿತ, ಅಂತರ್ಜಾಲ, ದತ್ತಾಂಶ, ತಂತ್ರಾಂಶ): written/news register; spoken Bengaluru often uses English (internet, data, software).
+
+## Ranks 2001-3000 (worth a native check)
+- ಮೊಳ (mola): a cubit, and the length in which jasmine strings are sold; exact length varies by region.
+- ಗುಂಟೆ (gunte): 1/40 acre, as used in Karnataka land records.
+- ಮಾಳಿಗೆ (maalige): upper floor vs terrace roof; both senses are common.
+- ತಗಲು (tagalu): written form of spoken ತಗೋ/ತಗುಲು in the sense "catch (a disease)"; spelling ತಗುಲು also seen.
+- ಕೊಂಡಿ, ಮಿರ್ಚಿ, ಮುಡಿ-type regional uses were glossed from the lessons; ಮಿರ್ಚಿ is chiefly North Karnataka.
+- ಹೇಡಿ, ಮೇಸ್ತ್ರಿ, ಸೀಮೆ: glossed from model knowledge only, not looked up.
