@@ -1,0 +1,849 @@
+scenes:
+  s-1:
+    - q: "ಅರ್ಜುನ್ ಫ್ಲಾಟ್‌ನಲ್ಲಿ ಫೋನ್‌ನಲ್ಲಿ ಯಾರು ಸೇರಿಕೊಂಡಿದ್ರು?"
+      q_en: "Who joined by phone while the rest were at Arjun's flat?"
+      keys: ["ನವೀನ|naveen", "ಇಮ್ರಾನ್|imran"]
+      a: "ನವೀನ್ ಮತ್ತು ಇಮ್ರಾನ್ ಫೋನ್‌ನಲ್ಲಿ ಇದ್ರು."
+      a_en: "Naveen and Imran were on the phone."
+    - q: "ಕಾಲೇಜಿಗೆ ಸೇರಿ ಎಷ್ಟು ವರ್ಷ ಆಯ್ತು ಅಂತ ಅರ್ಜುನ್ ಹೇಳಿದ?"
+      q_en: "How many years since joining college did Arjun say?"
+      keys: ["ಹದಿನಾರು|16|sixteen"]
+      a: "ಕಾಲೇಜಿಗೆ ಸೇರಿ ಹದಿನಾರು ವರ್ಷ ಆಯ್ತು ಅಂದ."
+      a_en: "He said it has been sixteen years since joining college."
+    - q: "ಹಳೇ ಸ್ನೇಹಿತರ ಜೊತೆ ನೀವು ಎಷ್ಟು ಸಲ ಮಾತಾಡ್ತೀರಾ?"
+      q_en: "How often do you talk to old friends? (your opinion)"
+      keys: []
+      a: "ತಿಂಗಳಿಗೆ ಒಂದೆರಡು ಸಲ ಫೋನ್‌ನಲ್ಲಿ ಮಾತಾಡ್ತೀನಿ."
+      a_en: "I talk on the phone once or twice a month."
+  s-2:
+    - q: "ಅವರು ಎಷ್ಟು ದಿನದ ಟ್ರಿಪ್ ಪ್ಲಾನ್ ಮಾಡಿದ್ರು, ಯಾವಾಗ ಹೊರಡೋದು?"
+      q_en: "How many days is the trip and when do they leave?"
+      keys: ["ಆರು|6|six", "ಶುಕ್ರವಾರ|shukravara|friday|ನಾಲ್ಕ|4"]
+      a: "ಆರು ದಿನದ ಟ್ರಿಪ್, ಶುಕ್ರವಾರ ನಾಲ್ಕನೇ ತಾರೀಖು ಹೊರಡೋದು."
+      a_en: "A six-day trip, leaving on Friday the fourth."
+    - q: "ಇಮ್ರಾನ್ ಕಳೆದ ವರ್ಷ ಎಷ್ಟು ದಿನ ರಜೆ ತಗೊಂಡಿದ್ದ?"
+      q_en: "How many days of leave did Imran take last year?"
+      keys: ["ಎರಡು|2|two"]
+      a: "ಅವನು ಕೇವಲ ಎರಡು ದಿನ ರಜೆ ತಗೊಂಡಿದ್ದ."
+      a_en: "He took only two days of leave."
+    - q: "ಟ್ರಿಪ್ ಖರ್ಚನ್ನ ಹೇಗೆ ಹಂಚ್ಕೊಂಡ್ರೆ ಒಳ್ಳೇದು ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do you think trip expenses should be shared? (your opinion)"
+      keys: []
+      a: "ಎಲ್ರೂ ಸಮಾನವಾಗಿ ಹಂಚ್ಕೊಂಡ್ರೆ ಒಳ್ಳೇದು."
+      a_en: "It is best if everyone shares equally."
+  s-3:
+    - q: "ಇಮ್ರಾನ್ ಆಸ್ಪತ್ರೇಲಿ ದಿನಕ್ಕೆ ಎಷ್ಟು ರೋಗಿಗಳು ಬರ್ತಾರೆ?"
+      q_en: "How many outpatients come to Imran's hospital daily?"
+      keys: ["ಮುನ್ನೂರು|300|three hundred"]
+      a: "ದಿನಕ್ಕೆ ಮುನ್ನೂರು ಹೊರರೋಗಿಗಳು ಬರ್ತಾರೆ."
+      a_en: "Three hundred outpatients come each day."
+    - q: "ಅರ್ಜುನ್ ತನ್ನ ಕಂಪನಿಯಲ್ಲಿ ಯಾವ ಕಷ್ಟದ ತೀರ್ಮಾನ ತಗೊಂಡ?"
+      q_en: "What hard decision did Arjun take in his company?"
+      keys: ["ಖರ್ಚು|kharchu|cost|burn", "ಕಡಿಮೆ|kadime|cut|ಕೆಲಸ|ಜನ|people"]
+      a: "ಖರ್ಚು ಕಡಿಮೆ ಮಾಡಕ್ಕೆ ಜನರನ್ನ ಕೆಲಸದಿಂದ ತೆಗೆದ."
+      a_en: "He cut costs by letting people go."
+    - q: "ನಿಮ್ಮ ಕೆಲಸದಲ್ಲಿ ಈಗ ಜಾಸ್ತಿ ಒತ್ತಡ ಇದೆಯಾ?"
+      q_en: "Is there a lot of pressure in your work now? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಈಗೀಗ ಕೆಲಸ ಜಾಸ್ತಿ ಒತ್ತಡ ಇರುತ್ತೆ."
+      a_en: "Yes, these days there is a lot of pressure."
+  s-4:
+    - q: "ಕಾಲೇಜಿನಲ್ಲಿ ಅವರು ಯಾವ ಪದಗಳನ್ನ ಹೇಳ್ತಿದ್ರು?"
+      q_en: "Which words did they use in college?"
+      keys: ["ಸಕ್ಕತ್|sakkat", "ಬೊಂಬಾಟ್|bombaat"]
+      a: "ಸಕ್ಕತ್, ಬೊಂಬಾಟ್ ಅಂತ ಹೇಳ್ತಿದ್ರು."
+      a_en: "They used to say sakkat, bombaat."
+    - q: "ಗೋಕರ್ಣ ಟ್ರಿಪ್‌ನಲ್ಲಿ ನವೀನ್ ಏನು ಕಳ್ಕೊಂಡ?"
+      q_en: "What did Naveen lose on the Gokarna trip?"
+      keys: ["ಚಪ್ಪಲಿ|chappali|slipper"]
+      a: "ಸಮುದ್ರದಲ್ಲಿ ಒಂದು ಚಪ್ಪಲಿ ಕಳ್ಕೊಂಡ."
+      a_en: "He lost one slipper in the sea."
+    - q: "ಈಗಿನ ಮಕ್ಕಳ ಹೊಸ ಪದಗಳು ನಿಮಗೆ ಅರ್ಥ ಆಗುತ್ತಾ?"
+      q_en: "Do you understand young people's new slang? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಅರ್ಥ ಆಗುತ್ತೆ, ಎಲ್ಲಾ ಅಲ್ಲ."
+      a_en: "I understand a little, not everything."
+  s-5:
+    - q: "ಆರ್‌ಸಿಬಿ ಈ ವರ್ಷ ಏನು ಗೆದ್ದಿತು?"
+      q_en: "What did RCB win this year?"
+      keys: ["ಕಪ್|cup|ಐಪಿಎಲ್|ipl"]
+      a: "ಆರ್‌ಸಿಬಿ ಐಪಿಎಲ್ ಕಪ್ ಗೆದ್ದಿತು."
+      a_en: "RCB won the IPL cup."
+    - q: "ಜೂನ್ ನಾಲ್ಕರಂದು ಬೆಂಗಳೂರಲ್ಲಿ ಏನಾಯ್ತು?"
+      q_en: "What happened in Bengaluru on 4 June?"
+      keys: ["ಕಾಲ್ತುಳಿತ|kaltulita|stampede|ಸಾವು|death|ಜನ"]
+      a: "ಸಂಭ್ರಮಾಚರಣೆಯಲ್ಲಿ ಕಾಲ್ತುಳಿತ ಆಗಿ ಜನ ತೀರಿಕೊಂಡ್ರು."
+      a_en: "A stampede happened at the celebration and people died."
+    - q: "ಕ್ರಿಕೆಟ್ ಗೆಲುವನ್ನ ಅಷ್ಟು ದೊಡ್ಡದಾಗಿ ಆಚರಿಸೋದು ಸರಿ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think celebrating a cricket win so big is right? (your opinion)"
+      keys: []
+      a: "ಆಚರಿಸಬಹುದು, ಆದ್ರೆ ಜನರ ಸುರಕ್ಷತೆ ಮುಖ್ಯ."
+      a_en: "One can celebrate, but people's safety matters."
+  s-6:
+    - q: "ಪ್ರಕಾಶ್ ಎಲ್ಲರನ್ನ ಎಲ್ಲಿಗೆ ಕರೆದ?"
+      q_en: "Where did Prakash invite everyone?"
+      keys: ["ಧಾರವಾಡ|dharwad|ಮನೆ|mane|ಊರು"]
+      a: "ಧಾರವಾಡ ದಾರಿಯಲ್ಲಿ ತನ್ನ ಮನೆಗೆ ಕರೆದ."
+      a_en: "He invited them to his home on the Dharwad road."
+    - q: "ಇಮ್ರಾನ್ ಯಾವ ದಿನ ಯಾವುದರಲ್ಲಿ ಬರ್ತಾನೆ?"
+      q_en: "How and when will Imran come?"
+      keys: ["ಟ್ರೇನ್|train|ರೈಲು", "ಮೂರ|3|three"]
+      a: "ಮೂರನೇ ತಾರೀಖು ರಾತ್ರಿ ಕಲಬುರಗಿಯಿಂದ ಟ್ರೇನಲ್ಲಿ ಬರ್ತಾನೆ."
+      a_en: "He will come by train from Kalaburagi on the night of the third."
+    - q: "ಸ್ನೇಹಿತರ ಜೊತೆ ರೋಡ್ ಟ್ರಿಪ್ ಹೋಗೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like going on a road trip with friends? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸ್ನೇಹಿತರ ಜೊತೆ ರೋಡ್ ಟ್ರಿಪ್ ತುಂಬಾ ಮಜಾ."
+      a_en: "Yes, a road trip with friends is great fun."
+  s-7:
+    - q: "ಅರ್ಜುನ್ ಬೆಳಿಗ್ಗೆ ಯಾವ ಸಮಯಕ್ಕೆ ಶ್ರುತಿ ಮನೆಗೆ ಬಂದ?"
+      q_en: "At what time did Arjun reach Shruti's house in the morning?"
+      keys: ["ನಾಲ್ಕು ಐವತ್ತೆರಡು|4:52|ಐದು|five|ಬೆಳಿಗ್ಗೆ"]
+      a: "ಐದು ಗಂಟೆಗೆ ಮುಂಚೆ, ನಾಲ್ಕು ಐವತ್ತೆರಡಕ್ಕೆ ಬಂದ."
+      a_en: "He came before five, at 4:52."
+    - q: "ಪ್ರಕಾಶ್ ಏನು ತಂದಿದ್ದ?"
+      q_en: "What had Prakash brought?"
+      keys: ["ಹೋಳಿಗೆ|holige", "ಕಡಲೆ|kadale|ಶೇಂಗಾ|shenga|peanut"]
+      a: "ಶೇಂಗಾ ಹೋಳಿಗೆ ತಂದಿದ್ದ."
+      a_en: "He had brought peanut holige."
+    - q: "ಬೆಳಿಗ್ಗೆ ಬೇಗ ಏಳೋದು ನಿಮಗೆ ಕಷ್ಟನಾ?"
+      q_en: "Is it hard for you to get up early? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನನಗೆ ಬೆಳಿಗ್ಗೆ ಬೇಗ ಏಳೋದು ತುಂಬಾ ಕಷ್ಟ."
+      a_en: "Yes, getting up early is very hard for me."
+  s-8:
+    - q: "ಅವರು ತಿಂಡಿಗೆ ಎಲ್ಲಿ ನಿಲ್ಲಿಸಿದ್ರು, ಏನು ತಿಂದ್ರು?"
+      q_en: "Where did they stop for breakfast and what did they eat?"
+      keys: ["ತಟ್ಟೆ ಇಡ್ಲಿ|ಇಡ್ಲಿ|idli", "ಕ್ಯಾತ್ಸಂದ್ರ|kyathsandra|ತುಮಕೂರು|tumakuru"]
+      a: "ತುಮಕೂರು ಹತ್ರ ಕ್ಯಾತ್ಸಂದ್ರದಲ್ಲಿ ತಟ್ಟೆ ಇಡ್ಲಿ ತಿಂದ್ರು."
+      a_en: "They ate thatte idli at Kyathsandra near Tumakuru."
+    - q: "ಇಮ್ರಾನ್ ಯಾವ ದೋಸೆ ಬಾಕಿ ಇದೆ ಅಂದ?"
+      q_en: "Which dosa did Imran say was still pending?"
+      keys: ["ಬೆಣ್ಣೆ|benne|butter"]
+      a: "ಬೆಣ್ಣೆ ದೋಸೆ ಬಾಕಿ ಇದೆ ಅಂದ."
+      a_en: "He said benne dosa is pending."
+    - q: "ಹೈವೇ ಹೋಟೆಲಲ್ಲಿ ತಿಂಡಿ ತಿನ್ನೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like eating at highway hotels? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ದಾರೀಲಿ ತಿಂಡಿ ತಿನ್ನೋದು ಮಜಾ."
+      a_en: "Yes, eating on the way is fun."
+  s-9:
+    - q: "ಕಾರಲ್ಲಿ ಯಾವ ಹಾಡು ಬಂತು, ಯಾವ ವರ್ಷದ್ದು?"
+      q_en: "Which song played in the car, from which year?"
+      keys: ["ಎರಡು ಸಾವಿರದ ಆರು|2006|ಹಾಡು|haadu|song"]
+      a: "ಎರಡು ಸಾವಿರದ ಆರರ ಹಳೇ ಹಾಡು ಬಂತು."
+      a_en: "An old song from 2006 came on."
+    - q: "ರಾಜ್‌ಕುಮಾರ್ ಅವರ ಯಾವ ಸಿನಿಮಾ ಪ್ರಕಾಶ್‌ಗೆ ಇಷ್ಟ?"
+      q_en: "Which Rajkumar film does Prakash like?"
+      keys: ["ಬಂಗಾರದ ಮನುಷ್ಯ|bangarada manushya"]
+      a: "ಬಂಗಾರದ ಮನುಷ್ಯ ಸಿನಿಮಾ ಇಷ್ಟ."
+      a_en: "He likes Bangarada Manushya."
+    - q: "ನಿಮಗೆ ಹಳೇ ಸಿನಿಮಾ ಇಷ್ಟಾನಾ ಹೊಸ ಸಿನಿಮಾನಾ?"
+      q_en: "Do you like old films or new films? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ಹಳೇ ಸಿನಿಮಾ ಇಷ್ಟ, ಕಥೆ ಚೆನ್ನಾಗಿರುತ್ತೆ."
+      a_en: "I like old films; the stories are good."
+  s-10:
+    - q: "ಕಾರಲ್ಲಿ ಪ್ರಕಾಶ್‌ಗೆ ಯಾಕೆ ಬೇಜಾರಾಯ್ತು?"
+      q_en: "Why did Prakash feel hurt in the car?"
+      keys: ["ಅರ್ಹತೆ|merit|ಮೆರಿಟ್|ಜಾತಿ|jati|caste"]
+      a: "ಅರ್ಜುನ್ ಮೆರಿಟ್ ಬಗ್ಗೆ ಮಾತಾಡಿದ್ದು ಬೇಜಾರಾಯ್ತು."
+      a_en: "He was hurt by Arjun's talk about merit."
+    - q: "ಇಮ್ರಾನ್ ಪ್ರಕಾಶ್‌ನ ನಗಿಸೋಕೆ ಏನು ಮಾಡಿದ?"
+      q_en: "What did Imran do to make Prakash laugh?"
+      keys: ["ಹೋಳಿಗೆ|holige", "ಪುಸ್ತಕ|pustaka|book|ಮೆಡಿಸಿನ್|medicine"]
+      a: "ಕಲಬುರಗಿ ಮೆಡಿಸಿನ್ ಪುಸ್ತಕದ ತಮಾಷೆ ಹೇಳಿದ."
+      a_en: "He cracked a joke about 'Kalaburagi Medicine' book."
+    - q: "ಸ್ನೇಹಿತರ ಜೊತೆ ರಾಜಕೀಯ ಮಾತಾಡೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to talk politics with friends? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಅದು ಜಗಳ ತರುತ್ತೆ, ಬೇಡ."
+      a_en: "No, it brings quarrels; better not."
+  s-11:
+    - q: "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಗೆ ಏನಂತಾರೆ?"
+      q_en: "What is the Chitradurga fort called?"
+      keys: ["ಏಳು|7|seven", "ಸುತ್ತು|suttu|ring|ಕೋಟೆ"]
+      a: "ಅದನ್ನ ಏಳು ಸುತ್ತಿನ ಕೋಟೆ ಅಂತಾರೆ."
+      a_en: "It is called the seven-ringed fort."
+    - q: "ಕೋಟೆ ಗೋಡೆಗಳನ್ನ ಹೇಗೆ ಕಟ್ಟಿದ್ದಾರೆ ಅಂತ ಪ್ರಕಾಶ್ ಹೇಳಿದ?"
+      q_en: "How did Prakash say the fort walls were built?"
+      keys: ["ಕಲ್ಲು|kallu|stone", "ಸಿಮೆಂಟ್|cement"]
+      a: "ಸಿಮೆಂಟ್ ಇಲ್ದೆ ದೊಡ್ಡ ಕಲ್ಲು ಒಂದರ ಮೇಲೊಂದು ಇಟ್ಟಿದ್ದಾರೆ."
+      a_en: "Without cement, big stones are set one on another."
+    - q: "ಹಳೇ ಕೋಟೆಗಳನ್ನ ನೋಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like visiting old forts? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಇತಿಹಾಸ ತಿಳ್ಕೊಳ್ಳೋದು ನನಗೆ ಇಷ್ಟ."
+      a_en: "Yes, I like learning history."
+  s-12:
+    - q: "ಓಬವ್ವ ಕಿಂಡಿ ಹತ್ರ ಏನು ತಗೊಂಡು ಹೋರಾಡಿದ್ಲು?"
+      q_en: "What did Obavva fight with at the window?"
+      keys: ["ಒನಕೆ|onake|pestle"]
+      a: "ಒನಕೆ ತಗೊಂಡು ಶತ್ರು ಸೈನಿಕರ ಜೊತೆ ಹೋರಾಡಿದ್ಲು."
+      a_en: "She fought the enemy soldiers with a pestle."
+    - q: "ಓಬವ್ವ ಯಾರ ಸೈನ್ಯದ ವಿರುದ್ಧ ಹೋರಾಡಿದ್ಲು?"
+      q_en: "Against whose army did Obavva fight?"
+      keys: ["ಹೈದರ್|hyder|haidar"]
+      a: "ಹೈದರ್ ಅಲಿಯ ಸೈನ್ಯದ ವಿರುದ್ಧ ಹೋರಾಡಿದ್ಲು."
+      a_en: "Against Hyder Ali's army."
+    - q: "ಓಬವ್ವನ ಧೈರ್ಯದ ಬಗ್ಗೆ ನಿಮಗೇನನ್ನಿಸುತ್ತೆ?"
+      q_en: "What do you feel about Obavva's courage? (your opinion)"
+      keys: []
+      a: "ಅವಳ ಧೈರ್ಯ ನೋಡಿ ನನಗೆ ತುಂಬಾ ಹೆಮ್ಮೆ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "I feel very proud of her courage."
+  s-13:
+    - q: "ಅರ್ಜುನ್ ಬಂಡೆ ಮೇಲೆ ನಿಂತು ಏನು ಮಾಡಿದ?"
+      q_en: "What did Arjun do standing on the rock?"
+      keys: ["ಜೋಕ್|joke|ತಮಾಷೆ|ಅನುಕರಣೆ|mimic", "ಕನ್ನಡ|kannada|ಭಾಷೆ"]
+      a: "ಉತ್ತರ ಕರ್ನಾಟಕದ ಭಾಷೆಯನ್ನ ಅಣಕಿಸಿ ಜೋಕ್ ಮಾಡಿದ."
+      a_en: "He mimicked North Karnataka speech and made a joke."
+    - q: "ಪ್ರಕಾಶ್ ಆಗ ಏನು ಮಾಡಿದ?"
+      q_en: "What did Prakash do then?"
+      keys: ["ಹೋದ|hoda|ಮೆಟ್ಟಿಲು|metlu|steps|walk|ನಡೆ"]
+      a: "ಏನೂ ಹೇಳದೆ ಕಲ್ಲಿನ ಮೆಟ್ಟಿಲು ಹತ್ತಿ ಹೋದ."
+      a_en: "He said nothing and climbed the stone steps away."
+    - q: "ಬೇರೆಯವರ ಭಾಷೆ ಅಣಕಿಸೋದು ಸರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Is it right to mock others' speech? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಅದು ಬೇರೆಯವರಿಗೆ ನೋವು ಮಾಡುತ್ತೆ."
+      a_en: "No, it hurts other people."
+  s-14:
+    - q: "ಇಮ್ರಾನ್ ಎಂಬಿಬಿಎಸ್ ಮೊದಲ ವರ್ಷದಲ್ಲಿ ಏನಾಯ್ತು?"
+      q_en: "What happened to Imran in his first year of MBBS?"
+      keys: ["ಭಾಷೆ|bhashe|ಮಾತಾಡ|speak|ನಕ್ಕ|laugh|ನಗು"]
+      a: "ಅವನ ಭಾಷೆ ನೋಡಿ ನಕ್ಕರು, ಆರು ತಿಂಗಳು ಮಾತಾಡಲಿಲ್ಲ."
+      a_en: "They laughed at his speech and he did not speak for six months."
+    - q: "ಬೇಂದ್ರೆ ಯಾವ ಕನ್ನಡದಲ್ಲಿ ಬರೆದ್ರು ಅಂತ ಕಾವೇರಿ ಹೇಳಿದ್ಲು?"
+      q_en: "In which Kannada did Kaveri say Bendre wrote?"
+      keys: ["ಧಾರವಾಡ|dharwad"]
+      a: "ಬೇಂದ್ರೆ ಧಾರವಾಡ ಕನ್ನಡದಲ್ಲಿ ಬರೆದ್ರು."
+      a_en: "Bendre wrote in Dharwad Kannada."
+    - q: "ನಿಮ್ ಭಾಷೆಯನ್ನ ಯಾರಾದ್ರೂ ಅಣಕಿಸಿದ್ರೆ ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would you feel if someone mocked your speech? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ತುಂಬಾ ಬೇಜಾರಾಗುತ್ತೆ."
+      a_en: "I would feel very bad."
+  s-15:
+    - q: "ಅರ್ಜುನ್ ಕೋಟೆಯ ಯಾವ ಸುತ್ತಲ್ಲಿ ಪ್ರಕಾಶ್‌ನ ಹುಡುಕಿಕೊಂಡು ಹೋದ?"
+      q_en: "On which ring of the fort did Arjun go looking for Prakash?"
+      keys: ["ನಾಲ್ಕ|4|four|ಗೋಡೆ|wall"]
+      a: "ಕೋಟೆಯ ನಾಲ್ಕನೇ ಸುತ್ತಲ್ಲಿ ಹುಡುಕಿಕೊಂಡು ಹೋದ."
+      a_en: "He went looking for him on the fourth ring."
+    - q: "ಇಮ್ರಾನ್ ಅರ್ಜುನ್‌ಗೆ ಏನು ಮಾಡು ಅಂತ ಸಲಹೆ ಕೊಟ್ಟ?"
+      q_en: "What advice did Imran give Arjun?"
+      keys: ["ಕೈ|kai|hand|ಹಿಡ್ಕೊ|hold", "ಮಾತಾಡು|matadu|talk"]
+      a: "ಕಾಲು ಹಿಡಿಯೋದು ಬೇಡ, ಕೈ ಹಿಡ್ಕೊಂಡು ಮಾತಾಡು ಅಂದ."
+      a_en: "He said do not hold his feet; hold his hand and talk."
+    - q: "ಸ್ನೇಹಿತರ ಜಗಳ ಆದ್ರೆ ಮೊದಲು ಯಾರು ಮಾತಾಡಬೇಕು?"
+      q_en: "When friends quarrel, who should speak first? (your opinion)"
+      keys: []
+      a: "ತಪ್ಪು ಮಾಡಿದವರು ಮೊದಲು ಮಾತಾಡಬೇಕು."
+      a_en: "The one who made the mistake should speak first."
+  s-16:
+    - q: "ಅರ್ಜುನ್ ಊಟದ ಟೇಬಲ್ ಹತ್ರ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Arjun say at the lunch table?"
+      keys: ["ಸಾರಿ|sorry|ಕ್ಷಮೆ|kshame", "ಬೇಜಾರ|bejara|ನೋವು|hurt|felt bad"]
+      a: "ನಿಮಗೆ ಬೇಜಾರಾಗಿದ್ರೆ ಸಾರಿ ಅಂತ ಹೇಳಿದ."
+      a_en: "He said sorry if you felt bad."
+    - q: "ಕಾವೇರಿ ಆ ಕ್ಷಮೆಗೆ ಏನು ಹೆಸರಿಟ್ಟಳು?"
+      q_en: "What did Kaveri call that apology?"
+      keys: ["ಷರತ್ತು|sharatu|conditional"]
+      a: "ಅದು ಷರತ್ತಿನ ಕ್ಷಮೆ, ಕಂಡಿಷನಲ್ ಸಾರಿ ಅಂದಳು."
+      a_en: "She called it a conditional apology."
+    - q: "ಒಳ್ಳೇ ಕ್ಷಮೆ ಅಂದ್ರೆ ಹೇಗಿರಬೇಕು?"
+      q_en: "What should a good apology be like? (your opinion)"
+      keys: []
+      a: "ನನ್ನ ತಪ್ಪು ಅಂತ ನೇರವಾಗಿ ಒಪ್ಪಿಕೊಳ್ಳಬೇಕು."
+      a_en: "It should directly admit one's mistake."
+  s-17:
+    - q: "ರಾತ್ರಿ ರೋಡ್‌ನಲ್ಲಿ ಯಾರು ಡ್ರೈವ್ ಮಾಡ್ತೀನಿ ಅಂದ್ರು?"
+      q_en: "Who said she would drive on the night road?"
+      keys: ["ಕಾವೇರಿ|kaveri"]
+      a: "ಕಾವೇರಿ ಡ್ರೈವ್ ಮಾಡ್ತೀನಿ ಅಂದ್ಲು."
+      a_en: "Kaveri said she would drive."
+    - q: "ನವೀನ್ ಯಾಕೆ ಡ್ರೈವ್ ಮಾಡಲಿಲ್ಲ?"
+      q_en: "Why did Naveen not drive?"
+      keys: ["ಸುಸ್ತು|sustu|tired|ಎಂಟು|8|eight"]
+      a: "ನಿನ್ನೆ ಉಡುಪಿಯಿಂದ ಎಂಟು ಗಂಟೆ ಓಡಿಸಿ ಸುಸ್ತಾಗಿದ್ದ."
+      a_en: "He was tired after driving eight hours from Udupi yesterday."
+    - q: "ರಾತ್ರಿ ಡ್ರೈವ್ ಮಾಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like driving at night? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ರಾತ್ರಿ ಡ್ರೈವ್ ಮಾಡೋಕೆ ಭಯ."
+      a_en: "No, I am afraid to drive at night."
+  s-18:
+    - q: "ಕಾವೇರಿ ಕಾರಲ್ಲಿ ಯಾರ್ಯಾರು ಇದ್ರು?"
+      q_en: "Who was in Kaveri's car?"
+      keys: ["ಶ್ರುತಿ|shruti", "ದೀಪ|deepa|ರಮ್ಯ|ramya"]
+      a: "ಕಾವೇರಿ, ಶ್ರುತಿ, ದೀಪಾ ಮೂರು ಜನ ಇದ್ರು."
+      a_en: "Kaveri, Shruti and Deepa, three people."
+    - q: "ಕಾವೇರಿಯ ತಾಯಿ ಹಬ್ಬದ ಬಗ್ಗೆ ಏನು ಹೇಳಿದ್ರು?"
+      q_en: "What did Kaveri's mother say about the festival?"
+      keys: ["ಹಬ್ಬ|habba|festival|ಪುತ್ತರಿ|puttari", "ಬರಲ್ಲ|baralla|come"]
+      a: "ನೀನು ಹಬ್ಬಕ್ಕೆ ಬರಲ್ಲ ಅಂತ ಬೇಜಾರು ಮಾಡ್ಕೊಂಡ್ರು."
+      a_en: "She was upset that she would not come for the festival."
+    - q: "ಹಬ್ಬಕ್ಕೆ ಮನೆಗೆ ಹೋಗದಿದ್ರೆ ನಿಮ್ ಮನೇಲಿ ಏನನ್ನ್ತಾರೆ?"
+      q_en: "What would your family say if you did not go home for a festival? (your opinion)"
+      keys: []
+      a: "ನಮ್ ಅಮ್ಮ ಬೇಜಾರು ಮಾಡ್ಕೊಳ್ತಾರೆ."
+      a_en: "My mother would feel upset."
+  s-19:
+    - q: "ಪೊಲೀಸ್ ಚೆಕ್ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಏನೇನು ತೋರಿಸು ಅಂದ್ರು?"
+      q_en: "What did the police ask her to show at the check post?"
+      keys: ["ಲೈಸೆನ್ಸ್|licence|license", "ಆರ್‌ಸಿ|rc|ಇನ್ಶೂರೆನ್ಸ್|insurance|ಪಿಯುಸಿ|puc"]
+      a: "ಲೈಸೆನ್ಸ್, ಆರ್‌ಸಿ, ಇನ್ಶೂರೆನ್ಸ್, ಪಿಯುಸಿ ತೋರಿಸು ಅಂದ್ರು."
+      a_en: "They asked for licence, RC, insurance and PUC."
+    - q: "ಕಾವೇರಿ ತಾನು ವಕೀಲೆ ಅಂತ ಮೊದಲೇ ಯಾಕೆ ಹೇಳಲಿಲ್ಲ?"
+      q_en: "Why did Kaveri not say at the start she was an advocate?"
+      keys: ["ನಿಯಮ|niyama|rule|ಎಲ್ಲರಿಗೂ|ellarigu|same|ಬದಲಾ|change"]
+      a: "ನಿಯಮ ಎಲ್ಲರಿಗೂ ಒಂದೇ, ಅದು ಬದಲಾಗಬಾರದು ಅಂತ."
+      a_en: "The rules are the same for everyone; it should not change anything."
+    - q: "ಪೊಲೀಸರು ನಿಲ್ಲಿಸಿ ಪರೀಕ್ಷೆ ಮಾಡೋದು ಸರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think police checking at check posts is right? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸುರಕ್ಷತೆಗೆ ಅದು ಅಗತ್ಯ."
+      a_en: "Yes, it is necessary for safety."
+  s-20:
+    - q: "ದೀಪಾ ಶ್ರುತಿಗೆ ತನ್ನ ಬಗ್ಗೆ ಏನು ಹೇಳಿದಳು?"
+      q_en: "What did Deepa tell Shruti about herself?"
+      keys: ["ವಿಚ್ಛೇದನ|vichchhedana|divorce|ಡೈವೋರ್ಸ್"]
+      a: "ರೋಹಿತ್ ಮತ್ತು ನಾನು ಡೈವೋರ್ಸ್‌ಗೆ ಅರ್ಜಿ ಹಾಕಿದ್ದೀವಿ ಅಂದಳು."
+      a_en: "She said Rohit and she have applied for a divorce."
+    - q: "ಅವರು ಎಷ್ಟು ಸಮಯದಿಂದ ಬೇರೆ ಬೇರೆ ಇದ್ದಾರೆ?"
+      q_en: "Since when have they been living apart?"
+      keys: ["ಸೆಪ್ಟೆಂಬರ್|september", "ಕಳೆದ ವರ್ಷ|ಹಿಂದಿನ ವರ್ಷ|last year"]
+      a: "ಕಳೆದ ವರ್ಷ ಸೆಪ್ಟೆಂಬರ್‌ನಿಂದ ಬೇರೆ ಇದ್ದಾರೆ."
+      a_en: "They have lived apart since last September."
+    - q: "ಕಷ್ಟದಲ್ಲಿರೋ ಗೆಳತಿಗೆ ನೀವು ಹೇಗೆ ಸಹಾಯ ಮಾಡ್ತೀರಾ?"
+      q_en: "How would you help a friend in trouble? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅವಳ ಮಾತು ಕೇಳ್ತೀನಿ, ಜೊತೆಗಿರ್ತೀನಿ."
+      a_en: "I would listen to her and stay with her."
+  s-21:
+    - q: "ಪರಸ್ಪರ ಒಪ್ಪಿಗೆಯ ವಿಚ್ಛೇದನ ಯಾವ ಸೆಕ್ಷನ್ ಅಡಿ ಬರುತ್ತೆ?"
+      q_en: "Under which section does divorce by mutual consent come?"
+      keys: ["ಹದಿಮೂರು|13|ಬಿ|b"]
+      a: "ಹಿಂದೂ ವಿವಾಹ ಕಾಯ್ದೆಯ ಸೆಕ್ಷನ್ ಹದಿಮೂರು ಬಿ."
+      a_en: "Section 13B of the Hindu Marriage Act."
+    - q: "ಕಾನೂನು ಪ್ರಕಾರ ಎಷ್ಟು ತಿಂಗಳು ಕಾಯಬೇಕು?"
+      q_en: "According to the law, how many months must one wait?"
+      keys: ["ಆರು|6|six"]
+      a: "ಆರು ತಿಂಗಳು ಕಾಯಬೇಕು."
+      a_en: "One must wait six months."
+    - q: "ವಿಚ್ಛೇದನ ಸುಲಭ ಆಗಬಾರದು ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think divorce should not be made easy? (your opinion)"
+      keys: []
+      a: "ಯೋಚನೆ ಮಾಡೋಕೆ ಸಮಯ ಸಿಗೋದು ಒಳ್ಳೇದು."
+      a_en: "It is good to have time to think."
+  s-22:
+    - q: "ದೀಪಾ ಇಬ್ರಿಗೆ ಏನು ಕೇಳ್ಕೊಂಡಳು?"
+      q_en: "What did Deepa ask the other two?"
+      keys: ["ಗುಟ್ಟು|guttu|secret|ಮೂರು|three|ನಮ್ಮ"]
+      a: "ಇದು ನಮ್ ಮೂರು ಜನದ ಮಧ್ಯೆ ಇರಲಿ ಅಂತ ಕೇಳ್ಕೊಂಡಳು."
+      a_en: "She asked that it stay between the three of them."
+    - q: "ಅರ್ಜುನ್‌ಗೆ ರಾತ್ರಿ ಯಾರ ಫೋನ್ ಬರ್ತಿತ್ತು?"
+      q_en: "Who was phoning Arjun at night?"
+      keys: ["ಇನ್ವೆಸ್ಟರ್|investor|ಹೂಡಿಕೆ"]
+      a: "ಇನ್ವೆಸ್ಟರ್ ಫೋನ್ ಮಾಡ್ತಿದ್ರು."
+      a_en: "An investor was phoning."
+    - q: "ಗುಟ್ಟು ಇಟ್ಕೊಳ್ಳೋದು ಸ್ನೇಹದಲ್ಲಿ ಮುಖ್ಯನಾ?"
+      q_en: "Is keeping secrets important in friendship? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಗುಟ್ಟು ಉಳಿಸಿದ್ರೆ ನಂಬಿಕೆ ಬೆಳೆಯುತ್ತೆ."
+      a_en: "Yes, keeping secrets builds trust."
+  s-23:
+    - q: "ಬೆಳಿಗ್ಗೆ ಯಾರು ಪ್ರಕಾಶ್‌ಗೆ ಫೋನ್ ಮಾಡಿದ್ರು?"
+      q_en: "Who phoned Prakash in the morning?"
+      keys: ["ಅವ್ವ|avva|ಅಮ್ಮ|amma|ತಾಯಿ"]
+      a: "ಧಾರವಾಡದಿಂದ ಅವರ ಅವ್ವ ಫೋನ್ ಮಾಡಿದ್ರು."
+      a_en: "His mother phoned from Dharwad."
+    - q: "ಬೆಂಗಳೂರಿನವರಿಗೆ ಕಮ್ಮಿ ಖಾರ ಅಂತ ಯಾರು ಹೇಳಿದ್ರು?"
+      q_en: "Who said less spice for Bengaluru people?"
+      keys: ["ಅವ್ವ|avva|ಅಮ್ಮ|amma|ತಾಯಿ|ಪ್ರಕಾಶ"]
+      a: "ಪ್ರಕಾಶ್‌ನ ಅವ್ವ, ಬೆಂಗಳೂರಿನವರಿಗೆ ಕಮ್ಮಿ ಖಾರ ಅಂದ್ರು."
+      a_en: "Prakash's mother said less spice for the Bengaluru folk."
+    - q: "ಬೇರೆಯವರ ಮನೆಗೆ ಅತಿಥಿಯಾಗಿ ಹೋದಾಗ ನೀವು ಏನು ಕೊಂಡೊಯ್ತೀರಾ?"
+      q_en: "What do you take when visiting someone's home as a guest? (your opinion)"
+      keys: []
+      a: "ನಾನು ಸಿಹಿ ಅಥವಾ ಹಣ್ಣು ತಗೊಂಡು ಹೋಗ್ತೀನಿ."
+      a_en: "I take sweets or fruit."
+  s-24:
+    - q: "ವಿರೂಪಾಕ್ಷ ದೇವಸ್ಥಾನದಲ್ಲಿ ಗೈಡ್ ಹೆಸರೇನು?"
+      q_en: "What was the guide's name at Virupaksha temple?"
+      keys: ["ಬಸವರಾಜ|basavaraja"]
+      a: "ಗೈಡ್ ಹೆಸರು ಬಸವರಾಜ."
+      a_en: "The guide's name was Basavaraja."
+    - q: "ಗೋಪುರದ ಚಿತ್ರ ಕತ್ತಲೆ ಕೋಣೇಲಿ ಹೇಗೆ ಕಾಣುತ್ತೆ?"
+      q_en: "How does the gopura's image appear in the dark chamber?"
+      keys: ["ತಲೆಕೆಳಗೆ|talekelage|upside|ಗೋಡೆ|goде|wall|ಪಿನ್‌ಹೋಲ್|pinhole"]
+      a: "ಗೋಡೆ ಮೇಲೆ ತಲೆಕೆಳಗಾಗಿ ಕಾಣುತ್ತೆ."
+      a_en: "It appears upside down on the wall."
+    - q: "ಗೈಡ್ ಜೊತೆ ದೇವಸ್ಥಾನ ನೋಡೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to visit a temple with a guide? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಇತಿಹಾಸ ಚೆನ್ನಾಗಿ ತಿಳ್ಕೊಬಹುದು."
+      a_en: "Yes, you can learn the history well."
+  s-25:
+    - q: "ಹಂಪಿ ಯಾವ ವರ್ಷ ಯಾವ ಯುದ್ಧದ ನಂತರ ಹಾಳಾಯ್ತು?"
+      q_en: "In which year and after which battle did Hampi fall into ruin?"
+      keys: ["ತಾಳಿಕೋಟೆ|talikote|talikota", "1565"]
+      a: "ಹದಿನೈದ್ನೂರ ಅರವತ್ತೈದರ ತಾಳಿಕೋಟೆ ಯುದ್ಧದ ನಂತರ."
+      a_en: "After the 1565 battle of Talikota."
+    - q: "ಐವತ್ತು ರೂಪಾಯಿ ನೋಟಿನ ಹಿಂದೆ ಯಾವ ಚಿತ್ರ ಇದೆ?"
+      q_en: "Which picture is on the back of the fifty-rupee note?"
+      keys: ["ಕಲ್ಲಿನ ರಥ|ratha|ರಥ|chariot"]
+      a: "ವಿಠ್ಠಲ ದೇವಸ್ಥಾನದ ಕಲ್ಲಿನ ರಥದ ಚಿತ್ರ ಇದೆ."
+      a_en: "The picture of the stone chariot of Vittala temple."
+    - q: "ಹಳೇ ಸ್ಮಾರಕಗಳನ್ನ ಕಾಪಾಡೋಕೆ ನಾವು ಏನು ಮಾಡಬೇಕು?"
+      q_en: "What should we do to protect old monuments? (your opinion)"
+      keys: []
+      a: "ಕಲ್ಲುಗಳ ಮೇಲೆ ಬರೆಯಬಾರದು, ಕಸ ಹಾಕಬಾರದು."
+      a_en: "Do not write on the stones, do not litter."
+  s-26:
+    - q: "ಹರಿಗೋಲು ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is a harigolu?"
+      keys: ["ದೋಣಿ|doni|boat|ಬಿದಿರು|bidiru|bamboo|ಗುಂಡಗೆ|round"]
+      a: "ಬಿದಿರಿನಿಂದ ಮಾಡಿದ ಗುಂಡಗಿನ ದೋಣಿ."
+      a_en: "A round boat made of bamboo."
+    - q: "ನವೀನ್ ದುಬೈನಲ್ಲಿ ಎಷ್ಟು ವರ್ಷ ಇದ್ದ?"
+      q_en: "How many years did Naveen stay in Dubai?"
+      keys: ["ಆರು|6|six"]
+      a: "ನವೀನ್ ದುಬೈನಲ್ಲಿ ಆರು ವರ್ಷ ಇದ್ದ."
+      a_en: "Naveen was in Dubai for six years."
+    - q: "ವಿದೇಶದಲ್ಲಿ ಕೆಲಸ ಮಾಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Would you like to work abroad? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನನಗೆ ನಮ್ ದೇಶದಲ್ಲೇ ಇರೋದು ಇಷ್ಟ."
+      a_en: "No, I like staying in our own country."
+  s-27:
+    - q: "ಹೇಮಕೂಟದ ಮೇಲೆ ಅವರು ಏನು ನೋಡ್ತಿದ್ರು?"
+      q_en: "What were they watching on Hemakuta hill?"
+      keys: ["ಸೂರ್ಯಾಸ್ತ|suryasta|sunset|ಸೂರ್ಯ|surya|sun"]
+      a: "ಸೂರ್ಯಾಸ್ತ ನೋಡ್ತಿದ್ರು."
+      a_en: "They were watching the sunset."
+    - q: "ಅರ್ಜುನ್ ಶ್ರುತಿ ಹತ್ರ ಏನು ಮಾತಾಡೋಕೆ ಬಯಸಿದ?"
+      q_en: "What did Arjun want to talk to Shruti about?"
+      keys: ["ಪುಣೆ|pune", "ಹದಿನಾಲ್ಕು|14|fourteen|ವರ್ಷ|years"]
+      a: "ಹದಿನಾಲ್ಕು ವರ್ಷದ ಹಿಂದೆ ಪುಣೆಗೆ ಹೋಗಿದ್ದರ ಬಗ್ಗೆ."
+      a_en: "About going to Pune fourteen years ago."
+    - q: "ಸೂರ್ಯಾಸ್ತ ನೋಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like watching sunsets? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸೂರ್ಯಾಸ್ತ ನೋಡಿದ್ರೆ ಮನಸ್ಸು ಶಾಂತ ಆಗುತ್ತೆ."
+      a_en: "Yes, watching a sunset calms the mind."
+  s-28:
+    - q: "ರಾತ್ರಿ ಊಟಕ್ಕೆ ಎಲ್ಲಿ ಹೋದ್ರು?"
+      q_en: "Where did they go for dinner?"
+      keys: ["ಕೆಫೆ|cafe|ಮಾಳಿಗೆ|maalige|rooftop|ಟೆರೇಸ್"]
+      a: "ಹಂಪಿ ಹತ್ರ ಒಂದು ಮಾಳಿಗೆ ಮೇಲಿನ ಕೆಫೆಗೆ ಹೋದ್ರು."
+      a_en: "They went to a rooftop café near Hampi."
+    - q: "ಬಿಲ್ ಹೇಗೆ ಕೊಡೋದು ಅಂತ ನವೀನ್ ಹೇಳಿದ?"
+      q_en: "How did Naveen say the bill should be paid?"
+      keys: ["ಎಂಟು|8|eight", "ಹಂಚು|hanchu|split|ಸಮಾನ|ಕ್ಯಾಶ್|cash"]
+      a: "ಎಂಟು ಜನ ಸಮಾನವಾಗಿ ಹಂಚ್ಕೊಂಡು ಕ್ಯಾಶ್ ಕೊಡೋಣ ಅಂದ."
+      a_en: "He said split it equally among the eight and pay cash."
+    - q: "ಬಿಲ್ ಒಬ್ಬರೇ ಕೊಡೋದು ಒಳ್ಳೇದಾ, ಎಲ್ರೂ ಹಂಚ್ಕೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it better for one to pay the bill or for all to share? (your opinion)"
+      keys: []
+      a: "ಎಲ್ರೂ ಹಂಚ್ಕೊಳ್ಳೋದು ಒಳ್ಳೇದು, ಯಾರಿಗೂ ಹೊರೆ ಆಗಲ್ಲ."
+      a_en: "Sharing is better; no one is burdened."
+  s-29:
+    - q: "ಹಂಪಿಯಿಂದ ಹೊರಡುವಾಗ ನವೀನ್ ಸೂಟ್‌ಕೇಸ್ ವಿಷಯದಲ್ಲಿ ಅರ್ಜುನ್‌ಗೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Naveen tell Arjun about the suitcase when leaving Hampi?"
+      keys: ["ನಾನೇ|nane|myself", "ಕಾರು|karu|car|ಡಿಕ್ಕಿ|boot"]
+      a: "ನಾನೇ ಇಡ್ತೀನಿ, ನನ್ನ ಕಾರು ನನ್ನ ಡಿಕ್ಕಿ ಅಂದ."
+      a_en: "He said I will put it myself; my car, my boot."
+    - q: "ಇಮ್ರಾನ್‌ಗೆ ರಜೆಯಲ್ಲೂ ಯಾರ ಫೋನ್ ಬರ್ತಿದ್ವು?"
+      q_en: "Whose calls kept coming for Imran even on leave?"
+      keys: ["ಆಸ್ಪತ್ರೆ|aspatre|hospital|ಸಿಸ್ಟರ್|sister|ವಾರ್ಡ್|ward"]
+      a: "ಆಸ್ಪತ್ರೆ ವಾರ್ಡಿಂದ ಸಿಸ್ಟರ್ ಫೋನ್ ಮಾಡ್ತಿದ್ರು."
+      a_en: "The sister from the hospital ward kept phoning."
+    - q: "ರಜೆಯಲ್ಲಿ ಕೆಲಸದ ಫೋನ್ ಬಂದ್ರೆ ನೀವು ಉತ್ತರಿಸ್ತೀರಾ?"
+      q_en: "If a work call came on holiday, would you answer? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ರಜೆಯಲ್ಲಿ ನಾನು ಫೋನ್ ತಗೊಳ್ಳಲ್ಲ."
+      a_en: "No, I do not take calls on holiday."
+  s-30:
+    - q: "ಪ್ರಕಾಶ್ ಮನೆ ಯಾವ ಊರಲ್ಲಿದೆ?"
+      q_en: "In which place is Prakash's house?"
+      keys: ["ಸಪ್ತಾಪುರ|saptapur|ಧಾರವಾಡ|dharwad"]
+      a: "ಧಾರವಾಡದ ಸಪ್ತಾಪುರದಲ್ಲಿ ಇದೆ."
+      a_en: "It is in Saptapur, Dharwad."
+    - q: "ಧಾರವಾಡ ಪೇಡಕ್ಕೆ ಜಿಐ ಟ್ಯಾಗ್ ಯಾವಾಗ ಸಿಕ್ತು?"
+      q_en: "When did Dharwad pedha get the GI tag?"
+      keys: ["2007|ಎರಡು ಸಾವಿರದ ಏಳು"]
+      a: "ಎರಡು ಸಾವಿರದ ಏಳರಲ್ಲಿ ಸಿಕ್ತು."
+      a_en: "It got it in 2007."
+    - q: "ಹಿರಿಯರು ನಿಮ್ ಕೆಲಸದ ಬಗ್ಗೆ ಕೇಳಿದ್ರೆ ನೀವು ಹೇಗೆ ಉತ್ತರ ಕೊಡ್ತೀರಾ?"
+      q_en: "If elders ask about your work, how do you answer? (your opinion)"
+      keys: []
+      a: "ನಾನು ಇದ್ದದ್ದನ್ನ ಇದ್ದ ಹಾಗೇ ಹೇಳ್ತೀನಿ."
+      a_en: "I tell things as they are."
+  s-31:
+    - q: "ತಾರಸಿ ಮೇಲೆ ಪ್ರಕಾಶ್ ಏನು ಕೊಟ್ಟ?"
+      q_en: "What did Prakash give them on the terrace?"
+      keys: ["ಗಿರ್ಮಿಟ್|girmit|ಮಂಡಕ್ಕಿ|puffed"]
+      a: "ಗಿರ್ಮಿಟ್ ಕೊಟ್ಟ."
+      a_en: "He gave them girmit."
+    - q: "ಪ್ರಕಾಶ್ ಯಾವ ಪರೀಕ್ಷೆ ಬರೆದಿದ್ದ?"
+      q_en: "Which exam had Prakash written?"
+      keys: ["ಕೆಎಎಸ್|kas|ಪರೀಕ್ಷೆ|exam"]
+      a: "ಅವನು ಕೆಎಎಸ್ ಪರೀಕ್ಷೆ ಎರಡು ಸಲ ಬರೆದಿದ್ದ."
+      a_en: "He had written the KAS exam twice."
+    - q: "ಶಿಕ್ಷಕರ ಕೆಲಸ ಸಮಾಜಕ್ಕೆ ಮುಖ್ಯ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think a teacher's work is important to society? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಶಿಕ್ಷಕರು ಮಕ್ಕಳ ಭವಿಷ್ಯ ರೂಪಿಸ್ತಾರೆ."
+      a_en: "Yes, teachers shape children's future."
+  s-32:
+    - q: "ಇಮ್ರಾನ್ ಮೂರು ಗಂಟೆಗೆ ಯಾಕೆ ಮಲಗಿರಲಿಲ್ಲ?"
+      q_en: "Why was Imran not asleep at three o'clock?"
+      keys: ["ನಿದ್ದೆ|nidde|sleep", "ಆರು ತಿಂಗಳು|six months|ಒತ್ತಡ|stress|burnout"]
+      a: "ಆರು ತಿಂಗಳಿಂದ ನಿದ್ದೆ ಬರ್ತಿಲ್ಲ, ತುಂಬಾ ಒತ್ತಡ."
+      a_en: "He has not been sleeping for six months; too much stress."
+    - q: "ಇಮ್ರಾನ್ ಯಾರ ಹತ್ರ ಹೋಗ್ತೀನಿ ಅಂತ ಮಾತು ಕೊಟ್ಟ?"
+      q_en: "Whom did Imran promise to go to?"
+      keys: ["ಸುನೀತಾ|sunita|ನಿಮ್ಹಾನ್ಸ್|nimhans|ಡಾಕ್ಟರ್|doctor"]
+      a: "ನಿಮ್ಹಾನ್ಸ್‌ನ ಸುನೀತಾ ಹತ್ರ ಹೋಗ್ತೀನಿ ಅಂದ."
+      a_en: "He promised to see Sunita at NIMHANS."
+    - q: "ಮನಸ್ಸಿನ ಸಮಸ್ಯೆಗೆ ಡಾಕ್ಟರ ಹತ್ರ ಹೋಗೋದು ಸರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think seeing a doctor for mental health is right? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮನಸ್ಸಿನ ಆರೋಗ್ಯ ಕೂಡ ಮುಖ್ಯ."
+      a_en: "Yes, mental health matters too."
+  s-33:
+    - q: "ಅಮ್ಮ ದಾರಿಗೆ ಏನು ಕಟ್ಟಿ ಕೊಟ್ರು?"
+      q_en: "What did Amma pack for the journey?"
+      keys: ["ರೊಟ್ಟಿ|rotti|ಚಟ್ನಿ|chutney|ಊಟ|meal"]
+      a: "ಕಟಕ್ ರೊಟ್ಟಿ, ಶೇಂಗಾ ಚಟ್ನಿ, ಉಪ್ಪಿನಕಾಯಿ ಕಟ್ಟಿ ಕೊಟ್ರು."
+      a_en: "She packed crisp rotti, peanut chutney and pickle."
+    - q: "ಅಮ್ಮ ಅರ್ಜುನ್‌ಗೆ ಸ್ನೇಹ ಯಾವುದರ ಹಾಗೆ ಅಂತ ಹೇಳಿದ್ರು?"
+      q_en: "What did Amma say friendship is like?"
+      keys: ["ಹಗ್ಗ|hagga|rope"]
+      a: "ಸ್ನೇಹ ಹಗ್ಗದ ಹಾಗೆ ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "She said friendship is like a rope."
+    - q: "ಹಿರಿಯರ ಬುದ್ಧಿಮಾತು ಕೇಳೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like listening to elders' advice? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅವರ ಮಾತು ಅನುಭವದಿಂದ ಬಂದಿರುತ್ತೆ."
+      a_en: "Yes, their words come from experience."
+  s-34:
+    - q: "ಯಲ್ಲಾಪುರದ ಟೀ ಅಂಗಡಿಯಲ್ಲಿ ನವೀನ್ ಯಾವ ವಿಷಯ ಹೇಳಿದ?"
+      q_en: "What did Naveen reveal at the tea shop in Yellapur?"
+      keys: ["ಚೆಕ್|cheque|check", "ಬೌನ್ಸ್|bounce|ಸಾಲ|loan|ಹಣ"]
+      a: "ಅರ್ಜುನ್ ಕೊಟ್ಟ ಚೆಕ್ ಬೌನ್ಸ್ ಆಯ್ತು ಅಂತ ಹೇಳಿದ."
+      a_en: "He said the cheque Arjun gave bounced."
+    - q: "ನವೀನ್ ಅರ್ಜುನ್‌ಗೆ ಎಷ್ಟು ಹಣ ಕೊಟ್ಟಿದ್ದ?"
+      q_en: "How much money had Naveen given Arjun?"
+      keys: ["ಎಂಟು|8|eight"]
+      a: "ಎಂಟು ಲಕ್ಷ ರೂಪಾಯಿ ಕೊಟ್ಟಿದ್ದ."
+      a_en: "He had given eight lakh rupees."
+    - q: "ಸ್ನೇಹಿತನಿಗೆ ದೊಡ್ಡ ಮೊತ್ತದ ಸಾಲ ಕೊಡೋದು ಸರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think lending a large sum to a friend is right? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಸ್ನೇಹಿತರಿಗೆ ದೊಡ್ಡ ಸಾಲ ಕೊಡಬಾರದು."
+      a_en: "No, one should not lend a big amount to friends."
+  s-35:
+    - q: "ಚೆಕ್ ಬೌನ್ಸ್‌ಗೆ ಯಾವ ಕಾನೂನು ಸೆಕ್ಷನ್ ಅನ್ವಯಿಸುತ್ತೆ?"
+      q_en: "Which section of law applies to a bounced cheque?"
+      keys: ["138|ನೂರ ಮೂವತ್ತೆಂಟು|ಸೆಕ್ಷನ್"]
+      a: "ನೆಗೋಷಿಯಬಲ್ ಇನ್ಸ್ಟ್ರುಮೆಂಟ್ಸ್ ಆಕ್ಟ್ ಸೆಕ್ಷನ್ ನೂರ ಮೂವತ್ತೆಂಟು."
+      a_en: "Section 138 of the Negotiable Instruments Act."
+    - q: "ನೋಟಿಸ್ ತಲುಪಿದ ಮೇಲೆ ಹಣ ಕೊಡೋಕೆ ಎಷ್ಟು ದಿನ ಸಿಗುತ್ತೆ?"
+      q_en: "After the notice reaches, how many days to pay?"
+      keys: ["ಹದಿನೈದು|15|fifteen"]
+      a: "ಹದಿನೈದು ದಿನ ಸಿಗುತ್ತೆ."
+      a_en: "Fifteen days."
+    - q: "ಸ್ನೇಹಿತರ ನಡುವಿನ ಹಣದ ಜಗಳ ಕೋರ್ಟ್‌ಗೆ ಹೋಗಬೇಕಾ?"
+      q_en: "Should money quarrels between friends go to court? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಮಾತಾಡಿ ಬಗೆಹರಿಸ್ಕೊಂಡ್ರೆ ಒಳ್ಳೇದು."
+      a_en: "No, it is better to settle it by talking."
+  s-36:
+    - q: "ಘಾಟ್ ಇಳಿಯುವಾಗ ಕಾರಲ್ಲಿ ನವೀನ್ ಜೊತೆ ಯಾರು ಇದ್ರು?"
+      q_en: "Who was in the car with Naveen while going down the ghat?"
+      keys: ["ಅರ್ಜುನ|arjun"]
+      a: "ನವೀನ್ ಕಾರಲ್ಲಿ ಅರ್ಜುನ್ ಇದ್ದ."
+      a_en: "Arjun was in Naveen's car."
+    - q: "ಕಾಲೇಜಲ್ಲಿ ಅರ್ಜುನ್ ನವೀನ್‌ನ ಯಾವ ಸಾಲ ತೀರಿಸಿದ್ದ?"
+      q_en: "Which loan from college had Arjun repaid Naveen?"
+      keys: ["ಬೈಕ್|bike|ಹೀರೋ|hero|ಹೋಂಡಾ|honda"]
+      a: "ಬೈಕ್‌ಗೆ ಹದಿನೆಂಟು ಸಾವಿರ ಸಾಲ ತೀರಿಸಿದ್ದ."
+      a_en: "He had repaid eighteen thousand for a bike."
+    - q: "ಸ್ನೇಹಿತ ನಂಬಿಕೆ ಮುರಿದ್ರೆ ಕ್ಷಮಿಸೋದು ಸುಲಭನಾ?"
+      q_en: "Is it easy to forgive a friend who broke your trust? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕ್ಷಮಿಸೋಕೆ ತುಂಬಾ ಸಮಯ ಬೇಕು."
+      a_en: "No, forgiving takes a lot of time."
+  s-37:
+    - q: "ಕಾವೇರಿ ರಮ್ಯಾಗೆ ಯಾವ ಮಾತು ಹೇಳಬೇಡ ಅಂದಳು?"
+      q_en: "What did Kaveri tell Ramya not to do?"
+      keys: ["ಗಾಳಿಸುದ್ದಿ|gaalisuddi|hearsay|ಕೇಳಿದ|ಅಂತೆ|rumour"]
+      a: "ಕೇಳಿದ ಗಾಳಿಸುದ್ದಿ ಹೇಳಬೇಡ ಅಂದಳು."
+      a_en: "She said do not spread hearsay."
+    - q: "ಅಂಕೋಲಾ ಸರ್ಕಲ್‌ನಲ್ಲಿ ನವೀನ್ ಹಣದ ಬಗ್ಗೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Naveen say about the money at Ankola junction?"
+      keys: ["ಮೂರು|3|three", "ಐದು|5|five|ಬಾಕಿ|baki|pending"]
+      a: "ಮೂರು ಲಕ್ಷ ಬರ್ತಿದೆ, ಐದು ಲಕ್ಷ ಬಾಕಿ ಇದೆ ಅಂದ."
+      a_en: "He said three lakh is coming and five lakh is pending."
+    - q: "ಸ್ನೇಹಿತರ ಜಗಳದಲ್ಲಿ ಯಾರ ಪರವೂ ವಹಿಸದಿರೋದು ಸರಿನಾ?"
+      q_en: "Is it right to take no side in friends' quarrels? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಇಬ್ಬರ ಮಾತೂ ಕೇಳಬೇಕು."
+      a_en: "Yes, one should hear both sides."
+  s-38:
+    - q: "ಹೋಮ್‌ಸ್ಟೇ ಮಾಲೀಕ ಯಾವ ಊರಿನವರು?"
+      q_en: "Which town is the homestay owner from?"
+      keys: ["ಕುಂದಾಪುರ|kundapura"]
+      a: "ಅವರು ಕುಂದಾಪುರದವರು."
+      a_en: "He is from Kundapura."
+    - q: "ಊಟಕ್ಕೆ ಯಾವ ಮೀನು ಇತ್ತು?"
+      q_en: "Which fish was there for lunch?"
+      keys: ["ಬಂಗುಡೆ|bangude|mackerel", "ಅಂಜಲ್|anjal|seer"]
+      a: "ಬಂಗುಡೆ ಫ್ರೈ ಮತ್ತು ಅಂಜಲ್ ತವಾ ಫ್ರೈ ಇತ್ತು."
+      a_en: "There was mackerel fry and seer fish tawa fry."
+    - q: "ನಿಮಗೆ ಸಮುದ್ರದ ಊಟ ಇಷ್ಟನಾ?"
+      q_en: "Do you like seafood? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನನಗೆ ಮೀನಿನ ಊಟ ತುಂಬಾ ಇಷ್ಟ."
+      a_en: "Yes, I like fish meals a lot."
+  s-39:
+    - q: "ಓಂ ಬೀಚ್ ಮೇಲಿಂದ ಹೇಗೆ ಕಾಣುತ್ತೆ ಅಂತ ಗೈಡ್ ಹೇಳಿದ್ರು?"
+      q_en: "How did the host say Om beach looks from above?"
+      keys: ["ಓಂ|om", "ಆಕಾರ|akara|shape"]
+      a: "ಮೇಲಿಂದ ಓಂ ಆಕಾರದಲ್ಲಿ ಕಾಣುತ್ತೆ."
+      a_en: "From above it looks like the shape of Om."
+    - q: "ನವೀನ್ ಯಾವ ಆಟ ಆಡೋಣ ಅಂದ?"
+      q_en: "Which game did Naveen suggest?"
+      keys: ["ವಾಕ್ಯ|vakya|sentence", "ಊಟ|oota|ಮನೆ"]
+      a: "ಒಂದೇ ವಾಕ್ಯವನ್ನ ಎಲ್ರೂ ತಮ್ಮ ಕನ್ನಡದಲ್ಲಿ ಹೇಳೋ ಆಟ."
+      a_en: "A game where everyone says one sentence in their own Kannada."
+    - q: "ನಿಮ್ಮ ಊರಿನ ಕನ್ನಡದ ವಿಶೇಷ ಏನು?"
+      q_en: "What is special about the Kannada of your place? (your opinion)"
+      keys: []
+      a: "ನಮ್ ಕನ್ನಡ ತುಂಬಾ ಮೃದುವಾಗಿದೆ."
+      a_en: "Our Kannada is very soft."
+  s-40:
+    - q: "ಕುಡ್ಲೆ ಬೀಚಲ್ಲಿ ದೀಪಾ ಎಲ್ಲರಿಗೂ ಏನು ಹೇಳಿದಳು?"
+      q_en: "What did Deepa tell everyone on Kudle beach?"
+      keys: ["ವಿಚ್ಛೇದನ|divorce|ಡೈವೋರ್ಸ್"]
+      a: "ರೋಹಿತ್ ಮತ್ತು ನಾನು ಡೈವೋರ್ಸ್ ಅರ್ಜಿ ಹಾಕಿದ್ದೀವಿ ಅಂದಳು."
+      a_en: "She said Rohit and she have filed for divorce."
+    - q: "ಪೋಷಕರಿಗೆ ಯಾಕೆ ಹೇಳಿರಲಿಲ್ಲ?"
+      q_en: "Why had she not told her parents?"
+      keys: ["ಬಿಪಿ|bp|ರಕ್ತದೊತ್ತಡ", "ಚಿಂತೆ|chinte|worry|ಜನ|jana|people"]
+      a: "ಅಪ್ಪನ ಬಿಪಿ ಏರುತ್ತೆ, ಚಿಂತೆ ಮಾಡ್ತಾರೆ ಅಂತ."
+      a_en: "Appa's BP would shoot up and they would worry."
+    - q: "ಜನ ಏನನ್ತಾರೆ ಅನ್ನೋ ಭಯ ಯಾಕೆ ಅಷ್ಟು ಇರುತ್ತೆ?"
+      q_en: "Why is the fear of 'what will people say' so strong? (your opinion)"
+      keys: []
+      a: "ನಾವು ಸಮಾಜದ ಒತ್ತಡದಲ್ಲಿ ಬೆಳೆದಿರ್ತೀವಿ."
+      a_en: "We grow up under social pressure."
+  s-41:
+    - q: "ರಮ್ಯಾ ಕರಡಿನಲ್ಲಿ ಏನು ಬರೆದಿದ್ಲು?"
+      q_en: "What had Ramya written in her draft?"
+      keys: ["ರಾಜೀನಾಮೆ|rajinama|resign"]
+      a: "ಚಾನೆಲ್‌ಗೆ ರಾಜೀನಾಮೆ ಪತ್ರ ಬರೆದಿದ್ಲು."
+      a_en: "She had written a resignation letter to the channel."
+    - q: "ರಮ್ಯಾ ರಾಜೀನಾಮೆ ಕೊಡೋಕೆ ಮುಖ್ಯ ಕಾರಣ ಯಾವ ಘಟನೆ?"
+      q_en: "Which event was the main reason for Ramya's resignation?"
+      keys: ["ಕಾಲ್ತುಳಿತ|kaltulita|stampede|ಜೂನ್|june|ನಾಲ್ಕು"]
+      a: "ಜೂನ್ ನಾಲ್ಕರ ಕಾಲ್ತುಳಿತದ ಘಟನೆ."
+      a_en: "The stampede of June 4."
+    - q: "ಇಷ್ಟವಿಲ್ಲದ ಕೆಲಸ ಬಿಟ್ಟು ಹೊಸದು ಶುರು ಮಾಡೋದು ಸರಿನಾ?"
+      q_en: "Is it right to quit a job you dislike and start something new? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆದ್ರೆ ಮೊದಲು ಚೆನ್ನಾಗಿ ಯೋಚನೆ ಮಾಡಬೇಕು."
+      a_en: "Yes, but think carefully first."
+  s-42:
+    - q: "ದೀಪಾ ತಾಯಿಗೆ ಫೋನ್ ಮಾಡಿ ಏನು ಹೇಳಿದಳು?"
+      q_en: "What did Deepa tell her mother on the phone?"
+      keys: ["ವಿಚ್ಛೇದನ|divorce|ಡೈವೋರ್ಸ್"]
+      a: "ತನ್ನ ಡೈವೋರ್ಸ್ ಬಗ್ಗೆ ಹೇಳಿದಳು."
+      a_en: "She told her about her divorce."
+    - q: "ತಾಯಿ ಮೊದಲು ಏನು ಮಾಡಿದ್ರು, ಆಮೇಲೆ ಏನು ಹೇಳಿದ್ರು?"
+      q_en: "What did her mother do first, and then say?"
+      keys: ["ಅತ್ತ|atta|cried", "ಮನೆಗೆ|mane|come home|ಬಾ"]
+      a: "ಮೊದಲು ಅತ್ರು, ಆಮೇಲೆ ಅಪ್ಪನಿಗೆ ನಾನು ಹೇಳ್ತೀನಿ, ಮನೆಗೆ ಬಾ ಅಂದ್ರು."
+      a_en: "First she cried, then said I will tell your father, come home."
+    - q: "ತಾಯಿ ಕಷ್ಟದಲ್ಲಿ ಹೇಗೆ ಬೆಂಬಲ ಕೊಡ್ತಾರೆ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do mothers support in hard times? (your opinion)"
+      keys: []
+      a: "ತಾಯಿ ಯಾವಾಗ್ಲೂ ಮಕ್ಕಳ ಜೊತೆ ನಿಲ್ತಾರೆ."
+      a_en: "A mother always stands with her children."
+  s-43:
+    - q: "ಇಲ್ಲಿ ಎಲ್ರೂ ಯಾವ ಆಟ ಆಡಿದ್ರು?"
+      q_en: "What game did they all play here?"
+      keys: ["ಸತ್ಯ|satya|truth"]
+      a: "ಎಲ್ರೂ ಒಂದೊಂದು ಸತ್ಯ ಹೇಳೋ ಆಟ ಆಡಿದ್ರು."
+      a_en: "Each person told one truth."
+    - q: "ನವೀನ್ ಕಾಲೇಜಲ್ಲಿ ಅರ್ಜುನ್ ಮೇಲೆ ಏನು ಅನುಭವಿಸಿದ್ದ?"
+      q_en: "What had Naveen felt toward Arjun in college?"
+      keys: ["ಅಸೂಯೆ|asuye|jealous"]
+      a: "ಕಾಲೇಜಲ್ಲಿ ಅರ್ಜುನ್ ಮೇಲೆ ಅಸೂಯೆ ಇತ್ತು."
+      a_en: "He was jealous of Arjun in college."
+    - q: "ನೀವು ಯಾವ ಸತ್ಯ ಯಾರಿಗೂ ಹೇಳಿಲ್ಲ?"
+      q_en: "What truth have you never told anyone? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ಕೆಲವೊಮ್ಮೆ ತುಂಬಾ ಒಂಟಿ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "Sometimes I feel very lonely."
+  s-44:
+    - q: "ಶ್ರುತಿ ಅರ್ಜುನ್‌ನ ಯಾವಾಗ ಕ್ಷಮಿಸಿದ್ಲು?"
+      q_en: "When did Shruti forgive Arjun?"
+      keys: ["ವರ್ಷ|varsha|year|ಹಿಂದೆ|hinde|ago"]
+      a: "ಅವಳು ಅವನನ್ನ ಎಷ್ಟೋ ವರ್ಷದ ಹಿಂದೇನೇ ಕ್ಷಮಿಸಿದ್ಲು."
+      a_en: "She forgave him many years ago."
+    - q: "ಕಾಲೇಜಲ್ಲಿ ಅರ್ಜುನ್ ಯಾರ ಪ್ರೋಗ್ರಾಂ ಕಾಪಿ ಮಾಡ್ತಿದ್ದ?"
+      q_en: "Whose programs did Arjun copy in college?"
+      keys: ["ಶ್ರುತಿ|shruti"]
+      a: "ಶ್ರುತಿಯ ಸಿ ಪ್ರೋಗ್ರಾಂ ಕಾಪಿ ಮಾಡ್ತಿದ್ದ."
+      a_en: "He used to copy Shruti's C programs."
+    - q: "ಹಳೇ ನೋವನ್ನ ಕ್ಷಮಿಸೋದು ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is forgiving old hurt important? (your opinion)"
+      keys: []
+      a: "ಕ್ಷಮಿಸಿದ್ರೆ ಮನಸ್ಸು ಹಗುರ ಆಗುತ್ತೆ."
+      a_en: "Forgiving makes the heart lighter."
+  s-45:
+    - q: "ಅರ್ಜುನ್ ತನ್ನ ಕಂಪನಿ ಬಗ್ಗೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Arjun say about his company?"
+      keys: ["ಮುಚ್ಚ|muchch|closing|close|ಬಾಗಿಲು"]
+      a: "ನನ್ನ ಕಂಪನಿ ಮುಚ್ತಿದೆ ಅಂತ ಹೇಳಿದ."
+      a_en: "He said his company is closing."
+    - q: "ಅರ್ಜುನ್ ಚೆಕ್ ಬೌನ್ಸ್ ಆಗೋ ಮುಂಚೆ ಮೊದಲು ಯಾವುದಕ್ಕೆ ಹಣ ಕೊಟ್ಟ?"
+      q_en: "What did Arjun pay first before the cheque bounced?"
+      keys: ["ಸಂಬಳ|sambala|salary|salaries"]
+      a: "ಕೆಲಸಗಾರರ ಸಂಬಳ ಮೊದಲು ಕೊಟ್ಟ."
+      a_en: "He paid the employees' salaries first."
+    - q: "ಕಂಪನಿ ಮುಚ್ಚಿದ್ರೆ ಅದು ವಿಫಲತೆ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think closing a company is a failure? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಪ್ರಯತ್ನ ಮಾಡಿದ್ದೇ ದೊಡ್ಡ ವಿಷಯ."
+      a_en: "No, making the attempt is itself a big thing."
+  s-46:
+    - q: "ಪ್ರಕಾಶ್ ಅರ್ಜುನ್‌ನ ಕ್ಷಮಿಸೋಕೆ ಯಾವ ಷರತ್ತು ಹಾಕಿದ?"
+      q_en: "What condition did Prakash set to forgive Arjun?"
+      keys: ["ಕೆಎಎಸ್|kas", "ಮೂರನೇ|third|ಮತ್ತೊಮ್ಮೆ|again"]
+      a: "ಮೂರನೇ ಸಲ ಕೆಎಎಸ್ ಬರೀತೀನಿ, ನೀನು ಸಹಾಯ ಮಾಡು ಅಂದ."
+      a_en: "He said I will write KAS a third time; you help."
+    - q: "ಅರ್ಜುನ್ ಪ್ರಕಾಶ್‌ಗೆ ಏನು ಒಪ್ಪಿಕೊಂಡ?"
+      q_en: "What did Arjun admit to Prakash?"
+      keys: ["ಅವಮಾನ|avamana|humiliat|ಭಾಷೆ|bhashe|language"]
+      a: "ನಿನ್ನ ಭಾಷೆಗೆ ಅವಮಾನ ಮಾಡಿದ್ದು ತಪ್ಪು ಅಂತ ಒಪ್ಪಿಕೊಂಡ."
+      a_en: "He admitted it was wrong to humiliate his language."
+    - q: "ನೇರವಾಗಿ ಕ್ಷಮೆ ಕೇಳೋದು ಯಾಕೆ ಮುಖ್ಯ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "Why does a direct apology matter? (your opinion)"
+      keys: []
+      a: "ನೇರ ಕ್ಷಮೆ ಇದ್ರೆ ಮನಸ್ಸಿಗೆ ಗೌರವ ಸಿಗುತ್ತೆ."
+      a_en: "A direct apology gives the heart respect."
+  s-47:
+    - q: "ಕಾವೇರಿ ಕೊನೆಯ ಸುತ್ತಲ್ಲಿ ಎಲ್ರಿಗೂ ಏನು ಮಾಡೋಕೆ ಹೇಳಿದಳು?"
+      q_en: "What did Kaveri ask everyone to do in the last round?"
+      keys: ["ಭರವಸೆ|bharavase|promise|ಮಾತು|vaada|ವಾಕ್ಯ"]
+      a: "ಎಲ್ರೂ ಒಂದೊಂದು ವಾಕ್ಯದ ಭರವಸೆ ಕೊಡಿ ಅಂದಳು."
+      a_en: "She said everyone give a one-sentence promise."
+    - q: "ಇಮ್ರಾನ್ ಏನು ಮಾಡ್ತೀನಿ ಅಂತ ಭರವಸೆ ಕೊಟ್ಟ?"
+      q_en: "What did Imran promise to do?"
+      keys: ["ಸುನೀತಾ|sunita", "ಸೆಷನ್|session|ಹದಿನಾರು|16"]
+      a: "ಹದಿನಾರನೇ ತಾರೀಖು ಸುನೀತಾ ಹತ್ರ ಮೊದಲ ಸೆಷನ್‌ಗೆ ಹೋಗ್ತೀನಿ ಅಂದ."
+      a_en: "He promised to attend the first session with Sunita on the 16th."
+    - q: "ನೀವು ಈ ವರ್ಷ ಯಾವ ಭರವಸೆ ಕೊಡ್ತೀರಾ?"
+      q_en: "What promise would you make this year? (your opinion)"
+      keys: []
+      a: "ನಾನು ಆರೋಗ್ಯದ ಕಡೆ ಹೆಚ್ಚು ಗಮನ ಕೊಡ್ತೀನಿ."
+      a_en: "I will pay more attention to my health."
+  s-48:
+    - q: "ಕಾವೇರಿ ಒಪ್ಪಂದ ಪತ್ರದಲ್ಲಿ ಏನು ಬರೆದಿದ್ಲು?"
+      q_en: "What did Kaveri write in the agreement?"
+      keys: ["ಐದು|5|five", "ಬಾಕಿ|baki|remaining|ಹಣ"]
+      a: "ಉಳಿದ ಐದು ಲಕ್ಷ ಹಣ ಕೊಡೋ ಷರತ್ತು ಬರೆದಿದ್ಲು."
+      a_en: "She wrote the terms for paying the remaining five lakh."
+    - q: "ನವೀನ್ ಬಡ್ಡಿ ಬದಲು ಏನು ಕೇಳಿದ?"
+      q_en: "What did Naveen ask for instead of interest?"
+      keys: ["ಕೆಲಸ|kelasa|job|ಉದ್ಯೋಗ"]
+      a: "ಬಡ್ಡಿ ಬೇಡ, ಬದಲಿಗೆ ಒಂದು ಕೆಲಸ ಕೊಡು ಅಂದ."
+      a_en: "He said no interest; instead, a job."
+    - q: "ಸ್ನೇಹಿತರ ನಡುವೆ ಹಣದ ವ್ಯವಹಾರ ಲಿಖಿತವಾಗಿರಬೇಕಾ?"
+      q_en: "Should money dealings between friends be in writing? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಬರೆದಿಟ್ರೆ ಜಗಳ ಬರಲ್ಲ."
+      a_en: "Yes, if it is written down there will be no quarrel."
+  s-49:
+    - q: "ಇಮ್ರಾನ್‌ಗೆ ಬಂದ ಒಳ್ಳೇ ಸುದ್ದಿ ಏನು?"
+      q_en: "What was Imran's good news?"
+      keys: ["ರಜೆ|raje|leave", "ಹದಿನೈದು|15|fifteen"]
+      a: "ಹದಿನೈದು ದಿನದ ರಜೆ ಮಂಜೂರಾಯ್ತು."
+      a_en: "Fifteen days of leave was approved."
+    - q: "ಮೊದಲ ಮಾಕ್ ಇಂಟರ್ವ್ಯೂ ಎಲ್ಲಿ, ಯಾವಾಗ?"
+      q_en: "Where and when is the first mock interview?"
+      keys: ["ಸಪ್ತಾಪುರ|saptapur|ಧಾರವಾಡ|dharwad", "ಜನವರಿ|january"]
+      a: "ಜನವರಿ ಮೂರರಂದು ಸಪ್ತಾಪುರದಲ್ಲಿ."
+      a_en: "On January 3 in Saptapur."
+    - q: "ಸ್ನೇಹಿತರನ್ನ ಬಿಟ್ಟು ಬೇರೆ ಆಗೋದು ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do you feel parting from friends? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ತುಂಬಾ ಬೇಜಾರಾಗುತ್ತೆ."
+      a_en: "I feel very sad."
+  s-50:
+    - q: "ಅರ್ಜುನ್ ಕಾರಲ್ಲಿ ಏನು ಬರೀತಿದ್ದ?"
+      q_en: "What was Arjun writing in the car?"
+      keys: ["ಟೀಮ್|team|ತಂಡ|ಕೆಲಸಗಾರ", "ಭಾಷಣ|speech|ಹೇಳೋದು|ಮಾತು"]
+      a: "ತನ್ನ ಟೀಮಿಗೆ ಏನು ಹೇಳಬೇಕು ಅಂತ ಬರೀತಿದ್ದ."
+      a_en: "He was writing what to tell his team."
+    - q: "ಟೀಮಿನಲ್ಲಿ ಎಷ್ಟು ಜನ ಇದ್ದಾರೆ?"
+      q_en: "How many people are in the team?"
+      keys: ["ಇಪ್ಪತ್ತ ಮೂರು|23|twenty-three|ಇಪ್ಪತ್ತಮೂರು"]
+      a: "ಇಪ್ಪತ್ತ ಮೂರು ಜನ ಇದ್ದಾರೆ."
+      a_en: "There are twenty-three people."
+    - q: "ಕೆಟ್ಟ ಸುದ್ದಿ ಹೇಳೋವಾಗ ಹೇಗೆ ಹೇಳಬೇಕು?"
+      q_en: "How should one deliver bad news? (your opinion)"
+      keys: []
+      a: "ಪ್ರಾಮಾಣಿಕವಾಗಿ ಮತ್ತು ಕರುಣೆಯಿಂದ ಹೇಳಬೇಕು."
+      a_en: "Honestly and with kindness."
+  s-51:
+    - q: "ಗ್ರೂಪ್‌ಗೆ ಹೊಸ ಹೆಸರು ಯಾರು ಹೇಳಿದ್ರು?"
+      q_en: "Who suggested the new group name?"
+      keys: ["ಶ್ರುತಿ|shruti"]
+      a: "ಶ್ರುತಿ ಎಲ್ಲರ ಹೆಸರು ಸೇರಿಸಿ ಹೊಸ ಹೆಸರು ಹೇಳಿದ್ಲು."
+      a_en: "Shruti combined everyone's ideas into a new name."
+    - q: "ದೀಪಾ ಯಾವ ಹೆಸರು ಸೂಚಿಸಿದ್ಲು?"
+      q_en: "What name did Deepa suggest?"
+      keys: ["ಲೋ ಫ್ಲೇಮ್|low flame|ಸಣ್ಣ ಉರಿ"]
+      a: "ಲೋ ಫ್ಲೇಮ್ ಅಂತ ಸೂಚಿಸಿದ್ಲು."
+      a_en: "She suggested 'Low Flame'."
+    - q: "ನಿಮ್ ಗೆಳೆಯರ ಗ್ರೂಪಿಗೆ ಯಾವ ಹೆಸರು ಇಡ್ತೀರಾ?"
+      q_en: "What would you name your friends' group? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅದಕ್ಕೆ ಹಳೇ ಗೆಳೆಯರು ಅಂತ ಹೆಸರಿಡ್ತೀನಿ."
+      a_en: "I would name it 'Old Friends'."
+  s-52:
+    - q: "ಜಯನಗರದ ಹೋಟೆಲ್‌ನಲ್ಲಿ ಕನ್ನಡ ಮಾತಾಡಿದ ವಿದೇಶಿ ಯುವಕನ ಹೆಸರೇನು?"
+      q_en: "What is the name of the foreign young man speaking Kannada at the Jayanagar hotel?"
+      keys: ["ಸ್ಯಾಮ್|sam"]
+      a: "ಅವನ ಹೆಸರು ಸ್ಯಾಮ್."
+      a_en: "His name is Sam."
+    - q: "ಸ್ಯಾಮ್ ಯಾವ ದೇಶದವನು?"
+      q_en: "Which country is Sam from?"
+      keys: ["ಸ್ವಿಜರ್ಲೆಂಡ್|switzerland|ಸ್ವಿಟ್ಜರ್"]
+      a: "ಅವನು ಸ್ವಿಜರ್ಲೆಂಡ್‌ನವನು."
+      a_en: "He is from Switzerland."
+    - q: "ವಿದೇಶಿಯರು ಕನ್ನಡ ಕಲಿಯೋದನ್ನ ನೋಡಿ ನಿಮಗೆ ಏನನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do you feel seeing foreigners learn Kannada? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ತುಂಬಾ ಖುಷಿ ಮತ್ತು ಹೆಮ್ಮೆ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "I feel very happy and proud."
+  s-53:
+    - q: "ಅರ್ಜುನ್ ತಾಯಿಗೆ ಫೋನ್ ಮಾಡಿ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Arjun tell his mother on the phone?"
+      keys: ["ನಾಳೆ|nale|tomorrow|ಬರ್ತೀನಿ", "ಮನೆ|mane|home"]
+      a: "ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮನೆಗೆ ಬರ್ತೀನಿ, ಒಂದು ವಿಷಯ ಹೇಳಬೇಕು ಅಂದ."
+      a_en: "He said I will come home tomorrow morning, I must tell you something."
+    - q: "ಎಲ್ರೂ ಹೋದ್ಮೇಲೆ ಅರ್ಜುನ್ ಮತ್ತು ನವೀನ್ ಏನು ಮಾಡಿದ್ರು?"
+      q_en: "What did Arjun and Naveen do after everyone left?"
+      keys: ["ಬಾಲ್ಕನಿ|balcony|ಮಾತಾಡ|talk|ನಿಂತ"]
+      a: "ಇಬ್ರೂ ಬಾಲ್ಕನಿಯಲ್ಲಿ ನಿಂತು ಮಾತಾಡಿದ್ರು."
+      a_en: "Both stood on the balcony and talked."
+    - q: "ಈ ಪ್ರವಾಸದಿಂದ ನೀವು ಏನು ಕಲಿತ್ರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "What do you feel was learnt from this trip? (your opinion)"
+      keys: []
+      a: "ಸ್ನೇಹ ಮತ್ತು ಪ್ರಾಮಾಣಿಕತೆ ಬಹಳ ಮುಖ್ಯ ಅಂತ ಕಲಿತೆ."
+      a_en: "I learned that friendship and honesty matter a lot."

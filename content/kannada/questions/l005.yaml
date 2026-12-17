@@ -1,0 +1,721 @@
+scenes:
+  s-1:
+    - q: "ಮಹದೇವ ರಾತ್ರಿ ಸುರೇಶ್‌ಗೆ ಫೋನ್ ಮಾಡಿ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Mahadeva tell Suresh when he phoned at night?"
+      keys: ["ಅಪ್ಪ|appa|ತಾತ", "ಹೋಗ್ಬಿಟ್ರು|ಹೋಗ್ಬುಟ್ರು|ತೀರ್ಕೊಂಡ್ರು|ತೀರಿ|died|gone"]
+      a: "ಅಪ್ಪ ಹೋಗ್ಬಿಟ್ರು, ಹಾರ್ಟ್ ಅಟ್ಯಾಕ್ ಆಯ್ತು ಅಂತ ಹೇಳಿದ."
+      a_en: "He said Appa is gone, it was a heart attack."
+    - q: "ಸುರೇಶ್ ಶೋಭಾಗೆ ಫೋನ್ ಮಾಡಿದಾಗ ಅವಳು ಎಲ್ಲಿದ್ಲು?"
+      q_en: "Where was Shobha when Suresh phoned her?"
+      keys: ["ಆಸ್ಪತ್ರೆ|aspatre|hospital|ಡ್ಯೂಟಿ|duty|ವಾರ್ಡ್|ward"]
+      a: "ಅವಳು ಆಸ್ಪತ್ರೇಲಿ ನೈಟ್ ಡ್ಯೂಟಿಲಿ ಇದ್ಲು."
+      a_en: "She was on night duty at the hospital."
+    - q: "ಇಂಥ ಕೆಟ್ಟ ಸುದ್ದಿ ರಾತ್ರಿ ಬಂದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If such bad news came at night, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ತಕ್ಷಣ ಹೊರಟು ಮನೆಗೆ ಹೋಗ್ತೀನಿ."
+      a_en: "I would leave at once and go home."
+  s-2:
+    - q: "ಸುರೇಶ್ ಬ್ಯಾಂಕ್ ಕೆಲಸಕ್ಕೆ ಬೆಂಗಳೂರಿಗೆ ಹೋದಾಗ ಅಪ್ಪ ಏನು ಮಾಡಿದ್ರು?"
+      q_en: "What did Appa do when Suresh left for the bank job in Bengaluru?"
+      keys: ["ಮಾತಾಡ|matad|ಮಾತು|speak"]
+      a: "ಒಂದು ವಾರ ಅವರು ಅವನ ಜೊತೆ ಮಾತಾಡಿಲ್ಲ."
+      a_en: "He did not speak to him for a whole week."
+    - q: "ಮಹದೇವ ಯಾಕೆ ಹಳ್ಳೀಲೇ ಉಳ್ಕೊಂಡ?"
+      q_en: "Why did Mahadeva stay on in the village?"
+      keys: ["ಕಾಲು|kalu|leg", "ಕಬ್ಬು|kabbu|ಹೊಲ|ಜಮೀನು|sugarcane|field"]
+      a: "ಅಪ್ಪನ ಕಾಲು ಮುರಿದಿತ್ತು, ಕಬ್ಬು ಕಟಾವಿಗೆ ಬಂದಿತ್ತು."
+      a_en: "Appa's leg was broken and the sugarcane was ready to harvest."
+    - q: "ಹಳ್ಳೀಲಿ ಹಿರಿಯರ ಕಾಲಿಗೆ ನಮಸ್ಕಾರ ಮಾಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like touching elders' feet in greeting? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಹಿರಿಯರಿಗೆ ಗೌರವ ಕೊಡೋದು ನನಗೆ ಇಷ್ಟ."
+      a_en: "Yes, I like showing respect to elders."
+  s-3:
+    - q: "ತಾತನ ದೇಹ ಎಲ್ಲಿ ಮಲಗಿಸಿದ್ರು?"
+      q_en: "Where was Thatha's body laid?"
+      keys: ["ಮನೆ|mane|ಹಾಲ್|hall|ಚಾಪೆ|chape|mat"]
+      a: "ಮನೆಯ ಮುಂದಿನ ಹಾಲ್‌ನಲ್ಲಿ ಚಾಪೆ ಮೇಲೆ ಮಲಗಿಸಿದ್ರು."
+      a_en: "They laid him on a mat in the front hall of the house."
+    - q: "ತಾತನನ್ನ ಎಲ್ಲಿ ಹೂಳಬೇಕು ಅಂತ ತಾತ ಹೇಳಿದ್ರು?"
+      q_en: "Where had Thatha said he should be buried?"
+      keys: ["ಹುಣಸೆ|hunase|tamarind", "ಹೊಲ|ಜಮೀನು|holа|field"]
+      a: "ನಮ್ ಹೊಲದಲ್ಲಿ ಹುಣಸೇಮರದ ಕೆಳಗೆ ಹೂಳಿ ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "He said to bury him in our field under the tamarind tree."
+    - q: "ಸಾವಿನ ಮನೇಲಿ ಹಳ್ಳಿ ಜನ ಹೇಗೆ ಸಹಾಯ ಮಾಡ್ತಾರೆ?"
+      q_en: "How do village people help in a house of mourning? (your opinion)"
+      keys: []
+      a: "ಎಲ್ಲರೂ ಬಂದು ಕೆಲಸದಲ್ಲಿ ಸಹಾಯ ಮಾಡ್ತಾರೆ."
+      a_en: "Everyone comes and helps with the work."
+  s-4:
+    - q: "ಶೋಭಾ ಮಹದೇವನಿಗೆ ಏನು ಕೇಳಿದಳು?"
+      q_en: "What did Shobha ask Mahadeva?"
+      keys: ["ಸುಸ್ತು|sustu|ಹುಷಾರು|husharu|tired|unwell", "ಯಾಕೆ|yake|ಹೇಳ|why|tell"]
+      a: "ಅಪ್ಪನಿಗೆ ಸುಸ್ತಾಗಿತ್ತು, ನಮಗೆ ಯಾಕೆ ಹೇಳ್ಲಿಲ್ಲ ಅಂತ ಕೇಳಿದಳು."
+      a_en: "She asked why he had not told them Appa was tired."
+    - q: "ಹೆಗಲು ಕೊಡೋದರ ಬಗ್ಗೆ ಮಹದೇವ ಮತ್ತು ಸುರೇಶ್ ಏನು ತೀರ್ಮಾನ ಮಾಡಿದ್ರು?"
+      q_en: "What did Mahadeva and Suresh decide about carrying the bier?"
+      keys: ["ಇಬ್ರೂ|ಇಬ್ಬರೂ|ibru|ibbaru|together|ಜೊತೆ"]
+      a: "ಇಬ್ರೂ ಒಟ್ಟಿಗೇ ಹೆಗಲು ಕೊಡೋದು ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದ್ರು."
+      a_en: "They decided that both would carry it together."
+    - q: "ದುಃಖದಲ್ಲಿ ಅಣ್ಣ ತಮ್ಮ ಜಗಳ ಆಡಿದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If siblings quarrel in grief, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅವರಿಗೆ ಶಾಂತವಾಗಿರಿ ಅಂತ ಹೇಳ್ತೀನಿ."
+      a_en: "I would tell them to stay calm."
+  s-5:
+    - q: "ಮೂರನೇ ದಿನ ಹೊಲಕ್ಕೆ ಅಜ್ಜಿ ಏನು ತಂದಿದ್ರು?"
+      q_en: "What did Ajji bring to the field on the third day?"
+      keys: ["ಹಾಲು|halu|milk", "ತುಪ್ಪ|tuppa|ghee"]
+      a: "ಹಾಲು ತುಪ್ಪ ತಂದಿದ್ರು, ತಾತನಿಗೆ ಬಿಡೋಕೆ."
+      a_en: "She brought milk and ghee to offer to Thatha."
+    - q: "ಹಾಲನ್ನ ಮೊದಲು ಯಾರು ಹಾಕಬೇಕು ಅಂತ ಸುರೇಶ್ ಹೇಳಿದ?"
+      q_en: "Who did Suresh say should pour the milk first?"
+      keys: ["ಅವ್ವ|avva|ಅಮ್ಮ|ಅಜ್ಜಿ|amma"]
+      a: "ಮೊದಲು ಅವ್ವ ಹಾಕ್ಲಿ ಅಂತ ಹೇಳಿದ."
+      a_en: "He said Avva should pour first."
+    - q: "ಕಾಗೆ ಮುಟ್ಟಿದ್ರೆ ತೃಪ್ತಿ ಅನ್ನೋ ನಂಬಿಕೆ ನಿಮಗೆ ಇದೆಯಾ?"
+      q_en: "Do you believe a crow touching the offering means satisfaction? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಅದು ಬರೀ ನಂಬಿಕೆ ಅಂತ ನನಗನ್ನಿಸುತ್ತೆ."
+      a_en: "No, I feel it is only a belief."
+  s-6:
+    - q: "ಹನ್ನೊಂದನೇ ದಿನ ಸುರೇಶ್ ಮತ್ತು ಮಹದೇವ ಏನು ಮಾಡಿಸ್ಕೊಂಡಿದ್ರು?"
+      q_en: "What had Suresh and Mahadeva done on the eleventh day?"
+      keys: ["ತಲೆ|tale|ಕೂದಲು|kudalu|ಬೋಳು|bolu|shav|hair"]
+      a: "ಅಪ್ಪನ ಸಂಪ್ರದಾಯದ ಪ್ರಕಾರ ತಲೆ ಬೋಳಿಸ್ಕೊಂಡಿದ್ರು."
+      a_en: "They had their heads shaved as per custom for a father."
+    - q: "ಊಟಕ್ಕೆ ಏನೇನು ಮಾಡಿಸಿದ್ರು?"
+      q_en: "What food was prepared for the feast?"
+      keys: ["ಮುದ್ದೆ|mudde", "ಪಾಯಸ|payasa|ಹೋಳಿಗೆ|holige|ಸಾರು|saru|ಅನ್ನ|anna"]
+      a: "ರಾಗಿ ಮುದ್ದೆ, ಸಾರು, ಅನ್ನ, ಪಾಯಸ, ಹೋಳಿಗೆ ಮಾಡಿಸಿದ್ರು."
+      a_en: "They made ragi mudde, saaru, rice, payasa and holige."
+    - q: "ಇಂಥ ದೊಡ್ಡ ಊಟ ಮಾಡಿಸೋದು ಸರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think such a big feast is right? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಎಲ್ಲರೂ ಸೇರೋದು ಒಳ್ಳೇದು ಅಂತ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "Yes, I feel it is good that everyone gathers."
+  s-7:
+    - q: "ತಗಡಿನ ಪೆಟ್ಟಿಗೆ ಒಳಗೆ ಏನಿತ್ತು?"
+      q_en: "What was inside the tin trunk?"
+      keys: ["ಪೇಪರ್|paper|ಕಾಗದ|ಆರ್‌ಟಿಸಿ|rtc|ದಾಖಲೆ"]
+      a: "ಜಮೀನಿನ ಆರ್‌ಟಿಸಿ, ಸೊಸೈಟಿ ಸಾಲದ ಪೇಪರ್ ಎಲ್ಲಾ ಇತ್ತು."
+      a_en: "There were land RTCs and society loan papers."
+    - q: "ಪೌತಿ ಖಾತೆ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is a pauti khata?"
+      keys: ["ವಾರಸುದಾರ|varasudar|heir", "ಖಾತೆ|khate|khata|ಹೆಸರು|hesaru|name"]
+      a: "ತೀರಿಕೊಂಡೋರ ಖಾತೆ ವಾರಸುದಾರರ ಹೆಸರಿಗೆ ಬರೋದು."
+      a_en: "It is when the dead person's khata comes into the heirs' names."
+    - q: "ಸಾಲ ತೀರಿಸಿದವನಿಗೆ ಜಮೀನಲ್ಲಿ ಹೆಚ್ಚು ಪಾಲು ಸಿಗ್ಬೇಕಾ?"
+      q_en: "Should the one who repaid the loan get a bigger share? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕಾನೂನಲ್ಲಿ ಎಲ್ಲರಿಗೂ ಸಮಾನ ಪಾಲು ಇರುತ್ತೆ."
+      a_en: "No, in law everyone has an equal share."
+  s-8:
+    - q: "ಹಳೇ ಡೈರಿಯಲ್ಲಿ ಎತ್ತುಗಳನ್ನ ಯಾಕೆ ಮಾರಿದ್ರು ಅಂತ ಬರೆದಿತ್ತು?"
+      q_en: "Why did the old diary say the bullocks were sold?"
+      keys: ["ಕಾಲೇಜು|college|ಫೀಸ್|fees|ಸುರೇಶ|suresh"]
+      a: "ಸುರೇಶನ ಕಾಲೇಜು ಫೀಸ್‌ಗೆ ಎತ್ತು ಮಾರಿದ್ರು."
+      a_en: "They sold the bullocks for Suresh's college fees."
+    - q: "2025ರ ನವೆಂಬರ್ ಡೈರಿಯಲ್ಲಿ ತಾತ ಏನು ಬರೆದಿದ್ರು?"
+      q_en: "What did Thatha write in the November 2025 diary entry?"
+      keys: ["ಮಾರಲ್ಲ|marall|ಮಾರೋದಿಲ್ಲ|sell|ಬ್ರೋಕರ್|broker"]
+      a: "ಬ್ರೋಕರ್ ಬಂದಿದ್ದ, ನಾನು ಜಮೀನು ಮಾರಲ್ಲ ಅಂತ ಬರೆದಿದ್ರು."
+      a_en: "A broker came, and he wrote that he will not sell the land."
+    - q: "ತಂದೆಯ ಡೈರಿ ಓದಿ ಮಕ್ಕಳಿಗೆ ಏನನ್ನಿಸಿರಬಹುದು?"
+      q_en: "How might the children feel on reading their father's diary? (your opinion)"
+      keys: []
+      a: "ಅವರಿಗೆ ತುಂಬಾ ದುಃಖ ಮತ್ತು ಹೆಮ್ಮೆ ಅನ್ನಿಸಿರುತ್ತೆ."
+      a_en: "They must feel great sorrow and pride."
+  s-9:
+    - q: "ಹಳ್ಳಿ ಲೆಕ್ಕಿಗನ ಹೆಸರೇನು?"
+      q_en: "What is the village accountant's name?"
+      keys: ["ಸಿದ್ದರಾಜು|siddaraju"]
+      a: "ಹಳ್ಳಿ ಲೆಕ್ಕಿಗನ ಹೆಸರು ಸಿದ್ದರಾಜು."
+      a_en: "The village accountant's name is Siddaraju."
+    - q: "ವಂಶವೃಕ್ಷ ಮಾಡಿಸೋಕೆ ಏನು ಬೇಕು ಅಂತ ಅವರು ಹೇಳಿದ್ರು?"
+      q_en: "What did he say is needed to get the family tree made?"
+      keys: ["ಮರಣ|marana|ಡೆತ್|death|ಸರ್ಟಿಫಿಕೇಟ್|certificate", "ಅಫಿಡವಿಟ್|affidavit"]
+      a: "ಡೆತ್ ಸರ್ಟಿಫಿಕೇಟ್ ಮತ್ತು ಅಫಿಡವಿಟ್ ಬೇಕು ಅಂದ್ರು."
+      a_en: "He said a death certificate and an affidavit are needed."
+    - q: "ಸರ್ಕಾರಿ ಕೆಲಸ ತಡ ಆದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If a government job is delayed, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಆಫೀಸಿಗೆ ಹೋಗಿ ಪದೇ ಪದೇ ಕೇಳ್ತೀನಿ."
+      a_en: "I would go to the office and ask again and again."
+  s-10:
+    - q: "ನಾಡಕಚೇರಿಯಲ್ಲಿ ಅವರ ಟೋಕನ್ ನಂಬರ್ ಎಷ್ಟು?"
+      q_en: "What was their token number at the Nadakacheri?"
+      keys: ["ನಲವತ್ತೇಳು|47|forty"]
+      a: "ಅವರ ಟೋಕನ್ ನಂಬರ್ ನಲವತ್ತೇಳು."
+      a_en: "Their token number was forty-seven."
+    - q: "ಅರ್ಜಿ ತಗೊಂಡು ಎಷ್ಟು ದಿನದಲ್ಲಿ ಸರ್ಟಿಫಿಕೇಟ್ ಕೊಡ್ತಾರೆ ಅಂದ್ರು?"
+      q_en: "In how many days did they say the certificate would be given?"
+      keys: ["ಹದಿನಾಲ್ಕು|14|fourteen|ಹದಿನಾಲ್ಕ"]
+      a: "ಹದಿನಾಲ್ಕು ದಿನದಲ್ಲಿ ಕೊಡ್ತೀವಿ ಅಂದ್ರು."
+      a_en: "They said they would give it in fourteen days."
+    - q: "ಸರ್ಕಾರಿ ಕಚೇರಿಯಲ್ಲಿ ಸಾಲಲ್ಲಿ ಕಾಯೋದು ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do you feel about waiting in a queue in a government office? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ತುಂಬಾ ಬೇಜಾರಾಗುತ್ತೆ, ಆದ್ರೆ ಕಾಯಬೇಕಲ್ವಾ."
+      a_en: "I get very bored, but one has to wait."
+  s-11:
+    - q: "ಮೊದಲ ವಂಶವೃಕ್ಷದಲ್ಲಿ ಯಾರ ಹೆಸರು ಬಿಟ್ಟು ಹೋಗಿತ್ತು?"
+      q_en: "Whose name was missing in the first family tree?"
+      keys: ["ಶೋಭ|shobha"]
+      a: "ಶೋಭಾಳ ಹೆಸರು ಬಿಟ್ಟು ಹೋಗಿತ್ತು."
+      a_en: "Shobha's name had been left out."
+    - q: "ಮಹದೇವ ಅವಳ ಹೆಸರು ಯಾಕೆ ಬರೆದಿರಲಿಲ್ಲ?"
+      q_en: "Why had Mahadeva not written her name?"
+      keys: ["ಮದುವೆ|maduve|married|wedding", "ರೇಷನ್|ration|ಕಾರ್ಡ್|card"]
+      a: "ರೇಷನ್ ಕಾರ್ಡಲ್ಲಿ ಇರಲಿಲ್ಲ, ಮದುವೆ ಆದ ಹೆಣ್ಣಿಗೆ ಪಾಲಿಲ್ಲ ಅಂದ."
+      a_en: "She was not on the ration card; he said a married daughter has no share."
+    - q: "ಮದುವೆ ಆದ ಮಗಳಿಗೂ ಆಸ್ತಿಯಲ್ಲಿ ಪಾಲು ಇರಬೇಕು ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think a married daughter should also get a share? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮಗ ಮಗಳು ಇಬ್ರಿಗೂ ಸಮಾನ ಪಾಲು ಇರಬೇಕು."
+      a_en: "Yes, son and daughter should both have an equal share."
+  s-12:
+    - q: "ಸ್ಪಾಟ್ ಮಹಜರ್ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is a spot mahazar?"
+      keys: ["ಜಮೀನು|jamin|ಹೊಲ|land|field", "ಬರೆ|bare|ಪರಿಶೀಲ|inspect|write|record"]
+      a: "ಅಧಿಕಾರಿ ಜಮೀನಿಗೆ ಬಂದು ಎಲ್ಲಾ ನೋಡಿ ಬರ್ಕೊಳ್ಳೋದು."
+      a_en: "The officer comes to the land, sees everything and records it."
+    - q: "ಮಹದೇವ ಲಿಖಿತ ಆಕ್ಷೇಪಣೆ ಯಾಕೆ ಕೊಡ್ತೀನಿ ಅಂದ?"
+      q_en: "Why did Mahadeva say he would give a written objection?"
+      keys: ["ಇಪ್ಪತ್ತು|20|twenty|ವರ್ಷ|varsha|year", "ತಾತ|ಅಪ್ಪ|appa|father|ಮಾತು|word"]
+      a: "ತಾನು ಇಪ್ಪತ್ತು ವರ್ಷ ಬೇಸಾಯ ಮಾಡಿದ್ದೀನಿ, ಅಪ್ಪ ಮಾತು ಕೊಟ್ಟಿದ್ರು ಅಂತ."
+      a_en: "Because he farmed twenty years and Appa gave his word."
+    - q: "ಹೊಲದಲ್ಲಿ ಇಪ್ಪತ್ತು ವರ್ಷ ದುಡಿದವನಿಗೆ ಹೆಚ್ಚು ಹಕ್ಕು ಇರಬೇಕಾ?"
+      q_en: "Should one who worked twenty years on the land have more right? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಗೌರವ ಸಿಗಬೇಕು, ಆದ್ರೆ ಕಾನೂನು ಮುಖ್ಯ."
+      a_en: "He should get some credit, but the law matters."
+  s-13:
+    - q: "ತಹಶೀಲ್ದಾರ್ ಮೇಡಂ ಪ್ರಕಾರ ಖಾತೆ ಯಾರ ಹೆಸರಿಗೆ ಬರುತ್ತೆ?"
+      q_en: "According to the Tahsildar, in whose names will the khata come?"
+      keys: ["ನಾಲ್ಕು|4|four|ಎಲ್ಲರ|ellara|all", "ಹೆಂಡತಿ|ಮಕ್ಕಳ|makkal|children"]
+      a: "ತಾತನ ಹೆಂಡತಿ ಮತ್ತು ಮೂರು ಮಕ್ಕಳು, ನಾಲ್ಕು ಜನದ ಹೆಸರಿಗೆ."
+      a_en: "In the names of the wife and three children, four people."
+    - q: "ಆರ್ಡರ್ ಕಾಪಿ ಎಷ್ಟು ದಿನದಲ್ಲಿ ಸಿಗುತ್ತೆ?"
+      q_en: "In how many days will the order copy be available?"
+      keys: ["ಹದಿನೈದು|15|fifteen"]
+      a: "ಹದಿನೈದು ದಿನದಲ್ಲಿ ಸಿಗುತ್ತೆ."
+      a_en: "It will be available in fifteen days."
+    - q: "ಮಹದೇವನ ಬೇಸಾಯದ ಕೆಲಸಕ್ಕೆ ಏನಾದ್ರೂ ಮನ್ನಣೆ ಕೊಡಬೇಕಾ?"
+      q_en: "Should Mahadeva's farm work get some recognition? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅವನ ದುಡಿಮೆಗೆ ಬೆಲೆ ಸಿಗಲೇಬೇಕು."
+      a_en: "Yes, his labour must be valued."
+  s-14:
+    - q: "ತಾಲೂಕು ಆಫೀಸ್ ಮೆಟ್ಟಿಲ ಮೇಲೆ ಶೋಭಾ ಏನು ಹೇಳಿದಳು?"
+      q_en: "What did Shobha say on the steps of the taluk office?"
+      keys: ["ಗೆದ್ದ|gedd|won|ಯಾರೂ|yaru|nobody"]
+      a: "ಇವತ್ತು ಯಾರೂ ಗೆದ್ದಿಲ್ಲ ಅಂತ ಹೇಳಿದಳು."
+      a_en: "She said nobody won today."
+    - q: "ಹಿರಿಯರ ಮುಂದೆ ಕೂತು ಎಲ್ಲಿ ಮಾತಾಡೋದು ಅಂತ ಸುರೇಶ್ ಹೇಳಿದ?"
+      q_en: "Where did Suresh say they should sit and talk before the elders?"
+      keys: ["ಅರಳಿ|arali|peepul|ಕಟ್ಟೆ|katte|platform"]
+      a: "ಅರಳಿ ಮರದ ಕಟ್ಟೆ ಮೇಲೆ ಕೂತು ಮಾತಾಡೋಣ ಅಂದ."
+      a_en: "He said let's sit and talk on the platform under the peepul tree."
+    - q: "ಮನೆ ಜಗಳ ಬಗೆಹರಿಸೋಕೆ ಕೋರ್ಟ್ ಒಳ್ಳೇದಾ, ಮಾತುಕತೆ ಒಳ್ಳೇದಾ?"
+      q_en: "To settle a family quarrel, is court better or talking? (your opinion)"
+      keys: []
+      a: "ಮಾತುಕತೆ ಒಳ್ಳೇದು, ಕೋರ್ಟ್ ಬೇಜಾರಾಗುತ್ತೆ."
+      a_en: "Talking is better; court is tiring."
+  s-15:
+    - q: "ಆ ಸಂಜೆ ಆಕಾಶದಲ್ಲಿ ಏನು ಆಗ್ತಿತ್ತು?"
+      q_en: "What was happening in the sky that evening?"
+      keys: ["ಗ್ರಹಣ|grahana|eclipse|ಚಂದ್ರ|chandra|moon"]
+      a: "ಹುಣ್ಣಿಮೆ ದಿನ ಚಂದ್ರ ಗ್ರಹಣ ಆಗ್ತಿತ್ತು."
+      a_en: "There was a lunar eclipse on the full-moon day."
+    - q: "ಮೀನಾ ಮಹದೇವನಿಗೆ ಏನು ಕೇಳ್ಕೊಂಡ್ಲು?"
+      q_en: "What did Meena ask of Mahadeva?"
+      keys: ["ಕೋಪ|kopa|anger|ಸಿಟ್ಟು|sittu"]
+      a: "ಕೋಪದಲ್ಲಿ ಮಾತಾಡಬೇಡ ಅಂತ ಕೇಳ್ಕೊಂಡ್ಲು."
+      a_en: "She asked him not to speak in anger."
+    - q: "ಕುಟುಂಬದ ಜಗಳದಲ್ಲಿ ಹಿರಿಯರ ಮಾತು ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important are elders' words in a family quarrel? (your opinion)"
+      keys: []
+      a: "ಹಿರಿಯರ ಮಾತು ತುಂಬಾ ಮುಖ್ಯ ಅಂತ ನನಗನ್ನಿಸುತ್ತೆ."
+      a_en: "I feel elders' words are very important."
+  s-16:
+    - q: "ಅರಳಿ ಕಟ್ಟೆ ಮೇಲೆ ಹಿರಿಯರು ತಮ್ಮನ್ನ ತಾವು ಏನು ಅಂತ ಹೇಳ್ಕೊಂಡ್ರು?"
+      q_en: "What did the elders on the platform say they were (and were not)?"
+      keys: ["ಕೋರ್ಟ್|court|ನ್ಯಾಯಾಲಯ", "ಪಂಚ|pancha|ಹಿರಿಯ|elder"]
+      a: "ನಾವು ಕೋರ್ಟ್ ಅಲ್ಲ, ಹಿರಿಯರ ಪಂಚಾಯ್ತಿ ಅಂದ್ರು."
+      a_en: "They said we are not a court, we are a council of elders."
+    - q: "ಮಹದೇವ ತನ್ನ ವಾದದಲ್ಲಿ ಯಾವ ಘೋಷಣೆ ಹೇಳಿದ?"
+      q_en: "Which slogan did Mahadeva quote in his argument?"
+      keys: ["ಉಳುವವ|uluvava|tiller|ಭೂಮಿ|bhumi|land"]
+      a: "ಉಳುವವನೇ ಭೂಮಿಯ ಒಡೆಯ ಅಂತ ಹೇಳಿದ."
+      a_en: "He said the tiller is the owner of the land."
+    - q: "ಹಳ್ಳಿ ಹಿರಿಯರ ಪಂಚಾಯ್ತಿ ನ್ಯಾಯ ಕೊಡಬಹುದು ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think a village elders' council can give justice? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಮಟ್ಟಿಗೆ ಹೌದು, ಆದ್ರೆ ಕಾನೂನು ಕೂಡ ಬೇಕು."
+      a_en: "To some extent yes, but law is needed too."
+  s-17:
+    - q: "ಶೋಭಾ ಯಾವ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ತೀರ್ಪು ಹೇಳಿದಳು?"
+      q_en: "Which Supreme Court judgment did Shobha mention?"
+      keys: ["ವಿನೀತಾ|vineeta|ಶರ್ಮ|sharma", "2020|ಇಪ್ಪತ್ತು"]
+      a: "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತರ ವಿನೀತಾ ಶರ್ಮಾ ತೀರ್ಪು."
+      a_en: "The 2020 Vineeta Sharma judgment."
+    - q: "ಹೊಲದ ಬದಲು ಶೋಭಾ ಮಹದೇವನಿಗೆ ಏನು ಕೊಡಿ ಅಂದಳು?"
+      q_en: "What did Shobha ask Mahadeva to give instead of land?"
+      keys: ["ಕಂತು|kantu|instalment|ಹಣ|hana|money|ದುಡ್ಡು"]
+      a: "ಕಂತಿನಲ್ಲಿ ಹಣ ಕೊಡಿ ಅಂದಳು."
+      a_en: "She said give money in instalments."
+    - q: "ಮಹದೇವ ಮತ್ತು ಶೋಭಾ ಇಬ್ರಲ್ಲಿ ಯಾರ ವಾದ ನಿಮಗೆ ಸರಿ ಅನ್ನಿಸ್ತು?"
+      q_en: "Whose argument seemed right to you, Mahadeva's or Shobha's? (your opinion)"
+      keys: []
+      a: "ಇಬ್ರದೂ ಸ್ವಲ್ಪ ಸರಿ ಇದೆ ಅಂತ ನನಗನ್ನಿಸ್ತು."
+      a_en: "I felt both are a little right."
+  s-18:
+    - q: "ಶೋಭಾ ತನ್ನ ಮದುವೆ ಆದ್ಮೇಲೆ ಮೂರು ವರ್ಷ ಏನು ಮಾಡಿದಳು?"
+      q_en: "What did Shobha do for three years after her wedding?"
+      keys: ["ಓದು|odu|ಕಲಿ|study|ನರ್ಸಿಂಗ್|nursing|ಕೋರ್ಸ್|course"]
+      a: "ಮೂರು ವರ್ಷ ಕಷ್ಟಪಟ್ಟು ನರ್ಸಿಂಗ್ ಓದು ಮುಗಿಸಿದಳು."
+      a_en: "She struggled for three years to finish her nursing studies."
+    - q: "ಮಹದೇವ ಆಗ ಯಾವ ಕಂತು ಕಟ್ತಿದ್ದ?"
+      q_en: "Which instalments was Mahadeva paying back then?"
+      keys: ["ಸಾಲ|saal|loan|ಕಂತು|kantu", "ಮದುವೆ|maduve|wedding"]
+      a: "ಶೋಭಾಳ ಮದುವೆ ಸಾಲದ ಕಂತು ಕಟ್ತಿದ್ದ."
+      a_en: "He was paying instalments on Shobha's wedding loan."
+    - q: "ಹಳೇ ನೋವನ್ನ ಮಾತಾಡಿ ಬಗೆಹರಿಸಿಕೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to settle old hurts by talking? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡಿದ್ರೆ ಹಗುರ ಆಗುತ್ತೆ."
+      a_en: "Yes, speaking openly makes one feel lighter."
+  s-19:
+    - q: "ಅವ್ವನ ಒಂದೇ ಆಸೆ ಏನು?"
+      q_en: "What was Avva's only wish?"
+      keys: ["ಬದುಕಿರೋವರೆಗೆ|ಬದುಕಿ|alive|ಮನೆ|mane|ಜಮೀನು|land", "ಒಡೆ|ode|ಭಾಗ|split|divide"]
+      a: "ನಾನು ಬದುಕಿರೋವರೆಗೆ ಮನೆ ಜಮೀನು ಒಡೆಯಬಾರದು."
+      a_en: "As long as I live, the house and land must not be split."
+    - q: "ಶೋಭಾ ಮುಂದೆ ಏನು ಮಾಡ್ತೀನಿ ಅಂದಳು?"
+      q_en: "What did Shobha say she would do next?"
+      keys: ["ಒಂದು ತಿಂಗಳು|ತಿಂಗಳು|tingalu|month", "ಲಾಯರ್|lawyer|ವಕೀಲ"]
+      a: "ಒಂದು ತಿಂಗಳು ಕಾಯ್ತೀನಿ, ಆಮೇಲೆ ಲಾಯರ್ ನೋಡ್ತೀನಿ ಅಂದಳು."
+      a_en: "She said she would wait a month, then see a lawyer."
+    - q: "ತಾಯಿ ಬದುಕಿರೋವರೆಗೆ ಆಸ್ತಿ ಒಡೆಯಬಾರದು ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Is it right not to split property while the mother lives? (your opinion)"
+      keys: []
+      a: "ಒಂದು ಲೆಕ್ಕದಲ್ಲಿ ಸರಿ, ಆದ್ರೆ ಎಲ್ರೂ ಒಪ್ಪಬೇಕು."
+      a_en: "In one way yes, but everyone must agree."
+  s-20:
+    - q: "ದಲ್ಲಾಳಿ ಹೆಸರೇನು, ಅವನು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದ?"
+      q_en: "What was the broker's name and where was he from?"
+      keys: ["ಮಂಜುನಾಥ|manjunath", "ಮದ್ದೂರು|maddur"]
+      a: "ಅವನ ಹೆಸರು ಮಂಜುನಾಥ, ಮದ್ದೂರಿಂದ ಬಂದಿದ್ದ."
+      a_en: "His name was Manjunath, he came from Maddur."
+    - q: "ದಲ್ಲಾಳಿ ಒಂದು ಎಕರೆ ತರಿ ಜಮೀನಿಗೆ ಎಷ್ಟು ಬೆಲೆ ಹೇಳಿದ?"
+      q_en: "What price per acre did the broker quote for the wet land?"
+      keys: ["ಐವತ್ತೈದು|55|fifty-five|ಐವತ್ತ"]
+      a: "ಒಂದು ಎಕರೆಗೆ ಐವತ್ತೈದು ಲಕ್ಷ ಹೇಳಿದ."
+      a_en: "He quoted fifty-five lakh an acre."
+    - q: "ಅಷ್ಟು ದೊಡ್ಡ ಬೆಲೆ ಬಂದ್ರೆ ನೀವು ಜಮೀನು ಮಾರ್ತೀರಾ?"
+      q_en: "If such a big price came, would you sell the land? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಜಮೀನು ನಮ್ ಕುಟುಂಬದ ಬೇರು, ಮಾರಲ್ಲ."
+      a_en: "No, land is our family's root; I would not sell."
+  s-21:
+    - q: "ಮೀನಾ ಮಾಳಿಗೆ ಮೇಲೆ ಏನು ಮಾಡಿದಳು?"
+      q_en: "What did Meena do on the roof?"
+      keys: ["ಲೆಕ್ಕ|lekka|numbers|calculat"]
+      a: "ಭಾವನೆ ಬದಿಗಿಟ್ಟು ಲೆಕ್ಕ ಹಾಕಿ ನೋಡಿದಳು."
+      a_en: "She set feelings aside and worked out the numbers."
+    - q: "ಜಮೀನು ಮಾರಿದ್ರೆ ಅವ್ವ ಎಲ್ಲಿರ್ತಾರೆ ಅನ್ನೋ ಪ್ರಶ್ನೆ ಯಾರು ಕೇಳಿದ್ರು?"
+      q_en: "Who raised the question of where Avva would live if the land went?"
+      keys: ["ಸುರೇಶ|suresh"]
+      a: "ಸುರೇಶ್ ಕೇಳಿದ, ಅವ್ವ ಎಲ್ಲಿರ್ತಾರೆ ಅಂತ."
+      a_en: "Suresh asked where Avva would live."
+    - q: "ದುಡ್ಡಿನ ಲೆಕ್ಕ ಬಿಟ್ಟು ಭಾವನೆ ಮುಖ್ಯ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you feel feelings matter beyond money numbers? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಎಲ್ಲಾ ಲೆಕ್ಕದಲ್ಲಿ ಹೇಳೋಕೆ ಆಗಲ್ಲ."
+      a_en: "Yes, not everything can be put in numbers."
+  s-22:
+    - q: "ಮಹದೇವ ಕೋಪ ಮಾಡ್ಕೊಂಡಿದ್ದು ಯಾಕೆ?"
+      q_en: "Why did Mahadeva get angry?"
+      keys: ["ಮಂಜುನಾಥ|manjunath|ದಲ್ಲಾಳಿ|broker|ಕಾರ್|car", "ಮನೆ|mane|ಬಂದ"]
+      a: "ದಲ್ಲಾಳಿ ಮಂಜುನಾಥ ಮನೆಗೆ ಬಂದಿದ್ದ, ಅದಕ್ಕೆ ಕೋಪ."
+      a_en: "The broker Manjunath had come to the house, hence the anger."
+    - q: "ಮಹದೇವ ಶೋಭಾಗೆ ಫೋನ್ ಮಾಡಿ ಏನು ಕೇಳಿದ?"
+      q_en: "What did Mahadeva ask Shobha when he phoned?"
+      keys: ["ಗಂಡ|ganda|husband", "ದಲ್ಲಾಳಿ|broker|ಫೋನ್|phone"]
+      a: "ನಿನ್ ಗಂಡ ದಲ್ಲಾಳಿಗೆ ಫೋನ್ ಮಾಡಿದ್ದು ಯಾಕೆ ಅಂತ ಕೇಳಿದ."
+      a_en: "He asked why her husband phoned the broker."
+    - q: "ಕೋಪ ಬಂದಾಗ ನೀವು ಹೇಗೆ ಶಾಂತ ಆಗ್ತೀರಾ?"
+      q_en: "How do you calm down when anger comes? (your opinion)"
+      keys: []
+      a: "ನಾನು ಸ್ವಲ್ಪ ಹೊತ್ತು ಹೊರಗೆ ನಡೆದಾಡ್ತೀನಿ."
+      a_en: "I walk outside for a while."
+  s-23:
+    - q: "ಶೋಭಾ ಯಾವ ವಕೀಲರ ಹತ್ರ ಹೋದಳು?"
+      q_en: "Which lawyer did Shobha go to?"
+      keys: ["ನಾಗೇಂದ್ರ|nagendra"]
+      a: "ಅವಳು ವಕೀಲ ನಾಗೇಂದ್ರ ಅವರ ಹತ್ರ ಹೋದಳು."
+      a_en: "She went to Advocate Nagendra."
+    - q: "ಪಾಲು ದಾವೆಯಲ್ಲಿ ಅವ್ವನ ಹೆಸರು ಯಾಕೆ ಇರುತ್ತೆ?"
+      q_en: "Why does Avva's name come in the partition suit?"
+      keys: ["ಪ್ರತಿವಾದಿ|prativadi|defendant|ಪಾರ್ಟಿ|party|ಸಹ ಮಾಲೀಕ|co-owner|ಪಾಲು|share"]
+      a: "ಎಲ್ಲಾ ಪಾಲುದಾರರೂ ಪ್ರತಿವಾದಿ ಆಗಬೇಕು, ಅದಕ್ಕೆ."
+      a_en: "Because every co-owner must be a defendant."
+    - q: "ಶೋಭಾ ಕೊನೆಗೆ ವಕಾಲತ್ತಿಗೆ ಸಹಿ ಮಾಡಿದ್ದು ಸರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think Shobha was right to sign finally? (your opinion)"
+      keys: []
+      a: "ಗೊತ್ತಿಲ್ಲ, ಮೊದಲು ಮಾತಾಡಿ ನೋಡಬೇಕಿತ್ತು ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "Not sure; I think she should have tried talking first."
+  s-24:
+    - q: "ಕೋರ್ಟ್ ಸಮನ್ಸ್ ಯಾರ ಹೆಸರಲ್ಲಿ ಬಂತು?"
+      q_en: "In whose names did the court summons come?"
+      keys: ["ಅವ್ವ|avva|ಅಮ್ಮ|ಮಹದೇವ|mahadeva|ಸುರೇಶ"]
+      a: "ಅವ್ವ, ಸುರೇಶ್, ಮಹದೇವ ಮೂರೂ ಜನರ ಹೆಸರಲ್ಲಿ ಬಂತು."
+      a_en: "It came in the names of Avva, Suresh and Mahadeva."
+    - q: "ಹಾಜರಾಗದಿದ್ರೆ ಏನಾಗುತ್ತೆ ಅಂತ ಸುರೇಶ್ ಹೇಳಿದ?"
+      q_en: "What did Suresh say would happen if they did not attend?"
+      keys: ["ಇಲ್ಲದೆ|illade|ನಮ್ಮ|without|ex|ಏಕಪಕ್ಷೀಯ|ನಡೆಸ|run"]
+      a: "ನಾವಿಲ್ದೆ ಕೇಸ್ ನಡೆಸ್ತಾರೆ ಅಂತ ಹೇಳಿದ."
+      a_en: "He said they would run the case without them."
+    - q: "ಮನೆಯವರ ಮೇಲೆ ಕೇಸ್ ಹಾಕೋದು ಸರಿ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think filing a case against family is right? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕೊನೇ ದಾರಿ ಆಗಿರಬೇಕು ಅದು."
+      a_en: "No, that should be the last resort."
+  s-25:
+    - q: "ರಾತ್ರಿ ಅವ್ವ ಮೊದಲು ಶೋಭಾಗೆ ಏನು ಕೇಳಿದ್ರು?"
+      q_en: "What did Avva first ask Shobha that night?"
+      keys: ["ಊಟ|oota|ಉಂಡ|eaten|meal"]
+      a: "ಮೊದಲು ಊಟ ಆಯ್ತಾ ಅಂತ ಕೇಳಿದ್ರು."
+      a_en: "She first asked whether she had eaten."
+    - q: "ಮಹದೇವ ದನದ ಕೊಟ್ಟಿಗೇಲಿ ಯಾಕೆ ಕೂತಿದ್ದ?"
+      q_en: "Why was Mahadeva sitting in the cattle shed?"
+      keys: ["ದನ|dana|cow|ಮಾತಾಡ|talk|ಬೇಜಾರ|upset|ಚಿಂತೆ|worry"]
+      a: "ಮನಸ್ಸಿಗೆ ಬೇಜಾರಾಗಿ ದನಗಳ ಜೊತೆ ಮಾತಾಡ್ತಿದ್ದ."
+      a_en: "He was upset and talking to the cows."
+    - q: "ಮನಸ್ಸು ಭಾರ ಆದಾಗ ನೀವು ಯಾರ ಜೊತೆ ಮಾತಾಡ್ತೀರಾ?"
+      q_en: "When your heart is heavy, whom do you talk to? (your opinion)"
+      keys: []
+      a: "ನಾನು ನಮ್ ಅಮ್ಮನ ಜೊತೆ ಮಾತಾಡ್ತೀನಿ."
+      a_en: "I talk to my mother."
+  s-26:
+    - q: "ಕೋರ್ಟ್ ಹೊರಗೆ ಅವ್ವ ರೊಟ್ಟಿಯನ್ನ ಹೇಗೆ ಹಂಚಿದ್ರು?"
+      q_en: "How did Avva share the rotti outside the court?"
+      keys: ["ಮೂರು|mooru|three", "ತುಂಡು|tundu|piece|ಭಾಗ"]
+      a: "ಕೊನೇ ರೊಟ್ಟಿಯನ್ನ ಮೂರು ತುಂಡು ಮಾಡಿ ಕೊಟ್ರು."
+      a_en: "She tore the last rotti into three pieces and gave them."
+    - q: "ಮುಂದಿನ ಕೋರ್ಟ್ ದಿನಾಂಕ ಯಾವಾಗ?"
+      q_en: "When is the next court date?"
+      keys: ["ಆಗಸ್ಟ್|august|ಹದಿನಾಲ್ಕ|14|fourteen"]
+      a: "ಆಗಸ್ಟ್ ಹದಿನಾಲ್ಕನೇ ತಾರೀಖು."
+      a_en: "The fourteenth of August."
+    - q: "ಅವ್ವ ಮಕ್ಕಳನ್ನ ಒಟ್ಟಿಗೆ ಕೂರಿಸಿದ್ದು ನಿಮಗೆ ಹೇಗನ್ನಿಸ್ತು?"
+      q_en: "How did you feel about Avva seating her children together? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ತುಂಬಾ ಭಾವುಕ ಅನ್ನಿಸ್ತು."
+      a_en: "I felt very emotional."
+  s-27:
+    - q: "ಸುರೇಶ್ ಈಗ ಏನು ಮಾಡೋಕೆ ಶುರು ಮಾಡಿದ?"
+      q_en: "What did Suresh begin to do now?"
+      keys: ["ಶನಿವಾರ|shanivara|saturday|ವಾರಾಂತ್ಯ|weekend", "ಹೊಲ|ಜಮೀನು|field|ಬೇಸಾಯ|farm"]
+      a: "ಪ್ರತಿ ಶನಿವಾರ ಭಾನುವಾರ ಹೊಲದಲ್ಲಿ ಕೆಲಸ ಮಾಡಕ್ಕೆ ಶುರು ಮಾಡಿದ."
+      a_en: "He began working in the field every Saturday and Sunday."
+    - q: "ಕೂಳೆ ಕಬ್ಬು ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is koole kabbu?"
+      keys: ["ಕಬ್ಬು|kabbu|cane", "ಬುಡ|buda|stump|ಚಿಗುರು|chiguru|sprout"]
+      a: "ಕಬ್ಬು ಕಟಾವಾದ ಮೇಲೆ ಬುಡದಿಂದ ಮತ್ತೆ ಚಿಗುರೋದು."
+      a_en: "Cane that sprouts again from the stump after cutting."
+    - q: "ವಾರಾಂತ್ಯದಲ್ಲಿ ಹೊಲದಲ್ಲಿ ಕೆಲಸ ಮಾಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Would you like to do farm work on weekends? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಒಂದು ಸಲ ಪ್ರಯತ್ನ ಮಾಡಿ ನೋಡ್ತೀನಿ."
+      a_en: "Yes, I would try it once."
+  s-28:
+    - q: "ಕಾರ್ಖಾನೆ ಫೀಲ್ಡ್ ಆಫೀಸರ್ ಹೆಸರೇನು?"
+      q_en: "What is the factory field officer's name?"
+      keys: ["ಪ್ರದೀಪ|pradeep"]
+      a: "ಅವರ ಹೆಸರು ಪ್ರದೀಪ್."
+      a_en: "His name is Pradeep."
+    - q: "ಕಬ್ಬು ಕಟಾವು ಯಾವಾಗ ಅಂತ ಅವರು ಹೇಳಿದ್ರು?"
+      q_en: "When did he say the cane would be harvested?"
+      keys: ["ಅಕ್ಟೋಬರ್|october", "ಕೊನೆ|kone|last"]
+      a: "ಅಕ್ಟೋಬರ್ ಕೊನೇ ವಾರ ಕಟಾವು ಮಾಡ್ತೀವಿ ಅಂದ್ರು."
+      a_en: "He said the harvest would be in the last week of October."
+    - q: "ರೈತರಿಗೆ ದುಡ್ಡು ತಡವಾಗಿ ಬಂದ್ರೆ ಏನು ಮಾಡಬೇಕು?"
+      q_en: "If farmers' payment comes late, what should be done? (your opinion)"
+      keys: []
+      a: "ರೈತರು ಒಟ್ಟಿಗೆ ಸೇರಿ ಕೇಳಬೇಕು."
+      a_en: "Farmers should gather together and ask."
+  s-29:
+    - q: "ಆಗಸ್ಟ್ ಹದಿನಾಲ್ಕಕ್ಕೆ ಕೋರ್ಟ್‌ನಲ್ಲಿ ಏನಾಯ್ತು?"
+      q_en: "What happened in court on 14 August?"
+      keys: ["ಮುಂದೂಡ|mundud|adjourn|ಮುಂದಕ್ಕೆ"]
+      a: "ಕೇಸ್ ಮುಂದೂಡಿದ್ರು, ಏನೂ ಆಗ್ಲಿಲ್ಲ."
+      a_en: "The case was adjourned; nothing happened."
+    - q: "ರಾತ್ರಿ ಎರಡು ಗಂಟೆಗೆ ಅಣ್ಣ ತಮ್ಮ ಏನು ಮಾಡ್ತಿದ್ರು?"
+      q_en: "What were the brothers doing at two in the night?"
+      keys: ["ನೀರು|neeru|water|ಹರಿಸ|ಕಾಲುವೆ|canal|ಬದು|bund"]
+      a: "ಹೊಲಕ್ಕೆ ನೀರು ಹರಿಸ್ತಿದ್ರು, ಬದು ಒಡೆದಿತ್ತು."
+      a_en: "They were watering the field; a bund had broken."
+    - q: "ಕೋರ್ಟ್ ಬದಲು ಲೋಕ ಅದಾಲತ್‌ಗೆ ಹೋಗೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is going to Lok Adalat better than court? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅಲ್ಲಿ ಬೇಗ ಮತ್ತು ಸ್ನೇಹದಿಂದ ಬಗೆಹರಿಯುತ್ತೆ."
+      a_en: "Yes, things settle quickly and amicably there."
+  s-30:
+    - q: "ಮಹದೇವ ಹಾಲು ಕರೆಯೋಕೆ ಮೊದಲು ಏನು ಮಾಡು ಅಂದ?"
+      q_en: "What did Mahadeva say to do first before milking?"
+      keys: ["ಕರು|karu|calf", "ಕುಡಿ|kudi|drink"]
+      a: "ಮೊದಲು ಕರು ಸ್ವಲ್ಪ ಹಾಲು ಕುಡೀಲಿ ಅಂದ."
+      a_en: "He said first let the calf drink a little."
+    - q: "ರಕ್ಷಿತ್ ಕರುವಿಗೆ ಏನು ಹೆಸರಿಟ್ಟ?"
+      q_en: "What name did Rakshith give the calf?"
+      keys: ["ಕಾವೇರಿ|kaveri"]
+      a: "ಕರುವಿಗೆ ಕಾವೇರಿ ಅಂತ ಹೆಸರಿಟ್ಟ."
+      a_en: "He named the calf Kaveri."
+    - q: "ನಿಮಗೆ ಹಸುವಿನ ಹಾಲು ಕರೆಯೋಕೆ ಬರುತ್ತಾ?"
+      q_en: "Do you know how to milk a cow? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಆದ್ರೆ ಕಲೀಬೇಕು ಅಂತ ಆಸೆ ಇದೆ."
+      a_en: "No, but I would like to learn."
+  s-31:
+    - q: "ಕಬ್ಬು ಕಟಾವಿಗೆ ಯಾವ ಯಂತ್ರ ಬಂದಿತ್ತು?"
+      q_en: "What machine came for the cane harvest?"
+      keys: ["ಹಾರ್ವೆಸ್ಟರ್|harvester|ಯಂತ್ರ|yantra|machine"]
+      a: "ಒಂದು ಕೋಟಿ ಬೆಲೆಯ ಕಬ್ಬು ಕಟಾವು ಯಂತ್ರ ಬಂದಿತ್ತು."
+      a_en: "A one-crore cane-cutting machine came."
+    - q: "ತೂಕದ ಸೇತುವೆ ಹತ್ರ ಅವರು ಎಷ್ಟು ಗಂಟೆ ಕಾದ್ರು?"
+      q_en: "How many hours did they wait at the weighbridge?"
+      keys: ["ಐದು|5|five"]
+      a: "ಐದು ಗಂಟೆ ಸಾಲಲ್ಲಿ ಕಾದ್ರು."
+      a_en: "They waited five hours in the line."
+    - q: "ಕಬ್ಬಿಗೆ ಒಂದು ವರ್ಷ ಕಾಯೋದು ಕಷ್ಟ ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you feel waiting a whole year for cane is hard? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ರೈತರಿಗೆ ತುಂಬಾ ತಾಳ್ಮೆ ಬೇಕು."
+      a_en: "Yes, farmers need a lot of patience."
+  s-32:
+    - q: "ಕಬ್ಬಿನ ದುಡ್ಡು ಬ್ಯಾಂಕಿಗೆ ಯಾವಾಗ ಬಂತು, ಎಷ್ಟು?"
+      q_en: "When did the cane money reach the bank, and how much?"
+      keys: ["ಮೂರು ಲಕ್ಷ|3|ಎಂಭತ್ತೆರಡು|382|lakh"]
+      a: "ಮೂರು ಲಕ್ಷದ ಎಂಭತ್ತೆರಡು ಸಾವಿರ ರೂಪಾಯಿ ಬಂತು."
+      a_en: "Three lakh eighty-two thousand rupees came."
+    - q: "ಮುಂದಿನ ಶುಕ್ರವಾರ ಕೋರ್ಟಲ್ಲಿ ಏನು ಕೊಡ್ತಾರೆ?"
+      q_en: "What will they give in court next Friday?"
+      keys: ["ಜಂಟಿ|janti|joint|ಅರ್ಜಿ|arji|application"]
+      a: "ಎಲ್ರೂ ಸೇರಿ ಜಂಟಿ ಅರ್ಜಿ ಕೊಡ್ತಾರೆ."
+      a_en: "They will all give a joint application."
+    - q: "ದುಡ್ಡು ಬಂದ್ರೆ ಮೊದಲು ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If money came, what would you do first? (your opinion)"
+      keys: []
+      a: "ಮೊದಲು ಸಾಲ ತೀರಿಸ್ತೀನಿ."
+      a_en: "I would repay the loan first."
+  s-33:
+    - q: "ಜಾತ್ರೆ ಯಾವ ದೇವಿಯದು?"
+      q_en: "Which goddess's festival was it?"
+      keys: ["ಬೆಟ್ಟದಮ್ಮ|bettadamma"]
+      a: "ಬೆಟ್ಟದಮ್ಮ ದೇವಿಯ ಜಾತ್ರೆ."
+      a_en: "The festival of Goddess Bettadamma."
+    - q: "ರಥದ ಮೇಲೆ ಜನ ಯಾಕೆ ಬಾಳೆಹಣ್ಣು ಎಸೀತಾರೆ?"
+      q_en: "Why do people throw bananas at the chariot?"
+      keys: ["ಹರಕೆ|harake|vow|ಹೇಳ್ಕೊಂಡ|ದವನ|davana"]
+      a: "ಹರಕೆ ಹೊತ್ತವರು ದೇವಿಗೆ ಹಣ್ಣು ಎಸೀತಾರೆ."
+      a_en: "People who made vows throw fruit to the Goddess."
+    - q: "ಜಾತ್ರೆಗೆ ಹೋಗೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like going to a village fair? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಜಾತ್ರೇಲಿ ತುಂಬಾ ಖುಷಿ ಇರುತ್ತೆ."
+      a_en: "Yes, a fair is a lot of fun."
+  s-34:
+    - q: "ಮಹದೇವ ಕೆಂಡ ಹಾಯ್ದಿದ್ದು ಯಾವಾಗ?"
+      q_en: "When had Mahadeva walked over the embers?"
+      keys: ["ಎರಡು ಸಾವಿರದ ಆರು|2006|ಕಾಲು|kalu|leg|ಮುರಿ"]
+      a: "ಅಪ್ಪನ ಕಾಲು ಮುರಿದಾಗ, ಎರಡು ಸಾವಿರದ ಆರರಲ್ಲಿ."
+      a_en: "In 2006, when Appa broke his leg."
+    - q: "ಶೋಭಾ ಹದಿನಾರು ವರ್ಷ ಜಾತ್ರೆಗೆ ಯಾಕೆ ಬರಲಿಲ್ಲ?"
+      q_en: "Why did Shobha not come to the fair for sixteen years?"
+      keys: ["ರಜೆ|raje|leave|ಬೇಜಾರು|bejaru|hurt|ಕೋಪ"]
+      a: "ಮೊದಲು ರಜೆ ಸಿಗಲಿಲ್ಲ, ಆಮೇಲೆ ಮನಸ್ಸಿಗೆ ಬೇಜಾರಾಯ್ತು."
+      a_en: "First she got no leave, then she felt hurt."
+    - q: "ಬೆಂಕಿ ಮೇಲೆ ನಡೆಯೋದು ಧೈರ್ಯ ತೋರಿಸೋಕೆ ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Is fire-walking a way of showing courage? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಅದು ಭಕ್ತಿಗೆ, ಧೈರ್ಯ ತೋರಿಸೋಕಲ್ಲ."
+      a_en: "No, it is for devotion, not to show courage."
+  s-35:
+    - q: "ಅಂಗಳದಲ್ಲಿ ಸುರೇಶ್ ತನಗೇನು ಬೇಡ ಅಂದ?"
+      q_en: "In the yard, what did Suresh say he wanted?"
+      keys: ["ಏನೂ ಬೇಡ|ಬೇಡ|bedа|nothing"]
+      a: "ನನಗೆ ಏನೂ ಬೇಡ ಅಂದ."
+      a_en: "He said he wanted nothing."
+    - q: "ಮಹದೇವ ಯಾವ ಜಮೀನು ಬೇಕು ಅಂದ?"
+      q_en: "Which land did Mahadeva say he wanted?"
+      keys: ["ತರಿ|tari|ಗದ್ದೆ|gadde|wet|ಭತ್ತ"]
+      a: "ಮೂರೂವರೆ ಎಕರೆ ತರಿ ಜಮೀನು ಬೇಕು ಅಂದ."
+      a_en: "He said he wanted the three and a half acres of wet land."
+    - q: "ಆಸ್ತಿ ಹಂಚಿಕೆಯಲ್ಲಿ ಯಾರಾದ್ರೂ ತ್ಯಾಗ ಮಾಡೋದು ಸರಿನಾ?"
+      q_en: "Is it right for someone to give up their share? (your opinion)"
+      keys: []
+      a: "ಅವರ ಇಷ್ಟ, ಆದ್ರೆ ಒತ್ತಾಯ ಇರಬಾರದು."
+      a_en: "It is their wish, but there should be no pressure."
+  s-36:
+    - q: "ಮಹದೇವ ಕೆಂಡ ಹಾಯ್ದಾಗ ತಾತ ಯಾಕೆ ಅತ್ತಿದ್ರು?"
+      q_en: "Why had Thatha cried when Mahadeva walked the embers?"
+      keys: ["ಭಯ|bhaya|fear"]
+      a: "ಸಂತೋಷಕ್ಕಲ್ಲ, ಭಯದಿಂದ ಅತ್ತಿದ್ರು."
+      a_en: "Not from joy, but from fear."
+    - q: "ಬಸ್ ಸ್ಟಾಪಲ್ಲಿ ಮಹದೇವ ಶೋಭಾಗೆ ಏನು ಕೊಟ್ಟ?"
+      q_en: "What did Mahadeva give Shobha at the bus stop?"
+      keys: ["ರಾಗಿ|ragi|ಹಿಟ್ಟು|hittu|flour"]
+      a: "ನಮ್ ಹೊಲದ ರಾಗಿ ಹಿಟ್ಟು ಕೊಟ್ಟ."
+      a_en: "He gave her ragi flour from our own field."
+    - q: "ಅಣ್ಣ ತಮ್ಮ ಅಕ್ಕ ತಂಗಿ ಮತ್ತೆ ಹತ್ರ ಆಗೋಕೆ ಏನು ಮಾಡಬೇಕು?"
+      q_en: "What should siblings do to become close again? (your opinion)"
+      keys: []
+      a: "ಹೆಚ್ಚು ಭೇಟಿ ಆಗ್ಬೇಕು, ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡಬೇಕು."
+      a_en: "Meet more often and talk openly."
+  s-37:
+    - q: "ಲೋಕ ಅದಾಲತ್ ಯಾವ ದಿನ ನಡೀತು?"
+      q_en: "On which date was the Lok Adalat held?"
+      keys: ["ಡಿಸೆಂಬರ್|december", "ಹನ್ನೆರಡು|12|twelve"]
+      a: "ಡಿಸೆಂಬರ್ ಹನ್ನೆರಡನೇ ತಾರೀಖು ನಡೀತು."
+      a_en: "It was held on the twelfth of December."
+    - q: "ರಕ್ಷಿತ್ ನ್ಯಾಯಾಧೀಶರ ಮುಂದೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Rakshith say before the conciliator?"
+      keys: ["ಹಸು|hasu|cow|ಹಾಲು|halu|milk", "ಕಲಿ|kali|learn|ಕೂಳೆ|ratoon"]
+      a: "ಈ ವರ್ಷ ಹಸು ಹಾಲು ಕರೆಯೋದು, ಕೂಳೆ ಕಬ್ಬು ಕಲಿತೆ ಅಂದ."
+      a_en: "He said this year he learned milking and ratoon cane."
+    - q: "ಕೋರ್ಟ್ ಹೊರಗೆ ಮಾತುಕತೆಯಿಂದ ಬಗೆಹರಿಸೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you prefer settling matters out of court by talking? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅದು ಬೇಗ ಆಗುತ್ತೆ, ಸಂಬಂಧಾನೂ ಉಳಿಯುತ್ತೆ."
+      a_en: "Yes, it is quick and relationships survive too."
+  s-38:
+    - q: "ಅವ್ವ ರಾಜಿ ಪತ್ರಕ್ಕೆ ಹೇಗೆ ಸಹಿ ಮಾಡಿದ್ರು?"
+      q_en: "How did Avva sign the compromise petition?"
+      keys: ["ಹೆಬ್ಬೆಟ್ಟು|hebbettu|thumb|ಬೆರಳು"]
+      a: "ಇಂಕಿನ ಹೆಬ್ಬೆಟ್ಟು ಒತ್ತಿ ಸಹಿ ಮಾಡಿದ್ರು."
+      a_en: "She signed by pressing her inked thumb."
+    - q: "ಕೋರ್ಟ್ ಮೆಟ್ಟಿಲ ಹೊರಗೆ ಮಹದೇವ ಶೋಭಾಗೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Mahadeva say to Shobha outside on the steps?"
+      keys: ["ಬೈಕ್|bike|ಬಸ್|bus", "ಬಿಡ್ತೀನಿ|ಹತ್ತು|drop|get on"]
+      a: "ಬೈಕಲ್ಲಿ ಬಸ್ ಸ್ಟ್ಯಾಂಡಿಗೆ ಬಿಡ್ತೀನಿ, ಹತ್ತು ಅಂದ."
+      a_en: "He said I will drop you at the bus stand on the bike, get on."
+    - q: "ಹಳೇ ಜಗಳ ಮುಗಿದ ಮೇಲೆ ಕುಟುಂಬ ಹೇಗಿರಬೇಕು ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "After an old quarrel ends, how should the family be? (your opinion)"
+      keys: []
+      a: "ಎಲ್ರೂ ಹಬ್ಬಕ್ಕೆ ಒಟ್ಟಿಗೆ ಸೇರಿ ಖುಷಿಯಾಗಿರಬೇಕು."
+      a_en: "Everyone should gather happily at festivals."
+  s-39:
+    - q: "ಜಮೀನು ಅಳತೆ ಮಾಡೋಕೆ ಯಾರು ಬಂದಿದ್ರು?"
+      q_en: "Who came to measure the land?"
+      keys: ["ಸರ್ವೇಯರ್|surveyor|ಸಿದ್ದರಾಜು|siddaraju"]
+      a: "ಸರ್ವೇಯರ್ ಮತ್ತು ಲೆಕ್ಕಿಗ ಸಿದ್ದರಾಜು ಬಂದಿದ್ರು."
+      a_en: "The surveyor and accountant Siddaraju came."
+    - q: "ಅವ್ವ ಹುಣಸೇಮರ ಯಾರ ಭಾಗದಲ್ಲಿ ಬರಬೇಕು ಅಂದ್ರು?"
+      q_en: "In whose part did Avva say the tamarind tree should fall?"
+      keys: ["ನನ್ನ|nanna|ತಮ್ಮ|ಮಹದೇವ|mahadeva|ಅವ್ವ"]
+      a: "ಹುಣಸೇಮರ ನನ್ನ ಭಾಗದಲ್ಲಿ ಬರಬೇಕು ಅಂದ್ರು."
+      a_en: "She said the tamarind tree must fall in her part."
+    - q: "ಪಿತ್ರಾರ್ಜಿತ ಜಮೀನು ಮಾರಿ ಮನೆ ಕಟ್ಟೋದು ನಿಮಗೆ ಸರಿ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Does selling inherited land to build a house seem right to you? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅವಶ್ಯಕತೆ ಇದ್ರೆ ಅದು ತಪ್ಪಲ್ಲ."
+      a_en: "Yes, if there is a need it is not wrong."
+  s-40:
+    - q: "ಬೆಲ್ಲ ಎಲ್ಲಿಂದ ಬಂದಿತ್ತು?"
+      q_en: "Where did the jaggery come from?"
+      keys: ["ಹೊಲ|ಗದ್ದೆ|ಜಮೀನು|field|land|ಕಬ್ಬು|cane"]
+      a: "ನಮ್ ತರಿ ಜಮೀನಿನ ಕಬ್ಬಿನಿಂದ ಮಾಡಿದ ಬೆಲ್ಲ."
+      a_en: "Jaggery made from the cane of our wet land."
+    - q: "ಶೋಭಾ ಮೊದಲ ಎಳ್ಳು ಯಾರಿಗೆ ಕೊಟ್ಟಳು?"
+      q_en: "To whom did Shobha give the first sesame?"
+      keys: ["ಮಹದೇವ|mahadeva"]
+      a: "ಮೊದಲ ಎಳ್ಳು ಮಹದೇವನಿಗೆ ಕೊಟ್ಟಳು."
+      a_en: "She gave the first sesame to Mahadeva."
+    - q: "ಎಳ್ಳು ಬೆಲ್ಲ ತಗೊಂಡು ಸಿಹಿಯಾಗಿ ಮಾತಾಡು ಅನ್ನೋ ಪದ್ಧತಿ ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like the custom of speaking sweetly with sesame and jaggery? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅದು ತುಂಬಾ ಒಳ್ಳೇ ಪದ್ಧತಿ."
+      a_en: "Yes, it is a very good custom."
+  s-41:
+    - q: "ಹುಗ್ಗಿ ಪಾತ್ರೆಯಲ್ಲಿ ಹಾಲು ಏನಾಗಬೇಕು?"
+      q_en: "What must the milk do in the huggi pot?"
+      keys: ["ಉಕ್ಕ|ukk|ಉಕ್ಕಿ|boil|ಹೊರಗೆ|spill"]
+      a: "ಹಾಲು ಉಕ್ಕಿ ಪಾತ್ರೆ ಹೊರಗೆ ಹರೀಬೇಕು."
+      a_en: "The milk must boil over and spill out of the pot."
+    - q: "ಶೋಭಾ ಅವ್ವನಿಗೆ ಏನು ಕಲಿಸ್ತೀನಿ ಅಂದಳು?"
+      q_en: "What did Shobha say she would teach Avva?"
+      keys: ["ಹೆಸರು|hesaru|name", "ಬರೆ|bare|write"]
+      a: "ನಿನ್ನ ಹೆಸರು ಬರೆಯೋದು ಕಲಿಸ್ತೀನಿ ಅಂದಳು."
+      a_en: "She said she would teach her to write her name."
+    - q: "ಹಿರಿಯರಿಗೆ ಅಕ್ಷರ ಕಲಿಸೋದು ಒಳ್ಳೇದು ಅಂತ ನಿಮಗನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think teaching letters to elders is good? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕಲಿಯೋಕೆ ವಯಸ್ಸಿಲ್ಲ."
+      a_en: "Yes, there is no age limit to learning."
+  s-42:
+    - q: "ರಕ್ಷಿತ್ ಮುಂದೆ ಏನು ಓದಬೇಕು ಅಂತ ಇದ್ದಾನೆ?"
+      q_en: "What does Rakshith want to study?"
+      keys: ["ಕೃಷಿ|krishi|agri|ಬೇಸಾಯ"]
+      a: "ಅವನು ಕೃಷಿ ಓದಬೇಕು ಅಂತ ಇದ್ದಾನೆ."
+      a_en: "He wants to study agriculture."
+    - q: "ಹಸುಗಳಿಗೆ ಕೊಂಬಿಗೆ ಯಾವ ಬಣ್ಣ ಹಚ್ಚಿದ್ರು?"
+      q_en: "What colours did they paint on the cattle's horns?"
+      keys: ["ಕೆಂಪು|kempu|red", "ನೀಲಿ|neeli|blue"]
+      a: "ಗೌರಿಗೆ ಕೆಂಪು, ಕಾವೇರಿಗೆ ನೀಲಿ ಬಣ್ಣ ಹಚ್ಚಿದ್ರು."
+      a_en: "Red for Gauri and blue for Kaveri."
+    - q: "ನಿಮಗೆ ಯಾವ ಹಬ್ಬ ತುಂಬಾ ಇಷ್ಟ?"
+      q_en: "Which festival do you like most? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ಯುಗಾದಿ ಹಬ್ಬ ತುಂಬಾ ಇಷ್ಟ."
+      a_en: "I like Ugadi the most."
+  s-43:
+    - q: "ಸಂಕ್ರಾಂತಿ ಊಟ ಎಲ್ಲಿ ಮಾಡಿದ್ರು?"
+      q_en: "Where did they have the Sankranti meal?"
+      keys: ["ಅಂಗಳ|angala|yard"]
+      a: "ಎಲ್ರೂ ಅಂಗಳದಲ್ಲಿ ಎಲೆ ಹಾಕಿ ಊಟ ಮಾಡಿದ್ರು."
+      a_en: "They all ate in the yard on banana leaves."
+    - q: "ರಕ್ಷಿತ್ ಡೈರಿಯ ಕೊನೇ ಪುಟದಲ್ಲಿ ಏನು ಬರೆದ?"
+      q_en: "What did Rakshith write on the last page of the diary?"
+      keys: ["ಲೆಕ್ಕ|lekka|account", "ಚುಕ್ತಾ|chukta|settled|ಮುಗಿ"]
+      a: "ಲೆಕ್ಕ ಚುಕ್ತಾ ಅಂತ ಬರೆದ."
+      a_en: "He wrote 'account settled'."
+    - q: "ಮೂರೂ ಜನ ಅಣ್ಣ ತಂಗಿ ಒಟ್ಟಿಗೆ ಊಟ ಮಾಡೋದನ್ನ ನೋಡಿ ತಂದೆ ತಾಯಿಗೆ ಏನನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would parents feel seeing their children eat together? (your opinion)"
+      keys: []
+      a: "ಅವರಿಗೆ ತುಂಬಾ ಸಂತೋಷ ಆಗುತ್ತೆ."
+      a_en: "They would feel very happy."
+  s-44:
+    - q: "ಶೋಭಾ ತಿಮ್ಮಣ್ಣನಿಗೆ ಏನು ತಗೊಂಡು ಹೋದಳು?"
+      q_en: "What did Shobha take to Thimmanna?"
+      keys: ["ಎಳ್ಳು|ellu|ಬೆಲ್ಲ|bella|sesame|jaggery"]
+      a: "ಎಳ್ಳು ಬೆಲ್ಲ ತಗೊಂಡು ಹೋದಳು."
+      a_en: "She took sesame and jaggery."
+    - q: "ಹಿರಿಯರ ಮಗಳು ಎಲ್ಲಿದ್ದಾಳೆ?"
+      q_en: "Where is the elder's daughter?"
+      keys: ["ಹಾಸನ|hassan"]
+      a: "ಅವರ ಮಗಳು ಹಾಸನದಲ್ಲಿ ಇದ್ದಾಳೆ."
+      a_en: "His daughter is in Hassan."
+    - q: "ಮನೆಗೆ ಬಂದ ದಲ್ಲಾಳಿಗೆ ನೀವು ಕಾಫಿ ಕೊಡ್ತೀರಾ?"
+      q_en: "Would you give coffee to a broker who came to your house? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮನೆಗೆ ಬಂದವರಿಗೆ ಕಾಫಿ ಕೊಡ್ತೀನಿ."
+      a_en: "Yes, I give coffee to whoever comes home."
+  s-45:
+    - q: "ಸುರೇಶ್ ಮತ್ತು ರಕ್ಷಿತ್ ಎಲ್ಲಿಗೆ ನಡೆದು ಹೋದ್ರು?"
+      q_en: "Where did Suresh and Rakshith walk to?"
+      keys: ["ಸಮಾಧಿ|samadhi|grave|ಹುಣಸೆ|hunase|tamarind|ಹೊಲ"]
+      a: "ಹುಣಸೇಮರದ ಕೆಳಗೆ ತಾತನ ಸಮಾಧಿ ಹತ್ರ ಹೋದ್ರು."
+      a_en: "They went to Thatha's grave under the tamarind tree."
+    - q: "ರಕ್ಷಿತ್ ತಂದೆಗೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Rakshith tell his father?"
+      keys: ["ಕೃಷಿ|krishi|agri"]
+      a: "ನಾನು ಕೃಷಿ ಓದಬೇಕು ಅಂತ ಹೇಳಿದ."
+      a_en: "He said he wants to study agriculture."
+    - q: "ಕುಟುಂಬಕ್ಕೆ ಕೊನೆಗೆ ಯಾರ ಮಾತು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಅಂತ ಸುರೇಶ್ ಹೇಳಿದ?"
+      q_en: "Whose word did Suresh call the family's supreme court? (your opinion)"
+      keys: []
+      a: "ಅಜ್ಜಿಯ ಮಾತು ನಮ್ ಮನೆಯ ಸುಪ್ರೀಂ ಕೋರ್ಟ್."
+      a_en: "Ajji's word is our house's supreme court."
