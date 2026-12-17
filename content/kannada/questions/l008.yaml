@@ -1,0 +1,977 @@
+scenes:
+  s-1:
+    - q: "ಕೇಶವ ಅವರನ್ನ ರಾತ್ರಿ ಬಸ್ಸಿಗೆ ಹತ್ತಿಸಿದ್ದು ಯಾರು?"
+      q_en: "Who put Keshava on the bus last night?"
+      keys: ["ರಾಘು|raghu"]
+      a: "ಸುಬ್ಬಣ್ಣನ ಮೊಮ್ಮಗ ರಾಘು ಹತ್ತಿಸಿದ."
+      a_en: "Subbanna's grandson Raghu put him on."
+    - q: "ಅಜ್ಜನಿಗೆ ತನ್ನ ರೂಮ್ ಬಿಟ್ಟುಕೊಟ್ಟಿದ್ದು ಯಾರು?"
+      q_en: "Who gave up her room for Ajja?"
+      keys: ["ಅನನ್ಯ|ananya"]
+      a: "ಅನನ್ಯ ತನ್ನ ರೂಮ್ ಬಿಟ್ಟುಕೊಟ್ಟಳು."
+      a_en: "Ananya gave up her room."
+    - q: "ಅಪ್ಪ ಬೆಳಿಗ್ಗೆ ಬಂದಾಗ ನೀವು ಅವರಿಗೆ ಮೊದಲು ಏನು ಕೇಳ್ತೀರಾ?"
+      q_en: "When your father arrives in the morning, what do you ask first? (your opinion)"
+      keys: []
+      a: "ನಾನು ಮೊದಲು ಅವರ ಆರೋಗ್ಯ ಹೇಗಿದೆ ಅಂತ ಕೇಳ್ತೀನಿ."
+      a_en: "I would first ask how his health is."
+  s-2:
+    - q: "ಆಸ್ಪತ್ರೇಲಿ ನರ್ಸ್ ಏನು ಹೇಳ್ತಾ ಇದ್ರು?"
+      q_en: "What did the nurse keep saying at the hospital?"
+      keys: ["ಹೆದರ|ಭಯ|bhaya|afraid"]
+      a: "‘ಹೆದರಬೇಡಿ ಅಜ್ಜ’ ಅಂತ ಹೇಳ್ತಾ ಇದ್ರು."
+      a_en: "She kept saying ‘don't be afraid, Ajja’."
+    - q: "ರಾಘು ಯಾವ ಕೈ ಹಿಡ್ಕೊಂಡಿದ್ದ?"
+      q_en: "Which hand was Raghu holding?"
+      keys: ["ಎಡ|eda|left"]
+      a: "ರಾಘು ಅಜ್ಜನ ಎಡ ಕೈ ಹಿಡ್ಕೊಂಡಿದ್ದ."
+      a_en: "Raghu was holding Ajja's left hand."
+    - q: "ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಸಹಾಯ ಮಾಡಿದವರಿಗೆ ನೀವು ಹೇಗೆ ಧನ್ಯವಾದ ಹೇಳ್ತೀರಾ?"
+      q_en: "How do you thank someone who helped you in a hard time? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅವರಿಗೆ ಫೋನ್ ಮಾಡಿ ಮನಸಾರೆ ಧನ್ಯವಾದ ಹೇಳ್ತೀನಿ."
+      a_en: "I would phone them and thank them sincerely."
+  s-3:
+    - q: "ಕೇಶವ ಮನೆಯವರಿಗೆ ವಿಷಯ ಯಾಕೆ ಹೇಳಲಿಲ್ಲ?"
+      q_en: "Why did Keshava not tell the family?"
+      keys: ["ಭಾರ|ಹೊರೆ|bhara|burden"]
+      a: "ಮಕ್ಕಳಿಗೆ ಭಾರ ಆಗಬಾರದು ಅಂತ ಹೇಳಲಿಲ್ಲ."
+      a_en: "He did not tell so as not to be a burden to the children."
+    - q: "ನಾಳೆ ಸಂಜೆ ಧಾರವಾಡದಿಂದ ರೈಲಿನಲ್ಲಿ ಯಾರು ಬರ್ತಿದ್ದಾರೆ?"
+      q_en: "Who is coming by train from Dharwad tomorrow evening?"
+      keys: ["ಸುಷ್ಮ|sushma"]
+      a: "ಸುಷ್ಮ ಬರ್ತಿದ್ದಾರೆ."
+      a_en: "Sushma is coming."
+    - q: "ಮಕ್ಕಳಿಗೆ ಕಷ್ಟ ಆಗಬಾರದು ಅಂತ ವಿಷಯ ಮುಚ್ಚಿಡೋದು ಸರಿನಾ?"
+      q_en: "Is it right to hide a matter so that children don't suffer? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಹೇಳೋದೇ ಸರಿ. ಮುಚ್ಚಿಟ್ರೆ ಅವರಿಗೆ ಇನ್ನೂ ನೋವಾಗುತ್ತೆ."
+      a_en: "No, telling is right. Hiding it hurts them more."
+  s-4:
+    - q: "ಅಜ್ಜ ಬಲಗೈಯಲ್ಲಿ ಎಷ್ಟು ವರ್ಷ ಬೋರ್ಡ್ ಮೇಲೆ ಬರೆದ್ರು?"
+      q_en: "For how many years did Ajja write on the board with his right hand?"
+      keys: ["ಮೂವತ್ತೈದು|35"]
+      a: "ಮೂವತ್ತೈದು ವರ್ಷ ಬರೆದ್ರು."
+      a_en: "He wrote for thirty-five years."
+    - q: "ಅಜ್ಜ ಎಷ್ಟು ಹೊತ್ತು ನೆಲದ ಮೇಲೆ ಬಿದ್ದಿದ್ರು?"
+      q_en: "How long was Ajja lying on the floor?"
+      keys: ["ಗಂಟೆ|gante|hour"]
+      a: "ಸುಮಾರು ಒಂದು ಗಂಟೆ ಕತ್ತಲಲ್ಲಿ ಬಿದ್ದಿದ್ರು."
+      a_en: "About an hour in the dark."
+    - q: "ಹಿರಿಯರು ಒಬ್ಬರೇ ಮನೇಲಿ ಇರೋದು ಸರಿನಾ?"
+      q_en: "Is it right for the elderly to live alone in a house? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಯಾರಾದ್ರೂ ಜೊತೆ ಇರಬೇಕು. ಏನಾದ್ರೂ ಆದ್ರೆ ಕಷ್ಟ."
+      a_en: "No, someone should be with them. If something happens it is difficult."
+  s-5:
+    - q: "ಅಜ್ಜನ ಕೂಗು ಕೇಳಿ ಓಡಿ ಬಂದವರು ಯಾರು?"
+      q_en: "Who ran over hearing Ajja's shout?"
+      keys: ["ಪಕ್ಕದ|ಪಕ್ಕ|pakkada|next", "ಹುಡುಗ|huduga|boy"]
+      a: "ಪಕ್ಕದ ಮನೆ ಹುಡುಗ ಓಡಿ ಬಂದ."
+      a_en: "The boy from the next house ran over."
+    - q: "ಕೊನೆಗೆ ಅಜ್ಜ ಮನಸ್ಸು ಬಿಚ್ಚಿ ಏನು ಹೇಳಿದ್ರು?"
+      q_en: "In the end, what did Ajja say when he opened his heart?"
+      keys: ["ಹೆದರ|ಭಯ|bhaya|frightened"]
+      a: "ಅವರು ಹೆದರಿದ್ರು ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "He said he had been frightened."
+    - q: "ಒಬ್ಬರು ಹೇಳಿದ ಕಥೆಯನ್ನ ನಿಮ್ಮ ಮಾತಲ್ಲಿ ಮತ್ತೆ ಹೇಳೋದು ಸುಲಭನಾ?"
+      q_en: "Is it easy to retell someone's story in your own words? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಸ್ವಲ್ಪ ಕಷ್ಟ, ಆದ್ರೆ ಅಭ್ಯಾಸ ಮಾಡಿದ್ರೆ ಸುಲಭ ಆಗುತ್ತೆ."
+      a_en: "No, it is a bit hard, but with practice it gets easy."
+  s-6:
+    - q: "ಅನನ್ಯ ಅಜ್ಜನ ಮನೆಯ ಬಗ್ಗೆ ಯಾಕೆ ಕೇಳ್ತಿದ್ದಾಳೆ?"
+      q_en: "Why is Ananya asking about Ajja's house?"
+      keys: ["ಕಾಲೇಜು|ಕಾಲೇಜ್|college", "ಅಸೈನ್‌ಮೆಂಟ್|ಅಸೈನ್ಮೆಂಟ್|assignment|ಬರೆ"]
+      a: "ಕಾಲೇಜ್ ಅಸೈನ್‌ಮೆಂಟ್‌ಗೆ ಬರೀಬೇಕು."
+      a_en: "She has to write for a college assignment."
+    - q: "ಅಂಗಳದ ನೆಲ ಯಾವುದರಿಂದ ಮಾಡಿತ್ತು?"
+      q_en: "What was the courtyard floor made of?"
+      keys: ["ಕಲ್ಲು|kallu|stone"]
+      a: "ಅಂಗಳದ ನೆಲ ಕೆಂಪು ಕಲ್ಲಿನದು."
+      a_en: "The courtyard floor was of red stone."
+    - q: "ನಿಮ್ಮ ಮನೆಯನ್ನ ಹೊರಗಿನಿಂದ ಹೇಗೆ ವಿವರಿಸ್ತೀರಾ?"
+      q_en: "How would you describe your house from the outside? (your opinion)"
+      keys: []
+      a: "ನಮ್ಮ ಮನೆ ಚಿಕ್ಕದು, ಮುಂದೆ ಒಂದು ಗೇಟ್ ಇದೆ, ಹಿಂದೆ ತೋಟ ಇದೆ."
+      a_en: "Our house is small, there is a gate in front and a garden behind."
+  s-7:
+    - q: "ಅಜ್ಜನಿಗೆ ಮನೆಯಲ್ಲಿ ಇಷ್ಟವಾದ ಜಾಗ ಯಾವುದು?"
+      q_en: "Which is Ajja's favourite place in the house?"
+      keys: ["ಜಗುಲಿ|ವರಾಂಡ|ವೆರಾಂಡಾ|veranda"]
+      a: "ಸಂಜೆ ಹೊತ್ತು ಜಗುಲಿ ಅಂದ್ರೆ ನನಗೆ ತುಂಬಾ ಇಷ್ಟ."
+      a_en: "I like the veranda in the evening the most."
+    - q: "ಅಜ್ಜ ಪ್ರತಿ ಭಾನುವಾರ ಏನು ಮಾಡ್ತಾರೆ?"
+      q_en: "What does Ajja do every Sunday?"
+      keys: ["ಗಡಿಯಾರ|gadiyara|clock", "ಕೀಲಿ|ಕೊಡ|wind"]
+      a: "ಪ್ರತಿ ಭಾನುವಾರ ಗಡಿಯಾರಕ್ಕೆ ಕೀಲಿ ಕೊಡ್ತೀನಿ."
+      a_en: "Every Sunday I wind the clock."
+    - q: "ನಿಮ್ಮ ಮನೇಲಿ ನಿಮಗೆ ಇಷ್ಟವಾದ ಜಾಗ ಯಾವುದು, ಯಾಕೆ?"
+      q_en: "Which is your favourite place in your house, and why? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ನನ್ನ ರೂಮ್ ಇಷ್ಟ, ಯಾಕಂದ್ರೆ ಅಲ್ಲಿ ಶಾಂತವಾಗಿ ಇರುತ್ತೆ."
+      a_en: "I like my room, because it is peaceful there."
+  s-8:
+    - q: "ಫೋನ್ ಮಾಡಿದವರು ಯಾರು?"
+      q_en: "Who phoned?"
+      keys: ["ಸುಬ್ಬಣ್ಣ|subbanna"]
+      a: "ಸುಬ್ಬಣ್ಣ ಫೋನ್ ಮಾಡಿದ್ರು."
+      a_en: "Subbanna phoned."
+    - q: "ಶಾನುಭೋಗರ ಮನೆಗೆ ಏನಾಯ್ತು?"
+      q_en: "What happened to the Shanubhoga house?"
+      keys: ["ಮಾರ|ಮಾರಿ|marida|sold"]
+      a: "ಶಾನುಭೋಗರ ಮನೆ ಮಾರಿಬಿಟ್ರು."
+      a_en: "The Shanubhoga house was sold."
+    - q: "ನಿಮ್ಮ ಬೀದಿ ಈಗ ಮೊದಲಿನ ತರ ಇದೆಯಾ, ಬದಲಾಗಿದೆಯಾ?"
+      q_en: "Is your street still like before, or has it changed? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಬದಲಾಗಿದೆ. ಹೊಸ ಅಂಗಡಿಗಳು ಬಂದಿವೆ."
+      a_en: "It has changed a lot. New shops have come."
+  s-9:
+    - q: "ಸುಷ್ಮ ಅಪ್ಪನಿಗೋಸ್ಕರ ಡಬ್ಬದಲ್ಲಿ ಏನು ತಂದಿದ್ದಾಳೆ?"
+      q_en: "What has Sushma brought in the box for Appa?"
+      keys: ["ಚಕ್ಕುಲಿ|chakkuli|chakli"]
+      a: "ಅಪ್ಪನಿಗೆ ಇಷ್ಟ ಅಂತ ಚಕ್ಕುಲಿ ತಂದಿದ್ದಾಳೆ."
+      a_en: "She has brought chakli because Appa likes it."
+    - q: "ಅಮ್ಮ ಬೆಳಿಗ್ಗೆ ಎಷ್ಟು ಗಂಟೆಗೆ ಏಳ್ತಿದ್ರು?"
+      q_en: "At what time did Amma get up in the morning?"
+      keys: ["ಐದು|aidu|five"]
+      a: "ಅಮ್ಮ ಐದು ಗಂಟೆಗೆ ಏಳ್ತಿದ್ರು."
+      a_en: "Amma got up at five."
+    - q: "ಅಪ್ಪ ಸಾಗರದ ಮನೆ ಬಿಟ್ಟು ಬೆಂಗಳೂರಿಗೆ ಬರ್ತಾರೆ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think Appa would leave the Sagara house and come to Bengaluru? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಆ ಮನೆ ಅವರ ಜೀವ. ಬರೋದು ಕಷ್ಟ."
+      a_en: "No, that house is his life. It will be hard for him to come."
+  s-10:
+    - q: "ಕೇಶವ ಅವರ ಹೆಂಡತಿಯ ಹೆಸರು ಏನು?"
+      q_en: "What was the name of Keshava's wife?"
+      keys: ["ಶಾರದ|sharada"]
+      a: "ನನ್ನ ಹೆಂಡತಿಯ ಹೆಸರು ಶಾರದ."
+      a_en: "My wife's name was Sharada."
+    - q: "ಜಗುಲಿ ದಾಟಿ ಒಳಗೆ ಹೋದ್ರೆ ಮೊದಲು ಏನು ಸಿಗುತ್ತೆ?"
+      q_en: "What do you reach first after crossing the veranda?"
+      keys: ["ಹಜಾರ|ಹಾಲ್|hall"]
+      a: "ಜಗುಲಿ ದಾಟಿದ್ರೆ ವಿಶಾಲವಾದ ಹಜಾರ ಸಿಗುತ್ತೆ."
+      a_en: "Crossing the veranda you reach a spacious hall."
+    - q: "ಹಿಂದೆ ಇದ್ದ ಹಾಗೆ ಈಗ ನಿಮ್ಮ ಬೀದಿ ಇದೆಯಾ?"
+      q_en: "Is your street now as it used to be? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಮೊದಲು ಎಲ್ರೂ ಪರಿಚಯ ಇದ್ರು, ಈಗ ಹಾಗಿಲ್ಲ."
+      a_en: "No, earlier everyone knew each other, now it is not so."
+  s-11:
+    - q: "ಕೇಶವ ಸಾಗರದ ಮನೇಲಿ ಎಲ್ಲಿ ಜಾರಿ ಬಿದ್ರು?"
+      q_en: "Where in the Sagara house did Keshava slip and fall?"
+      keys: ["ಬಾತ್‌ರೂಮ್|ಬಾತ್ರೂಮ್|ಬಾತ್‌ರೂಂ|ಸ್ನಾನ|bathroom"]
+      a: "ಬಾತ್‌ರೂಮ್‌ನಲ್ಲಿ ಜಾರಿ ಬಿದ್ರು."
+      a_en: "He slipped in the bathroom."
+    - q: "ಡಾಕ್ಟರ್ ಕೇಶವ ಅವರ ಯಾವುದರ ಬಗ್ಗೆ ಪೂರ್ತಿ ಕೇಳಿದ್ರು?"
+      q_en: "What did the doctor ask Keshava to tell in full?"
+      keys: ["ದಿನ|dina|day"]
+      a: "ನನ್ನ ದಿನ ಹೇಗೆ ಕಳೆಯುತ್ತೆ ಅಂತ ಪೂರ್ತಿ ಕೇಳಿದ್ರು."
+      a_en: "She asked how my day goes, in full."
+    - q: "ಡಾಕ್ಟರ್ ಹತ್ರ ಎಲ್ಲಾ ವಿಷಯ ಹೇಳೋದು ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is it important to tell the doctor everything? (your opinion)"
+      keys: []
+      a: "ಎಲ್ಲಾ ಗೊತ್ತಿದ್ರೆ ಮಾತ್ರ ಡಾಕ್ಟರ್ ಸರಿಯಾದ ಚಿಕಿತ್ಸೆ ಕೊಡೋಕೆ ಆಗುತ್ತೆ."
+      a_en: "Only if the doctor knows everything can she give the right treatment."
+  s-12:
+    - q: "ಹಿಂದೆ ಕೇಶವ ಎಷ್ಟು ಗಂಟೆಗೆ ಏಳ್ತಿದ್ರು?"
+      q_en: "At what time did Keshava get up in the past?"
+      keys: ["ಐದು|aidu|five"]
+      a: "ಹಿಂದೆ ಐದು ಗಂಟೆಗೆ ಏಳ್ತಿದ್ದೆ."
+      a_en: "In the past I used to get up at five."
+    - q: "ಮಧ್ಯಾಹ್ನಕ್ಕೆ ಕೇಶವ ತನಗೆ ಏನು ಅಡುಗೆ ಮಾಡ್ಕೊಳ್ತಾರೆ?"
+      q_en: "What does Keshava cook for himself at noon?"
+      keys: ["ಸಾರು|ಸಾಂಬಾರ್|ಅನ್ನ|rice"]
+      a: "ಅನ್ನ, ಸಾರು ಮತ್ತು ಒಂದು ಪಲ್ಯ ಮಾಡ್ಕೊಳ್ತೀನಿ."
+      a_en: "I make rice, sambar and one vegetable dish."
+    - q: "ನೀವು ದಿನಾ ಯಾವ ಹೊತ್ತಿಗೆ ಮಲಗ್ತೀರಾ, ಏಳ್ತೀರಾ?"
+      q_en: "At what time do you sleep and wake up every day? (your opinion)"
+      keys: []
+      a: "ನಾನು ರಾತ್ರಿ ಹತ್ತು ಗಂಟೆಗೆ ಮಲಗಿ ಬೆಳಿಗ್ಗೆ ಆರಕ್ಕೆ ಏಳ್ತೀನಿ."
+      a_en: "I sleep at ten at night and wake up at six."
+  s-13:
+    - q: "ಡಾಕ್ಟರ್ ಎಷ್ಟು ತಿಂಗಳ ನಂತರ ಬರೋಕೆ ಹೇಳಿದ್ರು?"
+      q_en: "After how many months did the doctor ask him to come back?"
+      keys: ["ಮೂರು|mooru|three"]
+      a: "ಮೂರು ತಿಂಗಳ ನಂತರ ಬರೋಕೆ ಹೇಳಿದ್ರು."
+      a_en: "She asked him to come after three months."
+    - q: "ಊಟದಲ್ಲಿ ಯಾವುದನ್ನ ಕಮ್ಮಿ ಮಾಡಬೇಕು ಅಂತ ಡಾಕ್ಟರ್ ಹೇಳಿದ್ರು?"
+      q_en: "What did the doctor say to reduce in the meal?"
+      keys: ["ಉಪ್ಪು|uppu|salt"]
+      a: "ಉಪ್ಪು ಕಮ್ಮಿ ಮಾಡಬೇಕು ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "She said to reduce salt."
+    - q: "ಹಿರಿಯರು ಡಾಕ್ಟರ್ ಹೇಳಿದ ಸಲಹೆ ಪಾಲಿಸೋದು ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important is it for elders to follow the doctor's advice? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಮುಖ್ಯ. ಇಲ್ಲದಿದ್ರೆ ಮತ್ತೆ ತೊಂದರೆ ಆಗುತ್ತೆ."
+      a_en: "Very important. Otherwise trouble comes again."
+  s-14:
+    - q: "ಲತಾ ಕೇಶವ ಅವರಿಗೆ ಏನು ತಯಾರು ಮಾಡಿದ್ರು?"
+      q_en: "What did Latha prepare for Keshava?"
+      keys: ["ವೇಳಾಪಟ್ಟಿ|ಟೈಮ್‌ಟೇಬಲ್|ಟೈಮ್ಟೇಬಲ್|ಪಟ್ಟಿ|timetable"]
+      a: "ಒಂದು ವೇಳಾಪಟ್ಟಿ ತಯಾರು ಮಾಡಿದ್ರು."
+      a_en: "She prepared a timetable."
+    - q: "ಸಂಜೆ ಆರರಿಂದ ಏಳೂವರೆವರೆಗೆ ಮನೇಲಿ ಯಾರು ಇರ್ತಾರೆ?"
+      q_en: "Who will be at home from six to seven-thirty in the evening?"
+      keys: ["ಎಲ್ರೂ|ಎಲ್ಲರೂ|everyone|ಯಾರಾದ್ರೂ|ಪ್ರಕಾಶ"]
+      a: "ಈ ವಾರ ಎಲ್ರೂ ಸಂಜೆ ಮನೇಲೇ ಇರ್ತೀವಿ."
+      a_en: "This week we will all be at home in the evenings."
+    - q: "ಬೇರೆಯವರು ನಿಮ್ಮ ವೇಳಾಪಟ್ಟಿ ಮಾಡಿದ್ರೆ ನಿಮಗೆ ಇಷ್ಟ ಆಗುತ್ತಾ?"
+      q_en: "Would you like it if others made your timetable? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನನ್ನನ್ನ ಕೇಳಿ ಮಾಡಿದ್ರೆ ಮಾತ್ರ ಇಷ್ಟ."
+      a_en: "No, I like it only if they ask me first."
+  s-15:
+    - q: "ಕೇಶವ ಮಧ್ಯಾಹ್ನ ಏನು ಅಡುಗೆ ಮಾಡಿ ಒಬ್ಬರೇ ಊಟ ಮಾಡ್ತಿದ್ರು?"
+      q_en: "What did Keshava cook and eat alone at noon?"
+      keys: ["ಸಾರು|ಸಾಂಬಾರ್|sambar", "ಅನ್ನ|anna|rice"]
+      a: "ಅನ್ನ, ಸಾರು, ಪಲ್ಯ ಮಾಡಿ ಒಬ್ಬರೇ ಊಟ ಮಾಡ್ತಿದ್ದೆ."
+      a_en: "I made rice, sambar and a vegetable and ate alone."
+    - q: "ರಾತ್ರಿ ಮನೆ ಸುಮ್ಮನಾದಾಗ ಯಾವ ಶಬ್ದ ಮಾತ್ರ ಕೇಳ್ತಿತ್ತು?"
+      q_en: "When the house fell silent at night, which sound alone was heard?"
+      keys: ["ಗಡಿಯಾರ|gadiyara|clock"]
+      a: "ಗಡಿಯಾರದ ಶಬ್ದ ಮಾತ್ರ ಕೇಳ್ತಿತ್ತು."
+      a_en: "Only the sound of the clock was heard."
+    - q: "ಒಬ್ಬರೇ ಇರೋದು ಹಿರಿಯರಿಗೆ ಒಳ್ಳೇದಲ್ಲ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you feel that living alone is not good for elders? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಒಂಟಿತನ ಆರೋಗ್ಯಕ್ಕೆ ಒಳ್ಳೇದಲ್ಲ."
+      a_en: "Yes, loneliness is not good for health."
+  s-16:
+    - q: "ಮನೆಗೆ ಬಂದ ರಿಪೇರಿ ಮಾಡುವವನ ಹೆಸರು ಏನು?"
+      q_en: "What is the name of the repairman who came to the house?"
+      keys: ["ಮಲ್ಲೇಶ್|ಮಲ್ಲೇಶ|mallesh"]
+      a: "ಅವನ ಹೆಸರು ಮಲ್ಲೇಶ್."
+      a_en: "His name is Mallesh."
+    - q: "ಕಲೆ ಎಷ್ಟು ದಿನದ ಹಿಂದೆ ಕಾಣಿಸ್ತು?"
+      q_en: "How many days ago did the stain appear?"
+      keys: ["ಹತ್ತು|hattu|ten"]
+      a: "ಸುಮಾರು ಹತ್ತು ದಿನದ ಹಿಂದೆ ಕಾಣಿಸ್ತು."
+      a_en: "About ten days ago."
+    - q: "ಮನೇಲಿ ಸೋರಿಕೆ ಆದ್ರೆ ನೀವು ಮೊದಲು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If there is a leak at home, what do you do first? (your opinion)"
+      keys: []
+      a: "ನಾನು ತಕ್ಷಣ ರಿಪೇರಿ ಮಾಡುವವರಿಗೆ ಫೋನ್ ಮಾಡ್ತೀನಿ."
+      a_en: "I phone the repairman immediately."
+  s-17:
+    - q: "ಸೀಲಿಂಗ್ ಒಣಗೋಕೆ ಸುಮಾರು ಎಷ್ಟು ದಿನ ಬೇಕು ಅಂತ ಮಲ್ಲೇಶ್ ಹೇಳಿದ?"
+      q_en: "How long did Mallesh say the ceiling would take to dry?"
+      keys: ["ವಾರ|vara|week"]
+      a: "ಸುಮಾರು ಒಂದು ವಾರ ಬೇಕು ಅಂತ ಹೇಳಿದ."
+      a_en: "He said about a week."
+    - q: "ಸೀಲಿಂಗ್ ರಿಪೇರಿಗೆ ಮಲ್ಲೇಶ್ ಎಷ್ಟು ಖರ್ಚು ಹೇಳಿದ?"
+      q_en: "How much cost did Mallesh quote for the ceiling repair?"
+      keys: ["ಹತ್ತು ಸಾವಿರ|10,000|10000"]
+      a: "ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಆಗುತ್ತೆ ಅಂತ ಹೇಳಿದ."
+      a_en: "He said ten thousand rupees."
+    - q: "ಮೇಲಿನ ಮನೆಯವರ ತಪ್ಪಿಗೆ ನಾವು ಯಾಕೆ ಹಣ ಕೊಡಬೇಕು ಅಂತ ಲತಾ ಕೇಳಿದ್ದು ಸರಿನಾ?"
+      q_en: "Was Latha right to ask why we should pay for the upstairs neighbours' fault? (your opinion)"
+      keys: []
+      a: "ಅವಳ ಕೋಪ ಸಹಜ, ಆದ್ರೆ ಮೊದಲು ಅವರ ಜೊತೆ ಮಾತಾಡಬೇಕು."
+      a_en: "Her anger is natural, but first we must talk to them."
+  s-18:
+    - q: "ಕೇಶವ ಅವರ ಪ್ರಕಾರ ದೂರು ಕೊಡೋದು ಯಾವ ಹಂತ?"
+      q_en: "According to Keshava, which step is giving a complaint?"
+      keys: ["ಕೊನೆ|kone|last"]
+      a: "ದೂರು ಕೊನೆಯ ಹೆಜ್ಜೆ, ಮೊದಲಿನದು ಅಲ್ಲ."
+      a_en: "A complaint is the last step, not the first."
+    - q: "ಮೇಲಿನ ಮನೆಯವರ ಜೊತೆ ಮಾತಾಡೋಕೆ ಕೇಶವ ಎಷ್ಟು ಹೆಜ್ಜೆ ಹೇಳಿದ್ರು?"
+      q_en: "How many steps did Keshava give for speaking to the upstairs neighbours?"
+      keys: ["ನಾಲ್ಕು|nalku|four"]
+      a: "ನಾಲ್ಕು ಹೆಜ್ಜೆ ಹೇಳಿದ್ರು."
+      a_en: "He gave four steps."
+    - q: "ಕೋಪ ಬಂದಾಗ ಮೊದಲು ಕೇಳೋದು ಒಳ್ಳೇದು ಅನ್ನೋದಕ್ಕೆ ನೀವು ಒಪ್ತೀರಾ?"
+      q_en: "Do you agree that when angry it is good to ask first? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕೇಳಿದ್ರೆ ನಿಜ ಗೊತ್ತಾಗುತ್ತೆ, ಜಗಳ ಆಗಲ್ಲ."
+      a_en: "Yes, if you ask you learn the truth and there is no quarrel."
+  s-19:
+    - q: "ಮೇಲಿನ ಮನೆಯವರ ಹೆಸರು ಏನು?"
+      q_en: "What is the name of the upstairs neighbour?"
+      keys: ["ರಾಘವೇಂದ್ರ|raghavendra"]
+      a: "ಅವರ ಹೆಸರು ರಾಘವೇಂದ್ರ."
+      a_en: "His name is Raghavendra."
+    - q: "ರಿಪೇರಿ ಖರ್ಚನ್ನ ಇಬ್ಬರೂ ಹೇಗೆ ಹಂಚಿಕೊಂಡ್ರು?"
+      q_en: "How did the two families share the repair cost?"
+      keys: ["ಅರ್ಧ|ardha|half"]
+      a: "ಇಬ್ಬರೂ ಅರ್ಧ ಅರ್ಧ ಕೊಡೋದು ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದ್ರು."
+      a_en: "They decided that each would pay half."
+    - q: "ತಪ್ಪು ಯಾರದ್ದೇ ಇರಲಿ, ಖರ್ಚು ಅರ್ಧ ಅರ್ಧ ಮಾಡೋದು ಸರಿನಾ?"
+      q_en: "Whoever's fault it is, is it right to split the cost in half? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸಂಬಂಧ ಹಾಳಾಗದೆ ಇರೋದು ಮುಖ್ಯ."
+      a_en: "Yes, it is important not to spoil the relationship."
+  s-20:
+    - q: "ಜಯಂತಿ ಮೂವತ್ತು ವರ್ಷ ಯಾವ ಕೆಲಸ ಮಾಡಿದ್ರು?"
+      q_en: "What work did Jayanthi do for thirty years?"
+      keys: ["ನರ್ಸ್|nurse"]
+      a: "ಮೂವತ್ತು ವರ್ಷ ನರ್ಸ್ ಆಗಿ ಕೆಲಸ ಮಾಡಿದ್ರು."
+      a_en: "She worked as a nurse for thirty years."
+    - q: "ಲತಾ ಇವತ್ತಿನ ಚಹಾದಲ್ಲಿ ಯಾವುದು ಕಮ್ಮಿ ಹಾಕಿದ್ದಾಳೆ?"
+      q_en: "What has Latha put less of in today's tea?"
+      keys: ["ಸಕ್ಕರೆ|sakkare|sugar"]
+      a: "ಚಹಾದಲ್ಲಿ ಸಕ್ಕರೆ ಕಮ್ಮಿ ಹಾಕಿದ್ದೀನಿ."
+      a_en: "I have put less sugar in the tea."
+    - q: "ಅನುಭವ ಇರೋ ಹಿರಿಯರ ಮಾತು ಕೇಳೋದು ಮುಖ್ಯನಾ?"
+      q_en: "Is it important to listen to experienced elders? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅವರ ಮಾತಿನಿಂದ ನಾವು ತುಂಬಾ ಕಲಿಯಬಹುದು."
+      a_en: "Yes, we can learn a lot from their words."
+  s-21:
+    - q: "ಇವತ್ತು ಪ್ರಕಾಶ ಯಾವ ಪಾಠ ಕಲಿತ?"
+      q_en: "What lesson did Prakash learn today?"
+      keys: ["ಕೇಳ|kela|ask", "ಕೋಪ|kopa|anger"]
+      a: "ಕೋಪ ಬಂದಾಗ ಮೊದಲು ಕೇಳಬೇಕು ಅಂತ ಕಲಿತ."
+      a_en: "He learned that when anger comes, one should ask first."
+    - q: "ವಿನಯ್ ನಾಳೆ ರಾತ್ರಿ ಯಾಕೆ ಬರ್ತಾನೆ?"
+      q_en: "Why is Vinay coming tomorrow night?"
+      keys: ["ಊಟ|oota|dinner", "ವಿಷಯ|vishaya|matter"]
+      a: "ಊಟಕ್ಕೆ ಬರ್ತಾನೆ, ಒಂದು ವಿಷಯ ಹೇಳೋದಿದೆ."
+      a_en: "He is coming for dinner; he has something to tell."
+    - q: "ಫೋನ್‌ನಲ್ಲಿ ಹೇಳೋಕೆ ಆಗದ ವಿಷಯ ಹೇಳೋಕೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do to tell something that can't be said on the phone? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅವರನ್ನ ಭೇಟಿ ಮಾಡಿ ಮುಖತಃ ಹೇಳ್ತೀನಿ."
+      a_en: "I meet them and tell them face to face."
+  s-22:
+    - q: "ವಿನಯ್ ಹೇಳೋ ಮುಂಚೆ ಎಲ್ರತ್ರ ಏನು ಕೇಳ್ಕೊಂಡ?"
+      q_en: "What did Vinay request of everyone before speaking?"
+      keys: ["ಮಧ್ಯ|ಮಧ್ಯೆ|madhye|interrupt|ಮುಗಿ"]
+      a: "ನಾನು ಮುಗಿಸೋವರೆಗೂ ಮಧ್ಯದಲ್ಲಿ ಮಾತಾಡಬೇಡಿ ಅಂತ ಕೇಳ್ಕೊಂಡ."
+      a_en: "He asked them not to interrupt until he finished."
+    - q: "ವಿನಯ್‌ಗೆ ಕುಡಿಯೋಕೆ ಏನು ಕೊಡೋಕೆ ಅನನ್ಯ ಹೇಳಿದಳು?"
+      q_en: "What did Ananya suggest Vinay drink?"
+      keys: ["ನೀರು|neeru|water"]
+      a: "ಚಿಕ್ಕಪ್ಪ ಮೊದಲು ಸ್ವಲ್ಪ ನೀರು ಕುಡೀರಿ ಅಂದಳು."
+      a_en: "She said, Chikkappa, drink a little water first."
+    - q: "ಮಧ್ಯೆ ಮಾತಾಡದೆ ಪೂರ್ತಿ ಕೇಳೋದು ಕಷ್ಟನಾ?"
+      q_en: "Is it hard to listen fully without interrupting? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸ್ವಲ್ಪ ಕಷ್ಟ, ಆದ್ರೆ ಅದು ಬಹಳ ಮುಖ್ಯ."
+      a_en: "Yes, it is a bit hard, but it is very important."
+  s-23:
+    - q: "ವಿನಯ್ ಏನು ಮಾಡ್ತಿದ್ದಾನೆ ಅಂತ ಹೇಳಿದ?"
+      q_en: "What did Vinay say he is doing?"
+      keys: ["ಕೆಲಸ|kelasa|job", "ರಾಜೀನಾಮೆ|ಬಿಡ|quit|resign"]
+      a: "ನಾನು ಕೆಲಸ ಬಿಡ್ತಿದ್ದೀನಿ, ರಾಜೀನಾಮೆ ಕೊಟ್ಟಿದ್ದೀನಿ."
+      a_en: "I am quitting my job; I have given my resignation."
+    - q: "ವಿನಯ್ ರಾಜೀನಾಮೆ ಪತ್ರ ಯಾವ ದಿನ ಕೊಟ್ಟ?"
+      q_en: "On which day did Vinay give his resignation letter?"
+      keys: ["ಸೋಮವಾರ|somavara|monday"]
+      a: "ಸೋಮವಾರ ಕೊಟ್ಟೆ."
+      a_en: "I gave it on Monday."
+    - q: "ಇಷ್ಟವಾದ ಕೆಲಸಕ್ಕಾಗಿ ಒಳ್ಳೇ ಕೆಲಸ ಬಿಡೋದು ಸರಿನಾ?"
+      q_en: "Is it right to leave a good job for a job you love? (your opinion)"
+      keys: []
+      a: "ಚೆನ್ನಾಗಿ ಯೋಚನೆ ಮಾಡಿ ಯೋಜನೆ ಇದ್ರೆ ಸರಿ."
+      a_en: "It is right if you think carefully and have a plan."
+  s-24:
+    - q: "ಇಮ್ರಾನ್ ಯಾರು?"
+      q_en: "Who is Imran?"
+      keys: ["ಕಾಲೇಜು|ಕಾಲೇಜ್|college"]
+      a: "ಇಮ್ರಾನ್ ಕಾಲೇಜಿನಲ್ಲಿ ನನ್ನ ಜೊತೆ ಇದ್ದ ಸ್ನೇಹಿತ."
+      a_en: "Imran is a friend who was with me in college."
+    - q: "ವಿನಯ್‌ನ ಹೋಮ್ ಲೋನ್ ಇನ್ನೂ ಎಷ್ಟು ವರ್ಷ ಇದೆ?"
+      q_en: "How many more years does Vinay's home loan have?"
+      keys: ["ಹನ್ನೆರಡು|12|twelve"]
+      a: "ಇನ್ನೂ ಹನ್ನೆರಡು ವರ್ಷ ಇದೆ."
+      a_en: "Twelve more years."
+    - q: "ಸ್ವಂತ ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಶುರು ಮಾಡೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Would you like to start your own startup? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆದ್ರೆ ಮೊದಲು ಸ್ವಲ್ಪ ಹಣ ಉಳಿಸಬೇಕು."
+      a_en: "Yes, but first I must save a little money."
+  s-25:
+    - q: "ವಿನಯ್ ಎಷ್ಟು ವರ್ಷದಿಂದ ಅನಗತ್ಯ ಖರ್ಚು ಕಮ್ಮಿ ಮಾಡಿದ್ದಾನೆ?"
+      q_en: "For how many years has Vinay been cutting unnecessary spending?"
+      keys: ["ಮೂರು|mooru|three"]
+      a: "ಮೂರು ವರ್ಷದಿಂದ ಕಮ್ಮಿ ಮಾಡಿದ್ದೀನಿ."
+      a_en: "I have cut it for three years."
+    - q: "ವಿನಯ್ ಈಗ ಯಾವ ವಿಷಯದ ಬಗ್ಗೆ ಹೇಳ್ತಿದ್ದಾನೆ?"
+      q_en: "What matter is Vinay talking about now?"
+      keys: ["ಹಣ|haNa|money"]
+      a: "ಈಗ ಹಣದ ವಿಷಯ ಹೇಳ್ತಿದ್ದೀನಿ."
+      a_en: "Now I am talking about the money matter."
+    - q: "ಹೊಸ ಕೆಲಸ ಶುರು ಮಾಡೋ ಮೊದಲು ಹಣ ಉಳಿಸೋದು ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important is saving money before starting something new? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಮುಖ್ಯ, ಯಾಕಂದ್ರೆ ಮೊದಲ ವರ್ಷ ಆದಾಯ ಇರಲ್ಲ."
+      a_en: "Very important, because there is no income in the first year."
+  s-26:
+    - q: "ಲತಾ ಎಲ್ಲಿ ಕೆಲಸ ಮಾಡ್ತಾಳೆ?"
+      q_en: "Where does Latha work?"
+      keys: ["ಬ್ಯಾಂಕ್|bank"]
+      a: "ಲತಾ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡ್ತಾಳೆ."
+      a_en: "Latha works in a bank."
+    - q: "ವಿನಯ್ ತನ್ನ ಯೋಜನೆಯ ಬಗ್ಗೆ ಮೊದಲು ಯಾರಿಗೆ ಹೇಳಿದ?"
+      q_en: "Whom did Vinay tell about his plan first?"
+      keys: ["ಇಮ್ರಾನ್|imran"]
+      a: "ಮೊದಲು ಇಮ್ರಾನ್‌ಗೆ, ಆಮೇಲೆ ಮ್ಯಾನೇಜರ್‌ಗೆ ಹೇಳಿದೆ."
+      a_en: "First to Imran, then to my manager."
+    - q: "ಭಯ ಇದ್ರೂ ಕೆಲಸ ಮಾಡೋದೇ ಧೈರ್ಯ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think doing something despite fear is courage? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಭಯ ಇದ್ರೂ ಮುಂದೆ ಹೋಗೋದೇ ಧೈರ್ಯ."
+      a_en: "Yes, going ahead despite fear is courage."
+  s-27:
+    - q: "ವಿನಯ್ ಪ್ರಕಾರ ಇದನ್ನ ಎಷ್ಟು ವರ್ಷದ ಹಿಂದೆ ಮಾಡಬೇಕಿತ್ತು?"
+      q_en: "According to Vinay, how many years ago should he have done this?"
+      keys: ["ಎರಡು|eradu|two"]
+      a: "ಎರಡು ವರ್ಷದ ಹಿಂದೆ ಮಾಡಬೇಕಿತ್ತು."
+      a_en: "I should have done it two years ago."
+    - q: "ಆಗ ಯಾಕೆ ಕಷ್ಟದ ಸಮಯ ಆಗಿತ್ತು?"
+      q_en: "Why was that a hard time then?"
+      keys: ["ಅಮ್ಮ|amma|mother", "ಹಾಸಿಗೆ|hasige|bed"]
+      a: "ಆಗ ಅಮ್ಮ ಇನ್ನೂ ಹಾಸಿಗೆಯಲ್ಲಿ ಇದ್ರು."
+      a_en: "Then Amma was still in bed."
+    - q: "ಮನಸ್ಸಿನಲ್ಲಿರೋದನ್ನ ಹೇಳಿದ ಮೇಲೆ ನಿಮಗೆ ಹಗುರ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you feel lighter after saying what is on your mind? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಹೇಳಿದ ಮೇಲೆ ಮನಸ್ಸು ಹಗುರ ಆಗುತ್ತೆ."
+      a_en: "Yes, after saying it the heart feels lighter."
+  s-28:
+    - q: "ಊಟದ ಹೊತ್ತಿಗೆ ಬಾಗಿಲಿಗೆ ಬಂದವರು ಯಾರು?"
+      q_en: "Who came to the door at dinner time?"
+      keys: ["ಇಮ್ರಾನ್|imran"]
+      a: "ಇಮ್ರಾನ್ ಬಂದ."
+      a_en: "Imran came."
+    - q: "ಕೊನೇಲಿ ಅಪ್ಪ ಏನು ಹೇಳಿದ್ರು?"
+      q_en: "What did Appa say at the end?"
+      keys: ["ನಾಳೆ|nale|tomorrow"]
+      a: "ನಾಳೆ ನಾನೂ ಒಂದು ಮಾತು ಹೇಳ್ತೀನಿ ಅಂದ್ರು."
+      a_en: "He said, I too have a word to say tomorrow."
+    - q: "ಗೆಳೆಯನ ಮೇಲಿನ ನಂಬಿಕೆ ಒಂದು ವ್ಯವಹಾರಕ್ಕೆ ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important is trust in a friend for a business? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಮುಖ್ಯ. ನಂಬಿಕೆ ಇಲ್ಲದೆ ಸ್ಟಾರ್ಟ್‌ಅಪ್ ನಡೆಯಲ್ಲ."
+      a_en: "Very important. A startup cannot run without trust."
+  s-29:
+    - q: "ಮನೆಯವರಿಗೆ ವಿನಯ್ ಎಷ್ಟು ಕಾರಣ ಹೇಳಿದ?"
+      q_en: "How many reasons did Vinay give the family?"
+      keys: ["ಮೂರು|mooru|three"]
+      a: "ಮೂರು ಕಾರಣ ಹೇಳಿದೆ."
+      a_en: "I gave three reasons."
+    - q: "ವಿನಯ್ ಇಮ್ರಾನ್ ಹತ್ರ ಏನು ಒಪ್ಪಿಕೊಂಡ?"
+      q_en: "What did Vinay admit to Imran?"
+      keys: ["ಭಯ|ಹೆದರ|bhaya|afraid"]
+      a: "ನನಗೆ ಭಯ ಇದೆ ಅಂತ ಒಪ್ಪಿಕೊಂಡೆ."
+      a_en: "I admitted that I am afraid."
+    - q: "ಮನೆಯವರ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ದೊಡ್ಡ ತೀರ್ಮಾನ ತಗೊಳ್ಳೋದು ಸರಿನಾ?"
+      q_en: "Is it right to take a big decision without the family's agreement? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಮನೆಯವರ ಜೊತೆ ಮಾತಾಡಿ ತೀರ್ಮಾನ ಮಾಡೋದು ಒಳ್ಳೇದು."
+      a_en: "No, it is better to decide after talking with the family."
+  s-30:
+    - q: "ಡಾಕ್ಟರ್ ಅಪ್ಪನ ಬಗ್ಗೆ ಯಾವ ವಿಷಯ ಹೇಳಿದ್ರು?"
+      q_en: "What did the doctor say about Appa?"
+      keys: ["ರಕ್ತದೊತ್ತಡ|ರಕ್ತದ ಒತ್ತಡ|ಬಿಪಿ|blood pressure|ಬಿ.ಪಿ"]
+      a: "ಅಪ್ಪನ ರಕ್ತದ ಒತ್ತಡ ಸ್ವಲ್ಪ ಜಾಸ್ತಿ ಇದೆ ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "She said Appa's blood pressure is a little high."
+    - q: "ಅಪ್ಪ ಬಂದು ಇಲ್ಲೇ ಇರ್ತಾರೆ ಅನ್ನೋದು ತೀರ್ಮಾನ ಆಗಿದೆಯಾ?"
+      q_en: "Has it been decided that Appa will come and stay here?"
+      keys: ["ಇಲ್ಲ|illa|no", "ತೀರ್ಮಾನ|ನಿರ್ಧಾರ|decided"]
+      a: "ಇಲ್ಲ, ಇನ್ನೂ ತೀರ್ಮಾನ ಆಗಿಲ್ಲ."
+      a_en: "No, it has not been decided yet."
+    - q: "ಮುಖ್ಯ ವಿಷಯವನ್ನ ಬೇಗ ಹೇಳದಿದ್ರೆ ಏನಾಗುತ್ತೆ?"
+      q_en: "What happens if an important matter is not told early? (your opinion)"
+      keys: []
+      a: "ನಂಬಿಕೆ ಕಮ್ಮಿ ಆಗುತ್ತೆ, ತೀರ್ಮಾನ ತಪ್ಪಾಗುತ್ತೆ."
+      a_en: "Trust reduces and the decision goes wrong."
+  s-31:
+    - q: "ವಿನಯ್ ಎಷ್ಟು ವರ್ಷದಿಂದ ಈ ಬಗ್ಗೆ ಯೋಚನೆ ಮಾಡಿದ್ದಾನೆ?"
+      q_en: "For how many years has Vinay been thinking about this?"
+      keys: ["ಎರಡು|eradu|two"]
+      a: "ಎರಡು ವರ್ಷದಿಂದ ಯೋಚನೆ ಮಾಡಿದ್ದೀನಿ."
+      a_en: "I have thought about it for two years."
+    - q: "ಇಮ್ರಾನ್ ಹಿಂದೆ ಸರಿದ್ರೆ ವಿನಯ್ ಏನು ಹೇಳ್ತಾನೆ?"
+      q_en: "What does Vinay say if Imran steps back?"
+      keys: ["ಒಬ್ಬ|ಒಬ್ಬನೇ|ಕಷ್ಟ|hard|alone"]
+      a: "ಒಬ್ಬನೇ ಕಷ್ಟ, ಆದ್ರೆ ಇಮ್ರಾನ್ ಹಿಂದೆ ಸರಿಯಲ್ಲ."
+      a_en: "Alone it is hard, but Imran will not step back."
+    - q: "ದೊಡ್ಡ ತೀರ್ಮಾನದ ಮೊದಲು ಮುಂದೆ ಹಿಂದೆ ನೋಡಬೇಕು ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Is it right to look before and behind before a big decision? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆದ್ರೆ ಯಾವಾಗ್ಲೂ ಕಾಯ್ತಾ ಇದ್ರೆ ಅವಕಾಶ ಹೋಗುತ್ತೆ."
+      a_en: "Yes, but if you keep waiting, the chance is lost."
+  s-32:
+    - q: "ಸುಷ್ಮ ಎಲ್ಲಿ ಶಿಕ್ಷಕಿ?"
+      q_en: "Where is Sushma a teacher?"
+      keys: ["ಧಾರವಾಡ|dharwad"]
+      a: "ಸುಷ್ಮ ಧಾರವಾಡದಲ್ಲಿ ಶಿಕ್ಷಕಿ."
+      a_en: "Sushma is a teacher in Dharwad."
+    - q: "ಪ್ರತಿ ತಿಂಗಳು ವಿನಯ್ ಏನು ತೋರಿಸ್ತೀನಿ ಅಂತ ಮಾತು ಕೊಟ್ಟ?"
+      q_en: "What did Vinay promise to show every month?"
+      keys: ["ಲೆಕ್ಕ|lekka|numbers|accounts"]
+      a: "ಪ್ರತಿ ತಿಂಗಳು ಲೆಕ್ಕ ತೋರಿಸ್ತೀನಿ ಅಂತ ಮಾತು ಕೊಟ್ಟ."
+      a_en: "He promised to show the numbers every month."
+    - q: "ಮನೆಯವರ ಜೊತೆ ತಿಂಗಳಿಗೊಮ್ಮೆ ಲೆಕ್ಕ ಹಂಚಿಕೊಳ್ಳೋದು ಒಳ್ಳೇ ಉಪಾಯನಾ?"
+      q_en: "Is sharing the accounts monthly with the family a good idea? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಇದ್ರಿಂದ ಎಲ್ರಿಗೂ ನಂಬಿಕೆ ಬರುತ್ತೆ."
+      a_en: "Yes, it builds trust for everyone."
+  s-33:
+    - q: "ಜಗಳ ಜೋರಾದಾಗ ಅಪ್ಪ ಏನು ಕೇಳಿದ್ರು?"
+      q_en: "When the quarrel got loud, what did Appa ask for?"
+      keys: ["ಮೌನ|mauna|silence|ಸುಮ್ಮನೆ"]
+      a: "ಒಂದು ನಿಮಿಷ ಮೌನ ಇರೋಕೆ ಹೇಳಿದ್ರು."
+      a_en: "He asked for one minute of silence."
+    - q: "ವಿನಯ್ ಅಣ್ಣ ತನ್ನನ್ನ ಹೇಗೆ ನೋಡ್ತಾರೆ ಅಂತ ಹೇಳಿದ?"
+      q_en: "How did Vinay say his elder brother looks at him?"
+      keys: ["ತಮ್ಮ|ಚಿಕ್ಕ|ಮಗು|little"]
+      a: "ನನ್ನನ್ನ ಇನ್ನೂ ಚಿಕ್ಕ ತಮ್ಮ ಅಂತ ನೋಡ್ತಾರೆ."
+      a_en: "He still looks at me as a little brother."
+    - q: "ಜಗಳ ಜೋರಾದಾಗ ಒಂದು ನಿಮಿಷ ಮೌನ ಇರೋದು ಸಹಾಯ ಮಾಡುತ್ತಾ?"
+      q_en: "When a quarrel gets loud, does a minute of silence help? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕೋಪ ಇಳಿದ ಮೇಲೆ ಶಾಂತವಾಗಿ ಮಾತಾಡಬಹುದು."
+      a_en: "Yes, after the anger calms you can talk peacefully."
+  s-34:
+    - q: "ಅನನ್ಯ ತನ್ನ ಗೆಳತಿಗೆ ಎಷ್ಟು ಸಲ ವಾಯ್ಸ್ ನೋಟ್ ಕಳಿಸ್ತಾಳೆ?"
+      q_en: "How often does Ananya send her friend a voice note?"
+      keys: ["ವಾರ|vara|week"]
+      a: "ವಾರಕ್ಕೆ ಒಂದು ಸಲ ಕಳಿಸ್ತೀನಿ."
+      a_en: "I send one once a week."
+    - q: "ಪ್ರಕಾಶ ವಿನಯ್‌ನ ಹತ್ರ ಏನು ಕೇಳ್ತೀನಿ ಅಂದ?"
+      q_en: "What did Prakash say he would ask Vinay?"
+      keys: ["ಭಯ|ಹೆದರ|bhaya|fear"]
+      a: "ನಿನಗೆ ಯಾವ ಭಯ ಇದೆ ಅಂತ ಕೇಳ್ತೀನಿ ಅಂದ."
+      a_en: "He said, I will ask what fear you have."
+    - q: "ಇಬ್ಬರು ಇಷ್ಟದವರ ನಡುವೆ ಇದ್ದಾಗ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do when you stand between two people you love? (your opinion)"
+      keys: []
+      a: "ನಾನು ಇಬ್ಬರ ಮಾತೂ ಕೇಳಿ ಶಾಂತವಾಗಿ ಮಾತಾಡೋಕೆ ಹೇಳ್ತೀನಿ."
+      a_en: "I listen to both and ask them to talk calmly."
+  s-35:
+    - q: "ವಿನಯ್ ಎಲ್ಲಿ ವಾಸ ಇದ್ದಾನೆ?"
+      q_en: "Where does Vinay live?"
+      keys: ["ಇಂದಿರಾನಗರ|indiranagar"]
+      a: "ವಿನಯ್ ಇಂದಿರಾನಗರದಲ್ಲಿ ಇದ್ದಾನೆ."
+      a_en: "Vinay lives in Indiranagar."
+    - q: "ಅಜ್ಜ ಏನು ಹೇಳೋದಾಗಿ ಹೇಳಿದ್ರು?"
+      q_en: "What did Ajja say he would do?"
+      keys: ["ನಾಳೆ|nale|tomorrow"]
+      a: "ನಾಳೆ ಒಂದು ಮಾತು ಹೇಳ್ತೀನಿ ಅಂದ್ರು."
+      a_en: "He said he would say one thing tomorrow."
+    - q: "ಇಂದೇ ತೀರ್ಮಾನ ಮಾಡದೆ ಮರುದಿನ ಮಾತಾಡೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to talk the next day instead of deciding today? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ರಾತ್ರಿ ಮಲಗಿ ಏಳೋ ಹೊತ್ತಿಗೆ ಕೋಪ ಕಮ್ಮಿ ಆಗಿರುತ್ತೆ."
+      a_en: "Yes, by the time we wake up the anger has lessened."
+  s-36:
+    - q: "ಇಬ್ಬರ ಮಾತಲ್ಲೂ ಏನಿದೆ ಅಂತ ಲತಾ ಹೇಳಿದಳು?"
+      q_en: "What did Latha say there is in both of their words?"
+      keys: ["ಸತ್ಯ|satya|truth"]
+      a: "ಇಬ್ಬರ ಮಾತಲ್ಲೂ ಸತ್ಯ ಇದೆ."
+      a_en: "There is truth in both their words."
+    - q: "ಈಗ ಏನು ಮಾಡಬೇಕು ಅಂತ ಲತಾ ಸಲಹೆ ಕೊಟ್ಟಳು?"
+      q_en: "What did Latha advise should be done now?"
+      keys: ["ಕಾಯ|kaaya|wait", "ಲೆಕ್ಕ|lekka|numbers"]
+      a: "ಸ್ವಲ್ಪ ಕಾಯಿರಿ, ವಿನಯ್ ಲೆಕ್ಕ ತೋರಿಸಲಿ."
+      a_en: "Wait a little; let Vinay show the numbers."
+    - q: "ಇಬ್ಬರೂ ಒಂದೇ ವಿಷಯಕ್ಕೆ ಹೆದರಿದಾಗ ಜಗಳ ಯಾಕೆ ಆಗುತ್ತೆ?"
+      q_en: "Why do people quarrel when both fear the same thing? (your opinion)"
+      keys: []
+      a: "ಭಯ ಹೇಳೋ ಬದಲು ಕೋಪದಿಂದ ಮಾತಾಡ್ತಾರೆ, ಅದಕ್ಕೆ."
+      a_en: "Because they speak in anger instead of saying their fear."
+  s-37:
+    - q: "ಇವತ್ತು ಯಾವ ವಾರ, ಅಜ್ಜ ಬಿದ್ದು ಎಷ್ಟು ದಿನ ಆಯ್ತು?"
+      q_en: "What day is it today, and how long since Ajja fell?"
+      keys: ["ಶುಕ್ರವಾರ|shukravara|friday", "ವಾರ|ಒಂದು ವಾರ|week"]
+      a: "ಇವತ್ತು ಶುಕ್ರವಾರ, ಬಿದ್ದು ಒಂದು ವಾರ ಆಯ್ತು."
+      a_en: "Today is Friday; it has been a week since the fall."
+    - q: "ಹಿಂದಿನ ರಾತ್ರಿ ಪ್ರಕಾಶ ಯಾರ ಜೊತೆ ಧ್ವನಿ ಎತ್ತಿ ಮಾತಾಡಿದ?"
+      q_en: "With whom did Prakash raise his voice last night?"
+      keys: ["ವಿನಯ್|vinay"]
+      a: "ವಿನಯ್ ಜೊತೆ ಧ್ವನಿ ಎತ್ತಿ ಮಾತಾಡಿದೆ."
+      a_en: "I raised my voice with Vinay."
+    - q: "ಕ್ಷಮೆ ಕೇಳುವಾಗ ಏನಾಯ್ತು, ಯಾಕೆ ತಪ್ಪು ಅಂತ ಹೇಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "When apologising, is it good to say what happened and why it was wrong? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಹಾಗೆ ಹೇಳಿದ್ರೆ ಕ್ಷಮೆ ನಿಜವಾದದ್ದು ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "Yes, then the apology feels genuine."
+  s-38:
+    - q: "ಪ್ರಕಾಶ ಚಿಕ್ಕವನಿದ್ದಾಗ ಯಾವುದನ್ನ ಮತ್ತೆ ಜೋಡಿಸಿದ್ದ?"
+      q_en: "What did Prakash put together again when he was small?"
+      keys: ["ಗಡಿಯಾರ|gadiyara|clock"]
+      a: "ಒಂದು ಗಡಿಯಾರವನ್ನ ಮತ್ತೆ ಜೋಡಿಸಿದ್ದೆ."
+      a_en: "I put a clock together again."
+    - q: "ಹತ್ತನೇ ತರಗತಿ ಮುಗಿದಾಗ ಅಪ್ಪ ಏನು ಮಾಡಬೇಕಿತ್ತು?"
+      q_en: "What should Appa have done when the tenth class was finished?"
+      keys: ["ಕೇಳ|kela|ask"]
+      a: "ನಿನಗೆ ಏನು ಇಷ್ಟ ಅಂತ ಕೇಳಬೇಕಿತ್ತು."
+      a_en: "I should have asked what you like."
+    - q: "ತಂದೆ ತಾನು ಮಾಡಿದ ತಪ್ಪನ್ನ ಮಕ್ಕಳ ಮುಂದೆ ಒಪ್ಪಿಕೊಳ್ಳೋದು ಸರಿನಾ?"
+      q_en: "Is it right for a father to admit his mistake before his children? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಒಪ್ಪಿಕೊಂಡ್ರೆ ಮಕ್ಕಳಿಗೆ ಗೌರವ ಜಾಸ್ತಿ ಆಗುತ್ತೆ."
+      a_en: "Yes, if he admits it, the children respect him more."
+  s-39:
+    - q: "ಅಪ್ಪನ ಜೊತೆ ಮಾತಾಡುವಾಗ ಸುಷ್ಮಗೆ ಏನನ್ನಿಸಿತು?"
+      q_en: "How did Sushma feel when talking with Appa?"
+      keys: ["ದುಃಖ|ಬೇಸರ|ಬೇಜಾರು|sad"]
+      a: "ನನಗೆ ಬೇಸರ ಆಯ್ತು, ಆದ್ರೆ ಕೋಪ ಬರಲಿಲ್ಲ."
+      a_en: "I felt sad, but not angry."
+    - q: "ಅಮ್ಮನ ದಿನ ನೆನಪಿಸಿಕೊಳ್ಳೋದು ಯಾರ ಜವಾಬ್ದಾರಿ ಅಂತ ಸುಷ್ಮ ಹೇಳಿದಳು?"
+      q_en: "Whose responsibility did Sushma say it is to remember Amma's day?"
+      keys: ["ಎಲ್ರ|ಎಲ್ಲರ|everyone|ಜವಾಬ್ದಾರಿ"]
+      a: "ಅದು ಎಲ್ರ ಜವಾಬ್ದಾರಿ ಅಂತ ಹೇಳಿದಳು."
+      a_en: "She said it is everyone's responsibility."
+    - q: "ಅಪ್ಪ ಅಮ್ಮ ಮತ್ತು ಮಕ್ಕಳು ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡೋದು ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important is it for parents and children to speak openly? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಮುಖ್ಯ. ಮಾತಾಡಿದ್ರೆ ಅಪಾರ್ಥ ಆಗಲ್ಲ."
+      a_en: "Very important. If you talk, there are no misunderstandings."
+  s-40:
+    - q: "ವಿನಯ್‌ನ ಲೆಕ್ಕ ಎಲ್ಲಿದೆ?"
+      q_en: "Where is Vinay's calculation?"
+      keys: ["ಲ್ಯಾಪ್‌ಟಾಪ್|ಲ್ಯಾಪ್ಟಾಪ್|laptop"]
+      a: "ಲೆಕ್ಕ ನನ್ನ ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿ ಇದೆ."
+      a_en: "The calculation is on my laptop."
+    - q: "ವಿನಯ್ ಅಣ್ಣನ ಜೀವನವನ್ನ ಏನು ಅಂತ ಕರೆದಿದ್ದ?"
+      q_en: "What had Vinay called his elder brother's life?"
+      keys: ["ಭಯ|bhaya|fear"]
+      a: "ನಿನ್ನ ಜೀವನವನ್ನ ‘ಭಯ’ ಅಂತ ಕರೆದಿದ್ದೆ."
+      a_en: "I called your life ‘fear’."
+    - q: "ತೀರ್ಮಾನ ಆಗದಿದ್ರೂ ಸಹೋದರರು ದೂರ ಆಗಬಾರದು ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Is it right that brothers should not drift apart even if no decision is made? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸಂಬಂಧ ತೀರ್ಮಾನಕ್ಕಿಂತ ಮುಖ್ಯ."
+      a_en: "Yes, the relationship is more important than the decision."
+  s-41:
+    - q: "ಅನನ್ಯ ವಾಯ್ಸ್ ನೋಟ್ ಯಾರಿಗೆ ಕಳಿಸ್ತಿದ್ದಾಳೆ?"
+      q_en: "To whom is Ananya sending the voice note?"
+      keys: ["ಶ್ರುತಿ|shruti"]
+      a: "ಶ್ರುತಿಗೆ ಕಳಿಸ್ತಿದ್ದೀನಿ."
+      a_en: "I am sending it to Shruti."
+    - q: "ಶ್ರುತಿಗೆ ಏನು ಮಾಡಬೇಡ ಅಂತ ಅನನ್ಯ ಹೇಳಿದಳು?"
+      q_en: "What did Ananya ask Shruti not to do?"
+      keys: ["ಉತ್ತರ|ರಿಪ್ಲೈ|reply"]
+      a: "ಉತ್ತರ ಬರೀಬೇಡ, ಸುಮ್ಮನೆ ಕೇಳು ಅಂದಳು."
+      a_en: "She said, don't write a reply, just listen."
+    - q: "ಗೆಳತಿಗೆ ವಾಯ್ಸ್ ನೋಟ್ ಕಳಿಸೋದು ಮನಸ್ಸಿಗೆ ಹಗುರ ಮಾಡುತ್ತಾ?"
+      q_en: "Does sending a voice note to a friend lighten the heart? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಹೇಳಿದ್ರೆ ಮನಸ್ಸು ಹಗುರ ಆಗುತ್ತೆ."
+      a_en: "Yes, saying it makes the heart lighter."
+  s-42:
+    - q: "ಪ್ರಕಾಶ ಲತಾಗೆ ಯಾವ ಸಣ್ಣ ಕೆಲಸ ಹೇಳಿದ?"
+      q_en: "What small task did Prakash ask Latha to do?"
+      keys: ["ಧೂಳು|dhulu|dust", "ಸೂಟ್‌ಕೇಸ್|ಸೂಟ್ಕೇಸ್|suitcase"]
+      a: "ಸೂಟ್‌ಕೇಸ್ ಕೆಳಗಿನ ಧೂಳು ಒರೆಸೋಕೆ ಹೇಳಿದ."
+      a_en: "He asked her to wipe the dust under the suitcase."
+    - q: "ಅಪ್ಪನ ಮುಂದೆ ಲತಾ ಇದ್ದಾಗ ಪ್ರಕಾಶ ಏನು ಮಾಡಿದ?"
+      q_en: "What did Prakash do with Latha sitting in front of Appa?"
+      keys: ["ಕ್ಷಮೆ|kshame|apolog|ಕ್ಷಮಿ"]
+      a: "ಲತಾ ಮುಂದೆಯೂ ಮತ್ತೆ ಕ್ಷಮೆ ಕೇಳಿದ."
+      a_en: "He apologised again in front of Latha too."
+    - q: "ಕ್ಷಮೆಯನ್ನ ಇನ್ನೊಬ್ಬರ ಮುಂದೆ ಮತ್ತೆ ಹೇಳೋದು ಯಾಕೆ ಒಳ್ಳೇದು?"
+      q_en: "Why is it good to say an apology again in front of someone else? (your opinion)"
+      keys: []
+      a: "ಹಾಗೆ ಮಾಡಿದ್ರೆ ನಮ್ಮ ಮಾತು ನಿಜ ಅಂತ ಎಲ್ರಿಗೂ ಗೊತ್ತಾಗುತ್ತೆ."
+      a_en: "Then everyone knows our word is genuine."
+  s-43:
+    - q: "ಆ ಫೋಟೋ ಯಾವಾಗ ತೆಗೆದಿದ್ದು?"
+      q_en: "When was that photograph taken?"
+      keys: ["ಮದುವೆ|maduve|marriage"]
+      a: "ನಮ್ಮ ಮದುವೆ ಆದ ಮೇಲೆ, ಮೊದಲ ವರ್ಷದಲ್ಲಿ ತೆಗೆದಿದ್ದು."
+      a_en: "It was taken after our marriage, in the first year."
+    - q: "ಕೇಶವ ಅವರಿಗೆ ಚಹಾ ತಂದವರು ಯಾರು?"
+      q_en: "Who brought tea for Keshava?"
+      keys: ["ಲತಾ|latha"]
+      a: "ಲತಾ ಚಹಾ ತಂದಳು."
+      a_en: "Latha brought tea."
+    - q: "ಹಳೆಯ ಫೋಟೋ ನೋಡಿದಾಗ ನಿಮಗೆ ಏನು ನೆನಪಾಗುತ್ತೆ?"
+      q_en: "What do you remember when you see an old photograph? (your opinion)"
+      keys: []
+      a: "ಹಳೆಯ ದಿನಗಳು ಮತ್ತು ಮನೆಯವರು ನೆನಪಾಗ್ತಾರೆ."
+      a_en: "I remember old days and the family."
+  s-44:
+    - q: "ಒಂದೇ ರೂಮಿನಲ್ಲಿ ಎಷ್ಟು ತರಗತಿ ಇತ್ತು?"
+      q_en: "How many classes were there in one room?"
+      keys: ["ನಾಲ್ಕು|nalku|four"]
+      a: "ಒಂದೇ ರೂಮಿನಲ್ಲಿ ನಾಲ್ಕು ತರಗತಿ ಇತ್ತು."
+      a_en: "There were four classes in one room."
+    - q: "ಹಳೆಯ ವಿದ್ಯಾರ್ಥಿ ಈಗ ಎಲ್ಲಿ ಕೆಲಸ ಮಾಡ್ತಿದ್ದಾನೆ?"
+      q_en: "Where is the old student working now?"
+      keys: ["ತಾಲೂಕು|taluku|taluk"]
+      a: "ಅವನು ಈಗ ತಾಲೂಕು ಕಚೇರಿಯಲ್ಲಿ ಇದ್ದಾನೆ."
+      a_en: "He is now in the taluk office."
+    - q: "ಕಷ್ಟದ ಮೊದಲ ವರ್ಷ ನಿಮಗೆ ಹೇಗೆ ನೆನಪಿರುತ್ತೆ ಅಂತ ಅನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do you think a hard first year is remembered later? (your opinion)"
+      keys: []
+      a: "ಕಷ್ಟ ಆದ್ರೂ ಆ ದಿನಗಳು ಸಿಹಿಯಾಗಿ ನೆನಪಾಗ್ತವೆ."
+      a_en: "Even if hard, those days are remembered sweetly."
+  s-45:
+    - q: "ಅಜ್ಜಿ ಹುಷಾರಿಲ್ಲದಾಗ ಯಾರು ಭಯ ಪಟ್ಟಿದ್ದು?"
+      q_en: "Who was afraid when Ajji was ill?"
+      keys: ["ನಾನು|ನಾನೇ|naanu|I"]
+      a: "ಭಯ ಪಟ್ಟಿದ್ದು ನಾನೇ, ಅಜ್ಜಿ ಅಲ್ಲ."
+      a_en: "It was I who was afraid, not Ajji."
+    - q: "ಸಂಜೆ ದೀಪ ಹಚ್ಚುವಾಗ ಕೇಶವ ಅವರಿಗೆ ಏನಾಗುತ್ತೆ?"
+      q_en: "What happens to Keshava when he lights the evening lamp?"
+      keys: ["ಕೈ|kai|hand", "ನಡುಗ|ಕಂಪಿಸ|trembl"]
+      a: "ಸಂಜೆ ದೀಪ ಹಚ್ಚುವಾಗ ನನ್ನ ಕೈ ನಡುಗುತ್ತೆ."
+      a_en: "When I light the evening lamp my hand trembles."
+    - q: "ಹತ್ತಿರದವರನ್ನ ಕಳ್ಕೊಂಡಾಗ ಮನಸ್ಸಿನಲ್ಲಿ ಇರೋದನ್ನ ಹೇಳೋದು ಸಹಾಯ ಮಾಡುತ್ತಾ?"
+      q_en: "Does speaking out help when you lose someone close? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಹೇಳಿದ್ರೆ ದುಃಖ ಸ್ವಲ್ಪ ಕಮ್ಮಿ ಆಗುತ್ತೆ."
+      a_en: "Yes, if you say it the grief lessens a little."
+  s-46:
+    - q: "ಜಯಂತಿ ಕೇಶವ ಅವರಿಗೆ ಏನು ತಂದಿದ್ದಾರೆ?"
+      q_en: "What has Jayanthi brought for Keshava?"
+      keys: ["ಕಷಾಯ|kashaya"]
+      a: "ಕಷಾಯ ಮಾಡ್ಕೊಂಡು ಬಂದಿದ್ದೀನಿ."
+      a_en: "I have brought kashaya I made."
+    - q: "ಜಯಂತಿ ಅವರ ಗಂಡ ಹೋಗಿ ಎಷ್ಟು ವರ್ಷ ಆಯ್ತು?"
+      q_en: "How many years since Jayanthi's husband passed away?"
+      keys: ["ಎಂಟು|entu|eight"]
+      a: "ನನ್ನ ಗಂಡ ಹೋಗಿ ಎಂಟು ವರ್ಷ ಆಯ್ತು."
+      a_en: "It is eight years since my husband went."
+    - q: "ಒಂಟಿತನ ಇದ್ದಾಗ ಒಂದು ಕೆಲಸ ಇರೋದು ಸಹಾಯ ಮಾಡುತ್ತಾ?"
+      q_en: "Does having a task help when you feel lonely? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕೆಲಸ ಇದ್ರೆ ಮನಸ್ಸು ಬೇರೆ ಕಡೆ ಹೋಗುತ್ತೆ."
+      a_en: "Yes, if there is work the mind turns elsewhere."
+  s-47:
+    - q: "ಅಜ್ಜಿ ನಗುವಾಗ ಮೊದಲು ಏನು ನಗ್ತಿತ್ತು?"
+      q_en: "When Ajji laughed, what laughed first?"
+      keys: ["ಕಣ್ಣು|kannu|eyes"]
+      a: "ಮೊದಲು ಅವಳ ಕಣ್ಣು ನಗ್ತಿತ್ತು."
+      a_en: "First her eyes would laugh."
+    - q: "ಅಜ್ಜ ಅನನ್ಯಗೆ ಏನು ಬಿಸಿ ಮಾಡಿ ತರೋಕೆ ಹೇಳಿದ್ರು?"
+      q_en: "What did Ajja ask Ananya to bring warmed?"
+      keys: ["ಕಷಾಯ|kashaya"]
+      a: "ಕಷಾಯ ಬಿಸಿ ಮಾಡಿ ತಗೊಂಡು ಬಾ ಅಂದ್ರು."
+      a_en: "He said, bring the kashaya warmed."
+    - q: "ನಿಮ್ಮ ಅಜ್ಜ ಅಜ್ಜಿಯ ಯಾವ ನೆನಪು ನಿಮಗೆ ತುಂಬಾ ಇಷ್ಟ?"
+      q_en: "Which memory of your grandparents do you like most? (your opinion)"
+      keys: []
+      a: "ಅಜ್ಜಿ ಹೇಳ್ತಿದ್ದ ಕಥೆಗಳು ನನಗೆ ತುಂಬಾ ಇಷ್ಟ."
+      a_en: "I like the stories my grandmother used to tell."
+  s-48:
+    - q: "ಅನನ್ಯ ಈ ಕಥೆಯನ್ನ ಯಾರಿಗೆ ಹೇಳ್ತಿದ್ದಾಳೆ?"
+      q_en: "To whom is Ananya telling this story?"
+      keys: ["ಶ್ರುತಿ|shruti"]
+      a: "ಶ್ರುತಿಗೆ ಹೇಳ್ತಿದ್ದೀನಿ."
+      a_en: "I am telling it to Shruti."
+    - q: "ಅಜ್ಜ ಹೇಳಿದ ಕಥೆ ಯಾರ ಬಗ್ಗೆ?"
+      q_en: "Whom was the story that Ajja told about?"
+      keys: ["ಅಜ್ಜಿ|ajji|grandmother"]
+      a: "ಅಜ್ಜಿಯ ಬಗ್ಗೆ ಹೇಳಿದ್ರು."
+      a_en: "He told it about Ajji."
+    - q: "ಬೇರೆಯವರನ್ನ ಸಮಾಧಾನ ಮಾಡೋಕೆ ಏನು ಹೇಳಬೇಕು ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತೆ?"
+      q_en: "What do you think one should say to console others? (your opinion)"
+      keys: []
+      a: "ಸುಮ್ಮನೆ ಕೂತು ಅವರ ಮಾತು ಕೇಳಬೇಕು."
+      a_en: "One should simply sit and listen to them."
+  s-49:
+    - q: "ರಾಜೀನಾಮೆ ಕೊಟ್ಟ ದಿನ ವಿನಯ್‌ಗೆ ಏನು ಇತ್ತು?"
+      q_en: "What did Vinay have on the day he resigned?"
+      keys: ["ಧೈರ್ಯ|dhairya|courage"]
+      a: "ಆ ದಿನ ನನಗೆ ಧೈರ್ಯ ಇತ್ತು."
+      a_en: "On that day I had courage."
+    - q: "ಕೇಶವ ಅವರು ಕಥೆ ಕೇಳೋಕೆ ಯಾರನ್ನ ಕರೆದ್ರು?"
+      q_en: "Whom did Keshava call to hear the story?"
+      keys: ["ಪ್ರಕಾಶ|prakasha", "ಲತಾ|latha"]
+      a: "ಪ್ರಕಾಶ ಮತ್ತು ಲತಾ ಇಬ್ಬರನ್ನೂ ಕರೆದ್ರು."
+      a_en: "He called both Prakash and Latha."
+    - q: "ಹಿರಿಯರು ತಮ್ಮ ಹಳೆಯ ಕಷ್ಟದ ಕಥೆ ಮಕ್ಕಳಿಗೆ ಹೇಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good for elders to tell their children stories of old hardships? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮಕ್ಕಳು ಅದ್ರಿಂದ ಪಾಠ ಕಲೀತಾರೆ."
+      a_en: "Yes, children learn lessons from it."
+  s-50:
+    - q: "ಶಾಲೆ ಶುರು ಮಾಡಿದಾಗ ಕೇಶವ ಅವರಿಗೆ ಎಷ್ಟು ವಯಸ್ಸು?"
+      q_en: "How old was Keshava when he started the school?"
+      keys: ["ಮೂವತ್ತಾರು|36"]
+      a: "ಆಗ ನನಗೆ ಮೂವತ್ತಾರು ವರ್ಷ."
+      a_en: "I was thirty-six then."
+    - q: "ಸಾಲ ತೀರಿಸೋಕೆ ಎಷ್ಟು ವರ್ಷ ಹಿಡೀತು?"
+      q_en: "How many years did it take to repay the debt?"
+      keys: ["ಹತ್ತು|hattu|ten"]
+      a: "ಸಾಲ ತೀರಿಸೋಕೆ ಹತ್ತು ವರ್ಷ ಹಿಡೀತು."
+      a_en: "It took ten years to repay the debt."
+    - q: "ವ್ಯವಹಾರ ಶುರು ಮಾಡೋ ಮೊದಲು ಮನೆಯವರ ಜೊತೆ ಮಾತಾಡೋದು ಮುಖ್ಯನಾ?"
+      q_en: "Is it important to talk with family before starting a venture? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮನೆಯವರ ಒಪ್ಪಿಗೆ ಮತ್ತು ಬೆಂಬಲ ಬೇಕು."
+      a_en: "Yes, you need the family's agreement and support."
+  s-51:
+    - q: "ವಿನಯ್ ಎಷ್ಟು ಸಲ ಲೆಕ್ಕ ತೋರಿಸ್ತೀನಿ ಅಂದ?"
+      q_en: "How often did Vinay say he would show the accounts?"
+      keys: ["ತಿಂಗಳು|ತಿಂಗಳಿಗೆ|ತಿಂಗಳಿಗೊಮ್ಮೆ|month"]
+      a: "ತಿಂಗಳಿಗೆ ಒಂದು ಸಲ ಲೆಕ್ಕ ತೋರಿಸ್ತೀನಿ ಅಂದ."
+      a_en: "He said he would show the accounts once a month."
+    - q: "ಅಪ್ಪ ಹೇಳಿದ ಮೊದಲ ಪಾಠ ಏನು?"
+      q_en: "What was the first lesson Appa gave?"
+      keys: ["ಬರೆ|bare|write"]
+      a: "ಎಲ್ಲಾ ಬರೆದಿಡಬೇಕು ಅಂತ ಮೊದಲ ಪಾಠ."
+      a_en: "The first lesson is to write everything down."
+    - q: "ಹೊಸ ಕೆಲಸದಲ್ಲಿ ಸಹಾಯ ಕೇಳೋದು ಸುಲಭನಾ?"
+      q_en: "Is asking for help easy in a new venture? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕಷ್ಟ. ಆದ್ರೆ ಕೇಳೋದು ತುಂಬಾ ಮುಖ್ಯ."
+      a_en: "No, it is hard. But asking is very important."
+  s-52:
+    - q: "ಇವತ್ತು ಸುಬ್ಬಣ್ಣನ ಮನೇಲಿ ಯಾವ ರಿಪೇರಿ ಮುಗೀತು?"
+      q_en: "Which repair finished at Subbanna's house today?"
+      keys: ["ಹಂಚು|ಹೆಂಚು|tile"]
+      a: "ಇವತ್ತು ಹಂಚು ರಿಪೇರಿ ಮುಗೀತು."
+      a_en: "Today the tile repair finished."
+    - q: "ಸುಬ್ಬಣ್ಣ ಕೇಶವ ಅವರಿಗೆ ಯಾರ ಮಾತು ಕೇಳು ಅಂತ ಹೇಳಿದ್ರು?"
+      q_en: "Whose words did Subbanna tell Keshava to listen to?"
+      keys: ["ಮಕ್ಕಳ|makkala|children"]
+      a: "ಮಕ್ಕಳ ಮಾತು ಕೇಳು ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "He said listen to the children."
+    - q: "ಹಳೆಯ ಗೆಳೆಯ ಕಾಳಜಿಯಿಂದ ಬುದ್ಧಿ ಹೇಳಿದ್ರೆ ನೀವು ಕೇಳ್ತೀರಾ?"
+      q_en: "If an old friend gives advice out of concern, would you listen? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕಾಳಜಿಯಿಂದ ಹೇಳಿದ್ರೆ ನಾನು ಕೇಳ್ತೀನಿ."
+      a_en: "Yes, if it is said out of concern, I listen."
+  s-53:
+    - q: "ಲತಾ ಯಾವುದನ್ನ ಮಾರಬೇಡಿ ಅಂತ ಹೇಳಿದಳು?"
+      q_en: "What did Latha say not to sell?"
+      keys: ["ಮನೆ|mane|house"]
+      a: "ಮನೆ ಮಾರಬೇಡಿ ಅಂತ ಹೇಳಿದಳು."
+      a_en: "She said do not sell the house."
+    - q: "ನಾಳೆ ಯಾವ ವಾರ, ಯಾರು ಹೊರಡ್ತಾರೆ?"
+      q_en: "What day is tomorrow, and who leaves?"
+      keys: ["ಭಾನುವಾರ|bhanuvara|sunday", "ಸುಷ್ಮ|sushma"]
+      a: "ನಾಳೆ ಭಾನುವಾರ, ಸುಷ್ಮ ಹೊರಡ್ತಾಳೆ."
+      a_en: "Tomorrow is Sunday and Sushma leaves."
+    - q: "ಎರಡು ಕಡೆ ಇರೋದು ಒಳ್ಳೇ ಉಪಾಯ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think living in two places is a good solution? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅದ್ರಿಂದ ಮನೆಯೂ ಉಳಿಯುತ್ತೆ, ಮಕ್ಕಳ ಜೊತೆನೂ ಇರಬಹುದು."
+      a_en: "Yes, the house is kept and one can be with the children too."
+  s-54:
+    - q: "ಕೇಶವ ವಿನಯ್‌ಗೆ ಏನು ಹೇಳಲ್ಲ ಅಂದ್ರು?"
+      q_en: "What did Keshava say he would not tell Vinay?"
+      keys: ["ಏನು ಮಾಡಬೇಕು|ಮಾಡಬೇಕು"]
+      a: "ನೀನು ಏನು ಮಾಡಬೇಕು ಅಂತ ಹೇಳಲ್ಲ."
+      a_en: "I will not tell you what you should do."
+    - q: "ವಿನಯ್ ಅಪ್ಪನಿಗೆ ಏನು ಹೇಳಿದ?"
+      q_en: "What did Vinay tell Appa?"
+      keys: ["ಭಯ|ಹೆದರ|bhaya|fear"]
+      a: "ಇದನ್ನ ಮುಂಚೆ ಹೇಳಿದ್ರೆ ನಾನು ಇಷ್ಟು ಭಯ ಪಡ್ತಿರಲಿಲ್ಲ ಅಂದ."
+      a_en: "He said, if you had told me earlier I would not have been so afraid."
+    - q: "ಸಲಹೆ ಕೊಡೋದಕ್ಕೂ ಆದೇಶ ಕೊಡೋದಕ್ಕೂ ವ್ಯತ್ಯಾಸ ಏನು?"
+      q_en: "What is the difference between giving advice and giving orders? (your opinion)"
+      keys: []
+      a: "ಸಲಹೆ ಒಪ್ಪೋದು ನಮ್ಮ ಇಷ್ಟ, ಆದೇಶ ಪಾಲಿಸಲೇಬೇಕು."
+      a_en: "Accepting advice is our choice; an order must be obeyed."
+  s-55:
+    - q: "ಸುಷ್ಮ ಯಾವಾಗ ರೈಲಿನಲ್ಲಿ ಹೊರಡ್ತಾಳೆ?"
+      q_en: "When does Sushma leave by train?"
+      keys: ["ನಾಳೆ|nale|tomorrow", "ಸಂಜೆ|sanje|evening"]
+      a: "ನಾಳೆ ಸಂಜೆ ರೈಲಿನಲ್ಲಿ ಹೊರಡ್ತಾಳೆ."
+      a_en: "She leaves by train tomorrow evening."
+    - q: "ಈ ಕುಟುಂಬ ಸಭೆ ಯಾಕೆ ಅಂತ ಪ್ರಕಾಶ ಹೇಳಿದ?"
+      q_en: "Why did Prakash say this family meeting is being held?"
+      keys: ["ತೀರ್ಮಾನ|ನಿರ್ಧಾರ|decision", "ಹೇರ|impose"]
+      a: "ತೀರ್ಮಾನ ಹೇರೋಕೆ ಅಲ್ಲ, ನಿಮ್ಮ ಮಾತು ಕೇಳೋಕೆ."
+      a_en: "Not to impose a decision, but to hear your words."
+    - q: "ಕುಟುಂಬ ಸಭೆಯಲ್ಲಿ ಹಿರಿಯರಿಗೆ ಪೂರ್ತಿ ಮಾತಾಡೋಕೆ ಬಿಡೋದು ಸರಿನಾ?"
+      q_en: "Is it right to let elders speak fully in a family meeting? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತಾಳ್ಮೆಯಿಂದ ಕೇಳಿದ್ರೆ ಅವರ ಮನಸ್ಸು ಗೊತ್ತಾಗುತ್ತೆ."
+      a_en: "Yes, if we listen patiently we understand their mind."
+  s-56:
+    - q: "ಕೇಶವ ಅವರಿಗೆ ತಮ್ಮ ಹಳೆಯ ಪುಸ್ತಕ ಕೊಟ್ಟವರು ಯಾರು?"
+      q_en: "Who gave Keshava his old books?"
+      keys: ["ಗುರು|ಮೇಷ್ಟ್ರು|ಶಿಕ್ಷಕ|teacher"]
+      a: "ನನ್ನ ಗುರುಗಳು ತಮ್ಮ ಹಳೆಯ ಪುಸ್ತಕ ಕೊಟ್ರು."
+      a_en: "My teacher gave me his old books."
+    - q: "ಶಾಲೆ ಮುಚ್ಚಿದ ದಿನ ಶಾರದ ಏನು ಮಾಡಿದ್ರು?"
+      q_en: "What did Sharada make on the day the school closed?"
+      keys: ["ಪಾಯಸ|payasa"]
+      a: "ಆ ದಿನ ಅವಳು ಪಾಯಸ ಮಾಡಿದ್ಲು."
+      a_en: "That day she made payasa."
+    - q: "ನಿಮ್ಮ ಜೀವನದ ದೊಡ್ಡ ತಿರುವು ಯಾವುದು?"
+      q_en: "What has been the biggest turning point in your life? (your opinion)"
+      keys: []
+      a: "ನಾನು ಕೆಲಸ ಸಿಕ್ಕಿ ಬೇರೆ ಊರಿಗೆ ಬಂದಿದ್ದು ನನ್ನ ದೊಡ್ಡ ತಿರುವು."
+      a_en: "Getting a job and moving to another town was my biggest turn."
+  s-57:
+    - q: "ಕೇಶವ ಅವರ ಮೊದಲ ತೀರ್ಮಾನ ಏನು?"
+      q_en: "What is Keshava's first decision?"
+      keys: ["ಮಾರ|maaru|sell"]
+      a: "ನಾನು ಮನೆ ಮಾರಲ್ಲ."
+      a_en: "I will not sell the house."
+    - q: "ವರ್ಷದಲ್ಲಿ ಅವರು ಎಲ್ಲಿ ಎಷ್ಟು ಇರ್ತಾರೆ?"
+      q_en: "Where and how long will he stay in the year?"
+      keys: ["ಅರ್ಧ|ardha|half"]
+      a: "ವರ್ಷದಲ್ಲಿ ಅರ್ಧ ಅರ್ಧ, ಸಾಗರದಲ್ಲಿ ಮತ್ತು ಬೆಂಗಳೂರಲ್ಲಿ."
+      a_en: "Half and half in the year, in Sagara and in Bengaluru."
+    - q: "ಹಿರಿಯರು ತಮ್ಮ ಹಳೆಯ ಮನೆಯನ್ನ ಬಿಡದೆ ಇರೋದು ಸರಿ ಅಂತ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think it is right for elders to keep their old house? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅದು ಅವರ ಜೀವನದ ನೆನಪು, ಅದನ್ನ ಬಿಡೋದು ಕಷ್ಟ."
+      a_en: "Yes, it holds their life's memories; leaving it is hard."
+  s-58:
+    - q: "ಪ್ರಕಾಶ ಯಾವ ಷರತ್ತು ಇಟ್ಟ?"
+      q_en: "What condition did Prakash set?"
+      keys: ["ತಪಾಸಣೆ|ಚೆಕಪ್|ಚೆಕ್|check"]
+      a: "ಚೆಕಪ್ ವೇಳಾಪಟ್ಟಿ ತಪ್ಪಬಾರದು ಅನ್ನೋ ಷರತ್ತು."
+      a_en: "The condition that the check-up schedule must not be missed."
+    - q: "ಕೇಶವ ಯಾವಾಗ ಸಾಗರಕ್ಕೆ ಹೊರಡ್ತಾರೆ?"
+      q_en: "When will Keshava leave for Sagara?"
+      keys: ["ಚಳಿ|chali|winter", "ಮಳೆ|male|rain"]
+      a: "ಚಳಿ ಮುಗಿದ ಮೇಲೆ, ಮಳೆ ಬರೋ ಮುಂಚೆ."
+      a_en: "After the winter is over, before the rains come."
+    - q: "ಮನೆ ಗೆದ್ದು ಮಾರುಕಟ್ಟೆ ಗೆಲ್ಲು ಅನ್ನೋ ಮಾತು ನಿಮಗೆ ಸರಿ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Does ‘win the home, then win the market’ seem right to you? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮನೆಯವರ ಬೆಂಬಲ ಇದ್ರೆ ಎಲ್ಲಾ ಸುಲಭ."
+      a_en: "Yes, with the family's support everything is easier."
+  s-59:
+    - q: "ಕೇಶವ ಇಮ್ರಾನ್ ಜೊತೆ ಸೋಮವಾರ ಎಷ್ಟು ಗಂಟೆಗೆ ಮಾತಾಡ್ತಾರೆ?"
+      q_en: "At what time on Monday will Keshava talk with Imran?"
+      keys: ["ಹತ್ತು|hattu|ten"]
+      a: "ಸೋಮವಾರ ಬೆಳಿಗ್ಗೆ ಹತ್ತು ಗಂಟೆಗೆ."
+      a_en: "On Monday morning at ten."
+    - q: "ಕರಡು ಬರೆದವರು ಯಾರು?"
+      q_en: "Who wrote the draft?"
+      keys: ["ಇಮ್ರಾನ್|imran"]
+      a: "ಇಮ್ರಾನ್ ಬರೆದಿದ್ದಾನೆ."
+      a_en: "Imran has written it."
+    - q: "ಹಳೆಯ ಗೆಳೆಯನ ಫೋನ್ ಕರೆ ನಿಮಗೆ ಯಾಕೆ ಸಂತೋಷ ಕೊಡುತ್ತೆ?"
+      q_en: "Why does a phone call from an old friend make you happy? (your opinion)"
+      keys: []
+      a: "ಯಾಕಂದ್ರೆ ಅವರು ನನ್ನ ನೆನಪಿಟ್ಟುಕೊಂಡಿದ್ದಾರೆ ಅಂತ ಗೊತ್ತಾಗುತ್ತೆ."
+      a_en: "Because I know they remember me."
+  s-60:
+    - q: "ಅಜ್ಜಿ ಈಗ ಇದ್ದಿದ್ರೆ ಏನು ಹೇಳ್ತಿದ್ರು?"
+      q_en: "What would Ajji say if she were here now?"
+      keys: ["ಊಟ|oota|meal"]
+      a: "ಊಟ ಮರೀಬೇಡಿ ಅಂತ ಹೇಳ್ತಿದ್ರು."
+      a_en: "She would say do not forget your meal."
+    - q: "ಅಟ್ಟದಲ್ಲಿ ಅಜ್ಜಿಯ ಯಾವ ವಸ್ತುಗಳು ಇವೆ?"
+      q_en: "What things of Ajji are in the loft?"
+      keys: ["ಸೀರೆ|sire|sari"]
+      a: "ಅಟ್ಟದಲ್ಲಿ ಅಜ್ಜಿಯ ಸೀರೆಗಳು ಇವೆ."
+      a_en: "Ajji's saris are in the loft."
+    - q: "ಹಿರಿಯರ ವಸ್ತುಗಳನ್ನ ಜೋಪಾನ ಮಾಡೋದು ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is it important to take care of elders' belongings? (your opinion)"
+      keys: []
+      a: "ಅವು ನಮಗೆ ಅವರ ನೆನಪು ಕೊಡ್ತವೆ."
+      a_en: "They give us their memory."
+  s-61:
+    - q: "ಕೇಶವ ಸಾಗರದ ಮನೆ ಬಗ್ಗೆ ಏನು ತೀರ್ಮಾನ ಮಾಡಿದ್ರು?"
+      q_en: "What did Keshava decide about the Sagara house?"
+      keys: ["ಮಾರ|maaru|sell"]
+      a: "ಅವರು ಸಾಗರದ ಮನೆ ಮಾರಲ್ಲ ಅಂತ ತೀರ್ಮಾನ ಮಾಡಿದ್ರು."
+      a_en: "He decided not to sell the Sagara house."
+    - q: "ಅನನ್ಯ ಈ ವಾರದ ಕೊನೆಯ ವಾಯ್ಸ್ ನೋಟ್ ಯಾರಿಗೆ ಕಳಿಸ್ತಿದ್ದಾಳೆ?"
+      q_en: "To whom is Ananya sending this week's last voice note?"
+      keys: ["ಶ್ರುತಿ|shruti"]
+      a: "ಶ್ರುತಿಗೆ ಕಳಿಸ್ತಿದ್ದಾಳೆ."
+      a_en: "She is sending it to Shruti."
+    - q: "ಈ ವಾರದ ಕಥೆಯಿಂದ ನೀವು ಏನು ಕಲಿತ್ರಿ?"
+      q_en: "What did you learn from this week's story? (your opinion)"
+      keys: []
+      a: "ಮನಸ್ಸು ಬಿಚ್ಚಿ ಮಾತಾಡಿದ್ರೆ ಕುಟುಂಬ ಹತ್ತಿರ ಆಗುತ್ತೆ ಅಂತ ಕಲಿತೆ."
+      a_en: "I learned that speaking from the heart brings a family closer."

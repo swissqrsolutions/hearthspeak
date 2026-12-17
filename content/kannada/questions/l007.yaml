@@ -1,0 +1,881 @@
+scenes:
+  s-1:
+    - q: "ಚೈತ್ರಾ ಎಲ್ಲಿಯ ಹುಡುಗಿ?"
+      q_en: "Which place is Chaitra from?"
+      keys: ["ಮಂಡ್ಯ|mandya"]
+      a: "ಚೈತ್ರಾ ಮಂಡ್ಯದ ಹುಡುಗಿ."
+      a_en: "Chaitra is a girl from Mandya."
+    - q: "ಐಡಿ ಕಾರ್ಡ್ ಎಲ್ಲಿ ಇರಬೇಕು ಅಂತ ಸಂಪಾದಕರು ಹೇಳಿದ್ರು?"
+      q_en: "Where did the editor say the ID card must be?"
+      keys: ["ಕುತ್ತಿಗೆ|kuttige|neck"]
+      a: "ಐಡಿ ಕಾರ್ಡ್ ಯಾವಾಗ್ಲೂ ಕುತ್ತಿಗೆಯಲ್ಲಿ ಇರಬೇಕು."
+      a_en: "The ID card must always be around the neck."
+    - q: "ಹೊಸ ಕೆಲಸದ ಮೊದಲ ದಿನ ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would you feel on the first day of a new job? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಭಯ ಆಗುತ್ತೆ, ಆದ್ರೂ ಖುಷಿ ಆಗುತ್ತೆ."
+      a_en: "I feel a little afraid, but also happy."
+  s-2:
+    - q: "ಮಂಜುನಾಥ ನಾಯ್ಕ ಯಾವ ವಿಭಾಗದವರು?"
+      q_en: "Which desk does Manjunath Naik belong to?"
+      keys: ["ಕ್ರೀಡಾ|ಕ್ರೀಡೆ|sports"]
+      a: "ಅವರು ಕ್ರೀಡಾ ವಿಭಾಗದವರು."
+      a_en: "He is from the sports desk."
+    - q: "ಪ್ರತಿ ಸುದ್ದಿ ಕೆಳಗೆ ಏನು ಬರೆಯಬೇಕು?"
+      q_en: "What must be written beneath every story?"
+      keys: ["ಮೂಲ|mula|source"]
+      a: "ಪ್ರತಿ ಸುದ್ದಿ ಕೆಳಗೆ ಸುದ್ದಿಯ ಮೂಲ ಬರೀಬೇಕು."
+      a_en: "The source of the news must be written beneath every story."
+    - q: "ನೀವು ಸುದ್ದಿ ಓದ್ತೀರಾ? ಯಾವ ಸುದ್ದಿ ಇಷ್ಟ?"
+      q_en: "Do you read the news? Which news do you like? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಾನು ಪ್ರತಿದಿನ ಕ್ರೀಡಾ ಸುದ್ದಿ ಓದ್ತೀನಿ."
+      a_en: "Yes, I read sports news every day."
+  s-3:
+    - q: "ವಾರ್ತೆಯಲ್ಲಿ ‘ಇವತ್ತು’ ಬದಲು ಯಾವ ಪದ ಬರೀತಾರೆ?"
+      q_en: "Which word is written in a bulletin instead of ‘ivattu’?"
+      keys: ["ಇಂದು|indu"]
+      a: "‘ಇವತ್ತು’ ಬದಲು ‘ಇಂದು’ ಅಂತ ಬರೀತಾರೆ."
+      a_en: "Instead of ‘ivattu’ they write ‘indu’."
+    - q: "‘ಮಳೆ ಬರ್ತದೆ’ ಅನ್ನೋ ಬದಲು ಏನು ಬರೀಬೇಕು?"
+      q_en: "What should be written instead of ‘it will rain’?"
+      keys: ["ಸಾಧ್ಯತೆ|sadhyate|possibility"]
+      a: "‘ಮಳೆಯ ಸಾಧ್ಯತೆ ಇದೆ’ ಅಂತ ಬರೀಬೇಕು."
+      a_en: "Write ‘there is a possibility of rain’."
+    - q: "ತಪ್ಪಾಗಿ ಪ್ರಸಾರ ಆದ್ರೆ ವಾರ್ತೆಯಲ್ಲಿ ತಿದ್ದುಪಡಿ ಹೇಳೋದು ಸರಿನಾ?"
+      q_en: "Is it right to announce a correction when something is broadcast wrongly? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತಪ್ಪು ಮುಚ್ಚಬಾರದು, ತಿದ್ದುಪಡಿ ಹೇಳಬೇಕು."
+      a_en: "Yes, a mistake should not be hidden; a correction must be announced."
+  s-4:
+    - q: "ಅಭ್ಯಾಸ ವಾರ್ತೆಯಲ್ಲಿ ನಮ್ಮ ಮೆಟ್ರೋದ ಯಾವ ಮಾರ್ಗದ ಬಗ್ಗೆ ಹೇಳಿದ್ರು?"
+      q_en: "Which Namma Metro line did the practice bulletin talk about?"
+      keys: ["ಹಳದಿ|haladi|yellow"]
+      a: "ನಮ್ಮ ಮೆಟ್ರೋದ ಹಳದಿ ಮಾರ್ಗದ ಬಗ್ಗೆ ಹೇಳಿದ್ರು."
+      a_en: "They talked about the Yellow Line of Namma Metro."
+    - q: "ಹಳದಿ ಮಾರ್ಗ ಎಲ್ಲಿಂದ ಎಲ್ಲಿಯವರೆಗೆ ಹೋಗುತ್ತೆ?"
+      q_en: "From where to where does the Yellow Line run?"
+      keys: ["ಬೊಮ್ಮಸಂದ್ರ|bommasandra", "ಆರ್|ರಸ್ತೆ|RV|R.V"]
+      a: "ಆರ್.ವಿ. ರಸ್ತೆಯಿಂದ ಬೊಮ್ಮಸಂದ್ರದವರೆಗೆ ಹೋಗುತ್ತೆ."
+      a_en: "It runs from R.V. Road to Bommasandra."
+    - q: "ನೀವು ಮೆಟ್ರೋದಲ್ಲಿ ಓಡಾಡ್ತೀರಾ? ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you travel by metro? Do you like it? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮೆಟ್ರೋದಲ್ಲಿ ಟ್ರಾಫಿಕ್ ಇಲ್ಲ, ಅದಕ್ಕೆ ನನಗೆ ಇಷ್ಟ."
+      a_en: "Yes, there is no traffic in the metro, so I like it."
+  s-5:
+    - q: "ಚೈತ್ರಾ ಮನೇಲಿ ರಾತ್ರಿ ಎಷ್ಟು ಗಂಟೆಗೆ ವಾರ್ತೆ ಶುರು ಆಗುತ್ತೆ?"
+      q_en: "At what time at night does the news start in Chaitra's house?"
+      keys: ["ಒಂಬತ್ತು|ombattu|nine|9"]
+      a: "ರಾತ್ರಿ ಒಂಬತ್ತು ಗಂಟೆಗೆ ವಾರ್ತೆ ಶುರು ಆಗುತ್ತೆ."
+      a_en: "The news starts at nine at night."
+    - q: "ಚೈತ್ರಾ ಟಿವಿಯಲ್ಲಿ ಯಾವಾಗ ಓದಬಹುದು?"
+      q_en: "When might Chaitra read on TV?"
+      keys: ["ಶನಿವಾರ|shanivara|saturday", "ಶುಕ್ರವಾರ|shukravara|friday"]
+      a: "ಶುಕ್ರವಾರದ ಸ್ಕ್ರಿಪ್ಟ್ ಸರಿ ಇದ್ರೆ ಶನಿವಾರ ಓದಬಹುದು."
+      a_en: "If Friday's script is right, she may read on Saturday."
+    - q: "ನಿಮ್ಮ ಮನೇಲಿ ಎಲ್ರೂ ಸೇರಿ ಟಿವಿ ವಾರ್ತೆ ನೋಡ್ತೀರಾ?"
+      q_en: "Does everyone in your house watch TV news together? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಾವು ಹೆಚ್ಚಾಗಿ ಫೋನ್‌ನಲ್ಲೇ ಸುದ್ದಿ ನೋಡ್ತೀವಿ."
+      a_en: "No, we mostly watch news on the phone."
+  s-6:
+    - q: "ಒಂದು ಮಿಲಿಮೀಟರ್ ಮಳೆ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What does one millimetre of rain mean?"
+      keys: ["ಲೀಟರ್|litre|liter", "ಚದರ|chadara|square"]
+      a: "ಒಂದು ಚದರ ಮೀಟರ್‌ಗೆ ಒಂದು ಲೀಟರ್ ನೀರು."
+      a_en: "One litre of water on one square metre."
+    - q: "‘ಹಿಂಗಾರು’ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What does ‘hingaaru’ mean?"
+      keys: ["ಮಾನ್ಸೂನ್|monsoon|ಮುಂಗಾರು", "ಮಳೆ|male|rain"]
+      a: "ಮಾನ್ಸೂನ್ ಆದ ಮೇಲೆ ಬರೋ ಮಳೆ ಹಿಂಗಾರು."
+      a_en: "Hingaaru is the rain that comes after the monsoon."
+    - q: "ಮಳೆಯ ಬಣ್ಣದ ಎಚ್ಚರಿಕೆ ಜನರಿಗೆ ಉಪಯೋಗ ಆಗುತ್ತೆ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think colour-coded rain alerts help people? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಬಣ್ಣ ನೋಡಿದ್ರೆ ಏನು ಮಾಡಬೇಕು ಅಂತ ಗೊತ್ತಾಗುತ್ತೆ."
+      a_en: "Yes, seeing the colour tells you what to do."
+  s-7:
+    - q: "ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ ಅಂದ್ರೆ ಏನು ಅಂತ ಡಾ. ಗೀತಾ ಹೇಳಿದ್ರು?"
+      q_en: "What did Dr Geetha say a forecast is?"
+      keys: ["ಸಾಧ್ಯತೆ|sadhyate|possibility|ಅಂದಾಜು"]
+      a: "ಮುನ್ಸೂಚನೆ ಅಂದ್ರೆ ಖಚಿತ ಅಲ್ಲ, ಸಾಧ್ಯತೆಯ ಅಂದಾಜು."
+      a_en: "A forecast is not certain; it is an estimate of possibility."
+    - q: "ಕಿತ್ತಳೆ ಎಚ್ಚರಿಕೆ ಅಂದ್ರೆ ಏನರ್ಥ?"
+      q_en: "What does an orange alert mean?"
+      keys: ["ಸಿದ್ಧ|siddha|ready|prepared"]
+      a: "ಕಿತ್ತಳೆ ಅಂದ್ರೆ ಸಿದ್ಧರಾಗಿರಿ ಅಂತ ಅರ್ಥ."
+      a_en: "Orange means be prepared."
+    - q: "ಭಾರೀ ಮಳೆ ಎಚ್ಚರಿಕೆ ಬಂದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If a heavy-rain alert comes, what will you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಮನೆಯಿಂದ ಹೊರಗೆ ಹೋಗಲ್ಲ, ಮನೇಲೇ ಇರ್ತೀನಿ."
+      a_en: "I will not go out; I will stay at home."
+  s-8:
+    - q: "ಈ ವರ್ಷ ಮಾನ್ಸೂನ್ ಕೇರಳಕ್ಕೆ ಯಾವಾಗ ಬಂತು?"
+      q_en: "When did the monsoon enter Kerala this year?"
+      keys: ["ಜೂನ್|june", "ನಾಲ್ಕು|4"]
+      a: "ಜೂನ್ ನಾಲ್ಕರಂದು ಮಾನ್ಸೂನ್ ಕೇರಳಕ್ಕೆ ಬಂತು."
+      a_en: "The monsoon entered Kerala on June 4."
+    - q: "ನೂರ ಹದಿನೈದರಿಂದ ಇನ್ನೂರ ನಾಲ್ಕು ಮಿಲಿಮೀಟರ್ ಮಳೆಗೆ ಯಾವ ಬಣ್ಣದ ಎಚ್ಚರಿಕೆ?"
+      q_en: "Which colour alert is for 115 to 204 mm of rain?"
+      keys: ["ಕಿತ್ತಳೆ|kittale|orange"]
+      a: "ಕಿತ್ತಳೆ ಬಣ್ಣದ ಎಚ್ಚರಿಕೆ."
+      a_en: "The orange alert."
+    - q: "ಮಳೆಗಾಲದಲ್ಲಿ ನಿಮ್ಮ ಊರಲ್ಲಿ ಏನು ತೊಂದರೆ ಆಗುತ್ತೆ?"
+      q_en: "What trouble happens in your town in the rainy season? (your opinion)"
+      keys: []
+      a: "ರಸ್ತೆಗಳಲ್ಲಿ ನೀರು ನಿಂತು ಟ್ರಾಫಿಕ್ ಜಾಮ್ ಆಗುತ್ತೆ."
+      a_en: "Water stands on the roads and there is a traffic jam."
+  s-9:
+    - q: "‘ಹಳದಿ ಎಚ್ಚರಿಕೆ ಅಂದ್ರೆ ಭಯ ಬೇಡ’ ಅಂತ ಚೈತ್ರಾ ಯಾಕೆ ಬರೆದಳು?"
+      q_en: "Why did Chaitra write ‘yellow alert means don't be afraid’?"
+      keys: ["ಭಯ|ಹೆದರ|bhaya|scare|afraid"]
+      a: "ಜನ ಭಯ ಪಡಬಾರದು ಅಂತ ಅವಳು ಹಾಗೆ ಬರೆದಳು."
+      a_en: "She wrote it so that people would not be scared."
+    - q: "ಹಳದಿ ಎಚ್ಚರಿಕೆಗೆ ಸರಿಯಾದ ಅರ್ಥ ಏನು?"
+      q_en: "What is the correct meaning of a yellow alert?"
+      keys: ["ಎಚ್ಚರ|echchara|watchful|careful"]
+      a: "ಹಳದಿ ಅಂದ್ರೆ ಎಚ್ಚರದಿಂದ ಇರಿ ಅಂತ ಅರ್ಥ."
+      a_en: "Yellow means be watchful."
+    - q: "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ‘ಭಯ ಬೇಡ, ಆದ್ರೆ ಎಚ್ಚರ ಇರಲಿ’ ಅಂತ ಹೇಳೋದು ಸುಲಭನಾ?"
+      q_en: "Is it easy to say ‘no panic, but stay alert’ in one sentence? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕಷ್ಟ. ಎರಡೂ ಒಟ್ಟಿಗೆ ಹೇಳೋದು ಸುಲಭ ಅಲ್ಲ."
+      a_en: "No, it is hard. Saying both together is not easy."
+  s-10:
+    - q: "ಒಂದು ಇಂಚು ಮಳೆ ಅಂದ್ರೆ ಎಷ್ಟು ಮಿಲಿಮೀಟರ್?"
+      q_en: "How many millimetres is one inch of rain?"
+      keys: ["ಇಪ್ಪತ್ತೈದು|ippattaidu|25|twenty-five"]
+      a: "ಒಂದು ಇಂಚು ಅಂದ್ರೆ ಸುಮಾರು ಇಪ್ಪತ್ತೈದು ಮಿಲಿಮೀಟರ್."
+      a_en: "One inch is about twenty-five millimetres."
+    - q: "ಅಮ್ಮನ ತಂಗಿ ಎಲ್ಲಿ ಇದ್ದಾರೆ?"
+      q_en: "Where does Amma's sister live?"
+      keys: ["ಉಡುಪಿ|udupi"]
+      a: "ಉಡುಪಿ ಹತ್ರ ಇದ್ದಾರೆ."
+      a_en: "She lives near Udupi."
+    - q: "ವಾಟ್ಸಾಪ್‌ಗೆ ಬರೋ ‘ರೆಡ್ ಅಲರ್ಟ್’ ಸಂದೇಶಗಳನ್ನ ನಂಬಬಹುದಾ?"
+      q_en: "Can one trust the ‘red alert’ messages that come on WhatsApp? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಮೊದಲು ಅಧಿಕೃತ ಮುನ್ಸೂಚನೆ ನೋಡಬೇಕು."
+      a_en: "No, first one must look at the official forecast."
+  s-11:
+    - q: "ಪಂದ್ಯದ ವರದಿಯ ಮೊದಲ ವಾಕ್ಯದಲ್ಲಿ ಏನು ಇರಬೇಕು?"
+      q_en: "What must be in the first sentence of a match report?"
+      keys: ["ಫಲಿತಾಂಶ|phalitamsha|result|ಗೆದ್ದ|ಗೆಲುವ"]
+      a: "ಮೊದಲ ವಾಕ್ಯದಲ್ಲಿ ಫಲಿತಾಂಶ ಇರಬೇಕು, ಯಾರು ಗೆದ್ರು ಅಂತ."
+      a_en: "The result must be in the first sentence, who won."
+    - q: "ಫೈನಲ್‌ನಲ್ಲಿ ಭಾರತ ನ್ಯೂಜಿಲೆಂಡ್ ಅನ್ನು ಎಷ್ಟು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು?"
+      q_en: "By how many runs did India beat New Zealand in the final?"
+      keys: ["ತೊಂಬತ್ತಾರು|96"]
+      a: "ಭಾರತ ತೊಂಬತ್ತಾರು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿತು."
+      a_en: "India won by ninety-six runs."
+    - q: "ಕ್ರಿಕೆಟ್ ನಿಮಗೆ ಇಷ್ಟನಾ? ನಿಮ್ಮ ನೆಚ್ಚಿನ ಆಟಗಾರ ಯಾರು?"
+      q_en: "Do you like cricket? Who is your favourite player? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನನಗೆ ಕ್ರಿಕೆಟ್ ಇಷ್ಟ. ನನ್ನ ನೆಚ್ಚಿನ ಆಟಗಾರ ವಿರಾಟ್ ಕೊಹ್ಲಿ."
+      a_en: "Yes, I like cricket. My favourite player is Virat Kohli."
+  s-12:
+    - q: "ಟಿ20 ವಿಶ್ವಕಪ್ ಫೈನಲ್ ಎಲ್ಲಿ ನಡೀತು?"
+      q_en: "Where was the T20 World Cup final played?"
+      keys: ["ಅಹಮದಾಬಾದ್|ahmedabad"]
+      a: "ಅಹಮದಾಬಾದ್‌ನ ನರೇಂದ್ರ ಮೋದಿ ಸ್ಟೇಡಿಯಂನಲ್ಲಿ ನಡೀತು."
+      a_en: "It was played at the Narendra Modi Stadium in Ahmedabad."
+    - q: "ಟೂರ್ನಿಯ ಉತ್ತಮ ಆಟಗಾರ ಪ್ರಶಸ್ತಿ ಯಾರಿಗೆ ಸಿಕ್ತು?"
+      q_en: "Who got the player of the tournament award?"
+      keys: ["ಸ್ಯಾಮ್ಸನ್|ಸ್ಯಾಮ್ಸನ್‌|samson"]
+      a: "ಸಂಜು ಸ್ಯಾಮ್ಸನ್‌ಗೆ ಸಿಕ್ತು."
+      a_en: "Sanju Samson got it."
+    - q: "ಭಾರತ ಮತ್ತೊಂದು ವಿಶ್ವಕಪ್ ಗೆದ್ದಾಗ ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How do you feel when India wins another World Cup? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಖುಷಿ ಆಗುತ್ತೆ, ಹೆಮ್ಮೆ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "I feel very happy and proud."
+  s-13:
+    - q: "ಮಹಿಳಾ ವಿಶ್ವಕಪ್ ಬಗ್ಗೆ ವಿಶೇಷ ಏನು?"
+      q_en: "What is special about the women's World Cup?"
+      keys: ["ಮೊದಲ|modala|first"]
+      a: "ಮಹಿಳಾ ತಂಡ ಮೊದಲ ಸಲ ವಿಶ್ವಕಪ್ ಗೆದ್ದಿತು."
+      a_en: "The women's team won the World Cup for the first time."
+    - q: "ಪ್ರೋ ಕಬಡ್ಡಿ ಲೀಗ್‌ನಲ್ಲಿ ಯಾವ ತಂಡ ಚಾಂಪಿಯನ್ ಆಯ್ತು?"
+      q_en: "Which team became champions in the Pro Kabaddi League?"
+      keys: ["ದಬಂಗ್|ದಬಾಂಗ್|dabang", "ದೆಹಲಿ|delhi"]
+      a: "ದಬಂಗ್ ದೆಹಲಿ ಚಾಂಪಿಯನ್ ಆಯ್ತು."
+      a_en: "Dabang Delhi became champions."
+    - q: "ಕಬಡ್ಡಿ ಅಥವಾ ಕ್ರಿಕೆಟ್, ನಿಮಗೆ ಯಾವುದು ಇಷ್ಟ?"
+      q_en: "Kabaddi or cricket, which do you like? (your opinion)"
+      keys: []
+      a: "ನನಗೆ ಕ್ರಿಕೆಟ್ ಇಷ್ಟ, ಆದ್ರೆ ಕಬಡ್ಡಿ ನೋಡೋಕೂ ಖುಷಿ."
+      a_en: "I like cricket, but watching kabaddi is fun too."
+  s-14:
+    - q: "ಚಿನ್ನಸ್ವಾಮಿ ಸ್ಟೇಡಿಯಂ ದುರಂತದಲ್ಲಿ ಎಷ್ಟು ಜನ ಸತ್ತರು?"
+      q_en: "How many people died in the Chinnaswamy Stadium tragedy?"
+      keys: ["ಹನ್ನೊಂದು|11|eleven"]
+      a: "ಹನ್ನೊಂದು ಜನ ಸತ್ತರು."
+      a_en: "Eleven people died."
+    - q: "ಆಯೋಗದ ವರದಿ ಪ್ರಕಾರ ಸ್ಟೇಡಿಯಂ ಗೇಟ್‌ಗಳ ಹತ್ರ ಏನು ಕಮ್ಮಿ ಇತ್ತು?"
+      q_en: "According to the commission's report, what was short at the stadium gates?"
+      keys: ["ಪೊಲೀಸ್|police"]
+      a: "ಗೇಟ್‌ಗಳ ಹತ್ರ ಪೊಲೀಸರು ಕಮ್ಮಿ ಇದ್ರು."
+      a_en: "There were too few police at the gates."
+    - q: "ದುರಂತದ ಸುದ್ದಿಯಲ್ಲಿ ಸಂಭ್ರಮದ ಸಂಗೀತ ಹಾಕಬಾರದು ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Is it right not to use celebratory music in a tragedy report? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸರಿ. ಸತ್ತವರಿಗೆ ಗೌರವ ಕೊಡಬೇಕು."
+      a_en: "Yes, it is right. We must respect the dead."
+  s-15:
+    - q: "ಫೈನಲ್‌ನಲ್ಲಿ ನಾಲ್ಕು ವಿಕೆಟ್ ತಗೊಂಡಿದ್ದು ಯಾರು?"
+      q_en: "Who took four wickets in the final?"
+      keys: ["ಬುಮ್ರಾ|bumrah"]
+      a: "ನಾಲ್ಕು ವಿಕೆಟ್ ತಗೊಂಡಿದ್ದು ಬುಮ್ರಾ."
+      a_en: "It was Bumrah who took four wickets."
+    - q: "ಕಬಡ್ಡಿ ಫೈನಲ್‌ನ ಸ್ಕೋರ್ ಎಷ್ಟು ಇತ್ತು?"
+      q_en: "What was the score of the kabaddi final?"
+      keys: ["ಮೂವತ್ತೊಂದು|31", "ಇಪ್ಪತ್ತೆಂಟು|28"]
+      a: "ಮೂವತ್ತೊಂದು ಇಪ್ಪತ್ತೆಂಟು, ತುಂಬಾ ಹತ್ತಿರದ ಆಟ."
+      a_en: "Thirty-one twenty-eight, a very close game."
+    - q: "ಅಭಿಮಾನಿಗಳ ಸಂಭ್ರಮ ತಪ್ಪಲ್ಲ, ವ್ಯವಸ್ಥೆ ಸರಿ ಇರಬೇಕು ಅನ್ನೋದಕ್ಕೆ ನೀವು ಒಪ್ತೀರಾ?"
+      q_en: "Do you agree that fans' joy is no fault, the arrangements must be right? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಾನು ಒಪ್ತೀನಿ. ವ್ಯವಸ್ಥೆ ಚೆನ್ನಾಗಿ ಇರಬೇಕು."
+      a_en: "Yes, I agree. The arrangements must be good."
+  s-16:
+    - q: "ಗಗನಯಾನದ G1 ಉಡಾವಣೆ ಯಾವ ತರದ್ದು?"
+      q_en: "What kind of launch is the Gaganyaan G1?"
+      keys: ["ಮಾನವರಹಿತ|manavarahita|unmanned"]
+      a: "ಅದು ಮಾನವರಹಿತ ಪರೀಕ್ಷಾ ಉಡಾವಣೆ."
+      a_en: "It is an uncrewed test launch."
+    - q: "ಈ ಉಡಾವಣೆಯಲ್ಲಿ ಯಾವ ರೋಬೋಟ್ ಇರುತ್ತೆ?"
+      q_en: "Which robot will be in this launch?"
+      keys: ["ವ್ಯೋಮಮಿತ್ರ|vyommitra"]
+      a: "ವ್ಯೋಮಮಿತ್ರ ಅನ್ನೋ ರೋಬೋಟ್ ಇರುತ್ತೆ."
+      a_en: "A robot called Vyommitra will be there."
+    - q: "ಒಂದೇ ವರದಿ ಇದ್ರೆ ‘ಖಚಿತ’ ಅಂತ ಹೇಳೋದು ಸರಿನಾ?"
+      q_en: "Is it right to call something ‘confirmed’ if there is only one report? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಅಧಿಕೃತ ಮಾಹಿತಿ ಬರೋವರೆಗೂ ‘ವರದಿ’ ಅಂತ ಮಾತ್ರ ಹೇಳಬೇಕು."
+      a_en: "No, until official information comes, one should only say ‘reported’."
+  s-17:
+    - q: "ಪ್ರೊಫೆಸರ್ ಪ್ರಕಾರ ಮಾನವ ಯಾನದ ಮೊದಲು ಏನು ಸಾಬೀತು ಆಗಬೇಕು?"
+      q_en: "According to the professor, what must be proved before sending humans?"
+      keys: ["ಯಂತ್ರ|yantra|machine|ರಾಕೆಟ್"]
+      a: "ಯಂತ್ರ ಪೂರ್ತಿ ಕೆಲಸ ಮಾಡುತ್ತೆ ಅಂತ ಸಾಬೀತು ಆಗಬೇಕು."
+      a_en: "It must be proved that the machine works completely."
+    - q: "ಜನವರಿಯಲ್ಲಿ ಪಿಎಸ್‌ಎಲ್‌ವಿ ರಾಕೆಟ್‌ನ ಯಾವ ಹಂತದಲ್ಲಿ ದೋಷ ಕಂಡಿತು?"
+      q_en: "In which stage of the PSLV rocket was a fault seen in January?"
+      keys: ["ಮೂರನೇ|mooraneya|third", "ಹಂತ|hanta|stage"]
+      a: "ಮೂರನೇ ಹಂತದಲ್ಲಿ ದೋಷ ಕಂಡಿತು."
+      a_en: "A fault was seen in the third stage."
+    - q: "‘ವೈಫಲ್ಯವೂ ಮಾಹಿತಿ’ ಅನ್ನೋ ಮಾತು ನಿಮಗೆ ಸರಿ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Does ‘failure too is data’ seem right to you? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತಪ್ಪಿಂದ ಕಲಿತ್ರೆ ಮುಂದೆ ಯಶಸ್ಸು ಸಿಗುತ್ತೆ."
+      a_en: "Yes, if you learn from mistakes, success comes later."
+  s-18:
+    - q: "ಇಸ್ರೋ ಅಧ್ಯಕ್ಷರು ಯಾರು?"
+      q_en: "Who is the ISRO chairman?"
+      keys: ["ನಾರಾಯಣನ್|narayanan"]
+      a: "ಇಸ್ರೋ ಅಧ್ಯಕ್ಷರು ವಿ. ನಾರಾಯಣನ್."
+      a_en: "The ISRO chairman is V. Narayanan."
+    - q: "ಬುಲೆಟಿನ್‌ನಲ್ಲಿ ‘ವರದಿಯಾಗಿದೆ’ ಅನ್ನೋ ಪದ ಯಾಕೆ ಮತ್ತೆ ಮತ್ತೆ ಬಂತು?"
+      q_en: "Why did the word ‘it is reported’ keep coming in the bulletin?"
+      keys: ["ಖಚಿತ|khachita|certain|confirmed"]
+      a: "ದಿನಾಂಕ ಇನ್ನೂ ಖಚಿತ ಆಗಿಲ್ಲ, ಅದಕ್ಕೆ."
+      a_en: "Because the date is not yet certain."
+    - q: "ದಿನಾಂಕ ಇಲ್ಲದಿದ್ರೆ ಗಗನಯಾನ ಸುದ್ದಿ ಮುಖ್ಯ ಸುದ್ದಿ ಆಗಬೇಕಾ?"
+      q_en: "Should Gaganyaan be the lead story if there is no date? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ದಿನಾಂಕ ಬರೋವರೆಗೂ ಬೇರೆ ಸುದ್ದಿ ಮುಖ್ಯ ಆಗಬೇಕು."
+      a_en: "No, until the date comes, another story should be the lead."
+  s-19:
+    - q: "ಈ ವರ್ಷ ರಾಜ್ಯೋತ್ಸವ ಪ್ರಶಸ್ತಿ ಎಷ್ಟು ಜನರಿಗೆ ಸಿಕ್ತು?"
+      q_en: "How many people received the Rajyotsava Award this year?"
+      keys: ["ಎಪ್ಪತ್ತೊಂದು|71"]
+      a: "ಎಪ್ಪತ್ತೊಂದು ಜನರಿಗೆ ಸಿಕ್ತು."
+      a_en: "Seventy-one people received it."
+    - q: "ಮುಂದಿನ ಚಂದ್ರಯಾನ ಯಾವಾಗ ಅಂತ ಕೇಳಿದ್ರೆ ಏನು ಹೇಳಬೇಕು?"
+      q_en: "What should one say if asked when the next Chandrayaan is?"
+      keys: ["ಮುಂದಿನ|ಮುಂಬರುವ|coming", "ವರ್ಷ|varsha|years"]
+      a: "ಮುಂಬರುವ ವರ್ಷಗಳಲ್ಲಿ ಅಂತ ಮಾತ್ರ ಹೇಳಬೇಕು, ವರ್ಷ ಹೇಳಬಾರದು."
+      a_en: "Only say ‘in the coming years’, not name a year."
+    - q: "ಪ್ರಶಸ್ತಿ ಸುದ್ದಿ ಬರೆಯುವಾಗ ಭಾವುಕ ಪದಗಳನ್ನ ಬಳಸಬಾರದಾ?"
+      q_en: "Should emotional words be avoided when writing an award story? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸುದ್ದಿಯಲ್ಲಿ ಇರೋ ವಿಷಯ ಮಾತ್ರ ಬರೀಬೇಕು."
+      a_en: "Yes, only the facts should be written in the news."
+  s-20:
+    - q: "ಸ್ಪೇಸ್ ಸ್ಟೇಷನ್‌ನಲ್ಲಿ ಊಟ ಹೇಗೆ ಬರುತ್ತೆ?"
+      q_en: "How does food come at the space station?"
+      keys: ["ಪ್ಯಾಕೆಟ್|packet|ಪ್ಯಾಕ್"]
+      a: "ಊಟ ಪ್ಯಾಕೆಟ್‌ಗಳಲ್ಲಿ ಬರುತ್ತೆ, ಬಿಸಿ ಮಾಡಿ ತಿಂತಾರೆ."
+      a_en: "Food comes in packets; they heat it and eat."
+    - q: "ನಿಸಾರ್ ಉಪಗ್ರಹ ಯಾವ ತರದ್ದು?"
+      q_en: "What kind of satellite is NISAR?"
+      keys: ["ರೇಡಾರ್|ರಾಡಾರ್|radar"]
+      a: "ನಿಸಾರ್ ಒಂದು ರೇಡಾರ್ ಉಪಗ್ರಹ."
+      a_en: "NISAR is a radar satellite."
+    - q: "ಇಸ್ರೋ ಸುದ್ದಿ ಬಂದಾಗ ನಿಮಗೆ ಹೆಮ್ಮೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you feel proud when ISRO news comes? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಮ್ಮ ವಿಜ್ಞಾನಿಗಳ ಬಗ್ಗೆ ನನಗೆ ತುಂಬಾ ಹೆಮ್ಮೆ ಇದೆ."
+      a_en: "Yes, I am very proud of our scientists."
+  s-21:
+    - q: "ಇವತ್ತಿನ ವಿಶೇಷ ವರದಿಯ ಶೀರ್ಷಿಕೆ ಏನು?"
+      q_en: "What is the headline of today's special report?"
+      keys: ["ಐಟಿ|IT", "ಭಯ|ವಾಸ್ತವ|fear|reality"]
+      a: "ಐಟಿ ಉದ್ಯೋಗ: ಭಯ ಮತ್ತು ವಾಸ್ತವ."
+      a_en: "IT jobs: fear and reality."
+    - q: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಬರೋ ಪಟ್ಟಿಯನ್ನ ಯಾಕೆ ತೋರಿಸಬಾರದು?"
+      q_en: "Why should the list going around on WhatsApp not be shown?"
+      keys: ["ಹೆಸರು|ಮೂಲ|source|name"]
+      a: "ಅದಕ್ಕೆ ಯಾವ ಮೂಲನೂ ಇಲ್ಲ, ಹೆಸರೂ ಇಲ್ಲ."
+      a_en: "It has no source and no name."
+    - q: "ಸುದ್ದಿ ಬರೆಯುವಾಗ ಸಂಖ್ಯೆಗೆ ಮೂಲ ಹೇಳೋದು ಮುಖ್ಯನಾ?"
+      q_en: "Is it important to name the source of a number when writing news? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮೂಲ ಇಲ್ಲದ ಸಂಖ್ಯೆ ನಂಬೋಕೆ ಆಗಲ್ಲ."
+      a_en: "Yes, a number without a source cannot be trusted."
+  s-22:
+    - q: "ಈಗ ಕಂಪನಿಗಳು ಯಾವ ಆಧಾರದ ಮೇಲೆ ಜನರನ್ನ ನೇಮಿಸಿಕೊಳ್ತಿವೆ?"
+      q_en: "On what basis are companies hiring people now?"
+      keys: ["ಕೌಶಲ|kaushala|skill"]
+      a: "ಈಗ ಕೌಶಲ ನೋಡಿ ನೇಮಿಸಿಕೊಳ್ತಾರೆ, ಸಂಖ್ಯೆ ನೋಡಲ್ಲ."
+      a_en: "Now they hire by skills, not by numbers."
+    - q: "ನೋಟಿಸ್ ಅವಧಿ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is a notice period?"
+      keys: ["ಒಪ್ಪಂದ|oppanda|contract", "ಅವಧಿ|ಸಮಯ|time|period"]
+      a: "ಉದ್ಯೋಗ ಒಪ್ಪಂದದಲ್ಲಿ ಬರೆದಿರೋ ಸಮಯ ಅದು."
+      a_en: "It is the time written in the employment contract."
+    - q: "ಕೆಲಸ ಹೋದವರಿಗೆ ನೀವು ಏನು ಸಲಹೆ ಕೊಡ್ತೀರಾ?"
+      q_en: "What advice would you give to people who lost their jobs? (your opinion)"
+      keys: []
+      a: "ಹೊಸ ಕೌಶಲ ಕಲೀರಿ, ಧೈರ್ಯ ಕಳ್ಕೋಬೇಡಿ ಅಂತ ಹೇಳ್ತೀನಿ."
+      a_en: "I would say learn new skills and do not lose courage."
+  s-23:
+    - q: "ರೋಹಿತ್‌ನ ಅಪ್ಪ ಅಮ್ಮ ಎಲ್ಲಿ ಇದ್ದಾರೆ?"
+      q_en: "Where are Rohit's parents?"
+      keys: ["ಶಿವಮೊಗ್ಗ|shivamogga"]
+      a: "ಅವನ ಅಪ್ಪ ಅಮ್ಮ ಶಿವಮೊಗ್ಗದಲ್ಲಿ ಇದ್ದಾರೆ."
+      a_en: "His parents are in Shivamogga."
+    - q: "ಅದೇ ದಿನ ಕಂಪನಿ ರೋಹಿತ್‌ಗೆ ಏನು ಮಾಡಿತು?"
+      q_en: "What did the company do to Rohit the same day?"
+      keys: ["ಲ್ಯಾಪ್‌ಟಾಪ್|ಲ್ಯಾಪ್ಟಾಪ್|laptop", "ಪತ್ರ|ಲೆಟರ್|letter"]
+      a: "ಲ್ಯಾಪ್‌ಟಾಪ್ ಆಕ್ಸೆಸ್ ನಿಲ್ಲಿಸಿ ಒಂದು ಪತ್ರ ಕೊಟ್ರು."
+      a_en: "They stopped his laptop access and gave him a letter."
+    - q: "ಕೆಲಸ ಹೋದ್ರೆ ಮೊದಲು ಯಾರತ್ರ ಹೇಳ್ತೀರಾ?"
+      q_en: "If you lost your job, whom would you tell first? (your opinion)"
+      keys: []
+      a: "ಮೊದಲು ನಾನು ನನ್ನ ಕುಟುಂಬಕ್ಕೆ ಹೇಳ್ತೀನಿ."
+      a_en: "First I would tell my family."
+  s-24:
+    - q: "ಕಳೆದ ಜುಲೈನಲ್ಲಿ ಯಾವ ಕಂಪನಿ ಶೇಕಡಾ ಎರಡರಷ್ಟು ಉದ್ಯೋಗ ಕಡಿತ ಘೋಷಿಸಿತು?"
+      q_en: "Which company announced a two per cent job cut last July?"
+      keys: ["ಟಿಸಿಎಸ್|TCS"]
+      a: "ಟಿಸಿಎಸ್ ಘೋಷಿಸಿತು."
+      a_en: "TCS announced it."
+    - q: "ಹೊಸ ಕಾರ್ಮಿಕ ಸಂಹಿತೆಗಳು ಯಾವಾಗ ಜಾರಿಗೆ ಬಂದವು?"
+      q_en: "When did the new labour codes come into force?"
+      keys: ["ನವೆಂಬರ್|november", "ಇಪ್ಪತ್ತೊಂದು|21"]
+      a: "ನವೆಂಬರ್ ಇಪ್ಪತ್ತೊಂದರಿಂದ ಜಾರಿಗೆ ಬಂದವು."
+      a_en: "They came into force from November 21."
+    - q: "ಐಟಿ ಉದ್ಯೋಗದ ಬಗ್ಗೆ ಭಯ ಪಡಬೇಕಾ, ಬೇಡ್ವಾ?"
+      q_en: "Should one be afraid about IT jobs or not? (your opinion)"
+      keys: []
+      a: "ಭಯ ಬೇಡ, ಆದ್ರೆ ಹೊಸ ಕೌಶಲ ಕಲೀತಾ ಇರಬೇಕು."
+      a_en: "No need to fear, but keep learning new skills."
+  s-25:
+    - q: "ಪೂಜಾ ಮಾತಿನಲ್ಲಿ ಯಾವ ಭಾಗ ಉಳಿಸಬೇಕು ಅಂತ ಚೈತ್ರಾ ಹೇಳಿದಳು?"
+      q_en: "Which part of Pooja's words did Chaitra say must stay?"
+      keys: ["ನೋಟಿಸ್|notice"]
+      a: "ನೋಟಿಸ್ ಅವಧಿಯ ವಿವರಣೆ ಉಳಿಸಬೇಕು."
+      a_en: "The explanation of the notice period must stay."
+    - q: "ರೋಹಿತ್‌ನ ಒಪ್ಪಂದದ ವಿವರವನ್ನ ಹೇಗೆ ಬರೆಯಬೇಕು ಅಂತ ಫರ್ಹಾನ್ ಹೇಳಿದ?"
+      q_en: "How did Farhan say Rohit's contract details should be written?"
+      keys: ["ಒಬ್ಬ|obba|one", "ಉದ್ಯೋಗಿ|udyogi|employee"]
+      a: "‘ಒಬ್ಬ ಉದ್ಯೋಗಿಗೆ ಹೀಗೆ ಕೊಟ್ಟಿದ್ರು’ ಅಂತ ಬರೀಬೇಕು."
+      a_en: "Write ‘one employee had been given this’."
+    - q: "ಕೇಂದ್ರಗಳ ಸಂಖ್ಯೆ ಜಾಸ್ತಿ ಆದ್ರೆ ನಿಮ್ಮ ಕೆಲಸ ಸುರಕ್ಷಿತ ಅಂತ ಅರ್ಥನಾ?"
+      q_en: "If the number of centres grows, does that mean your job is safe? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕೇಂದ್ರ ಜಾಸ್ತಿ ಆದ್ರೂ ನನ್ನ ಕೆಲಸ ಉಳಿಯುತ್ತೆ ಅಂತ ಖಚಿತ ಇಲ್ಲ."
+      a_en: "No, even if centres grow, it is not certain that my job will survive."
+  s-26:
+    - q: "ರೋಹಿತ್‌ಗೆ ಎಷ್ಟು ತಿಂಗಳ ನೋಟಿಸ್ ಮತ್ತು ಎಷ್ಟು ತಿಂಗಳ ಪರಿಹಾರ ಕೊಟ್ರು?"
+      q_en: "How many months of notice and how many months of compensation was Rohit given?"
+      keys: ["ಎರಡು|eradu|two", "ಮೂರು|mooru|three"]
+      a: "ಎರಡು ತಿಂಗಳ ನೋಟಿಸ್, ಮೂರು ತಿಂಗಳ ಪರಿಹಾರ ಕೊಟ್ರು."
+      a_en: "Two months' notice and three months' compensation."
+    - q: "ಅಜ್ಜ ಯಾವ ತಿಂಡಿ ಪ್ಯಾಕ್ ಮಾಡೋಕೆ ಆಗುತ್ತಾ ಅಂತ ಕೇಳಿದ್ರು?"
+      q_en: "What food did Ajja ask if it could be packed?"
+      keys: ["ಮುದ್ದೆ|mudde"]
+      a: "ರಾಗಿ ಮುದ್ದೆ ಪ್ಯಾಕ್ ಮಾಡೋಕೆ ಆಗುತ್ತಾ ಅಂತ ಕೇಳಿದ್ರು."
+      a_en: "He asked whether ragi mudde can be packed."
+    - q: "ಒಬ್ಬರ ಕಥೆಯನ್ನ ಎಲ್ರ ಕಥೆ ಅಂತ ಹೇಳೋದು ತಪ್ಪಾ?"
+      q_en: "Is it wrong to present one person's story as everyone's? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತಪ್ಪು. ಒಬ್ಬರಿಗೆ ಆಗಿದ್ದು ಎಲ್ರಿಗೂ ಆಗಲ್ಲ."
+      a_en: "Yes, it is wrong. What happened to one does not happen to all."
+  s-27:
+    - q: "ಚೈತ್ರಾ ಪರದೆ ಮೇಲೆ ಏನು ಬರೀತಿದ್ದಳು?"
+      q_en: "What was Chaitra writing on the screen?"
+      keys: ["ಸಾಧ್ಯತೆ|sadhyate|possibility", "ಕಡಿತ|kadita|cut"]
+      a: "ಕೆಲಸ ಕಡಿತದ ಸಾಧ್ಯತೆ ಅಂತ ಬರೀತಿದ್ದಳು."
+      a_en: "She was writing ‘possibility of job cuts’."
+    - q: "ಕಂಪನಿಗಳು ‘ಕಡಿತ’ ಅನ್ನೋ ಬದಲು ಯಾವ ಪದ ಹೇಳ್ತವೆ?"
+      q_en: "Instead of ‘cut’, which word do companies use?"
+      keys: ["ಪುನರ್|ರಿಸ್ಟ್ರಕ್ಚರ್|ರೀಸ್ಟ್ರಕ್ಚರ್|restructur"]
+      a: "ಪುನರ್‌ರಚನೆ ಅಂತ ಹೇಳ್ತವೆ."
+      a_en: "They say restructuring."
+    - q: "ಭಯ ಇದ್ದಾಗ ಮನೇಲಿ ಮುಚ್ಚಿಡೋದು ಸರಿನಾ, ಹೇಳೋದು ಸರಿನಾ?"
+      q_en: "When afraid, is it right to hide it at home or to tell? (your opinion)"
+      keys: []
+      a: "ಹೇಳೋದು ಸರಿ. ಮನೆಯವರ ಜೊತೆ ಮಾತಾಡಿದ್ರೆ ಭಯ ಕಮ್ಮಿ ಆಗುತ್ತೆ."
+      a_en: "Telling is right. Talking with family reduces fear."
+  s-28:
+    - q: "ಬೆಂಗಳೂರು ಟೆಕ್ ಸಮ್ಮಿಟ್ ಅನ್ನು ಯಾರು ಉದ್ಘಾಟಿಸಿದ್ರು?"
+      q_en: "Who inaugurated the Bengaluru Tech Summit?"
+      keys: ["ಶಿವಕುಮಾರ್|shivakumar"]
+      a: "ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಉದ್ಘಾಟಿಸಿದ್ರು."
+      a_en: "Chief Minister D.K. Shivakumar inaugurated it."
+    - q: "ಗಗನಯಾನದ ಮೊದಲ ಪರೀಕ್ಷಾ ಉಡಾವಣೆ ಯಾವಾಗಿನ ನಂತರ ಆಗಬಹುದು?"
+      q_en: "After when might the first Gaganyaan test launch happen?"
+      keys: ["ಫೆಬ್ರವರಿ|february"]
+      a: "ಫೆಬ್ರವರಿ ಆದ ಮೇಲೆ ಮಾತ್ರ ಆಗಬಹುದು."
+      a_en: "Only after February."
+    - q: "‘ವರದಿಯಾಗಿದೆ’ ಅನ್ನೋ ಪದದ ಅರ್ಥ ನಿಮಗೆ ಗೊತ್ತಾ?"
+      q_en: "Do you know the meaning of the word ‘it has been reported’? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಯಾರೋ ಹೇಳಿದ್ದಾರೆ, ಆದ್ರೆ ಇನ್ನೂ ಖಚಿತ ಇಲ್ಲ ಅಂತ ಅರ್ಥ."
+      a_en: "Yes, it means someone said it, but it is not yet certain."
+  s-29:
+    - q: "ಕಾರ್ತಿಕ್‌ನ ತಂಡಕ್ಕೆ ಏನಾಯ್ತು?"
+      q_en: "What happened to Karthik's team?"
+      keys: ["ಪುನರ್|ರಿಸ್ಟ್ರಕ್ಚರ್|ರೀಸ್ಟ್ರಕ್ಚರ್|restructur"]
+      a: "ಅವನ ತಂಡದ ಪುನರ್‌ರಚನೆ ಆಯ್ತು."
+      a_en: "His team was restructured."
+    - q: "ನೋಟಿಸ್ ಅವಧಿ ಯಾವಾಗಿಂದ ಶುರು ಅಂತ ಹೇಳಿದ್ರು?"
+      q_en: "From when did they say the notice period starts?"
+      keys: ["ಸೋಮವಾರ|somavara|monday"]
+      a: "ಸೋಮವಾರದಿಂದ ಶುರು ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "They said it starts from Monday."
+    - q: "ನಿಮ್ಮ ಸಹೋದ್ಯೋಗಿಗಳ ಕೆಲಸ ಹೋದ್ರೆ ನೀವು ಅವರಿಗೆ ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If your colleagues lost their jobs, what would you do for them? (your opinion)"
+      keys: []
+      a: "ಅವರ ಜೊತೆ ಇದ್ದು ಹೊಸ ಕೆಲಸ ಹುಡುಕೋಕೆ ಸಹಾಯ ಮಾಡ್ತೀನಿ."
+      a_en: "I would stay with them and help them find new jobs."
+  s-30:
+    - q: "ಕಾರ್ತಿಕ್‌ನ ಅಪ್ಪ ಯಾವುದನ್ನ ಮುಟ್ಟಬೇಡ ಅಂತ ಹೇಳಿದ್ರು?"
+      q_en: "What did Karthik's father tell him not to touch?"
+      keys: ["ಭವಿಷ್ಯ|ನಿಧಿ|ಪ್ರಾವಿಡೆಂಟ್|provident"]
+      a: "ಭವಿಷ್ಯ ನಿಧಿ ಮುಟ್ಟಬೇಡ ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "He said do not touch the provident fund."
+    - q: "ಬರಗಾಲದಲ್ಲಿ ಅಜ್ಜನ ಮನೇಲಿ ದಿನಕ್ಕೆ ಏನು ತಿಂತಿದ್ರು?"
+      q_en: "What did Ajja's family eat in the drought?"
+      keys: ["ಮುದ್ದೆ|mudde", "ಒಂದು|ಒಂದೊತ್ತು|one"]
+      a: "ದಿನಕ್ಕೆ ಒಂದೊತ್ತು ರಾಗಿ ಮುದ್ದೆ ತಿಂತಿದ್ವಿ."
+      a_en: "We ate one meal of ragi mudde a day."
+    - q: "ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಇಡೀ ಕುಟುಂಬ ಜೊತೆಗಿರೋದು ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important is it for the whole family to stand together in hard times? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಮುಖ್ಯ. ಎಲ್ರೂ ಜೊತೆ ಇದ್ರೆ ಕಷ್ಟ ಕಮ್ಮಿ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "Very important. If everyone is together, the trouble feels less."
+  s-31:
+    - q: "ಕಾರ್ತಿಕ್ ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಮೊದಲು ಯಾವ ಕೆಲಸ ಮಾಡ್ತಾನೆ?"
+      q_en: "What is the first job Karthik will do tomorrow morning?"
+      keys: ["ರೆಸ್ಯೂಮ್|ರೆಸ್ಯೂಮೆ|ಬಯೋಡೇಟಾ|resume"]
+      a: "ತನ್ನ ರೆಸ್ಯೂಮ್ ಅಪ್ಡೇಟ್ ಮಾಡ್ತಾನೆ."
+      a_en: "He will update his résumé."
+    - q: "‘ತಿಳಿಸಿದ್ದಾರೆ’ ಅನ್ನೋದು ಮಾತಿನಲ್ಲಿ ಏನು?"
+      q_en: "What is ‘tilisiddaare’ in speech?"
+      keys: ["ಹೇಳಿದಾರಂತೆ|ಹೇಳಿದಾರೆ|helidaare"]
+      a: "ಮಾತಿನಲ್ಲಿ ‘ಹೇಳಿದಾರಂತೆ’ ಅಂತ ಹೇಳ್ತೀವಿ."
+      a_en: "In speech we say ‘helidaarante’."
+    - q: "ಕೆಲಸ ಹುಡುಕೋಕೆ ದಿನಾ ಒಂದು ಗಂಟೆ ಮೀಸಲು ಇಡೋದು ಒಳ್ಳೇ ಯೋಜನೆನಾ?"
+      q_en: "Is setting aside one hour a day to look for work a good plan? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಇದು ಒಳ್ಳೇ ಯೋಜನೆ. ಸ್ಥಿರವಾಗಿ ಮಾಡಬೇಕು."
+      a_en: "Yes, it is a good plan. One must do it steadily."
+  s-32:
+    - q: "ರವೀಂದ್ರ ಸರ್ ಪ್ರಕಾರ ಒಂದು ಸಂಖ್ಯೆಗೆ ಎಷ್ಟು ಮೂಲ ಬೇಕು?"
+      q_en: "According to Ravindra sir, how many sources does a number need?"
+      keys: ["ಎರಡು|eradu|two"]
+      a: "ಎರಡು ಮೂಲಗಳು ಬೇಕು."
+      a_en: "Two sources are needed."
+    - q: "ಹಳೆಯ ಲೇಖನ ಯಾಕೆ ಮೂಲ ಆಗಲ್ಲ?"
+      q_en: "Why is an old article not a source?"
+      keys: ["ಸುಳಿವು|suluvu|clue", "ಮೂಲ|mula|source"]
+      a: "ಹಳೆಯ ಲೇಖನ ಒಂದು ಸುಳಿವು ಮಾತ್ರ, ಮೂಲದಿಂದಲೇ ಸಂಖ್ಯೆ ಬರಬೇಕು."
+      a_en: "An old article is only a clue; the number must come from the source itself."
+    - q: "ದಂಡ ಬಗ್ಗೆ ಮಾತ್ರ ಕೇಳದೆ ಜೀವನದ ಬಗ್ಗೆ ಯಾಕೆ ಕೇಳಬೇಕು?"
+      q_en: "Why ask about life and not only about the fine? (your opinion)"
+      keys: []
+      a: "ಜನರ ಜೇಬಿಗೆ ಹೊರೆ ಒಂದೇ ಅಲ್ಲ, ಜೀವನ ಕೂಡ ಮುಖ್ಯ."
+      a_en: "The burden on the pocket is not the only thing; life matters too."
+  s-33:
+    - q: "ಹೆಲ್ಮೆಟ್ ಅಥವಾ ಸೀಟ್ ಬೆಲ್ಟ್ ಇಲ್ಲದಿದ್ರೆ ಈಗ ದಂಡ ಎಷ್ಟು?"
+      q_en: "If there is no helmet or seat belt, how much is the fine now?"
+      keys: ["ಐನೂರು|500"]
+      a: "ಈಗ ಐನೂರು ರೂಪಾಯಿ ದಂಡ."
+      a_en: "The fine is now five hundred rupees."
+    - q: "2023ರಿಂದ ಇಲ್ಲಿವರೆಗೆ ದಂಡ ರಿಯಾಯಿತಿ ಎಷ್ಟು ಸಲ ಕೊಟ್ಟಿದ್ದಾರೆ?"
+      q_en: "How many times has the fine rebate been given since 2023?"
+      keys: ["ಆರು|aaru|six"]
+      a: "ಒಟ್ಟು ಆರು ಸಲ ಕೊಟ್ಟಿದ್ದಾರೆ."
+      a_en: "Six times in all."
+    - q: "ಬೈಕ್‌ನಲ್ಲಿ ಹಿಂದೆ ಕೂತವರೂ ಹೆಲ್ಮೆಟ್ ಹಾಕಬೇಕು ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Is it right that the pillion rider must also wear a helmet? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸರಿ. ಹೆಲ್ಮೆಟ್ ಜೀವ ಉಳಿಸುತ್ತೆ."
+      a_en: "Yes, it is right. A helmet saves lives."
+  s-34:
+    - q: "ಫಾಸ್ಟ್ಯಾಗ್ ವಾರ್ಷಿಕ ಪಾಸ್ ಎಷ್ಟು ಕಾಲಕ್ಕೆ ಅಥವಾ ಎಷ್ಟು ಟ್ರಿಪ್‌ಗೆ ಮಾನ್ಯ?"
+      q_en: "For how long or how many trips is the FASTag annual pass valid?"
+      keys: ["ಒಂದು ವರ್ಷ|ವರ್ಷ|year", "ಇನ್ನೂರು|200"]
+      a: "ಒಂದು ವರ್ಷ ಅಥವಾ ಇನ್ನೂರು ಟ್ರಿಪ್, ಯಾವುದು ಮೊದಲು ಬರುತ್ತೋ ಅದು."
+      a_en: "One year or two hundred trips, whichever comes first."
+    - q: "ಕುಡಿದು ಗಾಡಿ ಓಡಿಸಿದ್ರೆ ಮೊದಲ ಸಲ ದಂಡ ಎಷ್ಟು?"
+      q_en: "What is the fine for drunk driving the first time?"
+      keys: ["ಹತ್ತು ಸಾವಿರ|10,000|10000", "ಮೊದಲ|modala|first"]
+      a: "ಮೊದಲ ಸಲ ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ದಂಡ."
+      a_en: "The first time the fine is ten thousand rupees."
+    - q: "ಸ್ಕ್ರಿಪ್ಟ್‌ನ ಪ್ರತಿ ಸಂಖ್ಯೆಯನ್ನ ಎರಡು ಸಲ ಪರಿಶೀಲಿಸೋದು ಅಗತ್ಯನಾ?"
+      q_en: "Is it necessary to check every number in the script twice? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತಪ್ಪು ಸಂಖ್ಯೆ ಹೋದ್ರೆ ಜನ ನಂಬೋದು ಬಿಡ್ತಾರೆ."
+      a_en: "Yes, if a wrong number goes out, people stop trusting."
+  s-35:
+    - q: "ಫಾಸ್ಟ್ಯಾಗ್ ವಾರ್ಷಿಕ ಪಾಸ್ ಯಾವ ವಾಹನಗಳಿಗೆ ಮಾತ್ರ?"
+      q_en: "For which vehicles only is the FASTag annual pass?"
+      keys: ["ಖಾಸಗಿ|khasagi|private", "ಕಾರ್|car"]
+      a: "ಖಾಸಗಿ ಕಾರ್, ಜೀಪ್, ವ್ಯಾನ್‌ಗಳಿಗೆ ಮಾತ್ರ."
+      a_en: "Only for private cars, jeeps and vans."
+    - q: "ಈ ಪಾಸ್ ಯಾವ ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಿಗುತ್ತೆ?"
+      q_en: "On which app is this pass available?"
+      keys: ["ರಾಜ್‌ಮಾರ್ಗ್|ರಾಜಮಾರ್ಗ|rajmarg"]
+      a: "ರಾಜ್‌ಮಾರ್ಗ್‌ಯಾತ್ರಾ ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಿಗುತ್ತೆ."
+      a_en: "It is available on the Rajmargyatra app."
+    - q: "ವರ್ಷಕ್ಕೆ ಮೂರು ಸಾವಿರ ಕೊಟ್ಟು ಈ ಪಾಸ್ ತಗೊಳ್ತೀರಾ?"
+      q_en: "Would you buy this pass by paying three thousand a year? (your opinion)"
+      keys: []
+      a: "ನಾನು ಜಾಸ್ತಿ ಹೈವೇ ಪ್ರಯಾಣ ಮಾಡಿದ್ರೆ ತಗೊಳ್ತೀನಿ."
+      a_en: "I would buy it if I travel a lot on highways."
+  s-36:
+    - q: "ಐನೂರು ರೂಪಾಯಿ ದಂಡದ ಅರ್ಧ ಎಷ್ಟು?"
+      q_en: "What is half of the five hundred rupee fine?"
+      keys: ["ಇನ್ನೂರೈವತ್ತು|250"]
+      a: "ಅರ್ಧ ಅಂದ್ರೆ ಇನ್ನೂರೈವತ್ತು ರೂಪಾಯಿ."
+      a_en: "Half is two hundred and fifty rupees."
+    - q: "‘ನಿಮ್ಮ ಚಲನ್ ಬಾಕಿ ಇದೆ’ ಅಂತ ಲಿಂಕ್ ಬಂದ್ರೆ ಏನು ಮಾಡಬೇಕು?"
+      q_en: "If a link arrives saying ‘your challan is pending’, what should you do?"
+      keys: ["ಅಧಿಕೃತ|adhikruta|official", "ಲಿಂಕ್|link"]
+      a: "ಲಿಂಕ್ ಒತ್ತಬಾರದು, ಅಧಿಕೃತ ಆ್ಯಪ್‌ನಲ್ಲೇ ನೋಡಬೇಕು."
+      a_en: "Do not press the link; check only in the official app."
+    - q: "ಸುಳ್ಳು ಸಂದೇಶಗಳಿಂದ ಹೇಗೆ ಜಾಗರೂಕರಾಗಿ ಇರಬಹುದು?"
+      q_en: "How can one stay careful about fake messages? (your opinion)"
+      keys: []
+      a: "ಅನುಮಾನ ಬಂದ್ರೆ ಯಾವ ಲಿಂಕ್ ಕೂಡ ಒತ್ತಬಾರದು."
+      a_en: "If in doubt, do not press any link."
+  s-37:
+    - q: "ಸುರಂಗ ರಸ್ತೆ ವರದಿಯನ್ನ ಯಾರು ತಯಾರು ಮಾಡ್ತಾರೆ?"
+      q_en: "Who will prepare the tunnel road report?"
+      keys: ["ರವೀಂದ್ರ|ravindra"]
+      a: "ರವೀಂದ್ರ ಅವರು ತಯಾರು ಮಾಡ್ತಾರೆ."
+      a_en: "Ravindra will prepare it."
+    - q: "ಹವಾಮಾನ ಇಲಾಖೆಗೆ ಚೈತ್ರಾ ಯಾವಾಗ ಫೋನ್ ಮಾಡ್ತಾಳೆ?"
+      q_en: "When will Chaitra phone the meteorological department?"
+      keys: ["ನಾಲ್ಕೂವರೆ|ನಾಲ್ಕೂವರೆಗೆ|4:30|ನಾಲ್ಕು"]
+      a: "ನಾಲ್ಕೂವರೆಗೆ ಫೋನ್ ಮಾಡ್ತಾಳೆ."
+      a_en: "She will phone at half past four."
+    - q: "ಮೊದಲ ದಿನದಲ್ಲೇ ಲೈವ್ ವರದಿ ಮಾಡೋಕೆ ನಿಮಗೆ ಧೈರ್ಯ ಇರುತ್ತಾ?"
+      q_en: "Would you have the courage to do a live report on the very first day? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನನಗೆ ಭಯ ಆಗುತ್ತೆ, ಆದ್ರೆ ಪ್ರಯತ್ನ ಮಾಡ್ತೀನಿ."
+      a_en: "No, I would be afraid, but I would try."
+  s-38:
+    - q: "ಮಾರ್ಚ್‌ನಲ್ಲಿ ಬಜೆಟ್ ಮಂಡಿಸಿದ್ದು ಯಾರು?"
+      q_en: "Who presented the budget in March?"
+      keys: ["ಸಿದ್ದರಾಮಯ್ಯ|ಸಿದ್ಧರಾಮಯ್ಯ|siddaramaiah"]
+      a: "ಆಗ ಮುಖ್ಯಮಂತ್ರಿ ಆಗಿದ್ದ ಸಿದ್ದರಾಮಯ್ಯ ಮಂಡಿಸಿದ್ರು."
+      a_en: "Siddaramaiah, who was then chief minister, presented it."
+    - q: "ಬಜೆಟ್ ವರದಿಗೆ ಯಾವ ಎರಡು ಮೂಲಗಳನ್ನ ಬಳಸಿದ್ರು?"
+      q_en: "Which two sources were used for the budget report?"
+      keys: ["ಪಿಆರ್‌ಎಸ್|PRS|ಪಿ.ಆರ್.ಎಸ್", "ವರದಿ|report|ಸುದ್ದಿ"]
+      a: "ಪಿಆರ್‌ಎಸ್ ಇಂಡಿಯಾದ ವಿಶ್ಲೇಷಣೆ ಮತ್ತು ಒಂದು ಸುದ್ದಿ ವರದಿ."
+      a_en: "The PRS India analysis and a news report."
+    - q: "‘ಹಣ ಮೀಸಲಿಟ್ಟಿದ್ದಾರೆ’ ಅಂದ್ರೆ ಖರ್ಚಾಗಿದೆ ಅಂತ ಅರ್ಥನಾ?"
+      q_en: "Does ‘money has been set aside’ mean it has been spent? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಮೀಸಲಿಟ್ಟಿದ್ದು ಬೇರೆ, ಖರ್ಚು ಮಾಡಿದ್ದು ಬೇರೆ."
+      a_en: "No, setting aside is one thing, spending is another."
+  s-39:
+    - q: "ಯಾರು ಏನು ಹೇಳಿದ್ರು ಅಂತ ಬರೆಯುವಾಗ ಅತ್ಯಂತ ತಟಸ್ಥ ಪದ ಯಾವುದು?"
+      q_en: "Which is the most neutral phrase when writing who said what?"
+      keys: ["ಹೇಳಿದ್ದಾರೆ|ತಿಳಿಸಿದ್ದಾರೆ|said"]
+      a: "‘ಹೇಳಿದ್ದಾರೆ’ ಅಥವಾ ‘ತಿಳಿಸಿದ್ದಾರೆ’ ಅನ್ನೋದು ತಟಸ್ಥ."
+      a_en: "‘Has said’ or ‘has informed’ is neutral."
+    - q: "ಸುರಂಗ ರಸ್ತೆಗೆ ಯಾರು ಆಕ್ಷೇಪ ಮಾಡಿದ್ದಾರೆ ಅಂತ ವರದಿ ಹೇಳುತ್ತೆ?"
+      q_en: "Who, according to reports, has objected to the tunnel road?"
+      keys: ["ನಾಗರಿಕ|nagarika|citizen", "ತಜ್ಞ|tajna|expert"]
+      a: "ನಗರದ ನಾಗರಿಕರು ಮತ್ತು ತಜ್ಞರು ಆಕ್ಷೇಪ ಮಾಡಿದ್ದಾರೆ."
+      a_en: "Citizens and experts of the city have objected."
+    - q: "ಯೋಜನೆ ಒಳ್ಳೇದಾ ಕೆಟ್ಟದಾ ಅಂತ ವರದಿಗಾರ ಹೇಳಬಹುದಾ?"
+      q_en: "Can a reporter say whether a project is good or bad? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಯಾರು ಏನು ಹೇಳಿದ್ರು ಅಂತ ಮಾತ್ರ ತೋರಿಸಬೇಕು."
+      a_en: "No, one should only show who said what."
+  s-40:
+    - q: "ಮಳೆ ನಿಂತ ಮೇಲೂ ಆರೋಗ್ಯ ಇಲಾಖೆ ಯಾಕೆ ಎಚ್ಚರಿಕೆ ಕೊಡ್ತಿದೆ?"
+      q_en: "Why is the health department still giving a warning after the rain stops?"
+      keys: ["ನೀರು|neeru|water", "ಸೊಳ್ಳೆ|solle|mosquito"]
+      a: "ನೀರು ನಿಂತ ಕಡೆ ಸೊಳ್ಳೆ ಹುಟ್ಟುತ್ತೆ, ಅದಕ್ಕೆ."
+      a_en: "Mosquitoes breed where water stands."
+    - q: "ಡೆಂಗ್ಯೂ ಲಕ್ಷಣಗಳು ಏನು?"
+      q_en: "What are the symptoms of dengue?"
+      keys: ["ಜ್ವರ|jvara|fever", "ತಲೆನೋವು|ಮೈಕೈ|headache"]
+      a: "ಜ್ವರ, ತಲೆನೋವು, ಮೈಕೈ ನೋವು."
+      a_en: "Fever, headache, body ache."
+    - q: "ಸುದ್ದಿಯಲ್ಲಿ ಭಯ ಹರಡದೆ ಎಚ್ಚರಿಕೆ ಕೊಡೋದು ಹೇಗೆ?"
+      q_en: "How can one give a warning in the news without spreading fear? (your opinion)"
+      keys: []
+      a: "ನಿಜವಾದ ಅಂಕಿ ಅಂಶ ಹೇಳಿ, ಏನು ಮಾಡಬೇಕು ಅಂತ ಹೇಳಬೇಕು."
+      a_en: "State the true figures and say what must be done."
+  s-41:
+    - q: "ಬಜೆಟ್‌ನಲ್ಲಿ ಹಣ ಮೀಸಲಿಟ್ಟಿದೆ ಅಂದ್ರೆ ಅದು ಏನು ಅಲ್ಲ ಅಂತ ವಾರ್ತೆ ಹೇಳಿತು?"
+      q_en: "What did the bulletin say money set aside in the budget is not?"
+      keys: ["ಖರ್ಚು|kharchu|spent"]
+      a: "ಮೀಸಲಿಟ್ಟ ಹಣ ಖರ್ಚು ಮಾಡಿದ ಹಣ ಅಲ್ಲ."
+      a_en: "Money set aside is not money spent."
+    - q: "ಬಿಬಿಎಂಪಿ ಬದಲು ಯಾವ ಪ್ರಾಧಿಕಾರ ಬಂದಿದೆ?"
+      q_en: "Which authority has come in place of the BBMP?"
+      keys: ["ಗ್ರೇಟರ್|greater", "ಪ್ರಾಧಿಕಾರ|pradhikara|authority"]
+      a: "ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ ಬಂದಿದೆ."
+      a_en: "The Greater Bengaluru Authority has come."
+    - q: "ಸರ್ಕಾರ ಯೋಜನೆಗಳಿಗೆ ಹಣ ಮೀಸಲಿಡೋದು ನಿಮಗೆ ಮುಖ್ಯ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think it is important for the government to set aside money for schemes? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆದ್ರೆ ಹಣ ನಿಜವಾಗಿ ಖರ್ಚಾಗಿದೆಯಾ ಅಂತಲೂ ನೋಡಬೇಕು."
+      a_en: "Yes, but we must also see whether the money was actually spent."
+  s-42:
+    - q: "ಹವಾಮಾನ ಕೇಂದ್ರದಲ್ಲಿ ಫೋನ್ ತಗೊಂಡವರು ಯಾರು?"
+      q_en: "Who answered the phone at the meteorological centre?"
+      keys: ["ಗೀತಾ|geetha|geeta"]
+      a: "ಗೀತಾ ಪ್ರಸಾದ್ ಮಾತಾಡಿದ್ರು."
+      a_en: "Geetha Prasad spoke."
+    - q: "ತಾಲೂಕು ಮಟ್ಟದ ಮಳೆ ಅಳತೆಗೆ ಯಾರನ್ನ ಸಂಪರ್ಕಿಸಬೇಕು?"
+      q_en: "Whom should one contact for taluk-wise rainfall measurements?"
+      keys: ["ವಿಪತ್ತು|vipattu|disaster"]
+      a: "ಕರ್ನಾಟಕ ರಾಜ್ಯ ನೈಸರ್ಗಿಕ ವಿಪತ್ತು ಕೇಂದ್ರವನ್ನ."
+      a_en: "The Karnataka State Natural Disaster Monitoring Centre."
+    - q: "ಮಳೆಯ ಬಗ್ಗೆ ಮಾತಾಡುವಾಗ ‘ಸಾಧ್ಯತೆ’ ಪದ ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is the word ‘possibility’ important when speaking of rain? (your opinion)"
+      keys: []
+      a: "ಯಾಕಂದ್ರೆ ಮಳೆ ಬರುತ್ತೆ ಅಂತ ಯಾರಿಗೂ ಖಚಿತವಾಗಿ ಗೊತ್ತಿಲ್ಲ."
+      a_en: "Because nobody knows for certain that it will rain."
+  s-43:
+    - q: "ಚೈತ್ರಾ ವ್ಯಾನ್‌ನಲ್ಲಿ ಎಲ್ಲಿಗೆ ಹೋಗ್ತಿದ್ದಳು?"
+      q_en: "Where was Chaitra going in the van?"
+      keys: ["ಹೆಬ್ಬಾಳ|hebbala|hebbal"]
+      a: "ಸಂತೋಷ್ ಜೊತೆ ಹೆಬ್ಬಾಳದ ಕಡೆ ಹೋಗ್ತಿದ್ದಳು."
+      a_en: "She was going towards Hebbal with Santosh."
+    - q: "ಶಕ್ತಿ ಯೋಜನೆ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is the Shakti scheme?"
+      keys: ["ಮಹಿಳೆ|ಹೆಣ್ಣು|ಹುಡುಗಿ|women", "ಉಚಿತ|ಫ್ರೀ|free"]
+      a: "ಮಹಿಳೆಯರಿಗೆ ಬಸ್ ಉಚಿತ ಅನ್ನೋ ಯೋಜನೆ."
+      a_en: "The scheme where the bus is free for women."
+    - q: "ಮಹಿಳೆಯರಿಗೆ ಉಚಿತ ಬಸ್ ಒಳ್ಳೇ ಯೋಜನೆ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think free bus travel for women is a good scheme? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಓದೋಕೆ ಮತ್ತು ಕೆಲಸಕ್ಕೆ ಹೋಗೋ ಹೆಣ್ಣುಮಕ್ಕಳಿಗೆ ಸಹಾಯ ಆಗುತ್ತೆ."
+      a_en: "Yes, it helps girls who go to study and work."
+  s-44:
+    - q: "ಲೈವ್ ಸ್ಲಾಟ್ ಸುಮಾರು ಎಷ್ಟು ಗಂಟೆಗೆ?"
+      q_en: "Around what time is the live slot?"
+      keys: ["ಏಳು|elu|seven"]
+      a: "ಸುಮಾರು ಏಳು ಗಂಟೆಗೆ."
+      a_en: "Around seven o'clock."
+    - q: "ಚೈತ್ರಾ ಹಿಂದೆ ಏನು ಕಾಣಿಸಬೇಕು ಅಂತ ಸಂತೋಷ್ ಹೇಳಿದ್ರು?"
+      q_en: "What did Santosh say should be visible behind Chaitra?"
+      keys: ["ಮೇಲ್ಸೇತುವೆ|ಫ್ಲೈಓವರ್|flyover"]
+      a: "ಹಿಂದೆ ಮೇಲ್ಸೇತುವೆ ಕಾಣಬೇಕು."
+      a_en: "The flyover should be visible behind her."
+    - q: "ಲೈವ್ ಮುಂಚೆ ನಿಮಗೆ ಭಯ ಆಗುತ್ತಾ? ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "Do you get nervous before going live? What do you do? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಭಯ ಆಗುತ್ತೆ. ನಾನು ಆಳವಾಗಿ ಉಸಿರು ತಗೊಳ್ತೀನಿ."
+      a_en: "Yes, I get nervous. I take a deep breath."
+  s-45:
+    - q: "ಚೈತ್ರಾ ಲೈವ್ ವರದಿಯನ್ನ ಎಲ್ಲಿಂದ ಮಾಡಿದಳು?"
+      q_en: "From where did Chaitra do the live report?"
+      keys: ["ಹೆಬ್ಬಾಳ|hebbala|hebbal"]
+      a: "ಹೆಬ್ಬಾಳ ಜಂಕ್ಷನ್‌ನಿಂದ ಮಾಡಿದಳು."
+      a_en: "She did it from Hebbal junction."
+    - q: "ಇ-ಚಲನ್ ಬಾಕಿ ಇದೆಯಾ ಅಂತ ನೋಡೋಕೆ ಏನು ಬಳಸಬೇಕು?"
+      q_en: "What should one use to check whether an e-challan is pending?"
+      keys: ["ಅಧಿಕೃತ|adhikruta|official"]
+      a: "ಅಧಿಕೃತ ಆ್ಯಪ್ ಅಥವಾ ವೆಬ್‌ಸೈಟ್ ಮಾತ್ರ ಬಳಸಬೇಕು."
+      a_en: "Use only the official app or website."
+    - q: "ಲೈವ್‌ನಲ್ಲಿ ತಪ್ಪಾದ್ರೆ ತಕ್ಷಣ ತಿದ್ಕೊಳ್ಳೋದು ಸರಿನಾ?"
+      q_en: "If you slip on live TV, is it right to correct yourself at once? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತಪ್ಪು ಮುಚ್ಚಿಡೋದಕ್ಕಿಂತ ತಕ್ಷಣ ತಿದ್ಕೊಳ್ಳೋದೇ ಒಳ್ಳೇದು."
+      a_en: "Yes, correcting at once is better than hiding the mistake."
+  s-46:
+    - q: "ಅಮ್ಮನಿಗೆ ಬಂದ ಸಂದೇಶದಲ್ಲಿ ಏನಿತ್ತು?"
+      q_en: "What was in the message Amma received?"
+      keys: ["ರೆಡ್|ಕೆಂಪು|red", "ನಾಳೆ|nale|tomorrow"]
+      a: "ನಾಳೆ ಬೆಂಗಳೂರಿಗೆ ರೆಡ್ ಅಲರ್ಟ್ ಇದೆ ಅಂತ ಇತ್ತು."
+      a_en: "It said there is a red alert for Bengaluru tomorrow."
+    - q: "ಸಂದೇಶ ಸುಳ್ಳು ಅನ್ನೋದಕ್ಕೆ ಮೊದಲ ಎಚ್ಚರಿಕೆ ಚಿಹ್ನೆ ಏನು?"
+      q_en: "What was the first warning sign that the message was false?"
+      keys: ["ಮೂಲ|mula|source", "ಹೆಸರು|ಕಳಿಸಿ|ಫಾರ್ವರ್ಡ್|forward"]
+      a: "ಅದಕ್ಕೆ ಮೂಲ ಇಲ್ಲ, ಎಲ್ರಿಗೂ ಕಳಿಸಿ ಅಂತ ಮಾತ್ರ ಇತ್ತು."
+      a_en: "It had no source, only ‘send to everyone’."
+    - q: "ಬಂದ ಸಂದೇಶಗಳನ್ನ ನೀವು ತಕ್ಷಣ ಫಾರ್ವರ್ಡ್ ಮಾಡ್ತೀರಾ?"
+      q_en: "Do you forward the messages you get right away? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಮೊದಲು ನಿಜನಾ ಅಂತ ಪರಿಶೀಲಿಸ್ತೀನಿ."
+      a_en: "No, first I check whether it is true."
+  s-47:
+    - q: "ಸ್ಪಷ್ಟೀಕರಣ ಬರೆಯುವಾಗ ಮೊದಲು ಏನು ಹೇಳಬೇಕು?"
+      q_en: "What should be said first when writing a clarification?"
+      keys: ["ಸತ್ಯ|satya|truth"]
+      a: "ಮೊದಲು ಸತ್ಯ ಹೇಳಬೇಕು, ಆಮೇಲೆ ಸುಳ್ಳಿನ ಬಗ್ಗೆ ಒಂದೇ ವಾಕ್ಯ."
+      a_en: "First the truth, then one sentence about the lie."
+    - q: "ಸಂದೇಶದಲ್ಲಿದ್ದ ನಕ್ಷೆ ಎಲ್ಲಿಯದು ಅಂತ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಗೊತ್ತಾಯ್ತು?"
+      q_en: "Where was the map in the message found to be from?"
+      keys: ["ಹಳೆಯ|haleya|old", "ವರ್ಷ|varsha|years"]
+      a: "ಅದು ಹಿಂದಿನ ವರ್ಷಗಳ ಹಳೆಯ ಸುದ್ದಿಯ ನಕ್ಷೆ."
+      a_en: "It was an old map from news of earlier years."
+    - q: "ಸುಳ್ಳು ಸುದ್ದಿಯನ್ನ ತಡೆಯೋಕೆ ನಾವೆಲ್ಲ ಏನು ಮಾಡಬೇಕು?"
+      q_en: "What should all of us do to stop fake news? (your opinion)"
+      keys: []
+      a: "ಖಚಿತ ಆಗೋವರೆಗೂ ಯಾವ ಸಂದೇಶವನ್ನೂ ಫಾರ್ವರ್ಡ್ ಮಾಡಬಾರದು."
+      a_en: "Do not forward any message until it is confirmed."
+  s-48:
+    - q: "ಯಾರನ್ನಾದ್ರೂ ಬಂಧಿಸಿದ್ರೆ ಅವರು ಅಪರಾಧಿ ಅಂತ ಅರ್ಥನಾ?"
+      q_en: "If someone is arrested, does it mean they are guilty?"
+      keys: ["ಅಪರಾಧಿ|aparadhi|guilty|ಅಲ್ಲ"]
+      a: "ಇಲ್ಲ, ಬಂಧನ ಅಂದ್ರೆ ಅಪರಾಧಿ ಅಂತ ಅಲ್ಲ."
+      a_en: "No, arrest does not mean he is guilty."
+    - q: "ಯಾರ ಮೇಲಾದ್ರೂ ಆರೋಪ ಬಂದ್ರೆ ನಾವು ಏನು ಮಾಡಬೇಕು?"
+      q_en: "If an allegation is made against someone, what must we do?"
+      keys: ["ಪ್ರತಿಕ್ರಿಯೆ|ಹೇಳಿಕೆ|pratikriye|response|statement"]
+      a: "ಅವರ ಪ್ರತಿಕ್ರಿಯೆ ಕೇಳಬೇಕು, ಅವರ ಹೇಳಿಕೆಯನ್ನೂ ಬರೀಬೇಕು."
+      a_en: "We must ask for their response and write their statement too."
+    - q: "ಸುದ್ದಿ ಹೇಳೋ ಮೊದಲು ‘ಇದರಿಂದ ಯಾರಿಗಾದ್ರೂ ತೊಂದರೆ ಆಗುತ್ತಾ’ ಅಂತ ಯೋಚಿಸಬೇಕಾ?"
+      q_en: "Should one think ‘could this harm someone’ before telling news? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಹೇಳೋ ಮೊದಲು ಯೋಚನೆ ಮಾಡೋದು ಮುಖ್ಯ."
+      a_en: "Yes, thinking before telling is important."
+  s-49:
+    - q: "ಲೈವ್‌ನಲ್ಲಿ ಚೈತ್ರಾ ಯಾವ ಪದ ತಪ್ಪಾಗಿ ಹೇಳಿದಳು?"
+      q_en: "Which word did Chaitra pronounce wrongly in the live report?"
+      keys: ["ಉಲ್ಲಂಘನೆ|ullanghane"]
+      a: "‘ಉಲ್ಲಂಘನೆ’ ಅನ್ನೋ ಪದ ತಪ್ಪಾಗಿ ಹೇಳಿದಳು."
+      a_en: "She said the word ‘ullanghane’ wrongly."
+    - q: "ಕರೆ ಮಾಡಿದ ವೀಕ್ಷಕರು ಯಾರು?"
+      q_en: "Who was the viewer who called?"
+      keys: ["ಶಿಕ್ಷಕ|shikshaka|teacher"]
+      a: "ನಿವೃತ್ತ ಕನ್ನಡ ಶಿಕ್ಷಕರು ಕರೆ ಮಾಡಿದ್ರು."
+      a_en: "A retired Kannada teacher called."
+    - q: "ತಪ್ಪಾದಾಗ ಸರಳವಾಗಿ ಕ್ಷಮೆ ಕೇಳೋದು ಸರಿನಾ?"
+      q_en: "Is it right to apologise simply when you make a mistake? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕ್ಷಮೆ ಕೇಳೋದು ದೌರ್ಬಲ್ಯ ಅಲ್ಲ."
+      a_en: "Yes, apologising is not a weakness."
+  s-50:
+    - q: "‘ಬಂತು’ ಅನ್ನೋ ಪದದಲ್ಲಿ ಏನು ತಪ್ಪು ಅಂತ ರವೀಂದ್ರ ಹೇಳಿದ್ರು?"
+      q_en: "What did Ravindra say was wrong with the word ‘bantu’?"
+      keys: ["ಭೂತ|ಹಿಂದೆ|ಈಗಲೂ|past|still"]
+      a: "ಪಾಸ್ ಹಿಂದೆ ಬಂದಿದೆ, ಈಗಲೂ ಜಾರಿಯಲ್ಲಿ ಇದೆ, ಅದಕ್ಕೆ ‘ಬಂದಿದೆ’ ಅನ್ನಬೇಕು."
+      a_en: "The pass came in the past and is still in force, so say ‘bandide’."
+    - q: "ಓದಿದ್ದು ಎಷ್ಟು ಸೆಕೆಂಡ್ ಒಳಗೆ ಮುಗಿಬೇಕು?"
+      q_en: "Within how many seconds must the reading finish?"
+      keys: ["ನಲವತ್ತು|40|forty"]
+      a: "ನಲವತ್ತು ಸೆಕೆಂಡ್ ಒಳಗೆ ಮುಗಿಬೇಕು."
+      a_en: "It must finish within forty seconds."
+    - q: "ಕ್ಯಾಮೆರಾ ಮುಂದೆ ಕೈ ತಣ್ಣಗಾದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "If your hands go cold in front of the camera, what would you do? (your opinion)"
+      keys: []
+      a: "ನಾನು ಒಂದು ಆಳವಾದ ಉಸಿರು ತಗೊಂಡು ನಿಧಾನವಾಗಿ ಓದ್ತೀನಿ."
+      a_en: "I would take a deep breath and read slowly."
+  s-51:
+    - q: "ಫಾಸ್ಟ್ಯಾಗ್ ವಾರ್ಷಿಕ ಪಾಸ್‌ಗೆ ಎಷ್ಟು ರೂಪಾಯಿ?"
+      q_en: "How much does the FASTag annual pass cost?"
+      keys: ["ಮೂರು ಸಾವಿರ|ಮೂರು|3,000|3000"]
+      a: "ಮೂರು ಸಾವಿರ ರೂಪಾಯಿ."
+      a_en: "Three thousand rupees."
+    - q: "ಈ ಮೂರು ಸುದ್ದಿಗಳ ಮೂಲ ಯಾವುದು?"
+      q_en: "What is the source of these three items?"
+      keys: ["ಅಧಿಕೃತ|adhikruta|official", "ವೆಬ್‌ಸೈಟ್|website"]
+      a: "ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮೂಲ."
+      a_en: "Official websites are the source."
+    - q: "ಸುದ್ದಿ ಓದುವಾಗ ಮೂಲ ಹೇಳೋದು ವೀಕ್ಷಕರಿಗೆ ಉಪಯೋಗನಾ?"
+      q_en: "Is it useful for viewers when the source is stated while reading news? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮೂಲ ಗೊತ್ತಿದ್ರೆ ಜನ ನಂಬ್ತಾರೆ."
+      a_en: "Yes, if the source is known, people trust it."
+  s-52:
+    - q: "ಚೈತ್ರಾ ಟಿವಿಯಲ್ಲಿ ಎಷ್ಟು ಹೊತ್ತು ಮಾತಾಡಿದಳು?"
+      q_en: "How long did Chaitra speak on TV?"
+      keys: ["ನಲವತ್ತು|40|forty"]
+      a: "ನಲವತ್ತು ಸೆಕೆಂಡ್ ಮಾತಾಡಿದಳು."
+      a_en: "She spoke for forty seconds."
+    - q: "ಅಜ್ಜನಿಗೆ ಆ ನಲವತ್ತು ಸೆಕೆಂಡ್ ಹೇಗೆ ಅನ್ನಿಸ್ತು?"
+      q_en: "How did those forty seconds feel to Ajja?"
+      keys: ["ಗಂಟೆ|gante|hour"]
+      a: "ಅವರಿಗೆ ಒಂದು ಗಂಟೆ ತರ ಅನ್ನಿಸ್ತು."
+      a_en: "It felt to him like an hour."
+    - q: "ನಿಮ್ಮ ಮನೆಯವರು ಟಿವಿಯಲ್ಲಿ ಕಂಡ್ರೆ ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would you feel if your family member appeared on TV? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಹೆಮ್ಮೆ ಆಗುತ್ತೆ, ಎಲ್ರಿಗೂ ಹೇಳ್ತೀನಿ."
+      a_en: "I would feel very proud and tell everyone."
+  s-53:
+    - q: "ಇಂಟರ್ನ್‌ಶಿಪ್ ಮುಗಿದ ಮೇಲೆ ಶೈಲಜಾ ಚೈತ್ರಾಗೆ ಏನು ಪ್ರಸ್ತಾಪ ಮಾಡಿದ್ರು?"
+      q_en: "What did Shailaja propose to Chaitra after the internship ended?"
+      keys: ["ತಿಂಗಳು|ತಿಂಗಳ|month"]
+      a: "ಇನ್ನೊಂದು ತಿಂಗಳು ಮುಂದುವರಿಯಿರಿ ಅಂತ ಹೇಳಿದ್ರು."
+      a_en: "She asked her to continue for another month."
+    - q: "ಚೈತ್ರಾ ಯಾವ ಪದವನ್ನ ಹತ್ತು ಸಲ ಹೇಳಿ ಅಭ್ಯಾಸ ಮಾಡ್ತಾಳೆ?"
+      q_en: "Which word will Chaitra practise ten times?"
+      keys: ["ಕಿತ್ತಳೆ|kittale"]
+      a: "‘ಕಿತ್ತಳೆ’ ಪದವನ್ನ ಹತ್ತು ಸಲ ಹೇಳ್ತಾಳೆ."
+      a_en: "She will say the word ‘kittale’ ten times."
+    - q: "ಸುದ್ದಿಯಲ್ಲಿ ವೇಗ ಮುಖ್ಯನಾ, ಸತ್ಯ ಮುಖ್ಯನಾ?"
+      q_en: "In news, is speed more important or truth? (your opinion)"
+      keys: []
+      a: "ಸತ್ಯ ಹೆಚ್ಚು ಮುಖ್ಯ. ವೇಗ ಇದ್ರೂ ತಪ್ಪಾದ್ರೆ ಪ್ರಯೋಜನ ಇಲ್ಲ."
+      a_en: "Truth is more important. Speed is useless if it is wrong."
+  s-54:
+    - q: "ನಾಳೆ ಏನು ವಾರ? ಮತ್ತೆ ಕೆಲಸ ಯಾವಾಗ?"
+      q_en: "What day is tomorrow? When is work again?"
+      keys: ["ಭಾನುವಾರ|bhanuvara|sunday", "ಸೋಮವಾರ|somavara|monday"]
+      a: "ನಾಳೆ ಭಾನುವಾರ ರಜೆ, ಸೋಮವಾರ ಬೆಳಿಗ್ಗೆ ಕೆಲಸ."
+      a_en: "Tomorrow is Sunday, a holiday; work on Monday morning."
+    - q: "ಕಾರ್ತಿಕ್‌ಗೆ ಇವತ್ತು ಫೋನ್ ಮಾಡಿದ್ದು ಯಾರು?"
+      q_en: "Who phoned Karthik today?"
+      keys: ["ಶ್ರೀನಿವಾಸ|srinivasa"]
+      a: "ಶ್ರೀನಿವಾಸ್ ಸರ್ ಫೋನ್ ಮಾಡಿದ್ರು."
+      a_en: "Srinivas sir phoned."
+    - q: "ಈ ವಾರ ಕಲಿತ ಒಂದು ವಿಷಯ ಮನೆಯವರಿಗೆ ಹೇಳೋದು ನಿಮಗೆ ಇಷ್ಟನಾ?"
+      q_en: "Do you like telling your family something you learned this week? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮನೆಯವರ ಜೊತೆ ಹಂಚ್ಕೊಂಡ್ರೆ ನನಗೆ ಖುಷಿ."
+      a_en: "Yes, I am happy to share it with my family."
+  s-55:
+    - q: "ಸ್ಯಾಮ್ ಏನು ಕಲೀತಿದ್ದಾರೆ?"
+      q_en: "What is Sam learning?"
+      keys: ["ಕನ್ನಡ|kannada"]
+      a: "ಸ್ಯಾಮ್ ಕನ್ನಡ ಕಲೀತಿದ್ದಾರೆ."
+      a_en: "Sam is learning Kannada."
+    - q: "ವಾರ್ತೆಯಲ್ಲಿ ಎಷ್ಟು ಭಾಷೆಗಳಿವೆ ಅಂತ ಚೈತ್ರಾ ಹೇಳಿದಳು?"
+      q_en: "How many languages did Chaitra say there are in the news?"
+      keys: ["ಎರಡು|eradu|two"]
+      a: "ವಾರ್ತೆಯಲ್ಲಿ ಎರಡು ಭಾಷೆಗಳಿವೆ."
+      a_en: "There are two languages in the news."
+    - q: "ಕನ್ನಡ ಕಲಿಯೋಕೆ ವಾರ್ತೆ ನೋಡೋದು ಒಳ್ಳೇ ದಾರಿನಾ?"
+      q_en: "Is watching the news a good way to learn Kannada? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ವಾರ್ತೆ ಮತ್ತು ಮನೆ ಮಾತು ಎರಡೂ ಕಲಿಯಬಹುದು."
+      a_en: "Yes, you can learn both the news language and house speech."
