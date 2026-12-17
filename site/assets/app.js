@@ -146,6 +146,45 @@
     }
     return out.replace(/(^|[.!?…]\s+)(\p{Ll})/gu, (m, p, c) => p + c.toUpperCase());
   }
+  // ---------- speaking check (Chrome speech recognition, kn-IN): how close is what you said to the line? ----------
+  HS.speak = (() => {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const norm = t => HS.translit(String(t)).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const similar = (a, b) => {
+      a = norm(a); b = norm(b); if (!a || !b) return 0;
+      const m = a.length, n = b.length; let prev = Array.from({ length: n + 1 }, (_, j) => j);
+      for (let i = 1; i <= m; i++) { const cur = [i]; for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; }
+      return Math.max(0, 1 - prev[n] / Math.max(m, n));
+    };
+    let rec = null;
+    const listen = (target, ms, onHeard) => new Promise(res => {
+      let best = { text: '', score: 0 }, done = false, t = 0;
+      const finish = err => { if (done) return; done = true; clearTimeout(t); try { rec && rec.abort(); } catch {} rec = null; res(err ? { err } : best); };
+      if (!SR) return res({ err: 'unsupported' });
+      try { rec = new SR(); rec.lang = 'kn-IN'; rec.interimResults = true; rec.maxAlternatives = 3; rec.continuous = false; } catch { return res({ err: 'unsupported' }); }
+      rec.onresult = e => {
+        let text = ''; for (let i = 0; i < e.results.length; i++) text += e.results[i][0].transcript + ' ';
+        const alts = [text], last = e.results[e.results.length - 1];
+        for (let k = 1; k < last.length; k++) alts.push(text.replace(last[0].transcript, last[k].transcript));
+        for (const a of alts) { const sc = similar(a, target); if (sc >= best.score) best = { text: a.trim(), score: sc }; }
+        onHeard && onHeard(best);
+      };
+      rec.onerror = e => { if (/not-allowed|service-not-allowed|audio-capture/.test(e.error)) finish(e.error); };
+      rec.onend = () => finish();
+      t = setTimeout(() => finish(), ms);
+      try { rec.start(); } catch { finish('unsupported'); }
+    });
+    const stop = () => { try { rec && rec.stop(); } catch {} };
+    return { ok: !!SR, similar, listen, stop };
+  })();
+  // feedback box under a line
+  HS.fbox = row => {
+    let b = row.querySelector('.vcheck');
+    if (!b) { b = document.createElement('div'); b.className = 'vcheck'; b.innerHTML = '<div class="vcmsg"></div><div class="vcheard small"></div>'; row.append(b); }
+    b.hidden = false; return b;
+  };
+  HS.say = (b, cls, text, heard = '') => { b.className = 'vcheck ' + cls; b.querySelector('.vcmsg').textContent = text; b.querySelector('.vcheard').textContent = heard; };
+  HS.micHelp = r => r.err === 'unsupported' ? 'This browser cannot listen. Open the app in Chrome.' : 'Microphone not allowed. In Chrome: tap the icon left of the address, then Permissions → Microphone → Allow.';
   HS.showTip = (anchor, text, onPlay) => {
     const same = tipFor === anchor;
     hideTip();
@@ -387,6 +426,65 @@
   addEventListener('keydown', e => { if (e.key === 'Escape' && !sheet.hidden) openSheet(false); });
   listEl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; openSheet(false); show(+b.dataset.page, true); });
 
+  // ---------- 🎙 say a line and get checked (moves you on at ≥ 80 %) ----------
+  const lineTarget = row => row.querySelector('.script').textContent;
+  const listenMs = t => Math.min(20000, 4500 + t.length * 140);
+  const pctTxt = r => Math.round(r.score * 100) + ' %';
+  let spkBusy = null;
+  $$('.line button.spk').forEach(b => b.onclick = async () => {
+    const row = b.closest('.line'), i = +row.dataset.i;
+    if (spkBusy === row) { HS.speak.stop(); return; }
+    stopAll(); stopDrill();
+    const box = HS.fbox(row), target = lineTarget(row);
+    spkBusy = row; b.classList.add('active');
+    HS.say(box, 'wait', '🎙 Say the line now…');
+    const r = await HS.speak.listen(target, listenMs(target), h => { box.querySelector('.vcheard').textContent = 'Heard: ' + h.text + ' (' + pctTxt(h) + ')'; });
+    spkBusy = null; b.classList.remove('active');
+    if (r.err) return HS.say(box, 'bad', HS.micHelp(r));
+    if (r.score >= 0.8) HS.say(box, 'good', `✓ ${pctTxt(r)} — well done`, r.text ? 'Heard: ' + r.text : '');
+    else HS.say(box, 'bad', r.text ? `${pctTxt(r)} — not yet. Tap ▶ to listen, then 🎙 again.` : 'I did not hear you. Tap 🎙 and speak a little louder.', r.text ? 'Heard: ' + r.text : '');
+  });
+
+  // ---------- 🗣 Say it from English: see the English, say it in Kannada, then hear the real line ----------
+  let drilling = false;
+  const drillBtn = $('#drillpage');
+  function stopDrill() {
+    if (!drilling) return;
+    drilling = false; HS.speak.stop();
+    $$('.line.drilling').forEach(r => r.classList.remove('drilling'));
+    if (drillBtn) { drillBtn.classList.remove('on'); drillBtn.querySelector('.lbl').textContent = 'Say it from English'; }
+  }
+  if (drillBtn) drillBtn.onclick = async () => {
+    if (drilling) { stopDrill(); stopAll(); return; }
+    stopAll();
+    if (!HS.speak.ok) { const r0 = $$(`.line[data-page="${page}"]`)[0]; if (r0) HS.say(HS.fbox(r0), 'bad', HS.micHelp({ err: 'unsupported' })); return; }
+    drilling = true; drillBtn.classList.add('on'); drillBtn.querySelector('.lbl').textContent = '■ Stop the drill';
+    const startPage = page;
+    for (const row of $$(`.line[data-page="${startPage}"]`)) {
+      if (!drilling || page !== startPage) break;
+      const i = +row.dataset.i, target = lineTarget(row), box = HS.fbox(row);
+      row.classList.add('drilling'); row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      let passed = false;
+      for (let attempt = 1; attempt <= 2 && drilling && !passed; attempt++) {
+        HS.say(box, 'wait', attempt === 1 ? '🗣 Say the English line in Kannada…' : '🗣 Now say it again, with the text visible…');
+        const r = await HS.speak.listen(target, listenMs(target) + (attempt === 1 ? 3000 : 0), h => { box.querySelector('.vcheard').textContent = 'Heard: ' + h.text + ' (' + pctTxt(h) + ')'; });
+        if (!drilling) break;
+        if (r.err) { HS.say(box, 'bad', HS.micHelp(r)); stopDrill(); return; }
+        row.classList.remove('drilling');
+        passed = r.score >= 0.8;
+        HS.say(box, passed ? 'good' : 'bad', passed ? `✓ ${pctTxt(r)} — well done` : (r.text ? `${pctTxt(r)} — listen to the real line` : 'I did not hear you — listen to the real line'), r.text ? 'Heard: ' + r.text : '');
+        const my = HS.token; row.classList.add('playing');
+        await play(L.lines[i].audio);
+        if (my === HS.token) row.classList.remove('playing'); else if (!drilling) break;
+        await sleep(400);
+      }
+      if (!drilling) break;
+      await sleep(passed ? 300 : 900);
+    }
+    stopDrill();
+  };
+  HS.onStop(() => { /* a manual stop of audio does not end the drill by itself */ });
+
   // ---------- words on this page + the lesson vocabulary ----------
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const wordRows = spans => {
@@ -438,11 +536,11 @@
   const pkeyPage = 'scenepage:' + L.lang + L.num;
   function show(p, scroll) {
     page = Math.max(0, Math.min(pages - 1, p));
-    stopAll(); hideTip();
+    stopAll(); hideTip(); stopDrill();
     const isVocab = page === vocabPage;
     for (const el of kids) el.hidden = isVocab || +el.dataset.page !== page;
     $('#lexpage').hidden = !isVocab;
-    for (const id of ['playpage', 'words', 'donebox']) $('#' + id).hidden = isVocab;
+    for (const id of ['playpage', 'drillpage', 'words', 'donebox']) $('#' + id).hidden = isVocab;
     if (isVocab) buildLex();
     const label = pageLabel(page);
     $('#whereTxt').textContent = label;

@@ -329,3 +329,11 @@ body.sheet-open{overflow:hidden}
 .vcheck .vcbtns{display:flex;gap:8px}
 .vcheck .vcbtns button{font:inherit;font-weight:600;min-height:44px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--accent);cursor:pointer}
 .vline.yourturnnow::before{content:none}
+
+.ctl .rep{flex:0 0 50px}
+.ctl .spk{flex:0 0 50px;font-size:20px}
+.ctl .spk.active{background:#2e7d32;border-color:#2e7d32;color:#fff}
+.drillbtn{margin-top:8px;background:var(--surface)!important;color:var(--accent)!important;border:1px solid var(--accent)!important}
+.drillbtn.on{background:var(--accent)!important;color:var(--accent-ink)!important}
+.line.drilling .tgt{filter:blur(9px);user-select:none}
+.line .vcheck{grid-column:1/-1}

@@ -175,6 +175,7 @@ function buildLesson(langKey, file) {
         <button class="rep" data-n="2" aria-label="Play 2 times">2×</button>
         <button class="rep" data-n="3" aria-label="Play 3 times">3×</button>
         <button class="rep" data-n="5" aria-label="Play 5 times">5×</button>
+        <button class="spk" aria-label="Say it and get checked">🎙</button>
       </div>
     </div>`;
   }
@@ -191,6 +192,7 @@ function lessonPage(x, prev, next) {
 <button id="where" class="where" type="button" aria-expanded="false" aria-controls="sheet"><span id="whereTxt">Scene 1 · Page 1 of 1</span><span class="chev" aria-hidden="true"></span></button>
 <div id="scenetitle" class="scenetitle"></div>
 <button id="playpage" class="playpage" type="button">${ICON.play}${ICON.stop}<span class="lbl">Play whole page</span></button>
+<button id="drillpage" class="playpage drillbtn" type="button"><span class="lbl">Say it from English</span></button>
 <section class="card listen">
   ${x.html}
 </section>
