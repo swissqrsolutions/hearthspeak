@@ -135,7 +135,8 @@
     HS.stop(); stopSeg(); stopFollow();
     shadowing = true; shBtn.classList.add('active'); shBtn.textContent = '■ Stop shadowing';
     let micOk = !!SR;
-    const first = doneSet.size >= rows.length ? 0 : firstOpen();
+    // start at the line you last played (or that the video is on); otherwise at the first line you have not spoken yet
+    const first = lastHi >= 0 ? lastHi : (doneSet.size >= rows.length ? 0 : firstOpen());
     for (let i = first; i < lines.length && shadowing; i++) {
       const ln = lines[i], dur = Math.max(1, ln.end - ln.start);
       ln.row.append(box2); box2.hidden = false;
