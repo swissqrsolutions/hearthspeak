@@ -452,6 +452,9 @@
   const listenMs = t => Math.min(20000, 4500 + t.length * 140);
   const pctTxt = r => Math.round(r.score * 100) + ' %';
   let spkBusy = null;
+  const lkey = 'ldone:' + L.lang + '-' + L.num, spoken = new Set(store.get(lkey, []));
+  const markSpoken = i => { spoken.add(i); store.set(lkey, [...spoken]); const r = $(`.line[data-i="${i}"]`); if (r) r.classList.add('spoken'); };
+  $$('.line').forEach(r => r.classList.toggle('spoken', spoken.has(+r.dataset.i)));
   $$('.line button.spk').forEach(b => b.onclick = async () => {
     const row = b.closest('.line'), i = +row.dataset.i;
     if (spkBusy === row) { HS.speak.stop(); return; }
@@ -462,7 +465,7 @@
     const r = await HS.speak.listen(target, listenMs(target), h => { box.querySelector('.vcheard').textContent = 'Heard: ' + h.text + ' (' + pctTxt(h) + ')'; });
     spkBusy = null; b.classList.remove('active');
     if (r.err) return HS.say(box, 'bad', HS.micHelp(r));
-    if (r.score >= 0.8) HS.say(box, 'good', `✓ ${pctTxt(r)} — well done`, r.text ? 'Heard: ' + r.text : '');
+    if (r.score >= 0.8) { HS.say(box, 'good', `✓ ${pctTxt(r)} — well done`, r.text ? 'Heard: ' + r.text : ''); markSpoken(i); }
     else HS.say(box, 'bad', r.text ? `${pctTxt(r)} — not yet. Tap ▶ to listen, then 🎙 again.` : 'I did not hear you. Tap 🎙 and speak a little louder.', r.text ? 'Heard: ' + r.text : '');
   });
 
@@ -481,7 +484,8 @@
     if (!HS.speak.ok) { const r0 = $$(`.line[data-page="${page}"]`)[0]; if (r0) HS.say(HS.fbox(r0), 'bad', HS.micHelp({ err: 'unsupported' })); return; }
     drilling = true; drillBtn.classList.add('on'); drillBtn.querySelector('.lbl').textContent = '■ Stop the drill';
     const startPage = page;
-    for (const row of $$(`.line[data-page="${startPage}"]`)) {
+    const pageRows = $$(`.line[data-page="${startPage}"]`), open = pageRows.filter(r => !spoken.has(+r.dataset.i));
+    for (const row of (open.length ? open : pageRows)) {
       if (!drilling || page !== startPage) break;
       const i = +row.dataset.i, target = lineTarget(row), box = HS.fbox(row);
       row.classList.add('drilling'); row.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -492,7 +496,7 @@
         if (!drilling) break;
         if (r.err) { HS.say(box, 'bad', HS.micHelp(r)); stopDrill(); return; }
         row.classList.remove('drilling');
-        passed = r.score >= 0.8;
+        passed = r.score >= 0.8; if (passed) markSpoken(i);
         HS.say(box, passed ? 'good' : 'bad', passed ? `✓ ${pctTxt(r)} — well done` : (r.text ? `${pctTxt(r)} — listen to the real line` : 'I did not hear you — listen to the real line'), r.text ? 'Heard: ' + r.text : '');
         const my = HS.token; row.classList.add('playing');
         await play(L.lines[i].audio);

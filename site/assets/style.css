@@ -345,3 +345,6 @@ body.sheet-open{overflow:hidden}
 .qbox .qlink{justify-self:start;font:inherit;font-size:.9em;background:none;border:none;color:var(--accent);padding:6px 0;min-height:36px;text-decoration:underline;cursor:pointer}
 .qbox .vcbtns{flex-wrap:wrap}
 .qbtn.on{background:var(--accent)!important;color:var(--accent-ink)!important}
+
+.line.spoken,.vline.spoken{box-shadow:inset 4px 0 0 #2e7d32}
+.line.spoken .who::after{content:" ✓";color:#2e7d32}

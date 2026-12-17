@@ -20,24 +20,29 @@
   const needVideo = () => !ready;
 
   // ---------- pages of 10 lines (no long scroll) ----------
-  const PER = 10, pages = Math.max(1, Math.ceil(rows.length / PER)), pkey = 'vpage:' + location.pathname;
+  const PER = 10, pageOf0 = i => Math.floor(i / PER), pageOf = pageOf0, pages = Math.max(1, Math.ceil(rows.length / PER)), pkey = 'vpage:' + location.pathname;
   const turns = $('.yourturn');
   const pager = document.createElement('div'); pager.className = 'stepper vpager';
   pager.innerHTML = '<button type="button" class="bigbtn" id="vback">◀ Back</button><span class="vpinfo small" id="vpinfo"></span><button type="button" class="bigbtn primary" id="vnext">Continue ▶</button>';
   $('.vlines').after(pager);
   const top = document.createElement('div'); top.className = 'vptop small'; $('.vlines').before(top);
-  let page = Math.min(get(pkey, 0), pages - 1);
-  const pageOf = i => Math.floor(i / PER);
+  const dkey = 'vdone:' + location.pathname, doneSet = new Set(get(dkey, []));
+  const markDone = i => { doneSet.add(i); put(dkey, [...doneSet]); rows[i].classList.add('spoken'); paintDone(); };
+  rows.forEach((r, i) => r.classList.toggle('spoken', doneSet.has(i)));
+  const firstOpen = () => { for (let i = 0; i < rows.length; i++) if (!doneSet.has(i)) return i; return 0; };
+  let page = Math.min(get(pkey, pageOf0(firstOpen())), pages - 1);
+
   function showPage(p, scroll) {
     page = Math.max(0, Math.min(pages - 1, p));
     rows.forEach((r, i) => { r.hidden = pageOf(i) !== page; });
     if (turns) turns.hidden = page !== pages - 1;
     const a = page * PER + 1, b = Math.min(rows.length, a + PER - 1);
-    top.textContent = $('#vpinfo').textContent = `Part ${page + 1} of ${pages} · lines ${a}–${b}`;
+    $('#vpinfo').textContent = `Part ${page + 1} of ${pages} · lines ${a}–${b}`; paintDone();
     $('#vback').disabled = page === 0; $('#vnext').disabled = page === pages - 1;
     put(pkey, page);
     if (scroll) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
+  function paintDone() { top.textContent = `Part ${page + 1} of ${pages} · ${doneSet.size} of ${rows.length} lines spoken ✓`; }
   $('#vback').onclick = () => { stopAllV(); showPage(page - 1, true); };
   $('#vnext').onclick = () => { stopAllV(); showPage(page + 1, true); };
   showPage(page);
@@ -130,7 +135,7 @@
     HS.stop(); stopSeg(); stopFollow();
     shadowing = true; shBtn.classList.add('active'); shBtn.textContent = '■ Stop shadowing';
     let micOk = !!SR;
-    const first = lastHi >= 0 && pageOf(lastHi) === page ? lastHi : page * PER;
+    const first = doneSet.size >= rows.length ? 0 : firstOpen();
     for (let i = first; i < lines.length && shadowing; i++) {
       const ln = lines[i], dur = Math.max(1, ln.end - ln.start);
       ln.row.append(box2); box2.hidden = false;
@@ -159,7 +164,7 @@
         if (userAct === 'skip') { passed = true; break; }
         if (userAct === 'again') continue;
         const pct = Math.round(r.score * 100);
-        if (r.score >= 0.8) { say('good', `✓ ${pct} % — well done`, r.text ? 'Heard: ' + r.text : ''); await sleep(1100); passed = true; }
+        if (r.score >= 0.8) { say('good', `✓ ${pct} % — well done`, r.text ? 'Heard: ' + r.text : ''); markDone(i); await sleep(1100); passed = true; }
         else {
           tries++;
           say('bad', r.text ? `${pct} % — not yet. Listen again and repeat (try ${tries + 1}).` : 'I did not hear you. Listen again and say it louder.', r.text ? 'Heard: ' + r.text : '');
