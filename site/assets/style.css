@@ -315,3 +315,17 @@ body.sheet-open{overflow:hidden}
 .who.c-mahesh{color:#2e7d32}
 
 .wf .wt{display:block;font-family:inherit;font-size:13px;font-weight:400;color:var(--muted);margin-top:1px}
+.vptop{margin:10px 0 4px;font-weight:600}
+.vpager{margin-top:14px;grid-template-columns:1fr auto 1fr;align-items:center}
+.vpinfo{align-self:center;text-align:center}
+.vcheck{border-radius:10px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);display:grid;gap:6px}
+.vcheck .vcmsg{font-weight:700}
+.vcheck.wait{border-color:#2e7d32}
+.vcheck.wait .vcmsg{color:#2e7d32}
+.vcheck.good{border-color:#2e7d32;background:rgba(46,125,50,.12)}
+.vcheck.good .vcmsg{color:#2e7d32}
+.vcheck.bad{border-color:#c62828;background:rgba(198,40,40,.08)}
+.vcheck.bad .vcmsg{color:#c62828}
+.vcheck .vcbtns{display:flex;gap:8px}
+.vcheck .vcbtns button{font:inherit;font-weight:600;min-height:44px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--accent);cursor:pointer}
+.vline.yourturnnow::before{content:none}
