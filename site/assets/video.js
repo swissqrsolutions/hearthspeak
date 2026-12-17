@@ -127,7 +127,7 @@
   const shBtn = $('.vshadow', ctl);
   function stopShadow() {
     shadowing = false; shBtn.classList.remove('active'); shBtn.textContent = 'Shadow mode';
-    HS.speak.stop();
+    HS.speak.stop(); try { if (yt) yt.unMute(); } catch {}
     box2.hidden = true; rows.forEach(r => r.classList.remove('yourturnnow'));
   }
   function stopAllV() { stopShadow(); if (seg) stopSeg(); }
@@ -159,9 +159,16 @@
           while (shadowing && !userAct && Date.now() < until) await sleep(100);
           passed = userAct !== 'again'; continue;
         }
-        say('wait', '🎙 Your turn: say it now…');
+        say('wait', '🎙 Your turn: say it now… (video plays without sound)');
+        // show the same part of the video again, muted, looping, while you speak
+        let silentOn = true;
+        try { yt.mute(); } catch {}
+        playFrom(ln.start);
+        (async () => { while (silentOn && shadowing) { await sleep(150); let tt = 0; try { tt = yt.getCurrentTime(); } catch {} if (tt >= ln.end - 0.05) { try { yt.seekTo(ln.start, true); } catch {} } } })();
+        const stopSilent = () => { if (!silentOn) return; silentOn = false; selfPause = true; try { yt.pauseVideo(); yt.unMute(); } catch {} setTimeout(() => { selfPause = false; }, 400); };
         onHeard = b => { heard.textContent = 'Heard: ' + b.text + '  (' + Math.round(b.score * 100) + ' %)'; };
         const r = await HS.speak.listen(ln.row.querySelector('.vkn').textContent, Math.max(9000, dur * 1000 * 3 / rate + 5000), b => onHeard(b));
+        stopSilent();
         if (!shadowing) break;
         if (r.err) { micOk = false; say('wait', 'Microphone not available, so I cannot check you.', 'Allow the microphone for this site to get checked. For now: speak in the pause, then tap Skip ▶.'); await sleep(1500); continue; }
         if (userAct === 'skip') { passed = true; break; }
