@@ -1,0 +1,897 @@
+scenes:
+  s-1:
+    - q: "ಶ್ವೇತಾ ಪ್ರದೀಪ್‌ಗೆ ಏನು ತೋರಿಸಿದಳು?"
+      q_en: "What did Shwetha show Pradeep?"
+      keys: ["ಟೆಸ್ಟ್|test|ಸ್ಟ್ರಿಪ್|strip|ಕಿಟ್|kit"]
+      a: "ಪ್ರೆಗ್ನೆನ್ಸಿ ಟೆಸ್ಟ್ ಸ್ಟ್ರಿಪ್ ತೋರಿಸಿದಳು."
+      a_en: "She showed him a pregnancy test strip."
+    - q: "ಶ್ವೇತಾಗೆ ನಾಲ್ಕು ದಿನದಿಂದ ಏನಾಗ್ತಿತ್ತು?"
+      q_en: "What had been happening to Shwetha for four days?"
+      keys: ["ವಾಕರಿಕೆ|vakarike|vakarik"]
+      a: "ಬೆಳಿಗ್ಗೆ ಎದ್ದ ತಕ್ಷಣ ವಾಕರಿಕೆ ಆಗ್ತಿತ್ತು."
+      a_en: "She felt sick every morning as soon as she got up."
+    - q: "ನಿಮಗೆ ಇಂಥ ಒಳ್ಳೆ ಸುದ್ದಿ ಬಂದ್ರೆ ಮೊದಲು ಯಾರಿಗೆ ಹೇಳ್ತೀರಾ?"
+      q_en: "If you got such good news, whom would you tell first? (your opinion)"
+      keys: []
+      a: "ನಾನು ಮೊದಲು ನಮ್ ಅಮ್ಮನಿಗೆ ಹೇಳ್ತೀನಿ."
+      a_en: "I would tell my mother first."
+  s-2:
+    - q: "ಶ್ವೇತಾ ಟಿವಿ ಯಾರಿಗೆ ಆಫ್ ಮಾಡಕ್ಕೆ ಹೇಳಿದಳು?"
+      q_en: "Whom did Shwetha ask to turn off the TV?"
+      keys: ["ಅಪ್ಪ|appa", "ಅಪ್ಪಾ"]
+      a: "ಅಪ್ಪನಿಗೆ ಟಿವಿ ಆಫ್ ಮಾಡಕ್ಕೆ ಹೇಳಿದಳು."
+      a_en: "She asked Appa to turn off the TV."
+    - q: "ಶ್ವೇತಾ ಮನೆಯವರಿಗೆ ಯಾವ ಸುದ್ದಿ ಹೇಳಿದಳು?"
+      q_en: "What news did Shwetha tell the family?"
+      keys: ["ಪಾಸಿಟಿವ್|positive", "ಗರ್ಭಿಣಿ|ಪ್ರೆಗ್ನೆಂಟ್|pregnant"]
+      a: "ಟೆಸ್ಟ್ ಪಾಸಿಟಿವ್ ಬಂತು, ಅಂದ್ರೆ ಗರ್ಭಿಣಿ ಅಂತ ಹೇಳಿದಳು."
+      a_en: "She said the test came out positive, meaning she is pregnant."
+    - q: "ಇಂಥ ಸುದ್ದಿ ಕೇಳಿದ್ರೆ ಮನೆಯವರಿಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would a family feel hearing such news? (your opinion)"
+      keys: []
+      a: "ಎಲ್ರಿಗೂ ತುಂಬಾ ಖುಷಿ ಆಗುತ್ತೆ."
+      a_en: "Everyone would be very happy."
+  s-3:
+    - q: "ಅಜ್ಜಿ ಶ್ವೇತಾಗೆ ಯಾವ ಹಣ್ಣು ತಿನ್ನಬೇಡ ಅಂದರು?"
+      q_en: "Which fruit did Ajji tell Shwetha not to eat?"
+      keys: ["ಪಪ್ಪಾಯ|ಪಪಾಯ|papaya"]
+      a: "ಪಪ್ಪಾಯ ಹಣ್ಣು ತಿನ್ಬೇಡ ಅಂದರು."
+      a_en: "She said not to eat papaya."
+    - q: "ಅಜ್ಜಿ ಈಗ ಏನಾಗ್ತಿದಾರೆ?"
+      q_en: "What is Ajji going to become now?"
+      keys: ["ಮುತ್ತಜ್ಜಿ|muttajji|great"]
+      a: "ಅಜ್ಜಿ ಮುತ್ತಜ್ಜಿ ಆಗ್ತಿದಾರೆ."
+      a_en: "Ajji is going to be a great-grandmother."
+    - q: "ನಿಮ್ ಮನೇಲಿ ಹಿರಿಯರು ಏನೇನು ಸಲಹೆ ಕೊಡ್ತಾರೆ?"
+      q_en: "What advice do the elders in your home give? (your opinion)"
+      keys: []
+      a: "ನಮ್ ಮನೇಲಿ ಹಿರಿಯರು ಚೆನ್ನಾಗಿ ತಿನ್ನು ಅಂತ ಹೇಳ್ತಾರೆ."
+      a_en: "In our home the elders say eat well."
+  s-4:
+    - q: "ಪ್ರದೀಪ್ ಯಾರಿಗೆ ಫೋನ್ ಮಾಡಿದ?"
+      q_en: "Whom did Pradeep call?"
+      keys: ["ಅಮ್ಮ|amma|ಅಪ್ಪ|appa|ತಂದೆ|ತಾಯಿ|parents"]
+      a: "ತನ್ನ ಅಪ್ಪ ಅಮ್ಮನಿಗೆ ಫೋನ್ ಮಾಡಿದ."
+      a_en: "He called his father and mother."
+    - q: "ಸುಮಿತ್ರಾ ಸುದ್ದಿ ಕೇಳಿ ಏನು ಅಂದರು?"
+      q_en: "What did Sumitra say after hearing the news?"
+      keys: ["ಖುಷಿ|khushi|kushi|ಸಂತೋಷ"]
+      a: "ತುಂಬಾ ಖುಷಿ ಆಯ್ತು, ದೇವರು ಒಳ್ಳೇದು ಮಾಡ್ಲಿ ಅಂದರು."
+      a_en: "She said she was very happy and God bless you."
+    - q: "ನಿಮ್ ಅತ್ತೆ ಮಾವ ಇದ್ದಿದ್ರೆ ನೀವು ಅವರಿಗೆ ಫೋನ್ ಮಾಡ್ತಿದ್ರಾ?"
+      q_en: "Would you call your in-laws first with big news? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಾನು ಅವರಿಗೂ ಫೋನ್ ಮಾಡ್ತಿದ್ದೆ."
+      a_en: "Yes, I would call them too."
+  s-5:
+    - q: "ಸ್ಕ್ಯಾನ್‌ನಲ್ಲಿ ಡಾಕ್ಟರ್ ಏನು ತೋರಿಸಿದರು?"
+      q_en: "What did the doctor show on the scan?"
+      keys: ["ಹಾರ್ಟ್|heart|ಹೃದಯ|ಬೀಟ್|beat|ಮಿಡಿತ"]
+      a: "ಬೇಬಿಯ ಹಾರ್ಟ್‌ಬೀಟ್ ತೋರಿಸಿದರು."
+      a_en: "She showed the baby's heartbeat."
+    - q: "ಡೆಲಿವರಿ ಡೇಟ್ ಯಾವ ತಿಂಗಳು?"
+      q_en: "Which month is the due date?"
+      keys: ["ನವೆಂಬರ್|november"]
+      a: "ನವೆಂಬರ್ ತಿಂಗಳು, ದೀಪಾವಳಿ ಹತ್ರ."
+      a_en: "November, close to Deepavali."
+    - q: "ಮೊದಲ ಸಲ ಡಾಕ್ಟರ್ ಹತ್ರ ಹೋಗುವಾಗ ನಿಮಗೆ ಭಯ ಆಗುತ್ತಾ?"
+      q_en: "Do you feel nervous visiting a doctor for the first time? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸ್ವಲ್ಪ ಭಯ ಆಗುತ್ತೆ."
+      a_en: "Yes, I feel a little afraid."
+  s-6:
+    - q: "ಶ್ವೇತಾ ಯಾವುದರ ಬಗ್ಗೆ ಯೋಚನೆ ಮಾಡ್ತಿದ್ದಳು?"
+      q_en: "What was Shwetha worried about?"
+      keys: ["ಆಫೀಸ್|office|ಕೆಲಸ|work"]
+      a: "ಆಫೀಸ್ ಕೆಲಸದ ಬಗ್ಗೆ ಯೋಚನೆ ಮಾಡ್ತಿದ್ದಳು."
+      a_en: "She was thinking about her work at the office."
+    - q: "ಶ್ವೇತಾ ಯಾವ ಹುದ್ದೆಗೆ ಪ್ರಮೋಷನ್ ಪಡೆದಳು?"
+      q_en: "What promotion had Shwetha just got?"
+      keys: ["ಟೀಮ್|team|ಲೀಡ್|lead"]
+      a: "ಟೀಮ್ ಲೀಡ್ ಆಗಿ ಪ್ರಮೋಷನ್ ಸಿಕ್ತು."
+      a_en: "She was promoted to team lead."
+    - q: "ಮೆಟರ್ನಿಟಿ ಲೀವ್ ಬಗ್ಗೆ ನಿಮ್ ಅಭಿಪ್ರಾಯ ಏನು?"
+      q_en: "What is your opinion on maternity leave? (your opinion)"
+      keys: []
+      a: "ಮೆಟರ್ನಿಟಿ ಲೀವ್ ಎಲ್ಲಾ ಮಹಿಳೆಯರ ಹಕ್ಕು ಅಂತ ನನ್ ಅಭಿಪ್ರಾಯ."
+      a_en: "I think maternity leave is every woman's right."
+  s-7:
+    - q: "ಅಜ್ಜಿ ಸಂಜೆ ಏನು ತಿಂದಿದ್ರು?"
+      q_en: "What had Ajji eaten in the evening?"
+      keys: ["ಬೋಂಡ|bonda|ಬೊಂಡ"]
+      a: "ಮಳೆ ಅಂತ ಎರಡು ಬೋಂಡ ತಿಂದಿದ್ರು."
+      a_en: "She ate two bondas because of the rain."
+    - q: "ಅಜ್ಜಿ ತಮ್ಮ ನೋವು ಏನು ಅಂತ ಹೇಳಿದರು?"
+      q_en: "What did Ajji say her pain was?"
+      keys: ["ಗ್ಯಾಸ್|gas"]
+      a: "ಅದು ಬರೀ ಗ್ಯಾಸ್ ಅಂತ ಹೇಳಿದರು."
+      a_en: "She said it was only gas."
+    - q: "ಎದೆ ನೋವು ಬಂದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What would you do if you had chest pain? (your opinion)"
+      keys: []
+      a: "ತಕ್ಷಣ ಡಾಕ್ಟರ್ ಹತ್ರ ಹೋಗ್ತೀನಿ."
+      a_en: "I would go to a doctor immediately."
+  s-8:
+    - q: "ಅಜ್ಜಿಗೆ ಎದೆ ಮೇಲೆ ಏನಿದ್ದ ಹಾಗೆ ಆಗ್ತಿತ್ತು?"
+      q_en: "What did Ajji's chest feel like?"
+      keys: ["ಕಲ್ಲು|kallu|stone"]
+      a: "ಎದೆ ಮೇಲೆ ಕಲ್ಲು ಇಟ್ಟ ಹಾಗೆ ಆಗ್ತಿತ್ತು."
+      a_en: "It felt like a stone was placed on her chest."
+    - q: "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೀಬೇಕು ಅಂತ ಯಾರು ಹೇಳಿದರು?"
+      q_en: "Who said to call an ambulance?"
+      keys: ["ಕಿರಣ್|kiran"]
+      a: "ಕಿರಣ್ ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೀಬೇಕು ಅಂದ."
+      a_en: "Kiran said to call an ambulance."
+    - q: "ಮಳೆಯಲ್ಲಿ ಕಾರ್ನಲ್ಲಿ ಹೋಗೋದು ಒಳ್ಳೇದಾ, ಆಂಬ್ಯುಲೆನ್ಸಾ?"
+      q_en: "Is it better to go by car in the rain or by ambulance? (your opinion)"
+      keys: []
+      a: "ಆಂಬ್ಯುಲೆನ್ಸ್ ಒಳ್ಳೇದು, ಅದ್ರಲ್ಲಿ ಆಕ್ಸಿಜನ್ ಇರುತ್ತೆ."
+      a_en: "The ambulance is better; it has oxygen."
+  s-9:
+    - q: "ಕಿರಣ್ ಯಾವ ನಂಬರ್‌ಗೆ ಫೋನ್ ಮಾಡಿದ?"
+      q_en: "Which number did Kiran call?"
+      keys: ["೧೦೮|108|ನೂರ ಎಂಟು|nura"]
+      a: "೧೦೮ ಗೆ ಫೋನ್ ಮಾಡಿದ."
+      a_en: "He called 108."
+    - q: "ರೋಗಿಯ ಹೆಸರೇನು, ವಯಸ್ಸೆಷ್ಟು?"
+      q_en: "What is the patient's name and age?"
+      keys: ["ಸರಸ್ವತಮ್ಮ|saraswat", "ಎಪ್ಪತ್ತೊಂಬತ್ತು|79|eppattomb"]
+      a: "ಸರಸ್ವತಮ್ಮ, ವಯಸ್ಸು ಎಪ್ಪತ್ತೊಂಬತ್ತು."
+      a_en: "Saraswathamma, age seventy-nine."
+    - q: "ತುರ್ತು ಪರಿಸ್ಥಿತೀಲಿ ನೀವು ಶಾಂತವಾಗಿ ಇರ್ತೀರಾ?"
+      q_en: "Do you stay calm in an emergency? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಂಗೆ ತುಂಬಾ ಭಯ ಆಗುತ್ತೆ."
+      a_en: "No, I get very scared."
+  s-10:
+    - q: "ವಿಮಲಾ ಯಾಕೆ ಓಡಿ ಬಂದರು?"
+      q_en: "Why did Vimala come running?"
+      keys: ["ಸ್ಯಾಮ್|sam|ಮಳೆ|rain|ಟಾರ್ಚ್|torch"]
+      a: "ಸ್ಯಾಮ್ ಮಳೆಯಲ್ಲಿ ಟಾರ್ಚ್ ಹಿಡ್ಕೊಂಡು ನಿಂತಿದ್ದನ್ನ ನೋಡಿ ಬಂದರು."
+      a_en: "She saw Sam standing in the rain with a torch."
+    - q: "ಅಜ್ಜಿ ಯಾರಿಗೆ ಹೇಳ್ಬೇಡ ಅಂದರು?"
+      q_en: "Whom did Ajji say not to tell?"
+      keys: ["ಶ್ವೇತಾ|shwet"]
+      a: "ಶ್ವೇತಾಗೆ ಹೇಳ್ಬೇಡ ಅಂದರು."
+      a_en: "She said not to tell Shwetha."
+    - q: "ನಿಮ್ ಪಕ್ಕದ ಮನೆಯವರು ಸಹಾಯಕ್ಕೆ ಬರ್ತಾರಾ?"
+      q_en: "Do your neighbours come to help? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಮ್ ಪಕ್ಕದ ಮನೆಯವರು ತುಂಬಾ ಒಳ್ಳೆಯವರು."
+      a_en: "Yes, our neighbours are very good."
+  s-11:
+    - q: "ಆಂಬ್ಯುಲೆನ್ಸ್‌ನಲ್ಲಿ ಬಂದವರ ಹೆಸರೇನು?"
+      q_en: "What is the name of the EMT who came?"
+      keys: ["ಮಂಜುನಾಥ|manjunath"]
+      a: "ಅವರ ಹೆಸರು ಮಂಜುನಾಥ."
+      a_en: "His name is Manjunath."
+    - q: "ನೋವು ಯಾವಾಗ ಶುರು ಆಯ್ತು?"
+      q_en: "When did the pain start?"
+      keys: ["ಒಂಬತ್ತು|9|ombattu|ಸೀರಿಯಲ್|serial"]
+      a: "ಸೀರಿಯಲ್ ಶುರು ಆದಾಗ, ಸುಮಾರು ಒಂಬತ್ತು ಗಂಟೆಗೆ."
+      a_en: "When her serial started, around nine o'clock."
+    - q: "ಸಮಯ ವ್ಯರ್ಥ ಮಾಡದೆ ಆಸ್ಪತ್ರೆಗೆ ಹೋಗೋದು ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is it important to reach hospital without wasting time? (your opinion)"
+      keys: []
+      a: "ಯಾಕಂದ್ರೆ ಹೃದಯಕ್ಕೆ ಬೇಗ ಚಿಕಿತ್ಸೆ ಬೇಕು."
+      a_en: "Because the heart needs treatment quickly."
+  s-12:
+    - q: "ಎಮರ್ಜೆನ್ಸಿ ಡಾಕ್ಟರ್ ಹೆಸರೇನು?"
+      q_en: "What is the emergency doctor's name?"
+      keys: ["ಆನಂದ್|anand"]
+      a: "ಡಾಕ್ಟರ್ ಆನಂದ್."
+      a_en: "Dr. Anand."
+    - q: "ಅಜ್ಜಿಗೆ ಏನಾಗಿತ್ತು ಅಂತ ಡಾಕ್ಟರ್ ಹೇಳಿದರು?"
+      q_en: "What did the doctor say had happened to Ajji?"
+      keys: ["ಹಾರ್ಟ್|heart|ಹೃದಯ|ಅಟ್ಯಾಕ್|attack", "ರಕ್ತ|blood|ಕ್ಲಾಟ್|clot"]
+      a: "ಹೃದಯದ ರಕ್ತನಾಳದಲ್ಲಿ ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟಿ ಹಾರ್ಟ್ ಅಟ್ಯಾಕ್ ಆಯ್ತು."
+      a_en: "Blood clotted in a heart vessel and caused a heart attack."
+    - q: "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ ಬಗ್ಗೆ ನಿಮ್ ಅಭಿಪ್ರಾಯ ಏನು?"
+      q_en: "What do you think of government hospitals? (your opinion)"
+      keys: []
+      a: "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ ಒಳ್ಳೇದು, ಆದ್ರೆ ತುಂಬಾ ಜನ ಇರ್ತಾರೆ."
+      a_en: "Government hospitals are good, but very crowded."
+  s-13:
+    - q: "ಶ್ವೇತಾ ಯಾರಿಗೆ ಮೂರು ಸಲ ಫೋನ್ ಮಾಡಿದಳು?"
+      q_en: "Who got three calls from Shwetha?"
+      keys: ["ಅಪ್ಪ|appa|ಅಪ್ಪಾ"]
+      a: "ಅಪ್ಪನಿಗೆ ಮೂರು ಸಲ ಫೋನ್ ಮಾಡಿದಳು."
+      a_en: "She called Appa three times."
+    - q: "ಶ್ವೇತಾಗೆ ಅಜ್ಜಿ ಬಗ್ಗೆ ಯಾರು ಹೇಳಿದರು?"
+      q_en: "Who told Shwetha about Ajji?"
+      keys: ["ಕಿರಣ್|kiran", "ವಿಮಲ|vimal|ಸೊಸೆ|sose|ಪೋಸ್ಟ್|post"]
+      a: "ವಿಮಲಾ ಆಂಟಿ ಸೊಸೆ ಪೋಸ್ಟ್ ಹಾಕಿದ್ರು, ಆಮೇಲೆ ಕಿರಣ್ ಹೇಳಿದ."
+      a_en: "Vimala Aunty's daughter-in-law posted it, then Kiran told her."
+    - q: "ಶ್ವೇತಾ ಆಸ್ಪತ್ರೆಗೆ ಬರಬೇಕಾ, ಬೇಡವಾ?"
+      q_en: "Should Shwetha come to the hospital or not? (your opinion)"
+      keys: []
+      a: "ಬೇಡ, ಅವಳು ಗರ್ಭಿಣಿ, ಮನೇಲೇ ಇರಬೇಕು."
+      a_en: "No, she is pregnant and should stay home."
+  s-14:
+    - q: "ಆಂಬ್ಯುಲೆನ್ಸ್ ಯಾವ ಆಸ್ಪತ್ರೆಗೆ ಹೋಯ್ತು?"
+      q_en: "Which hospital did the ambulance go to?"
+      keys: ["ಜಯದೇವ|jayadeva"]
+      a: "ಜಯದೇವ ಆಸ್ಪತ್ರೆಗೆ ಹೋಯ್ತು."
+      a_en: "It went to Jayadeva hospital."
+    - q: "ಅಜ್ಜಿ ಮುಖವಾಡದ ಹಿಂದೆ ಏನು ತಮಾಷೆ ಮಾಡಿದರು?"
+      q_en: "What joke did Ajji make behind the mask?"
+      keys: ["ಮುಖ|mukha|face|ಧೈರ್ಯ|dhairya|brave"]
+      a: "ನಾನು ಧೈರ್ಯವಾಗಿದೀನಿ, ನಿನ್ ಮುಖ ಸರಿ ಮಾಡ್ಕೊ ಅಂದರು."
+      a_en: "She said I am brave, you fix your face first."
+    - q: "ರಾತ್ರಿ ಹನ್ನೆರಡಕ್ಕೆ ಆಸ್ಪತ್ರೆ ತುಂಬಿರುತ್ತಾ?"
+      q_en: "Is a hospital full at midnight? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಎಮರ್ಜೆನ್ಸಿಗೆ ಯಾವಾಗ್ಲೂ ಜನ ಇರ್ತಾರೆ."
+      a_en: "Yes, there are always people in emergency."
+  s-15:
+    - q: "ಅಪ್ಪ ಯಾವ ಕಾರ್ಡ್ ಮನೇಲಿ ಮರೆತರು?"
+      q_en: "Which card did Appa forget at home?"
+      keys: ["ಆಧಾರ್|aadhaar|adhar"]
+      a: "ಆಧಾರ್ ಕಾರ್ಡ್ ಮನೇಲಿ ಮರೆತರು."
+      a_en: "He forgot the Aadhaar card at home."
+    - q: "ಆಧಾರ್ ಕಾರ್ಡ್ ಎಲ್ಲಿತ್ತು ಅಂತ ಕಿರಣ್ ಹೇಳಿದ?"
+      q_en: "Where did Kiran say the Aadhaar was?"
+      keys: ["ಡಿಜಿಲಾಕರ್|digilocker|ಫೋನ್|phone"]
+      a: "ಡಿಜಿಲಾಕರ್‌ನಲ್ಲಿ, ಅವನ ಫೋನ್‌ನಲ್ಲಿ ಇತ್ತು."
+      a_en: "It was in DigiLocker on his phone."
+    - q: "ದಾಖಲೆಗಳನ್ನ ಫೋನ್‌ನಲ್ಲಿ ಇಡೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to keep documents on your phone? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅದು ತುಂಬಾ ಉಪಯೋಗ ಆಗುತ್ತೆ."
+      a_en: "Yes, it is very useful."
+  s-16:
+    - q: "ಹೃದಯ ಡಾಕ್ಟರ್ ಹೆಸರೇನು?"
+      q_en: "What is the cardiologist's name?"
+      keys: ["ಮೀರಾ|meera", "ಕುಲಕರ್ಣಿ|kulkarni"]
+      a: "ಡಾಕ್ಟರ್ ಮೀರಾ ಕುಲಕರ್ಣಿ."
+      a_en: "Dr. Meera Kulkarni."
+    - q: "ಆಂಜಿಯೋಗ್ರಾಮ್ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is an angiogram?"
+      keys: ["ಟೆಸ್ಟ್|test|ಪರೀಕ್ಷೆ"]
+      a: "ಅದು ಆಪರೇಷನ್ ಅಲ್ಲ, ಒಂದು ಟೆಸ್ಟ್."
+      a_en: "It is not an operation, it is a test."
+    - q: "ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಕಾಯೋದು ನಿಮಗೆ ಕಷ್ಟ ಆಗುತ್ತಾ?"
+      q_en: "Do you find waiting in hospitals hard? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕಾಯೋದು ತುಂಬಾ ಕಷ್ಟ."
+      a_en: "Yes, waiting is very hard."
+  s-17:
+    - q: "ಹೃದಯಕ್ಕೆ ಎರಡು ದಾರಿ ಯಾವುವು?"
+      q_en: "What are the two ways of treatment?"
+      keys: ["ಆಂಜಿಯೋಪ್ಲಾಸ್ಟಿ|angioplasty|ಸ್ಟೆಂಟ್|stent", "ಬೈಪಾಸ್|bypass"]
+      a: "ಒಂದು ಆಂಜಿಯೋಪ್ಲಾಸ್ಟಿ, ಇನ್ನೊಂದು ಬೈಪಾಸ್ ಆಪರೇಷನ್."
+      a_en: "One is angioplasty, the other is a bypass operation."
+    - q: "ಅಜ್ಜಿಗೆ ಯಾವುದು ಸರಿ ಅಂತ ಡಾಕ್ಟರ್ ಹೇಳಿದರು?"
+      q_en: "Which did the doctor say is right for Ajji?"
+      keys: ["ಆಂಜಿಯೋಪ್ಲಾಸ್ಟಿ|angioplasty|ಸ್ಟೆಂಟ್|stent"]
+      a: "ಆಂಜಿಯೋಪ್ಲಾಸ್ಟಿ ಸರಿ ಅಂತ ಹೇಳಿದರು."
+      a_en: "She said angioplasty is right."
+    - q: "ದೊಡ್ಡ ನಿರ್ಧಾರ ತಗೊಳ್ಳೋ ಮುಂಚೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do before making a big decision? (your opinion)"
+      keys: []
+      a: "ನಾನು ಮನೆಯವರ ಹತ್ರ ಮಾತಾಡ್ತೀನಿ."
+      a_en: "I talk with my family."
+  s-18:
+    - q: "ಅಜ್ಜಿ ಯಾರ ಮಗುವನ್ನ ಎತ್ಕೊಳ್ಳಬೇಕು ಅಂದರು?"
+      q_en: "Whose baby did Ajji want to hold?"
+      keys: ["ಮೊಮ್ಮಗಳ|ಮೊಮ್ಮಗಳು|granddaughter|ಶ್ವೇತಾ|shwet"]
+      a: "ಮೊಮ್ಮಗಳ ಮಗುವನ್ನ ಎತ್ಕೊಳ್ಳಬೇಕು ಅಂದರು."
+      a_en: "She said she wants to hold her granddaughter's baby."
+    - q: "ಕಿರಣ್ ಫಾರ್ಮ್‌ನ ಅರ್ಥ ಏನು ಅಂತ ಹೇಳಿದ?"
+      q_en: "What did Kiran say the form means?"
+      keys: ["ಒಪ್ಪಿ|oppi|agree|ಒಪ್ಪಿಗೆ|ಅರ್ಥ"]
+      a: "ಡಾಕ್ಟರ್ ಎಲ್ಲಾ ಹೇಳಿದ್ರು, ನಮಗೆ ಅರ್ಥ ಆಯ್ತು, ನಾವೇ ಒಪ್ಪಿದ್ವಿ."
+      a_en: "The doctor told us everything, we understood and agreed."
+    - q: "ಅಜ್ಜಿ ಧೈರ್ಯದ ಬಗ್ಗೆ ನಿಮಗೆ ಏನನ್ನಿಸಿತು?"
+      q_en: "What do you think about Ajji's courage? (your opinion)"
+      keys: []
+      a: "ಅಜ್ಜಿ ತುಂಬಾ ಧೈರ್ಯವಂತೆ ಅನ್ನಿಸಿತು."
+      a_en: "I felt Ajji is very brave."
+  s-19:
+    - q: "ಅಪ್ಪ ಕಿರಣ್ ಯಾವ ಡೆಸ್ಕ್ ಹತ್ರ ನಿಂತಿದ್ರು?"
+      q_en: "At which desk were Appa and Kiran standing?"
+      keys: ["ಆರೋಗ್ಯಮಿತ್ರ|arogyamitra|ಸ್ಕೀಮ್|scheme"]
+      a: "ಆರೋಗ್ಯಮಿತ್ರ ಸ್ಕೀಮ್ ಡೆಸ್ಕ್ ಹತ್ರ ನಿಂತಿದ್ರು."
+      a_en: "At the Arogyamitra scheme desk."
+    - q: "೭೦ ವರ್ಷ ದಾಟಿದವರಿಗೆ ಯಾವ ಸ್ಕೀಮ್ ಇದೆ?"
+      q_en: "Which scheme exists for people over seventy?"
+      keys: ["ಆಯುಷ್ಮಾನ್|ayushman|ವಯ|vay|ವಂದನ|vandana"]
+      a: "ಆಯುಷ್ಮಾನ್ ವಯ ವಂದನ ಸ್ಕೀಮ್ ಇದೆ."
+      a_en: "The Ayushman Vay Vandana scheme."
+    - q: "ಹೆಲ್ತ್ ಇನ್ಶೂರೆನ್ಸ್ ಮುಂಚೆನೇ ಮಾಡಿಸೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to get health insurance early? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮುಂಚೆನೇ ಮಾಡಿಸಬೇಕು, ಮುಂದೆ ಹಾಕ್ಬಾರದು."
+      a_en: "Yes, do it early, do not postpone."
+  s-20:
+    - q: "ಅಮ್ಮ ದೇವರಿಗೆ ಏನು ಹರಕೆ ಹೊತ್ರು?"
+      q_en: "What vow did Amma make to God?"
+      keys: ["ತಿರುಪತಿ|tirupati|ಕೂದಲು|hair|ಮುಡಿ"]
+      a: "ತಿರುಪತಿಗೆ ಬಂದು ಕೂದಲು ಕೊಡ್ತೀನಿ ಅಂತ ಹರಕೆ ಹೊತ್ರು."
+      a_en: "She vowed to go to Tirupati and offer her hair."
+    - q: "ಕ್ಯಾತ್ ಲ್ಯಾಬ್ ಮುಂದೆ ಯಾವ ಬಣ್ಣದ ಲೈಟ್ ಇತ್ತು?"
+      q_en: "What colour was the light outside the cath lab?"
+      keys: ["ಕೆಂಪು|kempu|red"]
+      a: "ಕೆಂಪು ಲೈಟ್ ಹತ್ತಿತ್ತು."
+      a_en: "The red light was on."
+    - q: "ಹರಕೆ ಹೊರೋದ್ರಲ್ಲಿ ನಿಮಗೆ ನಂಬಿಕೆ ಇದೆಯಾ?"
+      q_en: "Do you believe in making vows to God? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಂಗೆ ದೇವರ ಮೇಲೆ ನಂಬಿಕೆ ಇದೆ."
+      a_en: "Yes, I have faith in God."
+  s-21:
+    - q: "ಡಾಕ್ಟರ್ ಏನು ಹಾಕಿದರು?"
+      q_en: "What did the doctor put in?"
+      keys: ["ಸ್ಟೆಂಟ್|stent"]
+      a: "ಒಂದು ಸ್ಟೆಂಟ್ ಹಾಕಿದರು."
+      a_en: "She put in one stent."
+    - q: "ಅಜ್ಜಿಯನ್ನ ಈಗ ಎಲ್ಲಿಗೆ ಶಿಫ್ಟ್ ಮಾಡ್ತಿದಾರೆ?"
+      q_en: "Where is Ajji being shifted now?"
+      keys: ["ಐಸಿಯು|icu"]
+      a: "ಕಾರ್ಡಿಯಾಕ್ ಐಸಿಯುಗೆ ಶಿಫ್ಟ್ ಮಾಡ್ತಿದಾರೆ."
+      a_en: "To the cardiac ICU."
+    - q: "ಇಷ್ಟು ಬೇಗ ಚಿಕಿತ್ಸೆ ಸಿಕ್ಕಿದ್ದಕ್ಕೆ ಯಾರಿಗೆ ಥ್ಯಾಂಕ್ಸ್ ಹೇಳ್ಬೇಕು?"
+      q_en: "Whom should we thank for the quick treatment? (your opinion)"
+      keys: []
+      a: "ಡಾಕ್ಟರ್, ನರ್ಸ್ ಮತ್ತು ಆಂಬ್ಯುಲೆನ್ಸ್ ಅವರಿಗೆ ಥ್ಯಾಂಕ್ಸ್ ಹೇಳ್ಬೇಕು."
+      a_en: "We should thank the doctor, nurses and ambulance team."
+  s-22:
+    - q: "ಐಸಿಯು ಹತ್ರ ಇದ್ದ ನರ್ಸ್ ಹೆಸರೇನು?"
+      q_en: "What is the ICU nurse's name?"
+      keys: ["ರೇಖಾ|rekha"]
+      a: "ಸಿಸ್ಟರ್ ರೇಖಾ."
+      a_en: "Sister Rekha."
+    - q: "ಒಂದು ಪಾಸ್ ಎಷ್ಟು ಜನಕ್ಕೆ?"
+      q_en: "How many people is one pass for?"
+      keys: ["ಒಬ್ಬ|obba|one|ಒಂದು"]
+      a: "ಒಂದು ಪಾಸ್ ಒಬ್ಬರಿಗೆ ಮಾತ್ರ."
+      a_en: "One pass is for one person only."
+    - q: "ಐಸಿಯು ಒಳಗೆ ಮನೆ ಊಟ ಕೊಡ್ತಾರಾ?"
+      q_en: "Is home food allowed inside the ICU?"
+      keys: []
+      a: "ಇಲ್ಲ, ಡಯೆಟೀಶಿಯನ್ ಹೇಳಿದ ಊಟ ಮಾತ್ರ ಕೊಡ್ತಾರೆ."
+      a_en: "No, only the food the dietician prescribes."
+  s-23:
+    - q: "ಕಿರಣ್ ಯಾವ ಕ್ಲಾಸ್‌ನಲ್ಲಿ ಓದ್ತಿದಾನೆ?"
+      q_en: "Which year is Kiran studying in?"
+      keys: ["ಫೈನಲ್|final|ಕೊನೆ|ಕೊನೇ"]
+      a: "ಕಿರಣ್ ಫೈನಲ್ ಇಯರ್‌ನಲ್ಲಿ ಓದ್ತಿದಾನೆ."
+      a_en: "Kiran is in his final year."
+    - q: "ಅಪ್ಪ ಯಾರನ್ನ ದೂಷಿಸಿಕೊಳ್ತಿದ್ರು?"
+      q_en: "Whom was Appa blaming?"
+      keys: ["ತನ್ನನ್ನೇ|ತನ್ನ|himself|ತಾನೇ"]
+      a: "ಅಪ್ಪ ತನ್ನನ್ನೇ ದೂಷಿಸಿಕೊಳ್ತಿದ್ರು."
+      a_en: "Appa was blaming himself."
+    - q: "ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಮನೆಯವರ ಜೊತೆ ಇರೋದು ಮುಖ್ಯಾನಾ?"
+      q_en: "Is it important to be with family in hard times? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕಷ್ಟದಲ್ಲಿ ಜೊತೆ ಇರೋದು ತುಂಬಾ ಮುಖ್ಯ."
+      a_en: "Yes, being together in hardship is very important."
+  s-24:
+    - q: "ಸುಮಿತ್ರಾ ಏನು ತಂದಿದ್ರು?"
+      q_en: "What did Sumitra bring?"
+      keys: ["ಇಡ್ಲಿ|idli|ಡಬ್ಬಿ|box|ಬಾಕ್ಸ್"]
+      a: "ಸ್ಟೀಲ್ ಡಬ್ಬಿಲಿ ಇಡ್ಲಿ ತಂದಿದ್ರು."
+      a_en: "She brought idlis in steel boxes."
+    - q: "ಶಂಕರ್ ರಮೇಶ್‌ಗೆ ಏನು ಹೇಳಿದರು?"
+      q_en: "What did Shankar tell Ramesh?"
+      keys: ["ದುಡ್ಡು|money|ಸಹಾಯ|help|ಹಿಂಜರಿ"]
+      a: "ದುಡ್ಡು ಅಥವಾ ಸಹಾಯ ಬೇಕಾದ್ರೆ ಹಿಂಜರೀಬೇಡ ಅಂದರು."
+      a_en: "He said do not hesitate if you need money or help."
+    - q: "ಎರಡು ಕುಟುಂಬಗಳ ಮಧ್ಯೆ ಬೇಜಾರು ಇದ್ರೆ ಏನು ಮಾಡ್ಬೇಕು?"
+      q_en: "What should be done if two families are upset? (your opinion)"
+      keys: []
+      a: "ಮುಕ್ತವಾಗಿ ಮಾತಾಡಿ ಕ್ಷಮೆ ಕೇಳ್ಬೇಕು."
+      a_en: "They should talk openly and apologise."
+  s-25:
+    - q: "ಅಜ್ಜಿ ಎಷ್ಟು ದಿನ ಐಸಿಯುನಲ್ಲಿ ಇದ್ರು?"
+      q_en: "How many days was Ajji in the ICU?"
+      keys: ["ಮೂರು|3|mooru|muru"]
+      a: "ಮೂರು ದಿನ ಐಸಿಯುನಲ್ಲಿ ಇದ್ರು."
+      a_en: "Three days in the ICU."
+    - q: "ಅಜ್ಜಿ ಏನು ಕೇಳಿದರು?"
+      q_en: "What did Ajji ask for?"
+      keys: ["ಕಾಫಿ|coffee|ಕಾಪಿ"]
+      a: "ಸ್ಟ್ರಾಂಗ್ ಕಾಫಿ ಕೇಳಿದರು."
+      a_en: "She asked for strong coffee."
+    - q: "ಕಾಯಿಲೆ ಇದ್ದಾಗ ನಿಮಗೆ ಯಾವ ತಿಂಡಿ ಬೇಕನ್ನಿಸುತ್ತೆ?"
+      q_en: "What food do you crave when you are ill? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಬಿಸಿ ಬಿಸಿ ಅನ್ನ ಸಾರು ಬೇಕನ್ನಿಸುತ್ತೆ."
+      a_en: "I crave hot rice and rasam."
+  s-26:
+    - q: "ಡಿಸ್ಚಾರ್ಜ್ ಸಮ್ಮರಿ ಯಾಕೆ ಜೋಪಾನ ಮಾಡ್ಬೇಕು?"
+      q_en: "Why should the discharge summary be kept safe?"
+      keys: ["ಡಾಕ್ಟರ್|doctor|ಮುಂದೆ|future|ತೋರಿಸ"]
+      a: "ಮುಂದೆ ಯಾವ ಡಾಕ್ಟರ್‌ಗೆ ತೋರಿಸಿದ್ರೂ ಅದು ಬೇಕಾಗುತ್ತೆ."
+      a_en: "Any doctor you see in future will need it."
+    - q: "ಸ್ಟೆಂಟ್ ಜೀವನ ಪೂರ್ತಿ ಒಳಗೇ ಇರುತ್ತಾ?"
+      q_en: "Does the stent stay inside for life?"
+      keys: ["ಹೌದು|ಇರುತ್ತೆ|ಇರುತ್ತದೆ|stay"]
+      a: "ಹೌದು, ತೆಗೀಬೇಕಾಗಿಲ್ಲ, ಅದು ರಕ್ತನಾಳದ ಭಾಗ ಆಗುತ್ತೆ."
+      a_en: "Yes, no need to remove it; it becomes part of the artery."
+    - q: "ಮಾತ್ರೆಗಳನ್ನ ಸರಿಯಾಗಿ ತಗೊಳ್ಳೋದು ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important is taking medicines on time? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಮುಖ್ಯ, ಒಂದು ದಿನಾನೂ ಬಿಡ್ಬಾರದು."
+      a_en: "Very important; one should not skip even a day."
+  s-27:
+    - q: "ಬಿಲ್ಲಿಂಗ್ ಡೆಸ್ಕ್‌ನಲ್ಲಿ ಎಷ್ಟು ಹೊತ್ತು ಕಾಯಬೇಕಾಯ್ತು?"
+      q_en: "How long did they have to wait at the billing desk?"
+      keys: ["ಮೂರು|3|ಹನ್ನೊಂದು|11|ಗಂಟೆ|hour"]
+      a: "ಹನ್ನೊಂದರಿಂದ ಮೂರು ಗಂಟೆವರೆಗೆ ಕಾಯಬೇಕಾಯ್ತು."
+      a_en: "They had to wait from eleven until three."
+    - q: "ಅವರು ಯಾಕೆ ಎಂಟು ಸಾವಿರದ ನಾನೂರು ರೂಪಾಯಿ ಕಟ್ಟಬೇಕಾಯ್ತು?"
+      q_en: "Why did they have to pay eight thousand four hundred?"
+      keys: ["ಪ್ಯಾಕೇಜ್|package|ಟೆಸ್ಟ್|test"]
+      a: "ಕೆಲವು ಟೆಸ್ಟ್ ಪ್ಯಾಕೇಜ್‌ನಲ್ಲಿ ಇರ್ಲಿಲ್ಲ."
+      a_en: "Some tests were not part of the package."
+    - q: "ಆಸ್ಪತ್ರೆ ಬಿಲ್ ಬಗ್ಗೆ ಮುಂಚೆನೇ ಕೇಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to ask about the bill beforehand? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮುಂಚೆನೇ ಕೇಳಿದ್ರೆ ಆಶ್ಚರ್ಯ ಆಗಲ್ಲ."
+      a_en: "Yes, if you ask early there are no surprises."
+  s-28:
+    - q: "ಅಜ್ಜಿ ರಸಂ ಬಗ್ಗೆ ಏನು ದೂರಿದರು?"
+      q_en: "What did Ajji complain about the rasam?"
+      keys: ["ಉಪ್ಪು|uppu|salt|ಸಪ್ಪೆ|sappe"]
+      a: "ರಸಂನಲ್ಲಿ ಉಪ್ಪೇ ಇಲ್ಲ, ಸಪ್ಪೆ ಅಂದರು."
+      a_en: "She said there is no salt, it is bland."
+    - q: "ಸ್ಯಾಮ್ ಏನು ಸಲಹೆ ಕೊಟ್ಟ?"
+      q_en: "What did Sam suggest?"
+      keys: ["ನಿಂಬೆ|nimbe|lemon|ಮೆಣಸು|pepper"]
+      a: "ಸ್ವಲ್ಪ ನಿಂಬೆ ಹಣ್ಣು ಮತ್ತು ಮೆಣಸಿನ ಪುಡಿ ಹಾಕಿ ಅಂದ."
+      a_en: "He said add a little lemon and pepper powder."
+    - q: "ಕಡಿಮೆ ಉಪ್ಪಿನ ಊಟ ನಿಮಗೆ ಇಷ್ಟಾನಾ?"
+      q_en: "Do you like low-salt food? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ನಂಗೆ ಸ್ವಲ್ಪ ಉಪ್ಪು ಬೇಕು."
+      a_en: "No, I need a little salt."
+  s-29:
+    - q: "ಶ್ವೇತಾ ಎಷ್ಟು ವಾರದ ಗರ್ಭಿಣಿ?"
+      q_en: "How many weeks pregnant is Shwetha?"
+      keys: ["ಇಪ್ಪತ್ತೆಂಟು|28|ippattentu"]
+      a: "ಇಪ್ಪತ್ತೆಂಟು ವಾರದ ಗರ್ಭಿಣಿ."
+      a_en: "She is twenty-eight weeks pregnant."
+    - q: "ಶುಗರ್ ಟೆಸ್ಟ್ ರಿಸಲ್ಟ್ ಹೇಗಿತ್ತು?"
+      q_en: "How was the sugar test result?"
+      keys: ["ಬಾರ್ಡರ್|border|ಸ್ವಲ್ಪ"]
+      a: "ಶುಗರ್ ಬಾರ್ಡರ್‌ಲೈನ್‌ನಲ್ಲಿತ್ತು."
+      a_en: "The sugar was borderline."
+    - q: "ಡಾಕ್ಟರ್ ಹತ್ರ ಹೋದಾಗ ನೀವು ಏನೇನು ಕೇಳ್ತೀರಾ?"
+      q_en: "What do you ask when you visit a doctor? (your opinion)"
+      keys: []
+      a: "ನಾನು ಏನು ತಿನ್ಬೇಕು, ಏನು ತಿನ್ಬಾರದು ಅಂತ ಕೇಳ್ತೀನಿ."
+      a_en: "I ask what to eat and what not to eat."
+  s-30:
+    - q: "ಶ್ವೇತಾ ಬಾಲ್ಕನಿಯಲ್ಲಿ ಯಾಕೆ ಕೂತಿದ್ದಳು?"
+      q_en: "Why was Shwetha sitting on the balcony?"
+      keys: ["ನಿದ್ದೆ|nidde|sleep|ಚಿಂತೆ|worry|ಯೋಚನೆ"]
+      a: "ಚಿಂತೆಯಿಂದ ನಿದ್ದೆ ಬರ್ತಿರ್ಲಿಲ್ಲ."
+      a_en: "She could not sleep because of worry."
+    - q: "ಶ್ವೇತಾಗೆ ಯಾವ ವಿಷಯಕ್ಕೆ ಅಪರಾಧಿ ಭಾವ ಇತ್ತು?"
+      q_en: "What did Shwetha feel guilty about?"
+      keys: ["ಅಜ್ಜಿ|ajji|ಐಸಿಯು|icu|ಹೊರಗೆ"]
+      a: "ಅಜ್ಜಿ ಐಸಿಯುನಲ್ಲಿದ್ದಾಗ ತಾನು ಹೊರಗೆ ನಿಂತಿದ್ದೆ ಅಂತ."
+      a_en: "That she just stood outside while Ajji was in the ICU."
+    - q: "ಚಿಂತೆ ಇದ್ದಾಗ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do when you are worried? (your opinion)"
+      keys: []
+      a: "ನಾನು ಯಾರ ಹತ್ರನಾದ್ರೂ ಮಾತಾಡ್ತೀನಿ."
+      a_en: "I talk to someone."
+  s-31:
+    - q: "ಶ್ವೇತಾ ಮ್ಯಾನೇಜರ್ ಹೆಸರೇನು?"
+      q_en: "What is Shwetha's manager's name?"
+      keys: ["ನಿಖಿಲ್|nikhil"]
+      a: "ಅವರ ಹೆಸರು ನಿಖಿಲ್."
+      a_en: "His name is Nikhil."
+    - q: "ಕಂಪನಿ ಪಾಲಿಸಿಯಲ್ಲಿ ಎಷ್ಟು ವಾರ ಪೇಯ್ಡ್ ಲೀವ್ ಇದೆ?"
+      q_en: "How many weeks of paid leave does the policy give?"
+      keys: ["ಇಪ್ಪತ್ತಾರು|26|ippattar"]
+      a: "ಇಪ್ಪತ್ತಾರು ವಾರ ಪೇಯ್ಡ್ ಲೀವ್ ಇದೆ."
+      a_en: "Twenty-six weeks of paid leave."
+    - q: "ಲೀವ್ ಬಗ್ಗೆ ಮ್ಯಾನೇಜರ್ ಹತ್ರ ಮುಂಚೆನೇ ಮಾತಾಡೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to talk to your manager about leave early? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮುಂಚೆ ಹೇಳಿದ್ರೆ ಕೆಲಸ ಪ್ಲಾನ್ ಮಾಡಬಹುದು."
+      a_en: "Yes, if you tell early, work can be planned."
+  s-32:
+    - q: "ಪ್ರದೀಪ್ ಬಾಸ್ ಎಲ್ಲಿರ್ತಾರೆ?"
+      q_en: "Where does Pradeep's boss live?"
+      keys: ["ಸಿಯಾಟಲ್|seattle"]
+      a: "ಅವರು ಸಿಯಾಟಲ್‌ನಲ್ಲಿರ್ತಾರೆ."
+      a_en: "He is in Seattle."
+    - q: "ಪ್ರದೀಪ್‌ಗೆ ಎಷ್ಟು ವಾರ ಪೇಟರ್ನಿಟಿ ಲೀವ್ ಸಿಕ್ತು?"
+      q_en: "How many weeks of paternity leave did Pradeep get?"
+      keys: ["ನಾಲ್ಕು|4|nalku"]
+      a: "ನಾಲ್ಕು ವಾರ ಸಿಕ್ತು."
+      a_en: "He got four weeks."
+    - q: "ತಂದೆಗೂ ಹೆಚ್ಚು ರಜೆ ಸಿಗಬೇಕು ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think fathers should get more leave? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತಂದೆಗೂ ಮಗು ಜೊತೆ ಸಮಯ ಬೇಕು."
+      a_en: "Yes, fathers also need time with the baby."
+  s-33:
+    - q: "ಕಂಪನಿ ಇನ್ಶೂರೆನ್ಸ್ ಮೆಟರ್ನಿಟಿ ಕವರ್ ಯಾವಾಗಿಂದ ಶುರು?"
+      q_en: "From when does the company insurance cover maternity?"
+      keys: ["ಮೊದಲ|ಮೊದಲನೇ|first|day|ದಿನ"]
+      a: "ಮೊದಲನೇ ದಿನದಿಂದಲೇ ಕವರ್ ಇದೆ."
+      a_en: "It covers from the very first day."
+    - q: "ಅಮ್ಮ ಯಾವ ಆಸ್ಪತ್ರೆ ಬಗ್ಗೆ ಹೇಳ್ತಿದ್ರು?"
+      q_en: "Which hospital was Amma talking about?"
+      keys: ["ವಾಣಿ|vani|ವಿಲಾಸ|vilas"]
+      a: "ವಾಣಿ ವಿಲಾಸ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ ಬಗ್ಗೆ."
+      a_en: "The Vani Vilas government hospital."
+    - q: "ಡೆಲಿವರಿಗೆ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆ ಒಳ್ಳೇದಾ, ಸರ್ಕಾರಿನಾ?"
+      q_en: "Private or government hospital for delivery? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆ ಇಷ್ಟ, ಹೆಚ್ಚು ಸೌಲಭ್ಯ ಇರುತ್ತೆ."
+      a_en: "I prefer private; it has more facilities."
+  s-34:
+    - q: "ವಿಮಲಾ ಏನು ತಂದರು?"
+      q_en: "What did Vimala bring?"
+      keys: ["ಮಲ್ಲಿಗೆ|mallige|jasmine|ಹೂವು|hoovu"]
+      a: "ಗಾಂಧಿ ಬಜಾರ್‌ನಿಂದ ಮಲ್ಲಿಗೆ ಹೂವು ತಂದರು."
+      a_en: "She brought jasmine from Gandhi Bazaar."
+    - q: "ಸೀಮಂತಕ್ಕೆ ಎಷ್ಟು ತರದ ಅನ್ನ ಮಾಡ್ತಾರೆ?"
+      q_en: "How many kinds of rice are made for the seemantha?"
+      keys: ["ಐದು|5|aidu"]
+      a: "ಐದು ತರದ ಅನ್ನ ಮಾಡ್ತಾರೆ."
+      a_en: "Five kinds of rice."
+    - q: "ನಿಮ್ ಊರಲ್ಲಿ ಇಂಥ ಹಬ್ಬದಲ್ಲಿ ಏನು ಅಡುಗೆ ಮಾಡ್ತಾರೆ?"
+      q_en: "What food is made at such functions in your place? (your opinion)"
+      keys: []
+      a: "ನಮ್ ಊರಲ್ಲಿ ಸಿಹಿ ತಿಂಡಿ ತುಂಬಾ ಮಾಡ್ತಾರೆ."
+      a_en: "In our place they make lots of sweets."
+  s-35:
+    - q: "ಅಜ್ಜಿ ಯಾವ ಸೀರೆ ಉಟ್ಟಿದ್ರು?"
+      q_en: "Which saree was Ajji wearing?"
+      keys: ["ಹಸಿರು|hasiru|green"]
+      a: "ಹಸಿರು ರೇಷ್ಮೆ ಸೀರೆ ಉಟ್ಟಿದ್ರು."
+      a_en: "A green silk saree."
+    - q: "ಅಜ್ಜಿ ಎಲ್ಲಿ ಕೂತು ಆಶೀರ್ವಾದ ಮಾಡ್ತಾರೆ?"
+      q_en: "Where will Ajji sit to give her blessing?"
+      keys: ["ಕುರ್ಚಿ|kurchi|chair"]
+      a: "ಕುರ್ಚಿ ಮೇಲೆ ಕೂತು ಆಶೀರ್ವಾದ ಮಾಡ್ತಾರೆ."
+      a_en: "She will bless sitting on a chair."
+    - q: "ಅಜ್ಜಿ ಹಠ ಮಾಡೋದು ಸರಿನಾ?"
+      q_en: "Is it right for Ajji to be stubborn? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಆರೋಗ್ಯ ಮುಖ್ಯ, ಡಾಕ್ಟರ್ ಮಾತು ಕೇಳ್ಬೇಕು."
+      a_en: "No, health matters; she should listen to the doctor."
+  s-36:
+    - q: "ಅಕ್ಷತೆ ಅಂದ್ರೆ ಏನು?"
+      q_en: "What is akshate?"
+      keys: ["ಅಕ್ಕಿ|akki|rice|ಅರಿಶಿನ|arishina|turmeric"]
+      a: "ಅರಿಶಿನ ಹಚ್ಚಿದ ಅಕ್ಕಿ."
+      a_en: "Rice coloured with turmeric."
+    - q: "ಮೊದಲು ಯಾರು ಆಶೀರ್ವಾದ ಮಾಡಿದ್ರು?"
+      q_en: "Who blessed first?"
+      keys: ["ಅಜ್ಜಿ|ajji"]
+      a: "ಮನೆಯ ಹಿರಿಯರಾದ ಅಜ್ಜಿ ಮೊದಲು ಆಶೀರ್ವಾದ ಮಾಡಿದ್ರು."
+      a_en: "Ajji, the eldest of the house, blessed first."
+    - q: "ಇಂಥ ಸಂಪ್ರದಾಯಗಳು ಇರಬೇಕು ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think such traditions should continue? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸಂಪ್ರದಾಯ ಇದ್ರೆ ಕುಟುಂಬ ಒಂದಾಗಿರುತ್ತೆ."
+      a_en: "Yes, traditions keep the family together."
+  s-37:
+    - q: "ಊಟ ಯಾವುದರ ಮೇಲೆ ಬಡಿಸಿದ್ರು?"
+      q_en: "On what was lunch served?"
+      keys: ["ಬಾಳೆ|bale|banana|ಎಲೆ|ele"]
+      a: "ಬಾಳೆ ಎಲೆ ಮೇಲೆ ಬಡಿಸಿದ್ರು."
+      a_en: "On banana leaves."
+    - q: "ವಿಮಲಾ ಶ್ವೇತಾಗೆ ಏನು ಸಲಹೆ ಕೊಟ್ಟರು?"
+      q_en: "What advice did Vimala give Shwetha?"
+      keys: ["ತುಪ್ಪ|tuppa|ghee"]
+      a: "ದಿನಾ ಒಂದು ಚಮಚ ಹೆಚ್ಚು ತುಪ್ಪ ತಿನ್ನು ಅಂದರು."
+      a_en: "She said eat an extra spoon of ghee every day."
+    - q: "ಸಲಹೆ ಕೊಡೋರ ಜೊತೆ ನೀವು ಹೇಗೆ ನಡ್ಕೊಳ್ತೀರಾ?"
+      q_en: "How do you respond to people who give advice? (your opinion)"
+      keys: []
+      a: "ನಾನು ಶಾಂತವಾಗಿ ಕೇಳ್ತೀನಿ, ಆಮೇಲೆ ಡಾಕ್ಟರ್ ಮಾತು ಕೇಳ್ತೀನಿ."
+      a_en: "I listen calmly and then follow the doctor."
+  s-38:
+    - q: "ಸೀಮಂತದ ನಂತರ ಶ್ವೇತಾ ಎಲ್ಲಿ ಇರ್ತಾಳೆ?"
+      q_en: "Where will Shwetha stay after the seemantha?"
+      keys: ["ತವರು|tavaru|ಅಮ್ಮನ ಮನೆ|ಜಯನಗರ|jayanagar"]
+      a: "ಅಮ್ಮನ ಮನೇಲಿ, ತವರು ಮನೇಲಿ ಇರ್ತಾಳೆ."
+      a_en: "At her mother's home."
+    - q: "ಡೆಲಿವರಿ ಖರ್ಚು ಯಾರು ನೋಡ್ಕೊಳ್ತಾರೆ ಅಂತ ಪ್ರದೀಪ್ ಹೇಳಿದ?"
+      q_en: "Who will bear the delivery cost, said Pradeep?"
+      keys: ["ಇನ್ಶೂರೆನ್ಸ್|insurance|ನಾವೇ|ನಾವು"]
+      a: "ಇನ್ಶೂರೆನ್ಸ್ ಇದೆ, ಉಳಿದದ್ದು ನಾವೇ ನೋಡ್ಕೊಳ್ತೀವಿ."
+      a_en: "Insurance covers it and we will manage the rest."
+    - q: "ಹಳೆ ಪದ್ಧತಿಗಳನ್ನ ಬದಲಾಯಿಸೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to change old customs? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕೆಟ್ಟ ಪದ್ಧತಿಗಳನ್ನ ಬದಲಾಯಿಸಬೇಕು."
+      a_en: "Yes, bad customs should be changed."
+  s-39:
+    - q: "ಶ್ವೇತಾ ಅಮ್ಮನನ್ನ ಯಾಕೆ ಎಬ್ಬಿಸಿದಳು?"
+      q_en: "Why did Shwetha wake her mother?"
+      keys: ["ನೋವು|novu|pain"]
+      a: "ಹೊಟ್ಟೆ ಕೆಳಗೆ ನೋವು ಬರ್ತಿತ್ತು, ಬೆನ್ನಿಗೂ ಹೋಗ್ತಿತ್ತು."
+      a_en: "She had pain low in her belly going to her back."
+    - q: "ನೋವು ಎಷ್ಟು ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ಬರ್ತಿತ್ತು?"
+      q_en: "How often did the pains come?"
+      keys: ["ಆರು|6|aaru|aru"]
+      a: "ಆರು ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ಬರ್ತಿತ್ತು."
+      a_en: "Once every six minutes."
+    - q: "ರಾತ್ರಿ ಹೊತ್ತಲ್ಲಿ ಹೀಗಾದ್ರೆ ನೀವು ಯಾರನ್ನ ಎಬ್ಬಿಸ್ತೀರಾ?"
+      q_en: "If this happened at night, whom would you wake up? (your opinion)"
+      keys: []
+      a: "ನಾನು ಅಮ್ಮನನ್ನ ಎಬ್ಬಿಸ್ತೀನಿ."
+      a_en: "I would wake my mother."
+  s-40:
+    - q: "ಶ್ವೇತಾ ಯಾರಿಗೆ ಫೋನ್ ಮಾಡಿದಳು?"
+      q_en: "Whom did Shwetha call?"
+      keys: ["ಉಷಾ|usha|ಡಾಕ್ಟರ್|doctor"]
+      a: "ಡಾಕ್ಟರ್ ಉಷಾಗೆ ಫೋನ್ ಮಾಡಿದಳು."
+      a_en: "She called Dr. Usha."
+    - q: "ನೀರು ಒಡೆದಿತ್ತಾ?"
+      q_en: "Had her water broken?"
+      keys: ["ಇಲ್ಲ|illa|no"]
+      a: "ಇಲ್ಲ, ನೀರು ಒಡೆದಿರ್ಲಿಲ್ಲ."
+      a_en: "No, her water had not broken."
+    - q: "ರಾತ್ರಿ ಡಾಕ್ಟರ್‌ಗೆ ಫೋನ್ ಮಾಡೋದು ಸರಿನಾ?"
+      q_en: "Is it okay to call a doctor at night? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ತುರ್ತು ಇದ್ರೆ ಯಾವಾಗ ಬೇಕಾದ್ರೂ ಮಾಡಬಹುದು."
+      a_en: "Yes, in an emergency you can call anytime."
+  s-41:
+    - q: "ಕಾರು ಯಾರು ಓಡಿಸಿದ್ರು?"
+      q_en: "Who drove the car?"
+      keys: ["ಸ್ಯಾಮ್|sam"]
+      a: "ಸ್ಯಾಮ್ ಕಾರು ಓಡಿಸಿದ."
+      a_en: "Sam drove."
+    - q: "ಪ್ರದೀಪ್ ಆಸ್ಪತ್ರೆಗೆ ಎಷ್ಟು ಹೊತ್ತಲ್ಲಿ ತಲುಪಿದ?"
+      q_en: "How long did Pradeep take to reach the hospital?"
+      keys: ["ಹದಿನೈದು|15|hadinaidu"]
+      a: "ಹದಿನೈದು ನಿಮಿಷದಲ್ಲಿ ತಲುಪಿದ."
+      a_en: "He reached in fifteen minutes."
+    - q: "ಹೆರಿಗೆ ನೋವಲ್ಲಿ ಪತಿ ಜೊತೆ ಇರಬೇಕಾ?"
+      q_en: "Should the husband be present during labour? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಜೊತೆ ಇದ್ರೆ ಧೈರ್ಯ ಬರುತ್ತೆ."
+      a_en: "Yes, his presence gives courage."
+  s-42:
+    - q: "ಬೇಬಿಯ ಹಾರ್ಟ್‌ಬೀಟ್ ಎಷ್ಟಿತ್ತು?"
+      q_en: "What was the baby's heart rate?"
+      keys: ["ನೂರ ನಲವತ್ತು|140"]
+      a: "ನೂರ ನಲವತ್ತು ಇತ್ತು, ಅದು ಸರಿ."
+      a_en: "It was one hundred forty, which is normal."
+    - q: "ಶ್ವೇತಾ ಏನು ಕೇಳಿದಳು?"
+      q_en: "What did Shwetha ask for?"
+      keys: ["ಎಪಿಡ್ಯೂರಲ್|epidural"]
+      a: "ಎಪಿಡ್ಯೂರಲ್ ಬೇಕು ಅಂತ ಕೇಳಿದಳು."
+      a_en: "She asked for an epidural."
+    - q: "ಹೆರಿಗೆ ನೋವಿಗೆ ಇಂಜೆಕ್ಷನ್ ತಗೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to take an injection for labour pain? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನೋವು ತುಂಬಾ ಇದ್ರೆ ತಗೊಳ್ಳಬಹುದು."
+      a_en: "Yes, if the pain is great you can take it."
+  s-43:
+    - q: "ಡಾಕ್ಟರ್ ಯಾವ ನಿರ್ಧಾರ ತಗೊಂಡರು?"
+      q_en: "What decision did the doctor take?"
+      keys: ["ಸಿ ಸೆಕ್ಷನ್|ಸಿ-ಸೆಕ್ಷನ್|c-section|ಆಪರೇಷನ್|operation"]
+      a: "ಸಿ-ಸೆಕ್ಷನ್ ಆಪರೇಷನ್ ಮಾಡೋ ನಿರ್ಧಾರ ತಗೊಂಡರು."
+      a_en: "She decided on a C-section operation."
+    - q: "ಡಾಕ್ಟರ್ ಯಾಕೆ ಆಪರೇಷನ್ ಬೇಕು ಅಂದರು?"
+      q_en: "Why did the doctor say an operation was needed?"
+      keys: ["ಬೇಬಿ|baby|ಹಾರ್ಟ್|heart|ಆಕ್ಸಿಜನ್|oxygen"]
+      a: "ಬೇಬಿಗೆ ಸಾಕಷ್ಟು ಆಕ್ಸಿಜನ್ ಸಿಗ್ತಿರ್ಲಿಲ್ಲ."
+      a_en: "The baby was not getting enough oxygen."
+    - q: "ನಾರ್ಮಲ್ ಡೆಲಿವರಿ ಆಗದಿದ್ರೆ ಬೇಜಾರಾಗುತ್ತಾ?"
+      q_en: "Would you be sad if normal delivery was not possible? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಬೇಬಿ ಸುರಕ್ಷಿತ ಆಗಿದ್ರೆ ಸಾಕು."
+      a_en: "No, as long as the baby is safe."
+  s-44:
+    - q: "ಓಟಿ ಬಾಗಿಲ ಮೇಲೆ ಯಾವ ಲೈಟ್ ಇತ್ತು?"
+      q_en: "Which light was above the OT door?"
+      keys: ["ಕೆಂಪು|red|kempu"]
+      a: "ಕೆಂಪು ಲೈಟ್ ಹತ್ತಿತ್ತು."
+      a_en: "A red light was on."
+    - q: "ಅಪ್ಪ ಅಜ್ಜಿಗೆ ಫೋನ್‌ನಲ್ಲಿ ಏನು ಹೇಳಿದರು?"
+      q_en: "What did Appa tell Ajji on the phone?"
+      keys: ["ಹಾರ್ಟ್|heart|ಬೀಟ್|beat|ಕಮ್ಮಿ"]
+      a: "ಬೇಬಿಯ ಹಾರ್ಟ್‌ಬೀಟ್ ಸ್ವಲ್ಪ ಕಮ್ಮಿ ಆಗ್ತಿತ್ತು ಅಂದರು."
+      a_en: "He said the baby's heartbeat was dropping a little."
+    - q: "ಓಟಿ ಹೊರಗೆ ಕಾಯೋವಾಗ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do while waiting outside an OT? (your opinion)"
+      keys: []
+      a: "ನಾನು ದೇವರಿಗೆ ಪ್ರಾರ್ಥನೆ ಮಾಡ್ತೀನಿ."
+      a_en: "I pray to God."
+  s-45:
+    - q: "ಮಗು ಹೆಣ್ಣಾ, ಗಂಡಾ?"
+      q_en: "Is the baby a girl or a boy?"
+      keys: ["ಹೆಣ್ಣು|ಹೆಣ್ಣ|girl"]
+      a: "ಹೆಣ್ಣು ಮಗು."
+      a_en: "A baby girl."
+    - q: "ಮಗು ಎಷ್ಟು ಗಂಟೆಗೆ ಹುಟ್ಟಿತು?"
+      q_en: "At what time was the baby born?"
+      keys: ["ಹನ್ನೊಂದು|11|ಏಳು|7"]
+      a: "ಹನ್ನೊಂದು ಗಂಟೆ ಏಳು ನಿಮಿಷಕ್ಕೆ."
+      a_en: "At seven minutes past eleven."
+    - q: "ಹೆಣ್ಣು ಮಗು ಹುಟ್ಟಿದ್ರೆ ನಿಮಗೆ ಹೇಗನ್ನಿಸುತ್ತೆ?"
+      q_en: "How would you feel if a girl was born? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ತುಂಬಾ ಖುಷಿ, ಮನೆಗೆ ಲಕ್ಷ್ಮಿ ಬಂದ ಹಾಗೆ."
+      a_en: "I'd be very happy, like Lakshmi coming home."
+  s-46:
+    - q: "ಮಕ್ಕಳ ಡಾಕ್ಟರ್ ಹೆಸರೇನು?"
+      q_en: "What is the paediatrician's name?"
+      keys: ["ಫರ್ಹಾನ್|farhan"]
+      a: "ಡಾಕ್ಟರ್ ಫರ್ಹಾನ್."
+      a_en: "Dr. Farhan."
+    - q: "ಮಗುವಿನ ತೂಕ ಎಷ್ಟು?"
+      q_en: "What is the baby's weight?"
+      keys: ["ಎರಡು|2.9|ಒಂಬತ್ತು|ಕಿಲೋ|kilo"]
+      a: "ಎರಡು ಕಿಲೋ ಒಂಬೈನೂರು ಗ್ರಾಂ."
+      a_en: "Two kilos nine hundred grams."
+    - q: "ಹುಟ್ಟಿದ ತಕ್ಷಣ ಮಗು ಅಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good that a baby cries right after birth? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅಳಿದ್ರೆ ಉಸಿರಾಟ ಚೆನ್ನಾಗಿದೆ ಅಂತ ಅರ್ಥ."
+      a_en: "Yes, crying means breathing is fine."
+  s-47:
+    - q: "ಫೈನಲ್ ಬಿಲ್ ಎಷ್ಟು ಆಯ್ತು?"
+      q_en: "How much was the final bill?"
+      keys: ["ಒಂದು ಲಕ್ಷ|1|ನಲವತ್ತೆರಡು|42"]
+      a: "ಒಂದು ಲಕ್ಷ ನಲವತ್ತೆರಡು ಸಾವಿರದ ಐನೂರು ರೂಪಾಯಿ."
+      a_en: "One lakh forty-two thousand five hundred."
+    - q: "ಇನ್ಶೂರೆನ್ಸ್ ಎಷ್ಟು ಕೊಡ್ತು?"
+      q_en: "How much did insurance pay?"
+      keys: ["ಎಪ್ಪತ್ತೈದು|75"]
+      a: "ಎಪ್ಪತ್ತೈದು ಸಾವಿರ ಕೊಡ್ತು."
+      a_en: "It paid seventy-five thousand."
+    - q: "ಡಿಸ್ಚಾರ್ಜ್ ತಡವಾದ್ರೆ ನಿಮಗೆ ಕೋಪ ಬರುತ್ತಾ?"
+      q_en: "Do you get angry when discharge is delayed? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸ್ವಲ್ಪ ಕೋಪ ಬರುತ್ತೆ, ಆದ್ರೆ ಕಾಯ್ತೀನಿ."
+      a_en: "Yes, a little, but I wait."
+  s-48:
+    - q: "ಮಗು ಎಷ್ಟು ಹೊತ್ತಿಂದ ಅಳ್ತಿತ್ತು?"
+      q_en: "For how long had the baby been crying?"
+      keys: ["ಒಂದು ಗಂಟೆ|ಗಂಟೆ|hour"]
+      a: "ಒಂದು ಗಂಟೆಯಿಂದ ಅಳ್ತಿತ್ತು."
+      a_en: "For an hour."
+    - q: "ಶ್ವೇತಾಗೆ ಏನು ತೊಂದರೆ ಆಗ್ತಿತ್ತು?"
+      q_en: "What trouble was Shwetha having?"
+      keys: ["ಹಾಲು|haalu|milk|ಲ್ಯಾಚ್|latch|ಹೊಲಿಗೆ|stitch"]
+      a: "ಮಗು ಸರಿಯಾಗಿ ಹಾಲು ಕುಡೀತಿರ್ಲಿಲ್ಲ, ಹೊಲಿಗೆ ನೋಯ್ತಿತ್ತು."
+      a_en: "The baby wasn't feeding properly and the stitches hurt."
+    - q: "ರಾತ್ರಿ ಮಗು ಅಳ್ತಿದ್ರೆ ಯಾರು ಎದ್ದೇಳಬೇಕು?"
+      q_en: "Who should get up when the baby cries at night? (your opinion)"
+      keys: []
+      a: "ತಂದೆ ತಾಯಿ ಇಬ್ಬರೂ ಸರದಿ ಮೇಲೆ ಏಳಬೇಕು."
+      a_en: "Both parents should take turns."
+  s-49:
+    - q: "ಅಜ್ಜಿ ಶ್ವೇತಾಗೆ ಏನು ಕಟ್ಟಿಕೊಳ್ಳಬೇಕು ಅಂದರು?"
+      q_en: "What did Ajji say Shwetha should tie?"
+      keys: ["ಬಟ್ಟೆ|batte|cloth|ತಲೆ|tale|head"]
+      a: "ತಲೆಗೆ ಬಟ್ಟೆ ಕಟ್ಕೋ ಅಂದರು."
+      a_en: "She said tie a cloth around your head."
+    - q: "ಅಜ್ಜಿ ಯಾಕೆ ನೀರು ಕಡಿಮೆ ಕುಡಿ ಅಂದರು?"
+      q_en: "What did Ajji say about drinking water?"
+      keys: ["ನೀರು|neeru|water|ಕಡಿಮೆ|kadime"]
+      a: "ಹೆಚ್ಚು ನೀರು ಕುಡೀಬೇಡ ಅಂದರು."
+      a_en: "She said do not drink much water."
+    - q: "ಹಳೆ ಕಾಲದ ನಿಯಮಗಳನ್ನ ಪಾಲಿಸಬೇಕಾ?"
+      q_en: "Should old-time rules be followed? (your opinion)"
+      keys: []
+      a: "ಕೆಲವು ಸರಿ, ಆದ್ರೆ ಡಾಕ್ಟರ್ ಮಾತು ಮುಖ್ಯ."
+      a_en: "Some are fine, but the doctor's word matters most."
+  s-50:
+    - q: "ಹೊಲಿಗೆ ಹೇಗಿತ್ತು ಅಂತ ಡಾಕ್ಟರ್ ಹೇಳಿದರು?"
+      q_en: "What did the doctor say about the stitches?"
+      keys: ["ಒಣಗ|dry|ಚೆನ್ನಾಗಿ"]
+      a: "ಹೊಲಿಗೆ ಚೆನ್ನಾಗಿ ಒಣಗ್ತಿದೆ ಅಂದರು."
+      a_en: "She said the stitches are drying nicely."
+    - q: "ಕೆಮ್ಮೋವಾಗ ಏನು ಮಾಡಬೇಕು?"
+      q_en: "What should you do when coughing?"
+      keys: ["ದಿಂಬು|dimbu|pillow"]
+      a: "ಹೊಟ್ಟೆಗೆ ದಿಂಬು ಒತ್ತಿ ಹಿಡೀಬೇಕು."
+      a_en: "Press a pillow to the stomach."
+    - q: "ಆಪರೇಷನ್ ನಂತರ ವಿಶ್ರಾಂತಿ ಎಷ್ಟು ಮುಖ್ಯ?"
+      q_en: "How important is rest after an operation? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ಮುಖ್ಯ, ಗಾಯ ಬೇಗ ಮಾಗುತ್ತೆ."
+      a_en: "Very important; the wound heals sooner."
+  s-51:
+    - q: "ಪ್ರದೀಪ್ ಮಗುವಿಗೆ ಏನು ಕೊಡ್ತಿದ್ದ?"
+      q_en: "What was Pradeep giving the baby?"
+      keys: ["ಹಾಲು|milk|ಬಾಟಲ್|bottle"]
+      a: "ಬಾಟಲ್‌ನಲ್ಲಿ ತಾಯಿ ಹಾಲು ಕೊಡ್ತಿದ್ದ."
+      a_en: "He was giving mother's milk in a bottle."
+    - q: "ಪ್ರದೀಪ್ ಮೊದಲ ದಿನ ಡೈಪರ್ ಹೇಗೆ ಹಾಕಿದ?"
+      q_en: "How did Pradeep put the diaper on the first day?"
+      keys: ["ಉಲ್ಟಾ|ulta|back|ತಪ್ಪು"]
+      a: "ಉಲ್ಟಾ ಹಾಕಿದ್ದ, ಹಿಂದೆ ಮುಂದೆ."
+      a_en: "He put it on back to front."
+    - q: "ಮಗುವನ್ನ ನೋಡ್ಕೊಳ್ಳೋದ್ರಲ್ಲಿ ತಂದೆ ಸಹಾಯ ಮಾಡಬೇಕಾ?"
+      q_en: "Should fathers help look after the baby? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಇಬ್ಬರೂ ಸಮಾನವಾಗಿ ನೋಡ್ಕೋಬೇಕು."
+      a_en: "Yes, both should share equally."
+  s-52:
+    - q: "ಶ್ವೇತಾ ಅಜ್ಜಿಗೆ ಏನು ಮಾಡಿಸಿದಳು?"
+      q_en: "What did Shwetha make Ajji do?"
+      keys: ["ಎತ್ಕೊ|hold|ಹಿಡಿ|ಮಗು|baby"]
+      a: "ಅಜ್ಜಿಗೆ ಮಗುವನ್ನ ಎತ್ಕೊಳ್ಳೋಕೆ ಮಾಡಿಸಿದಳು."
+      a_en: "She made Ajji hold the baby."
+    - q: "ಅಜ್ಜಿ ಮಗುವಿನ ಬಗ್ಗೆ ಏನು ಅಂದರು?"
+      q_en: "What did Ajji say about the baby?"
+      keys: ["ಹತ್ತಿ|hatti|cotton|ಹಗುರ|light"]
+      a: "ಹತ್ತಿ ಉಂಡೆ ಹಾಗೆ ಹಗುರ ಅಂದರು."
+      a_en: "She said light as a ball of cotton."
+    - q: "ಮೊದಲ ಬಾರಿ ಮಗುವನ್ನ ಎತ್ಕೊಂಡಾಗ ನಿಮಗೆ ಹೇಗಾಯ್ತು?"
+      q_en: "How did you feel holding a baby for the first time? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಸ್ವಲ್ಪ ಭಯ ಆಯ್ತು, ಆದ್ರೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು."
+      a_en: "I was a little scared but very happy."
+  s-53:
+    - q: "ಅಜ್ಜಿ ಮಗುವಿಗೆ ಯಾವ ಹೆಸರು ಬೇಕು ಅಂದರು?"
+      q_en: "What name did Ajji want for the baby?"
+      keys: ["ಮೀನಾಕ್ಷಿ|meenakshi"]
+      a: "ಮೀನಾಕ್ಷಿ ಅಂತ ಹೆಸರಿಡಿ ಅಂದರು."
+      a_en: "She said name her Meenakshi."
+    - q: "ಶ್ವೇತಾ ಮತ್ತು ಪ್ರದೀಪ್ ಯಾವ ಹೆಸರು ಯೋಚಿಸಿದ್ರು?"
+      q_en: "What name did Shwetha and Pradeep think of?"
+      keys: ["ಮೀರಾ|meera"]
+      a: "ಮೀರಾ ಅಂತ ಹೆಸರು ಯೋಚಿಸಿದ್ರು."
+      a_en: "They thought of the name Meera."
+    - q: "ಮಗುವಿಗೆ ಹೆಸರಿಡೋದು ಯಾರ ನಿರ್ಧಾರ ಆಗಿರಬೇಕು?"
+      q_en: "Whose decision should the baby's name be? (your opinion)"
+      keys: []
+      a: "ತಂದೆ ತಾಯಿ ಇಬ್ಬರೂ ಹಿರಿಯರ ಜೊತೆ ಮಾತಾಡಿ ನಿರ್ಧಾರ ಮಾಡ್ಬೇಕು."
+      a_en: "The parents should decide after talking with elders."
+  s-54:
+    - q: "ಸುಮಿತ್ರಾ ಉಡುಗೊರೆ ಏನು ತಂದರು?"
+      q_en: "What gift did Sumitra bring?"
+      keys: ["ಬೆಳ್ಳಿ|belli|silver|ಕಾಲ್ಗೆಜ್ಜೆ|anklet"]
+      a: "ಬೆಳ್ಳಿ ಕಾಲ್ಗೆಜ್ಜೆ ಮತ್ತು ಬಳೆ ತಂದರು."
+      a_en: "Silver anklets and a bangle."
+    - q: "ಮನೆಯ ಹಾಲ್ ಹೇಗೆ ಅಲಂಕರಿಸಿದ್ರು?"
+      q_en: "How was the hall decorated?"
+      keys: ["ಮಾವಿನ|mango|ಸೇವಂತಿಗೆ|marigold|ಹೂವು"]
+      a: "ಮಾವಿನ ಎಲೆ ಮತ್ತು ಚೆಂಡು ಹೂವಿಂದ."
+      a_en: "With mango leaves and marigolds."
+    - q: "ಖರ್ಚು ಹಂಚ್ಕೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good for two families to share costs? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಎರಡೂ ಮನೆಯವರು ಹಂಚ್ಕೊಂಡ್ರೆ ಚೆನ್ನಾಗಿರುತ್ತೆ."
+      a_en: "Yes, it is nice when both families share."
+  s-55:
+    - q: "ತೊಟ್ಟಿಲಿಗೆ ಮೊದಲು ಏನು ಹಾಕ್ತಾರೆ?"
+      q_en: "What is put into the cradle first?"
+      keys: ["ಕಲ್ಲು|kallu|stone|ಬೀಸುವ"]
+      a: "ಮೊದಲು ಒಂದು ಗುಂಡು ಕಲ್ಲು ಹಾಕ್ತಾರೆ."
+      a_en: "First a round stone is put in."
+    - q: "ಜೋಗುಳ ಯಾರು ಹಾಡಿದ್ರು?"
+      q_en: "Who sang the lullaby?"
+      keys: ["ಅಜ್ಜಿ|ajji"]
+      a: "ಅಜ್ಜಿ ಜೋಗುಳ ಹಾಡಿದ್ರು."
+      a_en: "Ajji sang the lullaby."
+    - q: "ನಿಮ್ಗೆ ಯಾವ ಜೋಗುಳ ಹಾಡು ಗೊತ್ತು?"
+      q_en: "Do you know any lullaby? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಂಗೆ ಒಂದೆರಡು ಹಾಡು ಗೊತ್ತು."
+      a_en: "Yes, I know a couple of songs."
+  s-56:
+    - q: "ಅಜ್ಜಿ ಮೂರು ತಿಂಗಳ ಹಿಂದೆ ಎಲ್ಲಿದ್ರು?"
+      q_en: "Where was Ajji three months ago?"
+      keys: ["ಜಯದೇವ|jayadeva|ಆಸ್ಪತ್ರೆ|hospital"]
+      a: "ಜಯದೇವ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಮಲಗಿದ್ರು."
+      a_en: "She was lying in Jayadeva hospital."
+    - q: "ಅಜ್ಜಿ ಸುಮಿತ್ರಾ ಶಂಕರ್ ಹತ್ರ ಏನು ಒಪ್ಕೊಂಡ್ರು?"
+      q_en: "What did Ajji admit to Sumitra and Shankar?"
+      keys: ["ತಪ್ಪು|tappu|mistake"]
+      a: "ಹಿರಿಯರೂ ತಪ್ಪು ಮಾಡಿದ್ದೀವಿ ಅಂತ ಒಪ್ಕೊಂಡ್ರು."
+      a_en: "She admitted that elders made mistakes too."
+    - q: "ಮೂರು ತಲೆಮಾರಿನಿಂದ ನೀವು ಏನು ಕಲಿಯಬಹುದು?"
+      q_en: "What can we learn from three generations? (your opinion)"
+      keys: []
+      a: "ಹಿರಿಯರ ಅನುಭವ ಮತ್ತು ಹೊಸ ಯೋಚನೆ ಎರಡೂ ಬೇಕು."
+      a_en: "We need both elders' experience and new thinking."

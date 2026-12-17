@@ -1,0 +1,977 @@
+scenes:
+  s-1:
+    - q: "ಮಹೇಶ ಎಷ್ಟು ವರ್ಷ ಹೋಟೆಲ್ ಸೂಪರ್‌ವೈಸರ್ ಆಗಿದ್ದ?"
+      q_en: "For how many years was Mahesh a hotel supervisor?"
+      keys: ["ಹತ್ತು|10|hattu"]
+      a: "ಹತ್ತು ವರ್ಷ ಸೂಪರ್‌ವೈಸರ್ ಆಗಿದ್ದ."
+      a_en: "He was a supervisor for ten years."
+    - q: "ಕಾವ್ಯ ಏನು ತಯಾರು ಮಾಡಿದ್ಲು?"
+      q_en: "What had Kavya prepared?"
+      keys: ["ಸ್ಪ್ರೆಡ್‌ಶೀಟ್|spreadsheet|ಎಕ್ಸೆಲ್|excel"]
+      a: "ಬಂಡವಾಳದ ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ ತಯಾರು ಮಾಡಿದ್ಲು."
+      a_en: "She prepared a spreadsheet for the capital."
+    - q: "ಕೆಲಸ ಬಿಟ್ಟು ಸ್ವಂತ ವ್ಯಾಪಾರ ಮಾಡೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to leave a job and start your own business? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆದ್ರೆ ಸರಿಯಾಗಿ ಪ್ಲಾನ್ ಮಾಡ್ಬೇಕು."
+      a_en: "Yes, but you must plan properly."
+  s-2:
+    - q: "ಅಮ್ಮನ ಹೆಸರೇನು?"
+      q_en: "What is Amma's name?"
+      keys: ["ಶಾರದಮ್ಮ|sharada"]
+      a: "ಅಮ್ಮನ ಹೆಸರು ಶಾರದಮ್ಮ."
+      a_en: "Her name is Sharadamma."
+    - q: "ಅಮ್ಮನಿಗೆ ಯಾವ ಭಯ ಇತ್ತು?"
+      q_en: "What was Amma afraid of?"
+      keys: ["ನಷ್ಟ|nashta|loss"]
+      a: "ಹೋಟೆಲ್‌ನಲ್ಲಿ ನಷ್ಟ ಆದ್ರೆ ಅಂತ ಭಯ ಇತ್ತು."
+      a_en: "She feared a loss in the hotel."
+    - q: "ಸಂಬಳದ ಕೆಲಸ ಒಳ್ಳೇದಾ, ಸ್ವಂತ ವ್ಯಾಪಾರ ಒಳ್ಳೇದಾ?"
+      q_en: "Is a salaried job or own business better? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಸಂಬಳದ ಕೆಲಸ ಸುರಕ್ಷಿತ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "A salaried job feels safer to me."
+  s-3:
+    - q: "ನಿತಿನ್ ಎಷ್ಟು ಲಕ್ಷ ಹಾಕ್ತೀನಿ ಅಂದ?"
+      q_en: "How many lakh did Nitin offer to put in?"
+      keys: ["ಎಂಟು|8|entu"]
+      a: "ಎಂಟು ಲಕ್ಷ ಹಾಕ್ತೀನಿ ಅಂದ."
+      a_en: "He said he'd put in eight lakh."
+    - q: "ನಿತಿನ್ ಯಾವ ಕೆಲಸ ಮಾಡ್ತಾನೆ?"
+      q_en: "What work does Nitin do?"
+      keys: ["ಐಟಿ|it|ಸಾಫ್ಟ್‌ವೇರ್|software"]
+      a: "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿಯಲ್ಲಿ ಐಟಿ ಕೆಲಸ ಮಾಡ್ತಾನೆ."
+      a_en: "He works in IT in Electronic City."
+    - q: "ಸಂಬಂಧಿಕರ ಜೊತೆ ವ್ಯಾಪಾರ ಮಾಡೋದಕ್ಕೆ ಅಗ್ರಿಮೆಂಟ್ ಬೇಕಾ?"
+      q_en: "Is an agreement needed for business with relatives? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಬರವಣಿಗೆಯಲ್ಲಿ ಇದ್ರೆ ಜಗಳ ಬರಲ್ಲ."
+      a_en: "Yes, if it is in writing there are no fights."
+  s-4:
+    - q: "ಸಿಎ ಹೆಸರೇನು?"
+      q_en: "What is the CA's name?"
+      keys: ["ಭಟ್|bhat"]
+      a: "ಸಿಎ ಭಟ್."
+      a_en: "Mr. Bhat."
+    - q: "ಮೂರು ತರದ ಬಿಸಿನೆಸ್ ಯಾವುವು?"
+      q_en: "What are the three kinds of business?"
+      keys: ["ಪ್ರೊಪ್ರೈಟರ್|proprietor", "ಪಾರ್ಟ್ನರ್|partner", "ಎಲ್‌ಎಲ್‌ಪಿ|llp"]
+      a: "ಪ್ರೊಪ್ರೈಟರ್‌ಶಿಪ್, ಪಾರ್ಟ್ನರ್‌ಶಿಪ್ ಮತ್ತು ಎಲ್‌ಎಲ್‌ಪಿ."
+      a_en: "Proprietorship, partnership and LLP."
+    - q: "ನೀವು ಯಾವ ರೀತಿಯ ಬಿಸಿನೆಸ್ ಆರಿಸ್ತೀರಾ?"
+      q_en: "Which kind would you choose? (your opinion)"
+      keys: []
+      a: "ನಾನು ಪಾರ್ಟ್ನರ್‌ಶಿಪ್ ಆರಿಸ್ತೀನಿ."
+      a_en: "I would choose a partnership."
+  s-5:
+    - q: "ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಯಾವ ಸಾಲದ ಬಗ್ಗೆ ಮಾತಾಡಿದ್ರು?"
+      q_en: "Which loan did they discuss at the bank?"
+      keys: ["ಮುದ್ರಾ|mudra"]
+      a: "ಮುದ್ರಾ ಸಾಲದ ಬಗ್ಗೆ ಮಾತಾಡಿದ್ರು."
+      a_en: "They talked about the MUDRA loan."
+    - q: "ಅವರಿಗೆ ಎಷ್ಟು ಸಾಲ ಬೇಕಾಗಿತ್ತು?"
+      q_en: "How much loan did they need?"
+      keys: ["ಹತ್ತು|10|ಲಕ್ಷ"]
+      a: "ಹತ್ತು ಲಕ್ಷ ಬೇಕಾಗಿತ್ತು."
+      a_en: "They needed ten lakh."
+    - q: "ಸಾಲ ತಗೊಳ್ಳೋದು ನಿಮಗೆ ಭಯನಾ?"
+      q_en: "Does taking a loan scare you? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಭಯ ಇದೆ, ಆದ್ರೆ ಅಗತ್ಯ ಇದ್ರೆ ತಗೊಳ್ತೀನಿ."
+      a_en: "A little, but I'd take one if needed."
+  s-6:
+    - q: "ಬ್ರೋಕರ್ ಹೆಸರೇನು?"
+      q_en: "What is the broker's name?"
+      keys: ["ಪ್ರಕಾಶ್|prakash"]
+      a: "ಬ್ರೋಕರ್ ಹೆಸರು ಪ್ರಕಾಶ್."
+      a_en: "The broker's name is Prakash."
+    - q: "ಮಹೇಶನಿಗೆ ಎಷ್ಟು ಜಾಗ ಬೇಕಿತ್ತು?"
+      q_en: "How much space did Mahesh need?"
+      keys: ["ನಾಲ್ಕುನೂರ|450|ಆರುನೂರ|600|ಚದರ|square"]
+      a: "ನಾನೂರೈವತ್ತರಿಂದ ಆರುನೂರು ಚದರ ಅಡಿ ಬೇಕಿತ್ತು."
+      a_en: "He needed 450 to 600 square feet."
+    - q: "ಅಂಗಡಿಗೆ ಮೇನ್ ರೋಡ್ ಒಳ್ಳೇದಾ, ಒಳಗಿನ ರಸ್ತೆ ಒಳ್ಳೇದಾ?"
+      q_en: "Is a main road or an inner street better for a shop? (your opinion)"
+      keys: []
+      a: "ಮೇನ್ ರೋಡ್ ಒಳ್ಳೇದು, ಆದ್ರೆ ಬಾಡಿಗೆ ಜಾಸ್ತಿ."
+      a_en: "Main road is good, but rent is higher."
+  s-7:
+    - q: "ಮಹೇಶ ಜನರನ್ನ ಹೇಗೆ ಎಣಿಸಿದ?"
+      q_en: "How did Mahesh count the people?"
+      keys: ["ಕೌಂಟರ್|counter|ನೋಟ್‌ಬುಕ್|notebook"]
+      a: "ನೋಟ್‌ಬುಕ್ ಮತ್ತು ಹ್ಯಾಂಡ್ ಕೌಂಟರ್‌ನಲ್ಲಿ ಎಣಿಸಿದ."
+      a_en: "With a notebook and a hand counter."
+    - q: "ಮೇನ್ ರೋಡ್ ಜಾಗದಲ್ಲಿ ಯಾವ ತೊಂದರೆ ಇತ್ತು?"
+      q_en: "What problem did the main-road place have?"
+      keys: ["ಚಿಮಣಿ|chimney|ಪಾರ್ಕಿಂಗ್|parking"]
+      a: "ಚಿಮಣಿ ಹಾಕೋಕೆ ಆಗಲ್ಲ, ಪಾರ್ಕಿಂಗ್ ಇಲ್ಲ."
+      a_en: "No chimney is possible and there is no parking."
+    - q: "ವ್ಯಾಪಾರಕ್ಕೆ ಜಾಗ ಆರಿಸುವಾಗ ಯಾವುದು ಮುಖ್ಯ?"
+      q_en: "What matters when choosing a place for business? (your opinion)"
+      keys: []
+      a: "ಗ್ರಾಹಕರು ಬರೋದು ಮತ್ತು ಬಾಡಿಗೆ ಮುಖ್ಯ."
+      a_en: "Customer footfall and rent are important."
+  s-8:
+    - q: "ಮನೆ ಮಾಲೀಕರ ಹೆಸರೇನು?"
+      q_en: "What is the landlord's name?"
+      keys: ["ವೆಂಕಟೇಶ|venkatesh", "ಮೂರ್ತಿ|murthy"]
+      a: "ವೆಂಕಟೇಶ ಮೂರ್ತಿ."
+      a_en: "Venkatesh Murthy."
+    - q: "ಮಹೇಶ ಯಾವ ಊರಿನವನು?"
+      q_en: "Which town is Mahesh from?"
+      keys: ["ಉಡುಪಿ|udupi"]
+      a: "ಮಹೇಶ ಉಡುಪಿಯವನು."
+      a_en: "Mahesh is from Udupi."
+    - q: "ಮಾಲೀಕರ ಜೊತೆ ಚೌಕಾಸಿ ಮಾಡೋದು ಹೇಗೆ?"
+      q_en: "How would you bargain with a landlord? (your opinion)"
+      keys: []
+      a: "ಮರ್ಯಾದೆಯಿಂದ ಮಾತಾಡ್ತೀನಿ, ಅವರ ಚಿಂತೆ ಕೇಳ್ತೀನಿ."
+      a_en: "I'd talk politely and listen to their worries."
+  s-9:
+    - q: "ಲೀಸ್ ಡ್ರಾಫ್ಟ್‌ನಲ್ಲಿ ಕಾವ್ಯ ಎಷ್ಟು ತಪ್ಪು ಕಂಡುಹಿಡಿದಳು?"
+      q_en: "How many mistakes did Kavya find in the lease draft?"
+      keys: ["ಎರಡು|2|eradu"]
+      a: "ಎರಡು ತಪ್ಪು ಕಂಡುಹಿಡಿದಳು."
+      a_en: "She found two mistakes."
+    - q: "ಲೀಸ್ ಎಲ್ಲಿ ರಿಜಿಸ್ಟರ್ ಮಾಡಿಸಿದ್ರು?"
+      q_en: "Where did they register the lease?"
+      keys: ["ಸಬ್|sub|ರಿಜಿಸ್ಟ್ರಾರ್|registrar"]
+      a: "ಜಯನಗರದ ಸಬ್-ರಿಜಿಸ್ಟ್ರಾರ್ ಆಫೀಸ್‌ನಲ್ಲಿ."
+      a_en: "At the Jayanagar Sub-Registrar office."
+    - q: "ಒಪ್ಪಂದ ಓದದೆ ಸಹಿ ಹಾಕೋದು ಸರಿನಾ?"
+      q_en: "Is it right to sign without reading? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಪೂರ್ತಿ ಓದಿ ಆಮೇಲೆ ಸಹಿ ಹಾಕ್ಬೇಕು."
+      a_en: "No, read fully and then sign."
+  s-10:
+    - q: "ಹೋಟೆಲ್‌ಗೆ ಮಹೇಶ ಏನು ಹೆಸರಿಟ್ಟ?"
+      q_en: "What name did Mahesh give the hotel?"
+      keys: ["ಶಾರದ|sharada|ದರ್ಶಿನಿ|darshini"]
+      a: "ಶಾರದ ದರ್ಶಿನಿ ಅಂತ ಹೆಸರಿಟ್ಟ."
+      a_en: "He named it Sharada Darshini."
+    - q: "ಅಮ್ಮ ಬಾಗಿಲಲ್ಲಿ ಏನು ಬಿಡಿಸಿದ್ರು?"
+      q_en: "What did Amma draw at the threshold?"
+      keys: ["ರಂಗೋಲಿ|rangoli"]
+      a: "ಬಾಗಿಲಲ್ಲಿ ರಂಗೋಲಿ ಬಿಡಿಸಿದ್ರು."
+      a_en: "She drew a rangoli at the threshold."
+    - q: "ಅಂಗಡಿಗೆ ಹೆಸರಿಡುವಾಗ ಯಾವುದು ಮುಖ್ಯ?"
+      q_en: "What matters when naming a shop? (your opinion)"
+      keys: []
+      a: "ಹೆಸರು ಚಿಕ್ಕದಾಗಿ, ಬೇರೆ ಥರ ಇರಬೇಕು."
+      a_en: "The name should be short and different."
+  s-11:
+    - q: "ಈ ಭೇಟಿ ಎಲ್ಲಿ ನಡೀತು?"
+      q_en: "Whose office was the meeting in?"
+      keys: ["ಭಟ್|bhat|ಸಿಎ|ca"]
+      a: "ಸಿಎ ಭಟ್ ಅವರ ಆಫೀಸ್‌ನಲ್ಲಿ."
+      a_en: "In CA Bhat's office."
+    - q: "ಕಾವ್ಯ ದಿನಕ್ಕೆ ಎಷ್ಟು ವ್ಯಾಪಾರ ಅಂದುಕೊಂಡಿದ್ದಳು?"
+      q_en: "What daily sales did Kavya assume?"
+      keys: ["ಮೂವತ್ತು|30|moovattu"]
+      a: "ದಿನಕ್ಕೆ ಮೂವತ್ತು ಸಾವಿರ ಅಂತ ಅಂದುಕೊಂಡಿದ್ದಳು."
+      a_en: "Thirty thousand a day."
+    - q: "ಹೊಸ ವ್ಯಾಪಾರಕ್ಕೆ ಲೈಸೆನ್ಸ್ ಬೇಕು ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Is it right that a new business needs licences? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಆಹಾರದ ವ್ಯಾಪಾರಕ್ಕೆ ಲೈಸೆನ್ಸ್ ಬೇಕೇ ಬೇಕು."
+      a_en: "Yes, food business must have a licence."
+  s-12:
+    - q: "ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ ಜಿಎಸ್‌ಟಿ ಎಷ್ಟು ಪರ್ಸೆಂಟ್?"
+      q_en: "What GST percent for a restaurant?"
+      keys: ["ಐದು|5|aidu"]
+      a: "ಐದು ಪರ್ಸೆಂಟ್."
+      a_en: "Five percent."
+    - q: "ಜಿಎಸ್‌ಟಿ ಎಷ್ಟು ಲಕ್ಷ ದಾಟಿದ್ರೆ ಕಡ್ಡಾಯ?"
+      q_en: "Above how many lakh is GST compulsory?"
+      keys: ["ಇಪ್ಪತ್ತು|20|ippattu"]
+      a: "ವರ್ಷಕ್ಕೆ ಇಪ್ಪತ್ತು ಲಕ್ಷ ದಾಟಿದ್ರೆ."
+      a_en: "If it crosses twenty lakh a year."
+    - q: "ತೆರಿಗೆ ಕಟ್ಟೋದು ಬೇಜಾರಾ?"
+      q_en: "Do you find paying tax annoying? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಬೇಜಾರು, ಆದ್ರೆ ಕಟ್ಟಬೇಕು."
+      a_en: "A little, but one must pay."
+  s-13:
+    - q: "ಜಿಎಸ್‌ಟಿ ನಂಬರ್ ಎಷ್ಟು ದಿನದಲ್ಲಿ ಬಂತು?"
+      q_en: "In how many days did the GST number come?"
+      keys: ["ನಾಲ್ಕು|4|nalku"]
+      a: "ನಾಲ್ಕು ದಿನದಲ್ಲಿ ಬಂತು."
+      a_en: "In four days."
+    - q: "ಶಾಪ್ಸ್ ಅಂಡ್ ಎಸ್ಟಾಬ್ಲಿಷ್‌ಮೆಂಟ್ಸ್ ಯಾವ ಇಲಾಖೆ?"
+      q_en: "Which department handles Shops and Establishments?"
+      keys: ["ಲೇಬರ್|labour|ಕಾರ್ಮಿಕ"]
+      a: "ಲೇಬರ್ ಡಿಪಾರ್ಟ್‌ಮೆಂಟ್."
+      a_en: "The Labour Department."
+    - q: "ಕೆಲಸಗಾರರಿಗೆ ವಾರದ ರಜೆ ಕೊಡೋದು ಮುಖ್ಯಾನಾ?"
+      q_en: "Is a weekly holiday for workers important? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಎಲ್ರಿಗೂ ವಿಶ್ರಾಂತಿ ಬೇಕು."
+      a_en: "Yes, everyone needs rest."
+  s-14:
+    - q: "ಬೋರ್ಡ್‌ನಲ್ಲಿ ಎಷ್ಟು ಪರ್ಸೆಂಟ್ ಕನ್ನಡ ಇರಬೇಕು?"
+      q_en: "How much percent of the board must be Kannada?"
+      keys: ["ಅರವತ್ತು|60|aravattu"]
+      a: "ಮೇಲಿನ ಅರವತ್ತು ಪರ್ಸೆಂಟ್ ಕನ್ನಡ ಇರಬೇಕು."
+      a_en: "The top sixty percent must be Kannada."
+    - q: "ನಿತಿನ್ ಏನು ಬದಲಾಯಿಸಕ್ಕೆ ಹೇಳಿದ?"
+      q_en: "What did Nitin ask to change?"
+      keys: ["ಇಂಗ್ಲಿಷ್|english|ದೊಡ್ಡ"]
+      a: "ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರ ಸ್ವಲ್ಪ ದೊಡ್ಡದು ಮಾಡಕ್ಕೆ ಹೇಳಿದ."
+      a_en: "He asked to make the English a bit bigger."
+    - q: "ಅಂಗಡಿ ಬೋರ್ಡ್‌ನಲ್ಲಿ ಕನ್ನಡ ಕಡ್ಡಾಯ ಆಗಿರೋದು ಸರಿನಾ?"
+      q_en: "Is Kannada on shop boards compulsory, rightly? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಮ್ ಭಾಷೆ ಉಳಿಸಬೇಕು."
+      a_en: "Yes, we must preserve our language."
+  s-15:
+    - q: "ಟ್ರೇಡ್ ಲೈಸೆನ್ಸ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಏನು ತೊಂದರೆ ಇತ್ತು?"
+      q_en: "What was the problem with the trade-licence portal?"
+      keys: ["ಸರ್ವರ್|server|ಮೇಂಟೆನೆನ್ಸ್|maintenance"]
+      a: "ಸರ್ವರ್ ಮೇಂಟೆನೆನ್ಸ್‌ನಲ್ಲಿತ್ತು."
+      a_en: "The server was under maintenance."
+    - q: "ಪೋರ್ಟಲ್ ಎಷ್ಟು ಗಂಟೆಗೆ ತೆರೀತು?"
+      q_en: "At what time did the portal open?"
+      keys: ["ಐದು|5|aidu"]
+      a: "ಬೆಳಿಗ್ಗೆ ಐದೂ ಹತ್ತಕ್ಕೆ ತೆರೀತು."
+      a_en: "It opened at ten past five in the morning."
+    - q: "ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್ ಬಳಸೋದು ಸುಲಭಾನಾ?"
+      q_en: "Is using government portals easy? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕೆಲವೊಮ್ಮೆ ತುಂಬಾ ಕಷ್ಟ."
+      a_en: "No, sometimes it is very hard."
+  s-16:
+    - q: "ಯಾವ ಕೆಟಗರಿಯ ಸಾಲ ಮಂಜೂರು ಆಯ್ತು?"
+      q_en: "Which category of loan was sanctioned?"
+      keys: ["ತರುಣ|tarun"]
+      a: "ತರುಣ ಕೆಟಗರಿ, ಹತ್ತು ಲಕ್ಷ."
+      a_en: "Tarun category, ten lakh."
+    - q: "ಮೊದಲ ಕಂತು ಯಾರಿಗೆ ಹೋಗುತ್ತೆ?"
+      q_en: "To whom does the first instalment go?"
+      keys: ["ಸಪ್ಲೈಯರ್|supplier"]
+      a: "ಮೊದಲ ಆರು ಲಕ್ಷ ನೇರವಾಗಿ ಕಿಚನ್ ಸಪ್ಲೈಯರ್‌ಗೆ ಹೋಗುತ್ತೆ."
+      a_en: "The first six lakh goes straight to the kitchen supplier."
+    - q: "ಸಾಲ ಬೇಗ ಸಿಕ್ಕಿದ್ದಕ್ಕೆ ಕಾರಣ ಏನು?"
+      q_en: "Why do you think the loan came quickly? (your opinion)"
+      keys: []
+      a: "ಫೈಲ್ ಪೂರ್ತಿ ಇತ್ತು, ದಾಖಲೆ ಸರಿ ಇತ್ತು."
+      a_en: "The file was complete and papers were in order."
+  s-17:
+    - q: "ಪರಿಶೀಲನೆಗೆ ಬಂದ ಅಧಿಕಾರಿಯ ಹೆಸರೇನು?"
+      q_en: "What was the inspecting officer's name?"
+      keys: ["ಗೌಡ|gowda"]
+      a: "ಶ್ರೀ ಗೌಡ."
+      a_en: "Mr. Gowda."
+    - q: "ಚಿಮಣಿ ಹೊಗೆ ಎಲ್ಲಿ ಹೋಗುತ್ತೆ?"
+      q_en: "Where will the chimney smoke go?"
+      keys: ["ಟೆರೇಸ್|terrace|ಮೂರು|three|ಅಡಿ|feet"]
+      a: "ಟೆರೇಸ್‌ನಿಂದ ಮೂರು ಅಡಿ ಎತ್ತರಕ್ಕೆ ಹೋಗುತ್ತೆ."
+      a_en: "Three feet above the terrace."
+    - q: "ಅಧಿಕಾರಿಗಳ ಪರಿಶೀಲನೆ ಅಗತ್ಯ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತಾ?"
+      q_en: "Do you think official inspections are necessary? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸುರಕ್ಷತೆಗೆ ಬೇಕು."
+      a_en: "Yes, they are needed for safety."
+  s-18:
+    - q: "ಮೂರ್ತಿಯವರು ಯಾವುದರ ಬಗ್ಗೆ ಭಯಪಟ್ಟರು?"
+      q_en: "What was Mr. Murthy afraid of?"
+      keys: ["ಸಿಲಿಂಡರ್|cylinder|ಗ್ಯಾಸ್|gas|ಬೆಂಕಿ|fire"]
+      a: "ಕೆಳಗೆ ನಾಲ್ಕು ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಇರೋದ್ರ ಬಗ್ಗೆ."
+      a_en: "About four gas cylinders downstairs."
+    - q: "ಮಹೇಶ ಎಷ್ಟು ಅಗ್ನಿಶಾಮಕ ಇಡ್ತಾನೆ?"
+      q_en: "How many fire extinguishers will Mahesh install?"
+      keys: ["ಎರಡು|2|eradu"]
+      a: "ಎರಡು, ಒಂದು ಅಡುಗೆಮನೇಲಿ, ಒಂದು ಕೌಂಟರ್ ಹತ್ರ."
+      a_en: "Two, one in the kitchen, one near the counter."
+    - q: "ಬೆಂಕಿ ಸುರಕ್ಷತೆಗೆ ಬೇರೆ ಏನು ಮಾಡಬಹುದು?"
+      q_en: "What else can be done for fire safety? (your opinion)"
+      keys: []
+      a: "ಸಿಬ್ಬಂದಿಗೆ ಟ್ರೇನಿಂಗ್ ಕೊಡಬಹುದು."
+      a_en: "Staff can be given training."
+  s-19:
+    - q: "ಎಷ್ಟು ಕೊಟೇಶನ್ ಇದ್ವು?"
+      q_en: "How many quotations were there?"
+      keys: ["ಮೂರು|3|mooru"]
+      a: "ಮೂರು ಕೊಟೇಶನ್ ಇದ್ವು."
+      a_en: "There were three."
+    - q: "ಮೂರನೇ ಕೊಟೇಶನ್ ಯಾಕೆ ಬೇಡ?"
+      q_en: "Why was the third quotation rejected?"
+      keys: ["ಸ್ಟೀಲ್|steel|ಗ್ರೇಡ್|grade"]
+      a: "ಸ್ಟೀಲ್ ಗ್ರೇಡ್ ಬರೆದಿರ್ಲಿಲ್ಲ."
+      a_en: "The steel grade was not written."
+    - q: "ಬೆಲೆ ಕಮ್ಮಿ ಇರೋದನ್ನೇ ಆರಿಸಬೇಕಾ?"
+      q_en: "Should one always pick the cheapest? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಗುಣಮಟ್ಟ ಮುಖ್ಯ."
+      a_en: "No, quality matters."
+  s-20:
+    - q: "ಹೋಟೆಲ್‌ಗೆ ಯಾವ ಬಣ್ಣದ ಸಿಲಿಂಡರ್?"
+      q_en: "Which colour cylinder for a hotel?"
+      keys: ["ನೀಲಿ|blue"]
+      a: "ನೀಲಿ ಬಣ್ಣದ, ಹತ್ತೊಂಬತ್ತು ಕಿಲೋ."
+      a_en: "The blue one, nineteen kilos."
+    - q: "ಗ್ಯಾಸ್ ಬೆಲೆ ಎಷ್ಟು?"
+      q_en: "What is the gas price?"
+      keys: ["ಹದಿನೇಳು|1700|ಸಾವಿರ|thousand"]
+      a: "ಹತ್ತೊಂಬತ್ತು ಕಿಲೋಗೆ ಸುಮಾರು ಹದಿನೇಳುನೂರು ರೂಪಾಯಿ."
+      a_en: "About seventeen hundred for nineteen kilos."
+    - q: "ಮನೆ ಸಿಲಿಂಡರ್ ಹೋಟೆಲ್‌ಗೆ ಬಳಸೋದು ಸರಿನಾ?"
+      q_en: "Is using domestic cylinders in a hotel right? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಅದು ಕಾನೂನಿಗೆ ವಿರುದ್ಧ."
+      a_en: "No, it is against the law."
+  s-21:
+    - q: "ಕಾವ್ಯ ಯಾವ ಹೆಸರಿನ ಶೀಟ್ ಮಾಡಿದ್ಲು?"
+      q_en: "What did Kavya call her new sheet?"
+      keys: ["ಪ್ಲೇಟ್|plate|ಕಾಸ್ಟ್|cost"]
+      a: "ಕಾಸ್ಟ್ ಪರ್ ಪ್ಲೇಟ್ ಅಂತ."
+      a_en: "Cost per plate."
+    - q: "ಮಸಾಲೆ ದೋಸೆ ತಯಾರಿಕೆ ವೆಚ್ಚ ಎಷ್ಟು?"
+      q_en: "What is the making cost of a masala dose?"
+      keys: ["ಇಪ್ಪತ್ತೆಂಟು|28"]
+      a: "ಇಪ್ಪತ್ತೆಂಟು ರೂಪಾಯಿ."
+      a_en: "Twenty-eight rupees."
+    - q: "ಮಸಾಲೆ ದೋಸೆಗೆ ಎಷ್ಟು ಬೆಲೆ ಇಡ್ತೀರಾ?"
+      q_en: "What price would you set for a masala dose? (your opinion)"
+      keys: []
+      a: "ನಾನು ಎಂಭತ್ತು ರೂಪಾಯಿ ಇಡ್ತೀನಿ."
+      a_en: "I would set eighty rupees."
+  s-22:
+    - q: "ಮಹೇಶ ಎಷ್ಟು ಹೊತ್ತಿಗೆ ಮಾರ್ಕೆಟ್‌ಗೆ ಹೋದ?"
+      q_en: "At what time did Mahesh go to the market?"
+      keys: ["ನಾಲ್ಕು|4|nalku"]
+      a: "ಬೆಳಿಗ್ಗೆ ನಾಲ್ಕು ಗಂಟೆಗೆ ಹೋದ."
+      a_en: "At four in the morning."
+    - q: "ಮಹೇಶ ಏನು ಕೊಳ್ತಿದ್ದ?"
+      q_en: "What was Mahesh buying?"
+      keys: ["ಈರುಳ್ಳಿ|onion|eerulli"]
+      a: "ಈರುಳ್ಳಿ ಚೀಲ ಕೊಳ್ತಿದ್ದ."
+      a_en: "He was buying a sack of onions."
+    - q: "ಚೌಕಾಸಿ ಮಾಡೋದು ನಿಮಗೆ ಇಷ್ಟಾನಾ?"
+      q_en: "Do you like bargaining? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಂಗೆ ಚೌಕಾಸಿ ಮಾಡೋದು ಇಷ್ಟ."
+      a_en: "Yes, I like bargaining."
+  s-23:
+    - q: "ಅಮ್ಮ ಯಾವ ಬೇಳೆ ಬೇಡ ಅಂದ್ರು?"
+      q_en: "Which dal did Amma reject?"
+      keys: ["ಉದ್ದಿನ|uddina|urad"]
+      a: "ಹಳೇ ಉದ್ದಿನ ಬೇಳೆ ಬೇಡ ಅಂದ್ರು."
+      a_en: "She rejected the old urad dal."
+    - q: "ಮೊದಲ ತಿಂಗಳ ಪೇಮೆಂಟ್ ಹೇಗೆ?"
+      q_en: "How is payment for the first month?"
+      keys: ["ಕ್ರೆಡಿಟ್|credit|ಹದಿನೈದು|15"]
+      a: "ಹದಿನೈದು ದಿನದ ಕ್ರೆಡಿಟ್ ಸಿಗುತ್ತೆ."
+      a_en: "Fifteen days' credit."
+    - q: "ದಿನಸಿ ಕ್ರೆಡಿಟ್ ಮೇಲೆ ತಗೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is buying provisions on credit good? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಕೈಯಲ್ಲಿ ಸ್ವಲ್ಪ ದುಡ್ಡು ಉಳಿಯುತ್ತೆ."
+      a_en: "Yes, a little cash stays in hand."
+  s-24:
+    - q: "ಕಾವ್ಯ ರಾತ್ರಿ ಏನು ಮಾಡ್ತಿದ್ದಳು?"
+      q_en: "What was Kavya doing at night?"
+      keys: ["ಲೆಕ್ಕ|lekka|accounts|ಹಿಸಾಬ್"]
+      a: "ಲೆಕ್ಕ ಮುಗಿಸ್ತಿದ್ದಳು."
+      a_en: "She was finishing the accounts."
+    - q: "ವರ್ಕಿಂಗ್ ಕ್ಯಾಪಿಟಲ್‌ಗೆ ಎಷ್ಟು ಬೇಕು ಅಂದಿದ್ಲು?"
+      q_en: "How much working capital did she say was needed?"
+      keys: ["ಏಳು|7|elu"]
+      a: "ಏಳು ಲಕ್ಷ ಬೇಕು ಅಂದಿದ್ಲು."
+      a_en: "Seven lakh."
+    - q: "ಹಣ ಸಾಕಾಗದಿದ್ರೆ ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What would you do if money is not enough? (your opinion)"
+      keys: []
+      a: "ಖರ್ಚು ಕಡಿಮೆ ಮಾಡ್ತೀನಿ ಅಥವಾ ಸಾಲ ಕೇಳ್ತೀನಿ."
+      a_en: "I would cut costs or ask for a loan."
+  s-25:
+    - q: "ಶಂಕರ ಯಾವ ಊರಿನವನು?"
+      q_en: "Which town is Shankara from?"
+      keys: ["ಕುಂದಾಪುರ|kundapura"]
+      a: "ಶಂಕರ ಕುಂದಾಪುರದವನು."
+      a_en: "Shankara is from Kundapura."
+    - q: "ಶಂಕರ ಯಾವ ಕೆಲಸ ಮಾಡ್ತಾನೆ?"
+      q_en: "What work does Shankara do?"
+      keys: ["ಅಡುಗೆ|aduge|cook|ಭಟ್ಟ"]
+      a: "ಶಂಕರ ಅಡುಗೆ ಭಟ್ಟ."
+      a_en: "He is a cook."
+    - q: "ಬೇರೆ ಊರಿಗೆ ಹೋಗಿ ಕೆಲಸ ಮಾಡೋದು ಕಷ್ಟಾನಾ?"
+      q_en: "Is it hard to work in another town? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಮನೆ ನೆನಪಾಗುತ್ತೆ."
+      a_en: "Yes, you miss home."
+  s-26:
+    - q: "ಬಸವರಾಜ ಎಲ್ಲಿಂದ ಬಂದಿದ್ದಾನೆ?"
+      q_en: "Where has Basavaraj come from?"
+      keys: ["ಬಾಗಲಕೋಟೆ|bagalkot"]
+      a: "ಬಾಗಲಕೋಟೆ ಕಡೆಯಿಂದ ಬಂದಿದ್ದಾನೆ."
+      a_en: "From the Bagalkot side."
+    - q: "ಹಳೇ ಕೆಲಸ ಯಾಕೆ ಬಿಟ್ಟ?"
+      q_en: "Why did he leave his old job?"
+      keys: ["ಸಂಬಳ|sambala|salary|ಕೊಡ"]
+      a: "ಮೂರು ತಿಂಗಳು ಸಂಬಳ ಕೊಡ್ಲಿಲ್ಲ."
+      a_en: "The owner did not pay for three months."
+    - q: "ಕೆಲಸಗಾರರನ್ನ ಆರಿಸುವಾಗ ಯಾವುದು ಮುಖ್ಯ?"
+      q_en: "What matters when hiring workers? (your opinion)"
+      keys: []
+      a: "ಪ್ರಾಮಾಣಿಕತೆ ಮತ್ತು ಕೆಲಸದ ಅನುಭವ ಮುಖ್ಯ."
+      a_en: "Honesty and work experience matter."
+  s-27:
+    - q: "ಶಂಕರ ಏನು ತಿಂದ?"
+      q_en: "What did Shankara eat?"
+      keys: ["ಇಡ್ಲಿ|idli|ಚಟ್ನಿ|chutney"]
+      a: "ಇಡ್ಲಿ ಮತ್ತು ತೆಂಗಿನಕಾಯಿ ಚಟ್ನಿ ತಿಂದ."
+      a_en: "He ate idli and coconut chutney."
+    - q: "ಮನೇಲಿ ತುಪ್ಪ, ಅಂಗಡೀಲಿ ಏನು ಬಳಸ್ತಾರೆ?"
+      q_en: "At home ghee; what at the shop?"
+      keys: ["ಎಣ್ಣೆ|enne|oil"]
+      a: "ಅಂಗಡೀಲಿ ಎಣ್ಣೆ ಬಳಸ್ತಾರೆ."
+      a_en: "At the shop they use oil."
+    - q: "ಅಮ್ಮನ ಚಟ್ನಿ ರುಚಿ ಹೇಗಿತ್ತು ಅಂತ ನೀವು ಊಹಿಸ್ತೀರಾ?"
+      q_en: "What do you imagine Amma's chutney tastes like? (your opinion)"
+      keys: []
+      a: "ತುಂಬಾ ರುಚಿಯಾಗಿರುತ್ತೆ ಅನ್ನಿಸುತ್ತೆ."
+      a_en: "I think it must be very tasty."
+  s-28:
+    - q: "ನಿಯಮಗಳ ಪಟ್ಟಿ ಯಾವ ಭಾಷೆಯಲ್ಲಿತ್ತು?"
+      q_en: "In which language was the rules chart?"
+      keys: ["ಕನ್ನಡ|kannada"]
+      a: "ಕನ್ನಡದಲ್ಲಿತ್ತು."
+      a_en: "It was in Kannada."
+    - q: "ಅನಾರೋಗ್ಯಕ್ಕೆ ತಿಂಗಳಿಗೆ ಎಷ್ಟು ದಿನ ರಜೆ?"
+      q_en: "How many sick days a month?"
+      keys: ["ಎರಡು|2|eradu"]
+      a: "ತಿಂಗಳಿಗೆ ಎರಡು ದಿನ, ಸಂಬಳ ಕಟ್ ಇಲ್ಲ."
+      a_en: "Two days a month with no pay cut."
+    - q: "ಕೈ ತೊಳೆಯೋದು ಅಡುಗೆಮನೇಲಿ ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is hand washing important in a kitchen? (your opinion)"
+      keys: []
+      a: "ಯಾಕಂದ್ರೆ ಆಹಾರ ಶುದ್ಧವಾಗಿರಬೇಕು."
+      a_en: "Because food must be clean."
+  s-29:
+    - q: "ಮೊದಲ ಇಡ್ಲಿ ಯಾರಿಗೆ?"
+      q_en: "Who gets the first idli?"
+      keys: ["ದೇವರು|devaru|god|ನೈವೇದ್ಯ"]
+      a: "ಮೊದಲ ಇಡ್ಲಿ ದೇವರಿಗೆ ನೈವೇದ್ಯ."
+      a_en: "The first idli is an offering to God."
+    - q: "ಮೊದಲ ವ್ಯಾಪಾರ ಯಾರು ಮಾಡಿದ್ರು?"
+      q_en: "Who made the first purchase?"
+      keys: ["ಮೂರ್ತಿ|murthy|ಮಾಲೀಕ|landlord"]
+      a: "ಮನೆ ಮಾಲೀಕ ಮೂರ್ತಿಯವರು."
+      a_en: "The landlord, Mr. Murthy."
+    - q: "ಹೊಸ ಅಂಗಡಿ ತೆರೆಯುವ ದಿನ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What would you do on a new shop's opening day? (your opinion)"
+      keys: []
+      a: "ಪೂಜೆ ಮಾಡಿ ಎಲ್ರಿಗೂ ಸಿಹಿ ಹಂಚ್ತೀನಿ."
+      a_en: "I would do a puja and share sweets."
+  s-30:
+    - q: "ಗ್ರಾಹಕರ ಟೋಕನ್ ನಂಬರ್ ಎಷ್ಟು?"
+      q_en: "What was the customer's token number?"
+      keys: ["ನಲವತ್ತೆರಡು|42"]
+      a: "ನಲವತ್ತೆರಡು."
+      a_en: "Forty-two."
+    - q: "ಮಹೇಶ ಗ್ರಾಹಕರಿಗೆ ಏನು ಅಂದ?"
+      q_en: "What did Mahesh say to the customer?"
+      keys: ["ಕ್ಷಮಿಸಿ|ಸಾರಿ|sorry|ತಪ್ಪು"]
+      a: "ಇದು ನಮ್ ತಪ್ಪು, ಕ್ಷಮಿಸಿ ಅಂದ."
+      a_en: "He said it is our fault, sorry."
+    - q: "ಹೋಟೆಲ್‌ನಲ್ಲಿ ಕಾಯೋದು ನಿಮಗೆ ಇಷ್ಟಾನಾ?"
+      q_en: "Do you mind waiting in a restaurant? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಹದಿನೈದು ನಿಮಿಷಕ್ಕಿಂತ ಹೆಚ್ಚು ಕಾಯಲ್ಲ."
+      a_en: "I do mind; I won't wait over fifteen minutes."
+  s-31:
+    - q: "ಹಿರಿಯ ಮಹಿಳೆ ಯಾವುದರ ಬಗ್ಗೆ ದೂರಿದ್ರು?"
+      q_en: "What did the elderly woman complain about?"
+      keys: ["ಸಾಂಬಾರ್|sambar|ತಣ್ಣ|cold"]
+      a: "ಸಾಂಬಾರ್ ತಣ್ಣಗಿತ್ತು ಅಂತ ದೂರಿದ್ರು."
+      a_en: "She complained the sambar was cold."
+    - q: "ಅವರು ಎಷ್ಟು ವರ್ಷದಿಂದ ಆ ರಸ್ತೇಲಿ ನಡೀತಿದಾರೆ?"
+      q_en: "Since how many years has she walked on that road?"
+      keys: ["ಮೂವತ್ತು|30"]
+      a: "ಮೂವತ್ತು ವರ್ಷದಿಂದ."
+      a_en: "Thirty years."
+    - q: "ಗ್ರಾಹಕರ ದೂರು ಕೇಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is listening to customer complaints good? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅದ್ರಿಂದ ನಾವು ಸುಧಾರಿಸಬಹುದು."
+      a_en: "Yes, we can improve from it."
+  s-32:
+    - q: "ಕ್ಯಾಷಿಯರ್ ಲತಾ ಒಟ್ಟು ಎಷ್ಟು ವ್ಯಾಪಾರ ಅಂದ್ಲು?"
+      q_en: "What total sales did cashier Latha report?"
+      keys: ["ಇಪ್ಪತ್ತೊಂದು|21|ಸಾವಿರ"]
+      a: "ಇಪ್ಪತ್ತೊಂದು ಸಾವಿರದ ನಾನೂರು ರೂಪಾಯಿ."
+      a_en: "Twenty-one thousand four hundred rupees."
+    - q: "ಚಿಲ್ಲರೆ ಇಲ್ಲದವರಿಗೆ ಲತಾ ಏನು ಮಾಡಿದ್ಲು?"
+      q_en: "What did Latha do for customers without change?"
+      keys: ["ಫೋನ್|phone|ನಂಬರ್|number|ನಂಬಿಕೆ|trust"]
+      a: "ಫೋನ್ ನಂಬರ್ ಬರೆದುಕೊಂಡು ತಿನ್ನಕ್ಕೆ ಬಿಟ್ಲು."
+      a_en: "She noted their phone numbers and let them eat."
+    - q: "ಯುಪಿಐ ಪೇಮೆಂಟ್ ನಿಮಗೆ ಇಷ್ಟಾನಾ?"
+      q_en: "Do you like UPI payments? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಚಿಲ್ಲರೆ ತೊಂದರೆ ಇರಲ್ಲ."
+      a_en: "Yes, no change problems."
+  s-33:
+    - q: "ಸ್ಯಾಮ್ ಬೆಳಿಗ್ಗೆ ಏನು ಮಾಡ್ಕೊಂಡು ಬರ್ತಾನೆ?"
+      q_en: "How does Sam arrive each morning?"
+      keys: ["ರನ್ನಿಂಗ್|running|ಓಡ"]
+      a: "ರನ್ನಿಂಗ್ ಬಟ್ಟೆಯಲ್ಲಿ ಬರ್ತಾನೆ."
+      a_en: "He comes in running clothes."
+    - q: "ಸ್ಯಾಮ್ ಕಾಫಿ ಹೇಗೆ ಕೇಳಿದ?"
+      q_en: "How did Sam order his coffee?"
+      keys: ["ಸ್ಟ್ರಾಂಗ್|strong|ಸಕ್ಕರೆ|sugar|ಕಮ್ಮಿ"]
+      a: "ಸ್ಟ್ರಾಂಗ್ ಕಾಫಿ, ಸಕ್ಕರೆ ಕಮ್ಮಿ."
+      a_en: "Strong coffee, less sugar."
+    - q: "ನಿಮಗೆ ಬೆಳಿಗ್ಗೆ ತಿಂಡಿಗೆ ಏನು ಇಷ್ಟ?"
+      q_en: "What do you like for breakfast? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಇಡ್ಲಿ ವಡೆ ಇಷ್ಟ."
+      a_en: "I like idli-vada."
+  s-34:
+    - q: "ಫೆಬ್ರವರಿ ಒಟ್ಟು ವ್ಯಾಪಾರ ಎಷ್ಟು?"
+      q_en: "What were February's total takings?"
+      keys: ["ಐದು ಲಕ್ಷ|5|ಲಕ್ಷ"]
+      a: "ಐದು ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು."
+      a_en: "More than five lakh."
+    - q: "ಮೊದಲ ತಿಂಗಳು ಲಾಭ ಆಯ್ತಾ, ನಷ್ಟ ಆಯ್ತಾ?"
+      q_en: "Was the first month a profit or loss?"
+      keys: ["ನಷ್ಟ|nashta|loss|ಎರಡು ಸಾವಿರ"]
+      a: "ಎರಡು ಸಾವಿರ ರೂಪಾಯಿ ನಷ್ಟ ಆಯ್ತು."
+      a_en: "A loss of two thousand rupees."
+    - q: "ಮೊದಲ ತಿಂಗಳು ನಷ್ಟ ಆದ್ರೆ ನೀವು ಹೆದರ್ತೀರಾ?"
+      q_en: "Would you be scared by a first-month loss? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಶುರುವಲ್ಲಿ ಹಾಗೇ ಆಗುತ್ತೆ."
+      a_en: "No, it happens at the start."
+  s-35:
+    - q: "ಅಶೋಕ ಯಾವ ಕೆಟ್ಟ ಸುದ್ದಿ ತಂದ?"
+      q_en: "What bad news did Ashok bring?"
+      keys: ["ಸಿಲಿಂಡರ್|cylinder|ಸಪ್ಲೈ|supply|ಗ್ಯಾಸ್"]
+      a: "ಕಮರ್ಷಿಯಲ್ ಸಿಲಿಂಡರ್ ಸಪ್ಲೈ ನಿಂತಿದೆ ಅಂದ."
+      a_en: "He said commercial cylinder supply has stopped."
+    - q: "ಇರೋ ಗ್ಯಾಸ್ ಎಷ್ಟು ದಿನ ಬರುತ್ತೆ?"
+      q_en: "How many days will the gas last?"
+      keys: ["ಎರಡು|2|eradu"]
+      a: "ಸುಮಾರು ಎರಡು ದಿನ ಬರುತ್ತೆ."
+      a_en: "About two days."
+    - q: "ಗ್ಯಾಸ್ ಇಲ್ಲದಿದ್ರೆ ಹೋಟೆಲ್ ಏನು ಮಾಡಬೇಕು?"
+      q_en: "What should a hotel do without gas? (your opinion)"
+      keys: []
+      a: "ಬೇರೆ ವ್ಯವಸ್ಥೆ ಹುಡುಕಬೇಕು, ಉದಾಹರಣೆಗೆ ಇಂಡಕ್ಷನ್."
+      a_en: "Find another arrangement, for example induction."
+  s-36:
+    - q: "ರಮೇಶ ಒಂದು ಸಿಲಿಂಡರ್‌ಗೆ ಎಷ್ಟು ಹೇಳಿದ?"
+      q_en: "What price did Ramesh quote for a cylinder?"
+      keys: ["ನಾಲ್ಕೂವರೆ|4500|ನಾಲ್ಕು"]
+      a: "ನಾಲ್ಕೂವರೆ ಸಾವಿರ ರೂಪಾಯಿ."
+      a_en: "Four and a half thousand rupees."
+    - q: "ಮಹೇಶ ಆ ಆಫರ್ ಒಪ್ಪಿದ್ನಾ?"
+      q_en: "Did Mahesh accept the offer?"
+      keys: ["ಇಲ್ಲ|illa|no"]
+      a: "ಇಲ್ಲ, ಒಪ್ಪಲಿಲ್ಲ."
+      a_en: "No, he did not."
+    - q: "ಕಾನೂನು ಬಾಹಿರ ದಾರಿ ಯಾವಾಗ್ಲೂ ತಪ್ಪಾ?"
+      q_en: "Is an illegal shortcut always wrong? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಅದ್ರಿಂದ ದೊಡ್ಡ ತೊಂದರೆ ಬರುತ್ತೆ."
+      a_en: "Yes, it brings big trouble."
+  s-37:
+    - q: "ಶಂಕರ ಏನು ಸಲಹೆ ಕೊಟ್ಟ?"
+      q_en: "What did Shankara suggest?"
+      keys: ["ಸೌದೆ|firewood|ಕಟ್ಟಿಗೆ"]
+      a: "ಸೌದೆ ಒಲೆ ಬಳಸಬಹುದು ಅಂದ."
+      a_en: "He suggested a firewood stove."
+    - q: "ನಿತಿನ್ ಏನು ಬಾಡಿಗೆಗೆ ತಗೊಳ್ಳೋಣ ಅಂದ?"
+      q_en: "What did Nitin suggest renting?"
+      keys: ["ಇಂಡಕ್ಷನ್|induction"]
+      a: "ಇಂಡಕ್ಷನ್ ಯೂನಿಟ್ ಬಾಡಿಗೆಗೆ ತಗೊಳ್ಳೋಣ ಅಂದ."
+      a_en: "He said rent induction units."
+    - q: "ನೀವು ಅಡುಗೆಗೆ ಗ್ಯಾಸ್ ಬಳಸ್ತೀರಾ, ಇಂಡಕ್ಷನ್ ಬಳಸ್ತೀರಾ?"
+      q_en: "Do you cook with gas or induction? (your opinion)"
+      keys: []
+      a: "ನಾವು ಗ್ಯಾಸ್ ಬಳಸ್ತೀವಿ."
+      a_en: "We use gas."
+  s-38:
+    - q: "ಬೋರ್ಡ್‌ನಲ್ಲಿ ಎಷ್ಟು ಐಟಂ ಇತ್ತು?"
+      q_en: "How many items were on the board?"
+      keys: ["ಐದು|5|aidu"]
+      a: "ಐದೇ ಐಟಂ ಇತ್ತು."
+      a_en: "Only five items."
+    - q: "ಸರ್ಕಾರ ಎಷ್ಟು ಪರ್ಸೆಂಟ್ ಕೋಟಾ ಕೊಟ್ಟಿದೆ?"
+      q_en: "What percent quota did the government give?"
+      keys: ["ಇಪ್ಪತ್ತು|20|ippattu"]
+      a: "ಇಪ್ಪತ್ತು ಪರ್ಸೆಂಟ್ ಕೋಟಾ."
+      a_en: "A twenty percent quota."
+    - q: "ದೋಸೆ ಇಲ್ಲ ಅಂದ್ರೆ ನೀವು ಬೇರೆ ಹೋಟೆಲ್‌ಗೆ ಹೋಗ್ತೀರಾ?"
+      q_en: "If there's no dosa, would you go elsewhere? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಕಾರಣ ಗೊತ್ತಾದ್ರೆ ಇಡ್ಲಿ ತಿಂತೀನಿ."
+      a_en: "No, if I know the reason I'll eat idli."
+  s-39:
+    - q: "ಮಹೇಶ ಯಾರನ್ನೂ ಕೆಲಸದಿಂದ ತೆಗೀತೀನಿ ಅಂತ ಹೇಳಿದ್ನಾ?"
+      q_en: "Did Mahesh say he would remove anyone from the job?"
+      keys: ["ಇಲ್ಲ|illa|no|ಯಾರನ್ನೂ"]
+      a: "ಇಲ್ಲ, ಯಾರನ್ನೂ ಮನೆಗೆ ಕಳಿಸಲ್ಲ ಅಂದ."
+      a_en: "No, he said he'd send nobody home."
+    - q: "ಶಂಕರ ಏನು ಸಹಾಯ ಮಾಡಿದ?"
+      q_en: "What help did Shankara offer?"
+      keys: ["ಹತ್ತು ಸಾವಿರ|10000|ಸಾಲ|loan|ಸಂಬಳ"]
+      a: "ತನ್ನ ಸಂಬಳದಲ್ಲಿ ಹತ್ತು ಸಾವಿರ ಸಾಲ ಅಂತ ಇಡಿ ಅಂದ."
+      a_en: "He offered to keep ten thousand of his salary as a loan."
+    - q: "ಕಷ್ಟದಲ್ಲಿ ಮಾಲೀಕ ಕೆಲಸಗಾರರನ್ನ ಬಿಡಬಾರದು ಅನ್ನೋದು ಸರಿನಾ?"
+      q_en: "Should an owner not drop workers in hard times? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಎಲ್ರೂ ಒಂದು ಕುಟುಂಬ ಇದ್ದ ಹಾಗೆ."
+      a_en: "Yes, everyone is like one family."
+  s-40:
+    - q: "ಮಹೇಶ ರಾತ್ರಿ ಎರಡಕ್ಕೆ ಯಾಕೆ ಎಚ್ಚರ ಇದ್ದ?"
+      q_en: "Why was Mahesh awake at two in the night?"
+      keys: ["ನಿದ್ದೆ|ಚಿಂತೆ|worry|sleep|ಭಯ"]
+      a: "ಚಿಂತೆಯಿಂದ ನಿದ್ದೆ ಬರ್ತಿರ್ಲಿಲ್ಲ."
+      a_en: "He couldn't sleep out of worry."
+    - q: "ಕಾವ್ಯ ಏನು ಮಾಡಿದ್ದಳು?"
+      q_en: "What had Kavya made?"
+      keys: ["ಶೀಟ್|sheet|ಮೂರು|scenario|ಸನ್ನಿವೇಶ"]
+      a: "ಮೂರು ಸನ್ನಿವೇಶದ ಒಂದು ಶೀಟ್ ಮಾಡಿದ್ದಳು."
+      a_en: "A sheet with three scenarios."
+    - q: "ಚಿಂತೆ ಇದ್ದಾಗ ನಿದ್ದೆ ಬರದಿದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do when worry keeps you awake? (your opinion)"
+      keys: []
+      a: "ನಾನು ಹಾಲು ಕುಡಿತೀನಿ ಅಥವಾ ಪುಸ್ತಕ ಓದ್ತೀನಿ."
+      a_en: "I drink milk or read a book."
+  s-41:
+    - q: "ಮಾರ್ಚ್ ತಿಂಗಳಲ್ಲಿ ಎಷ್ಟು ನಷ್ಟ ಆಯ್ತು?"
+      q_en: "How much loss in March?"
+      keys: ["ಅರವತ್ತೆಂಟು|68"]
+      a: "ಅರವತ್ತೆಂಟು ಸಾವಿರ ನಷ್ಟ ಆಯ್ತು."
+      a_en: "A loss of sixty-eight thousand."
+    - q: "ನಿತಿನ್ ಏನು ಕೊಡ್ತೀನಿ ಅಂದ?"
+      q_en: "What did Nitin offer?"
+      keys: ["ಎರಡು ಲಕ್ಷ|2|ಸಾಲ|loan"]
+      a: "ಇನ್ನೂ ಎರಡು ಲಕ್ಷ ಸಾಲ ಕೊಡ್ತೀನಿ ಅಂದ."
+      a_en: "He offered two lakh more as a loan."
+    - q: "ಸಂಬಂಧಿಕರಿಂದ ಸಾಲ ತಗೊಳ್ಳೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good to borrow from relatives? (your opinion)"
+      keys: []
+      a: "ಬರವಣಿಗೆ ಇದ್ರೆ ಒಳ್ಳೇದು."
+      a_en: "It's fine if it's in writing."
+  s-42:
+    - q: "ಕಮರ್ಷಿಯಲ್ ಸಿಲಿಂಡರ್ ಬೆಲೆ ಈಗ ಎಷ್ಟು?"
+      q_en: "What is a commercial cylinder's price now?"
+      keys: ["ಒಂಬೈನೂರ|993"]
+      a: "ಒಂಬೈನೂರ ತೊಂಬತ್ತಮೂರು ರೂಪಾಯಿ ಜಾಸ್ತಿ ಆಯ್ತು."
+      a_en: "It rose by nine hundred ninety-three rupees."
+    - q: "ದೇವ್ ಅಮ್ಮನಿಗೆ ಏನು ತಂದ?"
+      q_en: "What did Dev bring for Amma?"
+      keys: ["ಚಹಾ|ಟೀ|tea|ಅಸ್ಸಾಂ|assam"]
+      a: "ಅಸ್ಸಾಂ ಟೀ ಎರಡು ಕಿಲೋ ತಂದ."
+      a_en: "He brought two kilos of Assam tea."
+    - q: "ಬೆಲೆ ಜಾಸ್ತಿ ಆದ್ರೂ ಗ್ಯಾಸ್ ಯಾಕೆ ತಗೊಂಡ?"
+      q_en: "Why buy gas even when expensive? (your opinion)"
+      keys: []
+      a: "ಗ್ಯಾಸ್ ಇಲ್ಲದ ದಿನಕ್ಕಿಂತ ದುಬಾರಿ ಗ್ಯಾಸ್ ವಾಸಿ."
+      a_en: "Expensive gas beats days without gas."
+  s-43:
+    - q: "ಹೊಸ ಆದೇಶ ಯಾವ ದಿನಾಂಕದ್ದು?"
+      q_en: "What date is the new order?"
+      keys: ["ಇಪ್ಪತ್ತೆರಡು|22"]
+      a: "ಮೇ ಇಪ್ಪತ್ತೆರಡರ ಆದೇಶ."
+      a_en: "The order of 22 May."
+    - q: "ಹೊಸ ಆದೇಶದಲ್ಲಿ ಏನು ಬದಲಾಯ್ತು?"
+      q_en: "What changed in the new order?"
+      keys: ["ಕನಿಷ್ಠ|minimum|ವೇತನ|wage|ಸಂಬಳ"]
+      a: "ಕನಿಷ್ಠ ವೇತನ ಜಾಸ್ತಿ ಆಯ್ತು."
+      a_en: "The minimum wage went up."
+    - q: "ಕನಿಷ್ಠ ವೇತನ ಜಾಸ್ತಿ ಆಗೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is a higher minimum wage good? (your opinion)"
+      keys: []
+      a: "ಕೆಲಸಗಾರರಿಗೆ ಒಳ್ಳೇದು, ಆದ್ರೆ ಮಾಲೀಕರಿಗೆ ಹೊರೆ."
+      a_en: "Good for workers, a burden for owners."
+  s-44:
+    - q: "ಲತಾ ಯಾವ ವರ್ಗಕ್ಕೆ ಬರ್ತಾಳೆ ಅಂತ ಭಟ್ ಹೇಳಿದ್ರು?"
+      q_en: "Which category did Bhat say Latha falls in?"
+      keys: ["ಸೆಮಿ|semi|ಅರೆ"]
+      a: "ಸೆಮಿ-ಸ್ಕಿಲ್ಡ್ ವರ್ಗಕ್ಕೆ ಬರ್ತಾಳೆ ಅಂದ್ರು."
+      a_en: "He said semi-skilled."
+    - q: "ಮಹೇಶ ಊಟ ವಸತಿ ಹಣ ಕಟ್ ಮಾಡ್ತಾನಾ?"
+      q_en: "Will Mahesh deduct food and lodging cost?"
+      keys: ["ಇಲ್ಲ|illa|no"]
+      a: "ಇಲ್ಲ, ಕಟ್ ಮಾಡಲ್ಲ."
+      a_en: "No, he will not deduct."
+    - q: "ಕೆಲಸಗಾರರಿಗೆ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಲೆಟರ್ ಕೊಡೋದು ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is an appointment letter important? (your opinion)"
+      keys: []
+      a: "ಯಾಕಂದ್ರೆ ಇಬ್ಬರಿಗೂ ನಿಯಮ ಸ್ಪಷ್ಟವಾಗಿರುತ್ತೆ."
+      a_en: "Because rules are clear to both."
+  s-45:
+    - q: "ಜೂನ್‌ನಿಂದ ಬಸವರಾಜನಿಗೆ ಎಷ್ಟು ಸಂಬಳ?"
+      q_en: "What salary for Basavaraj from June?"
+      keys: ["ಇಪ್ಪತ್ಮೂರು|23|ಸಾವಿರ"]
+      a: "ಇಪ್ಪತ್ಮೂರು ಸಾವಿರದ ಮುನ್ನೂರು ರೂಪಾಯಿ."
+      a_en: "Twenty-three thousand three hundred rupees."
+    - q: "ಲತಾ ಏನು ಕೇಳಿದ್ಲು?"
+      q_en: "What did Latha ask?"
+      keys: ["ಕೆಲಸ|ತೆಗೆ|ಕಡಿಮೆ|reduce|sack"]
+      a: "ಬೇರೆ ಕಡೆ ಕೆಲಸಗಾರರನ್ನ ಕಡಿಮೆ ಮಾಡ್ತಿದಾರಲ್ಲ, ನಮಗೂ ಹಾಗೆ ಆಗುತ್ತಾ ಅಂತ."
+      a_en: "She asked whether staff would be cut here too, as elsewhere."
+    - q: "ಮಾಲೀಕ ಲೆಕ್ಕ ಕೆಲಸಗಾರರಿಗೆ ತೋರಿಸೋದು ಒಳ್ಳೇದಾ?"
+      q_en: "Is it good for an owner to show accounts to staff? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ನಂಬಿಕೆ ಹೆಚ್ಚುತ್ತೆ."
+      a_en: "Yes, trust grows."
+  s-46:
+    - q: "ಇಡ್ಲಿ ಬೆಲೆ ಎಷ್ಟಿತ್ತು?"
+      q_en: "What was the idli price?"
+      keys: ["ನಲವತ್ತು|40"]
+      a: "ಇಡ್ಲಿ ಬೆಲೆ ನಲವತ್ತು ರೂಪಾಯಿ."
+      a_en: "The idli price was forty rupees."
+    - q: "ಒಂದು ಬಿಲ್‌ಗೆ ಸರಾಸರಿ ಎಷ್ಟು ಜಾಸ್ತಿ ಮಾಡಬೇಕು ಅಂತ ಕಾವ್ಯ ಹೇಳಿದ್ಲು?"
+      q_en: "How much extra per bill did Kavya suggest?"
+      keys: ["ಎಂಟು|8|entu"]
+      a: "ಬಿಲ್‌ಗೆ ಸರಾಸರಿ ಎಂಟು ರೂಪಾಯಿ ಜಾಸ್ತಿ."
+      a_en: "Eight rupees more per bill on average."
+    - q: "ಇಡ್ಲಿ ಬೆಲೆ ಜಾಸ್ತಿ ಮಾಡಬೇಕಾ, ಬೇಡವಾ?"
+      q_en: "Should the idli price be raised or not? (your opinion)"
+      keys: []
+      a: "ಬೇಡ, ಇಡ್ಲಿ ಬೆಲೆ ಹಾಗೇ ಇರಲಿ, ದೋಸೆ ಮಾತ್ರ ಜಾಸ್ತಿ ಮಾಡಿ."
+      a_en: "No, keep idli as is; raise only dosa."
+  s-47:
+    - q: "ಮಸಾಲೆ ದೋಸೆ ಹೊಸ ಬೆಲೆ ಎಷ್ಟು?"
+      q_en: "What is the new price of masala dose?"
+      keys: ["ತೊಂಬತ್ತು|90"]
+      a: "ತೊಂಬತ್ತು ರೂಪಾಯಿ."
+      a_en: "Ninety rupees."
+    - q: "ಯುವತಿ ಏನು ಸಲಹೆ ಕೊಟ್ಟಳು?"
+      q_en: "What did the young woman suggest?"
+      keys: ["ಸ್ವಿಗ್ಗಿ|swiggy|ಜೊಮ್ಯಾಟೊ|zomato"]
+      a: "ಸ್ವಿಗ್ಗಿ ಜೊಮ್ಯಾಟೊದಲ್ಲಿ ಯಾಕಿಲ್ಲ ಅಂದ್ಲು."
+      a_en: "She asked why they are not on Swiggy or Zomato."
+    - q: "ಬೆಲೆ ಜಾಸ್ತಿ ಆದ್ರೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do when prices rise? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ಬೇಜಾರು, ಆದ್ರೆ ಅದೇ ಹೋಟೆಲ್‌ಗೆ ಹೋಗ್ತೀನಿ."
+      a_en: "A bit upset, but I'd still go there."
+  s-48:
+    - q: "ರೋಹಿತ್ ಯಾವ ಕಂಪನಿಯಿಂದ ಬಂದಿದ್ದ?"
+      q_en: "What kind of company did Rohit come from?"
+      keys: ["ಫುಡ್|food|ಡೆಲಿವರಿ|delivery|ಆ್ಯಪ್|app"]
+      a: "ಫುಡ್ ಡೆಲಿವರಿ ಆ್ಯಪ್ ಕಂಪನಿಯಿಂದ ಬಂದಿದ್ದ."
+      a_en: "From a food-delivery app company."
+    - q: "ಮಹೇಶ ಮೊದಲು ಏನು ಕೇಳಿದ?"
+      q_en: "What did Mahesh ask first?"
+      keys: ["ಕಮಿಷನ್|commission"]
+      a: "ಮೊದಲು ಕಮಿಷನ್ ಎಷ್ಟು ಅಂತ ಕೇಳಿದ."
+      a_en: "He asked what the commission is first."
+    - q: "ಹೋಟೆಲ್‌ಗೆ ಆನ್‌ಲೈನ್ ಡೆಲಿವರಿ ಒಳ್ಳೇದಾ?"
+      q_en: "Is online delivery good for a restaurant? (your opinion)"
+      keys: []
+      a: "ಕಮಿಷನ್ ಕಮ್ಮಿ ಇದ್ರೆ ಒಳ್ಳೇದು."
+      a_en: "Good if the commission is low."
+  s-49:
+    - q: "ಅವರು ಏನು ನಿರ್ಧಾರ ಮಾಡಿದ್ರು?"
+      q_en: "What did they decide?"
+      keys: ["ಆ್ಯಪ್|app|ಇಲ್ಲ|no|ವಾಟ್ಸಾಪ್|whatsapp"]
+      a: "ಸದ್ಯಕ್ಕೆ ಆ್ಯಪ್ ಬೇಡ, ಸ್ವಂತ ವಾಟ್ಸಾಪ್ ನಂಬರ್ ಮಾಡೋದು."
+      a_en: "No apps for now; their own WhatsApp number."
+    - q: "ಜೂನ್‌ನಲ್ಲಿ ಎಷ್ಟು ಲಾಭ ಆಯ್ತು?"
+      q_en: "How much profit in June?"
+      keys: ["ಇಪ್ಪತ್ತೆರಡು|22"]
+      a: "ಇಪ್ಪತ್ತೆರಡು ಸಾವಿರ ಲಾಭ ಆಯ್ತು."
+      a_en: "Twenty-two thousand profit."
+    - q: "ಆಹಾರ ನೀವೇ ಬಡಿಸೋದು ಒಳ್ಳೇದಾ, ಆ್ಯಪ್ ಮೂಲಕ ಒಳ್ಳೇದಾ?"
+      q_en: "Better serve food yourself or via apps? (your opinion)"
+      keys: []
+      a: "ನಂಗೆ ಹೋಟೆಲ್‌ನಲ್ಲೇ ತಿನ್ನೋದು ಇಷ್ಟ."
+      a_en: "I like eating at the restaurant."
+  s-50:
+    - q: "ಗೌಡರು ಯಾವ ಇಲಾಖೆಯವರು?"
+      q_en: "Which department is Mr. Gowda from?"
+      keys: ["ಹೆಲ್ತ್|health|ಆರೋಗ್ಯ|ಜಿಬಿಎ|gba"]
+      a: "ಜಿಬಿಎ ಹೆಲ್ತ್ ಡಿಪಾರ್ಟ್‌ಮೆಂಟ್."
+      a_en: "The GBA health department."
+    - q: "ಸಿಬ್ಬಂದಿಯ ಮೆಡಿಕಲ್ ಸರ್ಟಿಫಿಕೇಟ್ ಎಷ್ಟು ಇದೆ?"
+      q_en: "How many staff medical certificates exist?"
+      keys: ["ಐದು|5|aidu"]
+      a: "ಎಲ್ಲಾ ಐದು ಜನರದ್ದು ಇದೆ."
+      a_en: "All five."
+    - q: "ಸರ್ಪ್ರೈಸ್ ಇನ್ಸ್‌ಪೆಕ್ಷನ್ ಒಳ್ಳೇದಾ?"
+      q_en: "Are surprise inspections good? (your opinion)"
+      keys: []
+      a: "ಹೌದು, ಸ್ವಚ್ಛತೆ ಯಾವಾಗ್ಲೂ ಇರುತ್ತೆ."
+      a_en: "Yes, cleanliness is always maintained."
+  s-51:
+    - q: "ಗ್ರೀಸ್ ಟ್ರ್ಯಾಪ್ ಬಗ್ಗೆ ಏನು ಸಮಸ್ಯೆ?"
+      q_en: "What was the problem with the grease trap?"
+      keys: ["ಚಿಕ್ಕ|small|ಟ್ರ್ಯಾಪ್|trap"]
+      a: "ಟ್ರ್ಯಾಪ್ ಚಿಕ್ಕದು, ಮುನ್ನೂರು ಪ್ಲೇಟ್ ತಡೆಯಲ್ಲ."
+      a_en: "The trap is small and can't cope with 300 plates."
+    - q: "ದುರಸ್ತಿಗೆ ಎಷ್ಟು ಖರ್ಚು?"
+      q_en: "How much did the repair cost?"
+      keys: ["ಹದಿನೆಂಟು|18"]
+      a: "ಹದಿನೆಂಟು ಸಾವಿರ."
+      a_en: "Eighteen thousand."
+    - q: "ಅಡುಗೆಮನೆ ಸ್ವಚ್ಛತೆಗೆ ನೀವು ಏನು ಮಾಡ್ತೀರಾ?"
+      q_en: "What do you do to keep a kitchen clean? (your opinion)"
+      keys: []
+      a: "ಪ್ರತಿದಿನ ತೊಳೆದು ವಾರಕ್ಕೊಮ್ಮೆ ಆಳವಾಗಿ ಸ್ವಚ್ಛ ಮಾಡ್ತೀನಿ."
+      a_en: "Wash daily and deep-clean weekly."
+  s-52:
+    - q: "ಗೌಡರು ಯಾವ ನೋಟಿಸ್ ಮುಚ್ಚಿದ್ರು?"
+      q_en: "What did Mr. Gowda close?"
+      keys: ["ನೋಟಿಸ್|notice"]
+      a: "ನೋಟಿಸ್ ಮುಚ್ಚಿದ್ರು."
+      a_en: "He closed the notice."
+    - q: "ಗೌಡರು ಕಾಫಿಗೆ ಹೇಗೆ ಪೇ ಮಾಡಿದ್ರು?"
+      q_en: "How did Mr. Gowda pay for the coffee?"
+      keys: ["ಯುಪಿಐ|upi"]
+      a: "ಇಪ್ಪತ್ತೈದು ರೂಪಾಯಿ ಯುಪಿಐ ಮಾಡಿದ್ರು."
+      a_en: "He paid twenty-five rupees by UPI."
+    - q: "ಅಧಿಕಾರಿ ಕಾಫಿಗೆ ದುಡ್ಡು ಕೊಡೋದು ಯಾಕೆ ಮುಖ್ಯ?"
+      q_en: "Why is it important that an officer pays for coffee? (your opinion)"
+      keys: []
+      a: "ಯಾಕಂದ್ರೆ ಲಂಚ ಅಂತ ಅನ್ನಿಸಬಾರದು."
+      a_en: "So it doesn't look like a bribe."
+  s-53:
+    - q: "ಹೊಸ ಕೆಫೆಯಲ್ಲಿ ಏನೇನಿದೆ?"
+      q_en: "What does the new café have?"
+      keys: ["ಎಸಿ|ac|ಕುರ್ಚಿ|chair"]
+      a: "ಎಸಿ ಮತ್ತು ಮೂವತ್ತು ಕುರ್ಚಿ ಇದೆ."
+      a_en: "AC and thirty chairs."
+    - q: "ಬಿಲ್ ಎಷ್ಟು ಪರ್ಸೆಂಟ್ ಕಮ್ಮಿ ಆಯ್ತು?"
+      q_en: "By what percent did bills fall?"
+      keys: ["ಹದಿನೆಂಟು|18"]
+      a: "ಹದಿನೆಂಟು ಪರ್ಸೆಂಟ್ ಕಮ್ಮಿ ಆಯ್ತು."
+      a_en: "Eighteen percent fewer."
+    - q: "ದೊಡ್ಡ ಚೈನ್ ಕೆಫೆ ಬಂದ್ರೆ ನೀವು ಅಲ್ಲಿ ಹೋಗ್ತೀರಾ?"
+      q_en: "Would you go to a chain café? (your opinion)"
+      keys: []
+      a: "ಒಂದು ಸಲ ಹೋಗ್ತೀನಿ, ಆದ್ರೆ ದರ್ಶಿನಿ ರುಚಿ ಇಷ್ಟ."
+      a_en: "Once, but I like the darshini's taste."
+  s-54:
+    - q: "ಮಹೇಶನ ಮೊದಲ ಐಡಿಯಾ ಯಾವುದು?"
+      q_en: "What was Mahesh's first idea?"
+      keys: ["ಕಾಫಿ|coffee|ಹಿತ್ತಾಳೆ|brass|ಲೋಟ|tumbler"]
+      a: "ಹಿತ್ತಾಳೆ ಲೋಟದಲ್ಲಿ ಫಿಲ್ಟರ್ ಕಾಫಿ ಕೊಡೋದು."
+      a_en: "Serving filter coffee in brass tumblers."
+    - q: "ವಾರದ ವಿಶೇಷ ಯಾರ ಅಡುಗೆ?"
+      q_en: "Whose cooking is the weekly special?"
+      keys: ["ಅಮ್ಮ|amma"]
+      a: "ಅಮ್ಮನ ಅಡುಗೆ."
+      a_en: "Amma's cooking."
+    - q: "ಚೈನ್ ಕೆಫೆ ಮಾಡಲಾಗದ್ದು ಏನು?"
+      q_en: "What can a chain not copy? (your opinion)"
+      keys: []
+      a: "ಮನೆ ರುಚಿ ಮತ್ತು ಗ್ರಾಹಕರ ಹೆಸರು ನೆನಪಿಡೋದು."
+      a_en: "Home taste and remembering customers' names."
+  s-55:
+    - q: "ಅಮ್ಮನ ಎಲೆಗಳು ಹೇಗೆ ಬಂದ್ವು?"
+      q_en: "How did Amma's leaves arrive?"
+      keys: ["ಬಸ್|bus|ಉಡುಪಿ|udupi"]
+      a: "ಉಡುಪಿ ಬಸ್ಸಲ್ಲಿ ಬಂದ್ವು."
+      a_en: "On the Udupi bus."
+    - q: "ಅಮ್ಮ ಎಲೆಗಳ ಬಗ್ಗೆ ಏನು ಅಂದ್ರು?"
+      q_en: "What did Amma say about the leaves?"
+      keys: ["ಹಸಿರು|green|ದಪ್ಪ|thick|ಸರಿ|right"]
+      a: "ಹಸಿರು, ದಪ್ಪ ಇದೆ, ಇದೇ ಸರಿಯಾದ ಎಲೆ ಅಂದ್ರು."
+      a_en: "Green, thick, this is the right leaf, she said."
+    - q: "ಮನೆಯಿಂದ ತಂದ ಪದಾರ್ಥ ಯಾಕೆ ಹೆಚ್ಚು ರುಚಿ?"
+      q_en: "Why do ingredients from home taste better? (your opinion)"
+      keys: []
+      a: "ಯಾಕಂದ್ರೆ ಅವು ಹೊಲದಿಂದ ನೇರವಾಗಿ ಬರುತ್ತೆ."
+      a_en: "Because they come straight from the farm."
+  s-56:
+    - q: "ನಂದಿನಿ ಹಾಲು ಲೀಟರಿಗೆ ಎಷ್ಟು ಜಾಸ್ತಿ?"
+      q_en: "By how much did Nandini milk rise per litre?"
+      keys: ["ಎಂಟು|8|entu"]
+      a: "ಲೀಟರಿಗೆ ಎಂಟು ರೂಪಾಯಿ ಜಾಸ್ತಿ."
+      a_en: "Eight rupees per litre."
+    - q: "ದಿನಕ್ಕೆ ಎಷ್ಟು ಲೀಟರ್ ಹಾಲು ಬೇಕು?"
+      q_en: "How many litres of milk per day?"
+      keys: ["ನಲವತ್ತೈದು|45"]
+      a: "ದಿನಕ್ಕೆ ನಲವತ್ತೈದು ಲೀಟರ್."
+      a_en: "Forty-five litres a day."
+    - q: "ಹಾಲಿನ ಬೆಲೆ ಜಾಸ್ತಿ ಆದ್ರೆ ಕಾಫಿ ಬೆಲೆ ಏರಿಸಬೇಕಾ?"
+      q_en: "Should coffee price rise with milk? (your opinion)"
+      keys: []
+      a: "ಸ್ವಲ್ಪ ದಿನ ಕಾದು ನೋಡಿ ನಿರ್ಧಾರ ಮಾಡಬೇಕು."
+      a_en: "Wait a little and then decide."
+  s-57:
+    - q: "ಮೂರ್ತಿಯವರು ಯಾವ ಕಾಫಿ ಕೇಳಿದ್ರು?"
+      q_en: "What kind of coffee did Mr. Murthy ask for?"
+      keys: ["ಸಕ್ಕರೆ|sugar|ಬೇಡ|no"]
+      a: "ಸಕ್ಕರೆ ಇಲ್ಲದ ಕಾಫಿ ಕೇಳಿದ್ರು."
+      a_en: "Coffee without sugar."
+    - q: "ಚೈನ್‌ನ ಜನ ಮೂರ್ತಿಯವರಿಗೆ ಏನು ಆಫರ್ ಮಾಡಿದ್ರು?"
+      q_en: "What did the chain's men offer Mr. Murthy?"
+      keys: ["ಲಕ್ಷ|lakh|ಬಾಡಿಗೆ|rent"]
+      a: "ತಿಂಗಳಿಗೆ ಒಂದೂವರೆ ಲಕ್ಷ ಬಾಡಿಗೆ ಕೊಡ್ತೀವಿ ಅಂದ್ರು."
+      a_en: "They offered one and a half lakh monthly rent."
+    - q: "ಮಾಲೀಕ ಹೆಚ್ಚು ಬಾಡಿಗೆಗೆ ಆಸೆ ಪಡಬೇಕಾ?"
+      q_en: "Should a landlord be tempted by higher rent? (your opinion)"
+      keys: []
+      a: "ಇಲ್ಲ, ಮಾತು ಕೊಟ್ಟಿದ್ದನ್ನ ಪಾಲಿಸಬೇಕು."
+      a_en: "No, one should keep one's word."
+  s-58:
+    - q: "ಹೊಸ ಕೆಫೆ ಶಂಕರನಿಗೆ ಎಷ್ಟು ಸಂಬಳ ಕೊಡ್ತೀವಿ ಅಂದ್ರು?"
+      q_en: "What salary did the café offer Shankara?"
+      keys: ["ನಲವತ್ತೆಂಟು|48"]
+      a: "ನಲವತ್ತೆಂಟು ಸಾವಿರ."
+      a_en: "Forty-eight thousand."
+    - q: "ಮಹೇಶ ಈಗ ಎಷ್ಟು ಸಂಬಳ ಕೊಡ್ತಿದ್ದಾನೆ?"
+      q_en: "What salary is Mahesh paying now?"
+      keys: ["ಮೂವತ್ತೈದು|35"]
+      a: "ಮೂವತ್ತೈದು ಸಾವಿರ."
+      a_en: "Thirty-five thousand."
+    - q: "ಹೆಚ್ಚು ಸಂಬಳಕ್ಕೆ ಕೆಲಸ ಬದಲಾಯಿಸ್ತೀರಾ?"
+      q_en: "Would you change jobs for higher pay? (your opinion)"
+      keys: []
+      a: "ಸಂಬಳ ಮಾತ್ರ ಅಲ್ಲ, ಗೌರವ ಕೂಡ ಮುಖ್ಯ."
+      a_en: "Not just pay; respect matters too."
+  s-59:
+    - q: "ಒಂದು ವರ್ಷದಲ್ಲಿ ಒಟ್ಟು ವ್ಯಾಪಾರ ಎಷ್ಟು?"
+      q_en: "What was the total sales in one year?"
+      keys: ["ಐವತ್ತೈದು|55"]
+      a: "ಐವತ್ತೈದು ಲಕ್ಷ."
+      a_en: "Fifty-five lakh."
+    - q: "ಇಎಂಐ ಎಷ್ಟು?"
+      q_en: "How much is the EMI?"
+      keys: ["ಇಪ್ಪತ್ಮೂರು|23"]
+      a: "ತಿಂಗಳಿಗೆ ಇಪ್ಪತ್ಮೂರು ಸಾವಿರ."
+      a_en: "Twenty-three thousand a month."
+    - q: "ಬ್ರೇಕ್-ಈವನ್ ಆಯ್ತಾ ಅಂತ ನಿಮಗೆ ಏನನ್ನಿಸುತ್ತೆ?"
+      q_en: "Do you think they broke even? (your opinion)"
+      keys: []
+      a: "ತಿಂಗಳ ಲೆಕ್ಕದಲ್ಲಿ ಹೌದು, ಪೂರ್ತಿ ಸಾಲ ಇನ್ನೂ ಇದೆ."
+      a_en: "Monthly yes, but the full loan remains."
+  s-60:
+    - q: "ಮಹೇಶ ಸಿಬ್ಬಂದಿಗೆ ಏನು ಕೊಟ್ಟ?"
+      q_en: "What did Mahesh give the staff?"
+      keys: ["ಲಕೋಟೆ|envelope|ಬೋನಸ್|bonus"]
+      a: "ಲಕೋಟೆಯಲ್ಲಿ ಬೋನಸ್ ಹಣ ಕೊಟ್ಟ."
+      a_en: "Bonus money in envelopes."
+    - q: "ಬಸವರಾಜ ಆ ಹಣ ಯಾಕೆ ಬಳಸ್ತಾನೆ?"
+      q_en: "What will Basavaraj use the money for?"
+      keys: ["ತಂಗಿ|sister|ಕಾಲೇಜ್|college|ಫೀಸ್|fees"]
+      a: "ತಂಗಿಯ ಕಾಲೇಜ್ ಫೀಸ್‌ಗೆ."
+      a_en: "For his sister's college fees."
+    - q: "ಬೋನಸ್ ಕೊಡೋದು ಮಾಲೀಕರ ಕರ್ತವ್ಯಾನಾ?"
+      q_en: "Is giving a bonus an owner's duty? (your opinion)"
+      keys: []
+      a: "ಕರ್ತವ್ಯ ಅಲ್ಲ, ಆದ್ರೆ ಒಳ್ಳೇ ಕೆಲಸಕ್ಕೆ ಕೊಡಬೇಕು."
+      a_en: "Not a duty, but good work deserves it."
+  s-61:
+    - q: "ಎರಡನೇ ವರ್ಷದ ಮೊದಲ ದೋಸೆ ಯಾರಿಗೆ?"
+      q_en: "Who gets the first dosa of the second year?"
+      keys: ["ಮೊದಲ|first|ಗ್ರಾಹಕ|customer"]
+      a: "ಮೊದಲ ಗ್ರಾಹಕರಿಗೆ."
+      a_en: "To the first customer."
+    - q: "ಮೊದಲು ಬಂದವರು ಯಾರು?"
+      q_en: "Who came first?"
+      keys: ["ಹಿರಿಯ|elderly|ಮಹಿಳೆ|woman|ವಾಕ್"]
+      a: "ಸಾಂಬಾರ್ ತಣ್ಣಗಿತ್ತು ಅಂದಿದ್ದ ಹಿರಿಯ ಮಹಿಳೆ."
+      a_en: "The elderly woman of the cold sambar."
+    - q: "ಒಂದು ವರ್ಷದಲ್ಲಿ ಮಹೇಶ ಏನು ಕಲಿತ ಅಂತ ನಿಮಗೆ ಅನ್ನಿಸುತ್ತೆ?"
+      q_en: "What do you think Mahesh learned in a year? (your opinion)"
+      keys: []
+      a: "ಕಷ್ಟ ಬಂದ್ರೂ ಎಲ್ಲರನ್ನ ಜೊತೆ ಇಟ್ಕೊಂಡು ಹೋಗೋದು ಕಲಿತ."
+      a_en: "He learned to keep everyone together through hardship."
